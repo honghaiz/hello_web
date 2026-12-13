@@ -27,19 +27,39 @@ log_line() {
   printf '[%s] %s\n' "$(date '+%Y-%m-%d %H:%M:%S')" "$1" | tee -a "$LOG_FILE"
 }
 
-# Parse wrapper flags while forwarding everything else to weekly_update.mjs
+# Parse wrapper flags while forwarding remaining flags to Node updaters
+MODE="all"
 NET_WAIT=1
 IS_DRY_RUN=0
 NODE_ARGS=()
-for arg in "$@"; do
-  if [ "$arg" = "--no-net-wait" ]; then
-    NET_WAIT=0
-  else
-    if [ "$arg" = "--dry-run" ]; then
+while [ $# -gt 0 ]; do
+  case "$1" in
+    --no-net-wait)
+      NET_WAIT=0
+      shift
+      ;;
+    --only)
+      if [ $# -lt 2 ]; then
+        echo "Missing value for --only (expected: businesses or events)" >&2
+        exit 1
+      fi
+      MODE="$2"
+      if [ "$MODE" != "businesses" ] && [ "$MODE" != "events" ]; then
+        echo "Invalid --only value: $MODE (expected: businesses or events)" >&2
+        exit 1
+      fi
+      shift 2
+      ;;
+    --dry-run)
       IS_DRY_RUN=1
-    fi
-    NODE_ARGS+=("$arg")
-  fi
+      NODE_ARGS+=("$1")
+      shift
+      ;;
+    *)
+      NODE_ARGS+=("$1")
+      shift
+      ;;
+  esac
 done
 
 # Acquire atomic mkdir lock with stale-PID recovery
@@ -83,10 +103,10 @@ for lf in "$LOG_DIR/launchd.out.log" "$LOG_DIR/launchd.err.log"; do
     tail -n 500 "$lf" > "$lf.tmp" && mv "$lf.tmp" "$lf"
   fi
 done
-find "$LOG_DIR" -maxdepth 1 \( -name '20*.log' -o -name 'proposal-*.json' \) -mtime +84 -delete 2>/dev/null || true
-find "$BACKUP_DIR" -maxdepth 1 -name 'asian_businesses.*.js' -mtime +84 -delete 2>/dev/null || true
+find "$LOG_DIR" -maxdepth 1 \( -name '20*.log' -o -name 'proposal-*.json' -o -name 'events-proposal-*.json' \) -mtime +84 -delete 2>/dev/null || true
+find "$BACKUP_DIR" -maxdepth 1 \( -name 'asian_businesses.*.js' -o -name 'seattle_events.*.js' \) -mtime +84 -delete 2>/dev/null || true
 
-log_line "=== Starting weekly update (dry_run=$IS_DRY_RUN) ==="
+log_line "=== Starting weekly update (mode=$MODE, dry_run=$IS_DRY_RUN) ==="
 
 # Wait up to 60s for network reachability (handles wake-from-sleep Wi-Fi delay)
 if [ "$NET_WAIT" -eq 1 ]; then
@@ -124,31 +144,64 @@ if [ -z "${AGY_BIN:-}" ] || [ ! -x "$AGY_BIN" ]; then
 fi
 export AGY_BIN
 
-RUN_OUT_TMP="$(mktemp)"
-set +e
-node "$ROOT/scripts/weekly_update.mjs" ${NODE_ARGS[@]+"${NODE_ARGS[@]}"} 2>&1 | tee "$RUN_OUT_TMP" | tee -a "$LOG_FILE"
-NODE_RC="${PIPESTATUS[0]}"
-set -e
+COMBINED_SUMMARY=""
+HAS_REVIEW=0
+HAS_FAIL=0
 
-SUMMARY="$(grep -E '^SUMMARY_NOTIFICATION=' "$RUN_OUT_TMP" | tail -n 1 | sed 's/^SUMMARY_NOTIFICATION=//' || true)"
-rm -f "$RUN_OUT_TMP"
+run_job() {
+  local label="$1"
+  local script_path="$2"
+  local out_tmp
+  out_tmp="$(mktemp)"
 
-if [ "$NODE_RC" -eq 0 ]; then
+  set +e
+  node "$script_path" ${NODE_ARGS[@]+"${NODE_ARGS[@]}"} 2>&1 | tee "$out_tmp" | tee -a "$LOG_FILE"
+  local rc="${PIPESTATUS[0]}"
+  set -e
+
+  local summary
+  summary="$(grep -E '^SUMMARY_NOTIFICATION=' "$out_tmp" | tail -n 1 | sed 's/^SUMMARY_NOTIFICATION=//' || true)"
+  rm -f "$out_tmp"
+
+  if [ "$rc" -eq 3 ]; then
+    notify "hello_web sign-in needed" "Run 'agy' in Terminal to re-authenticate"
+    log_line "=== Authentication required (exit 3 in $label) ==="
+    exit 3
+  elif [ "$rc" -eq 2 ]; then
+    HAS_REVIEW=1
+  elif [ "$rc" -ne 0 ]; then
+    HAS_FAIL=1
+    summary="failed (exit $rc)"
+  fi
+
+  local piece="$label: ${summary:-done}"
+  if [ -z "$COMBINED_SUMMARY" ]; then
+    COMBINED_SUMMARY="$piece"
+  else
+    COMBINED_SUMMARY="$COMBINED_SUMMARY | $piece"
+  fi
+}
+
+if [ "$MODE" = "all" ] || [ "$MODE" = "businesses" ]; then
+  run_job "Businesses" "$ROOT/scripts/weekly_update.mjs"
+fi
+
+if [ "$MODE" = "all" ] || [ "$MODE" = "events" ]; then
+  run_job "Events" "$ROOT/scripts/update_events.mjs"
+fi
+
+if [ "$HAS_FAIL" -ne 0 ]; then
+  notify "hello_web update failed" "${COMBINED_SUMMARY:-See logs/$TODAY.log}"
+  log_line "=== Failed ($COMBINED_SUMMARY) ==="
+  exit 1
+elif [ "$HAS_REVIEW" -ne 0 ]; then
+  notify "hello_web review needed" "${COMBINED_SUMMARY:-Review proposal in logs/}"
+  log_line "=== Review needed ($COMBINED_SUMMARY) ==="
+  exit 2
+else
   if [ "$IS_DRY_RUN" -eq 0 ]; then
-    notify "hello_web weekly update" "${SUMMARY:-Update complete}"
+    notify "hello_web weekly update" "${COMBINED_SUMMARY:-Update complete}"
   fi
   log_line "=== Completed (exit 0) ==="
   exit 0
-elif [ "$NODE_RC" -eq 2 ]; then
-  notify "hello_web review needed" "${SUMMARY:-Review proposal in logs/}"
-  log_line "=== Review needed (exit 2) ==="
-  exit 2
-elif [ "$NODE_RC" -eq 3 ]; then
-  notify "hello_web sign-in needed" "Run 'agy' in Terminal to re-authenticate"
-  log_line "=== Authentication required (exit 3) ==="
-  exit 3
-else
-  notify "hello_web update failed" "Exit $NODE_RC — see logs/$TODAY.log"
-  log_line "=== Failed (exit $NODE_RC) ==="
-  exit "$NODE_RC"
 fi

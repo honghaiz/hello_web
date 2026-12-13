@@ -87,4 +87,27 @@ invoking the Antigravity CLI (`agy`) in headless `stream-json` mode with
 
 ## Seattle Events (`seattle_events.html`)
 
-_Not yet converted to the data-file format. To be added next._
+**Edit only [`data/seattle_events.js`](data/seattle_events.js)** (or let [`scripts/update_events.mjs`](scripts/update_events.mjs) maintain it).
+The Wednesday 5:00 PM `launchd` runner [`scripts/run_weekly.sh`](scripts/run_weekly.sh)
+updates **both** Asian Businesses and Seattle Events together by default.
+
+### Scope & rules
+- **Rolling window:** **4 weeks (28 days)** ahead from the run date (`--window-days 28`).
+- **Area:** Broader Greater Seattle & Puget Sound — Seattle (`seattle`), Eastside (`eastside`: Bellevue, Kirkland, Redmond, Bothell, Kenmore, Issaquah, Woodinville, Renton), Snohomish County / North (`north`: Lynnwood, Edmonds, Everett, Stanwood), and nearby Puget Sound (`south`: Tukwila, Kent, Auburn, Tacoma, Puyallup, Bainbridge).
+- **Automatic pruning:** Events with `endDate < today` are removed automatically each run.
+- **Verification & cancellations:** Surviving events are re-checked with `agy`; an event is only removed for cancellation if `confidence: "high"` and `>= 2` independent domains confirm it (otherwise `verified: false` + warning note).
+- **Empty-list safety guard:** If pruning + failed search would leave `0` events, no files are overwritten and a diagnostic file is written to `logs/events-proposal-*.json` (`exit 2`).
+
+### Commands
+- **Dry-run Seattle Events only:**
+  ```bash
+  /Users/honghaiz/my_apps/hello_web/scripts/run_weekly.sh --only events --dry-run
+  ```
+- **Run both weekly updaters manually:**
+  ```bash
+  /Users/honghaiz/my_apps/hello_web/scripts/run_weekly.sh
+  ```
+- **Run all unit tests (businesses + events):**
+  ```bash
+  node --test /Users/honghaiz/my_apps/hello_web/scripts/test_weekly_update.mjs /Users/honghaiz/my_apps/hello_web/scripts/test_update_events.mjs
+  ```

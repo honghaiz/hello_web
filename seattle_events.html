@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Seattle &amp; Eastside Local Events (Dec 12 – Dec 26, 2026)</title>
+  <title>Greater Seattle &amp; Puget Sound Local Events</title>
   <style>
     :root {
       --bg: #0b1220;
@@ -18,6 +18,8 @@
       --gold-soft: rgba(245, 158, 11, 0.15);
       --green: #34d399;
       --green-soft: rgba(52, 211, 153, 0.15);
+      --warn: #fbbf24;
+      --warn-soft: rgba(251, 191, 36, 0.15);
     }
 
     * {
@@ -70,6 +72,13 @@
       max-width: 680px;
       margin: 0 auto;
       font-size: 1rem;
+    }
+
+    header p.updated {
+      margin-top: 0.75rem;
+      font-size: 0.85rem;
+      color: var(--accent);
+      opacity: 0.9;
     }
 
     .controls {
@@ -155,8 +164,9 @@
       background: var(--surface-hover);
     }
 
-    .card.hidden {
-      display: none;
+    .card.hidden,
+    .hidden {
+      display: none !important;
     }
 
     .badges {
@@ -189,6 +199,11 @@
       color: var(--accent);
     }
 
+    .badge-warn {
+      background: var(--warn-soft);
+      color: var(--warn);
+    }
+
     .card h3 {
       font-size: 1.15rem;
       color: #ffffff;
@@ -200,6 +215,12 @@
       font-size: 0.92rem;
       color: var(--text);
       margin-bottom: 1rem;
+    }
+
+    .card-note {
+      font-size: 0.82rem;
+      color: var(--warn);
+      margin-bottom: 0.85rem;
     }
 
     .meta {
@@ -233,6 +254,16 @@
       text-decoration: underline;
     }
 
+    .empty-state {
+      text-align: center;
+      color: var(--muted);
+      padding: 2.5rem 1rem;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      margin-bottom: 2rem;
+    }
+
     footer {
       text-align: center;
       color: var(--muted);
@@ -253,442 +284,238 @@
 <body>
   <div class="container">
     <header>
-      <span class="eyebrow">Dec 12 – Dec 26, 2026 &bull; Local Concierge Guide</span>
-      <h1>Seattle &amp; Eastside Fun Events</h1>
+      <span class="eyebrow" id="window-eyebrow">Local Concierge Guide</span>
+      <h1>Seattle &amp; Puget Sound Fun Events</h1>
       <p>
-        Curated holiday lights, live music, comedy, sports, art, and seasonal pop-ups across
-        Seattle, Bellevue, Kirkland, and King &amp; Snohomish Counties.
+        Curated lights, festivals, live music, comedy, sports, art, and seasonal pop-ups across
+        Seattle, the Eastside, Snohomish County, and nearby Puget Sound.
       </p>
+      <p class="updated" id="last-updated"></p>
     </header>
 
     <div class="controls" role="group" aria-label="Filter events">
-      <button class="filter-btn active" data-filter="all">All Events</button>
-      <button class="filter-btn" data-filter="free">Free Admission</button>
-      <button class="filter-btn" data-filter="eastside">Eastside &amp; North</button>
-      <button class="filter-btn" data-filter="seattle">Seattle</button>
-      <button class="filter-btn" data-filter="seasonal">Seasonal &amp; Ongoing</button>
+      <button type="button" class="filter-btn active" data-filter="all">All Events</button>
+      <button type="button" class="filter-btn" data-filter="free">Free Admission</button>
+      <button type="button" class="filter-btn" data-filter="eastside">Eastside &amp; Regional</button>
+      <button type="button" class="filter-btn" data-filter="seattle">Seattle</button>
+      <button type="button" class="filter-btn" data-filter="seasonal">Seasonal &amp; Ongoing</button>
     </div>
+
+    <div id="empty-state" class="empty-state hidden">No events match this filter.</div>
 
     <!-- SECTION A -->
     <section id="dated-events">
-      <h2 class="section-title">Section A: Dated Events (Dec 12 – Dec 26, 2026)</h2>
+      <h2 class="section-title" id="dated-title">Section A: Dated Events</h2>
       <p class="section-subtitle">Specific shows, festivals, and one-off community happenings grouped by week.</p>
-
-      <h3 class="week-heading">Week 1: December 12 – December 19, 2026</h3>
-      <div class="grid">
-        <article class="card" data-tags="free seattle dated">
-          <div>
-            <div class="badges">
-              <span class="badge badge-free">Free</span>
-              <span class="badge badge-cat">Holiday Lights</span>
-              <span class="badge badge-cat">Family</span>
-            </div>
-            <h3>Green Lake Pathway of Lights</h3>
-            <p class="desc">
-              Transforms the 2.8-mile loop around Green Lake Park into a glowing waterfront walk lined
-              with thousands of luminarias—a classic all-ages Seattle winter tradition.
-            </p>
-            <ul class="meta">
-              <li><strong>Date &amp; Time:</strong> Sat, Dec 12, 2026 &bull; 4:30 PM – 7:30 PM</li>
-              <li><strong>Location:</strong> Green Lake Park, Seattle (Green Lake)</li>
-              <li><strong>Cost &amp; Parking:</strong> Free (non-perishable food donations for Family Works encouraged); free street &amp; park lot parking nearby (fills quickly).</li>
-            </ul>
-          </div>
-          <a class="card-link" href="https://www.seattleschild.com/events/green-lake-path-of-lights/" target="_blank" rel="noopener noreferrer">Verify on Seattle's Child &rarr;</a>
-        </article>
-
-        <article class="card" data-tags="free eastside dated">
-          <div>
-            <div class="badges">
-              <span class="badge badge-free">Free Onshore</span>
-              <span class="badge badge-cat">Live Music</span>
-              <span class="badge badge-cat">Holiday Lights</span>
-            </div>
-            <h3>Argosy Christmas Ship — Kirkland Viewing</h3>
-            <p class="desc">
-              Brings a brightly lit holiday boat and live onboard choir directly to the waterfront at
-              Juanita Beach Park for a festive lakeside concert right from the shore.
-            </p>
-            <ul class="meta">
-              <li><strong>Date &amp; Time:</strong> Sat, Dec 12, 2026 &bull; 5:35 PM – 5:55 PM performance (departs Kirkland City Dock 5:00 PM)</li>
-              <li><strong>Location:</strong> Juanita Beach Park, Kirkland (Juanita)</li>
-              <li><strong>Cost &amp; Parking:</strong> Free to watch from shore (paid sailing tickets available separately); free park lot parking.</li>
-            </ul>
-          </div>
-          <a class="card-link" href="https://www.argosycruises.com/christmas-ship-festival-schedule/" target="_blank" rel="noopener noreferrer">Argosy 2026 Schedule &rarr;</a>
-        </article>
-
-        <article class="card" data-tags="paid seattle dated">
-          <div>
-            <div class="badges">
-              <span class="badge badge-paid">Ticketed</span>
-              <span class="badge badge-cat">Holiday Lights</span>
-              <span class="badge badge-cat">Theme Nights</span>
-            </div>
-            <h3>WildLanterns Theme Nights</h3>
-            <p class="desc">
-              Special music and social twists on Woodland Park Zoo's giant illuminated animal lanterns—great
-              for families on Pop Star Night or friends on the 21+ Night Owls evening.
-            </p>
-            <ul class="meta">
-              <li><strong>Date &amp; Time:</strong> Pop Star Night: Sun, Dec 13; Night Owls (21+): Fri, Dec 18 &bull; 4:00 PM – 9:00 PM (last entry 8:30 PM)</li>
-              <li><strong>Location:</strong> Woodland Park Zoo, Seattle (Phinney Ridge)</li>
-              <li><strong>Cost &amp; Parking:</strong> Ticketed admission (food &amp; drinks for purchase); paid zoo lot or neighborhood street parking.</li>
-            </ul>
-          </div>
-          <a class="card-link" href="https://zoo.org/wildlanterns/" target="_blank" rel="noopener noreferrer">Book WildLanterns &rarr;</a>
-        </article>
-
-        <article class="card" data-tags="free seattle dated">
-          <div>
-            <div class="badges">
-              <span class="badge badge-free">Free</span>
-              <span class="badge badge-cat">Art</span>
-              <span class="badge badge-cat">Pop-Up</span>
-            </div>
-            <h3>Sensory Station Pop-Ups</h3>
-            <p class="desc">
-              A relaxed, hands-on way to explore current exhibitions (including <em>An Indigenous Present</em>)
-              through multisensory materials and interactive activities.
-            </p>
-            <ul class="meta">
-              <li><strong>Date &amp; Time:</strong> Thu, Dec 17, 2026 &bull; Starting at 5:00 PM</li>
-              <li><strong>Location:</strong> Frye Art Museum, Seattle (First Hill)</li>
-              <li><strong>Cost &amp; Parking:</strong> Free drop-in admission.</li>
-            </ul>
-          </div>
-          <a class="card-link" href="https://www.seattleschild.com/free-december-family-events-seattle/" target="_blank" rel="noopener noreferrer">View December Guide &rarr;</a>
-        </article>
-
-        <article class="card" data-tags="free seattle dated">
-          <div>
-            <div class="badges">
-              <span class="badge badge-free">Free / Passes</span>
-              <span class="badge badge-cat">Sports</span>
-              <span class="badge badge-cat">Hidden Gem</span>
-            </div>
-            <h3>SkillCon Seattle 2026: Obscure Sports Festival</h3>
-            <p class="desc">
-              A quirky, high-energy festival showcasing unusual competitive sports like combat juggling,
-              Headis, dodgeball, baton twirling, kung fu, and eSports.
-            </p>
-            <ul class="meta">
-              <li><strong>Date &amp; Time:</strong> Fri, Dec 18 (11:00 AM) – Sun, Dec 20, 2026 (10:00 PM)</li>
-              <li><strong>Location:</strong> Hyatt Regency Seattle (Columbia Ballroom), Downtown Seattle</li>
-              <li><strong>Cost &amp; Parking:</strong> Listed free on EverOut (passes also listed on SkillCon site); paid downtown garage or Link Light Rail.</li>
-            </ul>
-          </div>
-          <a class="card-link" href="https://www.skillcon.org/" target="_blank" rel="noopener noreferrer">Visit SkillCon Seattle &rarr;</a>
-        </article>
-
-        <article class="card" data-tags="paid seattle dated">
-          <div>
-            <div class="badges">
-              <span class="badge badge-paid">Under $50</span>
-              <span class="badge badge-cat">Comedy</span>
-              <span class="badge badge-cat">18+ Friends</span>
-            </div>
-            <h3>Stand-Up Comedy: Josh Ocean Thomas</h3>
-            <p class="desc">
-              High-energy physical comedy and sharp storytelling from the 2026 Big Sky Comedy Festival
-              winner in an intimate showroom—a great night out for a group of friends.
-            </p>
-            <ul class="meta">
-              <li><strong>Date &amp; Time:</strong> Fri, Dec 18 &amp; Sat, Dec 19, 2026 &bull; Doors open 6:30 PM</li>
-              <li><strong>Location:</strong> Laughs Comedy Club, Seattle (Roosevelt / U-District)</li>
-              <li><strong>Cost &amp; Parking:</strong> Under $50/person (18+ show; 2-item menu minimum); free parking on-site.</li>
-            </ul>
-          </div>
-          <a class="card-link" href="https://www.eventbrite.com/e/comedy-show-josh-ocean-thomas-on-dec-18th-19th-laughs-comedy-seattle-tickets-2004028812124" target="_blank" rel="noopener noreferrer">Tickets on Eventbrite &rarr;</a>
-        </article>
-
-        <article class="card" data-tags="free eastside dated">
-          <div>
-            <div class="badges">
-              <span class="badge badge-free">Free</span>
-              <span class="badge badge-cat">Food &amp; Culture</span>
-              <span class="badge badge-cat">Live Music</span>
-            </div>
-            <h3>11th Annual Nepal Festival 2026</h3>
-            <p class="desc">
-              Celebrates Himalayan culture with a lively social hour, cultural exhibits, food vendors,
-              and live music and dance performances at Bellevue College.
-            </p>
-            <ul class="meta">
-              <li><strong>Date &amp; Time:</strong> Sat, Dec 19, 2026 &bull; 2:00 PM – 5:00 PM (2:00 PM food/social; 3:00 PM performances)</li>
-              <li><strong>Location:</strong> Carlson &amp; StopGap Theatres, Bellevue (Eastgate)</li>
-              <li><strong>Cost &amp; Parking:</strong> Free admission (food available for purchase); free parking in Campus Lot 14.</li>
-            </ul>
-          </div>
-          <a class="card-link" href="https://www.eventbrite.com/e/nepal-festival-2026-tickets-2004847746579" target="_blank" rel="noopener noreferrer">RSVP on Eventbrite &rarr;</a>
-        </article>
-
-        <article class="card" data-tags="paid seattle dated">
-          <div>
-            <div class="badges">
-              <span class="badge badge-paid">Ticketed</span>
-              <span class="badge badge-cat">Sports</span>
-              <span class="badge badge-cat">NCAA &amp; NHL</span>
-            </div>
-            <h3>College Basketball &amp; NHL Action</h3>
-            <p class="desc">
-              Two major home matchups at Climate Pledge Arena: an affordable in-state NCAA rivalry
-              (Seattle Redhawks vs. WSU) and a home NHL game (Kraken vs. Sharks).
-            </p>
-            <ul class="meta">
-              <li><strong>Date &amp; Time:</strong> Redhawks vs. WSU: Sat, Dec 19 at 4:30 PM; Kraken vs. Sharks: Tue, Dec 22 at 6:40 PM</li>
-              <li><strong>Location:</strong> Climate Pledge Arena, Seattle (Lower Queen Anne)</li>
-              <li><strong>Cost &amp; Parking:</strong> Redhawks typically well under $50; Kraken varies; take Seattle Monorail or Link Light Rail to avoid pricey arena garages.</li>
-            </ul>
-          </div>
-          <a class="card-link" href="https://www.cbssports.com/nhl/teams/sea/seattle-kraken/schedule/" target="_blank" rel="noopener noreferrer">View Kraken Schedule &rarr;</a>
-        </article>
-      </div>
-
-      <h3 class="week-heading">Week 2: December 20 – December 26, 2026</h3>
-      <div class="grid">
-        <article class="card" data-tags="free eastside dated">
-          <div>
-            <div class="badges">
-              <span class="badge badge-free">Free</span>
-              <span class="badge badge-cat">Family (K–2)</span>
-              <span class="badge badge-cat">Outdoor</span>
-            </div>
-            <h3>Storytime at the Garden (K–2)</h3>
-            <p class="desc">
-              Pairs a cozy winter nature story with a hands-on kids' craft project in a peaceful
-              Eastside woodland setting.
-            </p>
-            <ul class="meta">
-              <li><strong>Date &amp; Time:</strong> Sun, Dec 20, 2026 &bull; 1:00 PM – 1:30 PM</li>
-              <li><strong>Location:</strong> Bellevue Botanical Garden, Bellevue (Wilburton)</li>
-              <li><strong>Cost &amp; Parking:</strong> Free (donations appreciated); daytime garden parking is free.</li>
-            </ul>
-          </div>
-          <a class="card-link" href="https://www.seattleschild.com/free-december-family-events-seattle/" target="_blank" rel="noopener noreferrer">View Event Guide &rarr;</a>
-        </article>
-
-        <article class="card" data-tags="free eastside dated">
-          <div>
-            <div class="badges">
-              <span class="badge badge-free">Free</span>
-              <span class="badge badge-cat">Outdoor</span>
-              <span class="badge badge-cat">Hidden Gem</span>
-            </div>
-            <h3>Solstice Sunrise Walk</h3>
-            <p class="desc">
-              Welcomes the shortest day of the year with a guided morning stroll through themed
-              winter gardens and sculptures in Everett.
-            </p>
-            <ul class="meta">
-              <li><strong>Date &amp; Time:</strong> Mon, Dec 21, 2026 &bull; 7:50 AM – 9:00 AM</li>
-              <li><strong>Location:</strong> Evergreen Arboretum &amp; Gardens, Everett (Snohomish County)</li>
-              <li><strong>Cost &amp; Parking:</strong> Free admission and free parking at Legion Memorial Park.</li>
-            </ul>
-          </div>
-          <a class="card-link" href="https://www.seattleschild.com/free-december-family-events-seattle/" target="_blank" rel="noopener noreferrer">View Event Guide &rarr;</a>
-        </article>
-
-        <article class="card" data-tags="free seattle dated">
-          <div>
-            <div class="badges">
-              <span class="badge badge-free">Free Onshore</span>
-              <span class="badge badge-cat">Holiday Lights</span>
-              <span class="badge badge-cat">Live Music</span>
-            </div>
-            <h3>Argosy Christmas Ship Grand Finale</h3>
-            <p class="desc">
-              Caps off the 2026 season with a glowing flotilla of decorated boats and a live performance
-              by The Dickens Carolers audible right from the hillside.
-            </p>
-            <ul class="meta">
-              <li><strong>Date &amp; Time:</strong> Wed, Dec 23, 2026 &bull; 9:10 PM – 9:30 PM (earlier 8:30–8:50 PM stop at Fritz Hedges Waterway Park)</li>
-              <li><strong>Location:</strong> Gas Works Park, Seattle (Wallingford / Lake Union)</li>
-              <li><strong>Cost &amp; Parking:</strong> Free onshore viewing (Follow Boat tickets available separately); free park lot &amp; street parking.</li>
-            </ul>
-          </div>
-          <a class="card-link" href="https://www.argosycruises.com/christmas-ship-festival-schedule/" target="_blank" rel="noopener noreferrer">Argosy 2026 Schedule &rarr;</a>
-        </article>
-      </div>
+      <div id="dated-container"></div>
     </section>
 
     <!-- SECTION B -->
     <section id="seasonal-events">
       <h2 class="section-title">Section B: Seasonal Pop-Ups &amp; Limited-Time Exhibits</h2>
-      <p class="section-subtitle">Ongoing holiday displays, skating, markets, and museum exhibits open throughout Dec 12 – Dec 26, 2026.</p>
-
-      <div class="grid">
-        <article class="card" data-tags="paid eastside seasonal">
-          <div>
-            <div class="badges">
-              <span class="badge badge-paid">$10 (Kids &le;10 Free)</span>
-              <span class="badge badge-cat">Holiday Lights</span>
-            </div>
-            <h3>Garden d'Lights</h3>
-            <p class="desc">
-              Over half a million lights sculpted into glowing flowers, birds, and whimsical critters
-              along a 3/4-mile walking loop.
-            </p>
-            <ul class="meta">
-              <li><strong>Hours:</strong> Nightly through Jan 3, 2027 (closed Dec 25) &bull; 4:30 PM – 9:00 PM last entry (lights off 9:30 PM)</li>
-              <li><strong>Location:</strong> Bellevue Botanical Garden, Bellevue</li>
-              <li><strong>Tickets &amp; Parking:</strong> $10/person (ages 11+), kids 10 &amp; under free (timed tickets required); $5 lot parking or free 1/4-mile east at Wilburton Hill Park.</li>
-            </ul>
-          </div>
-          <a class="card-link" href="https://www.visitbellevue.com/events/annual-events/garden-dlights/" target="_blank" rel="noopener noreferrer">Visit Bellevue Details &rarr;</a>
-        </article>
-
-        <article class="card" data-tags="free eastside seasonal">
-          <div>
-            <div class="badges">
-              <span class="badge badge-free">Free</span>
-              <span class="badge badge-cat">Parade</span>
-              <span class="badge badge-cat">Family</span>
-            </div>
-            <h3>Snowflake Lane</h3>
-            <p class="desc">
-              Turns Bellevue Way NE into a nightly winter parade complete with falling "snow,"
-              toy drummers, dancers, and festive floats.
-            </p>
-            <ul class="meta">
-              <li><strong>Hours:</strong> Nightly at 7:00 PM through Dec 24, 2026 (arrive 1 hr early on weekends; weeknights are calmer)</li>
-              <li><strong>Location:</strong> Bellevue Way NE outside Bellevue Square, Bellevue</li>
-              <li><strong>Tickets &amp; Parking:</strong> Free admission; free garage parking at Bellevue Place (NE 10th St) and Bellevue Square.</li>
-            </ul>
-          </div>
-          <a class="card-link" href="https://bellevueexplorer.com/events/snowflake-lane" target="_blank" rel="noopener noreferrer">Bellevue Explorer Guide &rarr;</a>
-        </article>
-
-        <article class="card" data-tags="paid eastside seasonal">
-          <div>
-            <div class="badges">
-              <span class="badge badge-paid">$12–$24</span>
-              <span class="badge badge-cat">Ice Skating</span>
-              <span class="badge badge-cat">Winter Active</span>
-            </div>
-            <h3>Bellevue Downtown Ice Rink</h3>
-            <p class="desc">
-              The region's largest covered open-air seasonal skating rink right beside the playground at
-              Bellevue Downtown Park—easy to pair with Snowflake Lane.
-            </p>
-            <ul class="meta">
-              <li><strong>Hours:</strong> Daily through Jan 18, 2027 (hours vary by date)</li>
-              <li><strong>Location:</strong> Bellevue Downtown Park, Bellevue</li>
-              <li><strong>Tickets:</strong> $12–$24 per person depending on the day, including skate rental.</li>
-            </ul>
-          </div>
-          <a class="card-link" href="https://bellevueexplorer.com/events/bellevue-downtown-ice-rink-2026" target="_blank" rel="noopener noreferrer">Bellevue Explorer Listing &rarr;</a>
-        </article>
-
-        <article class="card" data-tags="free paid seattle seasonal">
-          <div>
-            <div class="badges">
-              <span class="badge badge-free">Winterfest Free</span>
-              <span class="badge badge-paid">Market Ticketed</span>
-              <span class="badge badge-cat">Food &amp; Market</span>
-            </div>
-            <h3>Seattle Christmas Market &amp; Winterfest</h3>
-            <p class="desc">
-              An outdoor European-style market at Fisher Pavilion (artisan gifts, bratwurst, glühwein)
-              paired with Winterfest's free lights, model winter train, and live performances.
-            </p>
-            <ul class="meta">
-              <li><strong>Hours:</strong> Winterfest through Dec 31; Market through Dec 26 (closed Dec 25): 11:30 AM–9 PM (Dec 12–18, 26), 10 AM–9:30 PM (Dec 19–23), 10 AM–7 PM (Dec 24)</li>
-              <li><strong>Location:</strong> Seattle Center, Seattle</li>
-              <li><strong>Tickets:</strong> Winterfest is free; Seattle Christmas Market requires an entry ticket.</li>
-            </ul>
-          </div>
-          <a class="card-link" href="https://www.seattlecenter.com/events/event-calendar/2026-seattle-christmas-market-x43755" target="_blank" rel="noopener noreferrer">Seattle Center Calendar &rarr;</a>
-        </article>
-
-        <article class="card" data-tags="paid eastside seasonal">
-          <div>
-            <div class="badges">
-              <span class="badge badge-paid">Ticketed</span>
-              <span class="badge badge-cat">Holiday Lights</span>
-              <span class="badge badge-cat">Snohomish County</span>
-            </div>
-            <h3>The Lights of Christmas</h3>
-            <p class="desc">
-              A massive walk-through holiday light festival featuring over a million lights,
-              a Christmas market, food vendors, and train rides.
-            </p>
-            <ul class="meta">
-              <li><strong>Hours:</strong> Select nights through Dec 28, 2026</li>
-              <li><strong>Location:</strong> Warm Beach Camp &amp; Conference Center, Stanwood (Snohomish County)</li>
-              <li><strong>Tickets:</strong> Paid admission; check official site for select-night dates and pricing.</li>
-            </ul>
-          </div>
-          <a class="card-link" href="https://www.thelightsofchristmas.com/event/" target="_blank" rel="noopener noreferrer">Lights of Christmas 2026 &rarr;</a>
-        </article>
-
-        <article class="card" data-tags="paid seattle seasonal">
-          <div>
-            <div class="badges">
-              <span class="badge badge-paid">Under $50</span>
-              <span class="badge badge-cat">Art Exhibits</span>
-              <span class="badge badge-cat">Indoor</span>
-            </div>
-            <h3>Seattle Art Museum Exhibitions</h3>
-            <p class="desc">
-              A warm indoor escape from December rain showcasing <em>Monochrome: Calder and Tara Donovan</em>
-              alongside <em>Chris Kallmyer: Song Cycle</em>.
-            </p>
-            <ul class="meta">
-              <li><strong>Hours:</strong> Wed, Fri–Sun 10:00 AM – 5:00 PM; Thu 10:00 AM – 8:00 PM (closed Mon–Tue)</li>
-              <li><strong>Location:</strong> Seattle Art Museum, Downtown Seattle</li>
-              <li><strong>Tickets:</strong> General admission under $50 (kids 14 and under typically free).</li>
-            </ul>
-          </div>
-          <a class="card-link" href="https://www.seattleartmuseum.org/" target="_blank" rel="noopener noreferrer">Seattle Art Museum &rarr;</a>
-        </article>
-
-        <article class="card" data-tags="paid seattle seasonal">
-          <div>
-            <div class="badges">
-              <span class="badge badge-paid">Ticketed</span>
-              <span class="badge badge-cat">Holiday Lights</span>
-              <span class="badge badge-cat">Family</span>
-            </div>
-            <h3>WildLanterns (Nightly Ongoing)</h3>
-            <p class="desc">
-              Walk through giant illuminated animal lanterns and glowing winter scenes across the zoo grounds
-              on any open evening during the two-week window.
-            </p>
-            <ul class="meta">
-              <li><strong>Hours:</strong> Nightly 4:00 PM – 9:00 PM (closed Dec 14, 24, and 25)</li>
-              <li><strong>Location:</strong> Woodland Park Zoo, Seattle (Phinney Ridge)</li>
-              <li><strong>Tickets &amp; Parking:</strong> Paid timed admission; paid zoo lot or nearby street parking.</li>
-            </ul>
-          </div>
-          <a class="card-link" href="https://zoo.org/wildlanterns/" target="_blank" rel="noopener noreferrer">Woodland Park Zoo WildLanterns &rarr;</a>
-        </article>
-      </div>
+      <p class="section-subtitle" id="seasonal-subtitle">Ongoing displays, skating, markets, and museum exhibits open during the upcoming window.</p>
+      <div class="grid" id="seasonal-container"></div>
     </section>
 
     <footer>
-      Ready to serve locally &bull; Run <code>python3 -m http.server 8000</code> in this folder and open <code>http://localhost:8000</code>.
+      Data: <code>data/seattle_events.js</code> &bull; Change history: <code>CHANGELOG.md</code> &bull; Part of hello_web
     </footer>
   </div>
 
+  <script src="data/seattle_events.js"></script>
   <script>
+    const DATA = window.SEATTLE_EVENTS_DATA;
+    const EVENTS = DATA.events || [];
+
+    const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (ch) => ({
+      '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;',
+    }[ch]));
+
+    function parseIso(iso) {
+      return new Date(`${iso}T12:00:00`);
+    }
+
+    function fmtShort(iso) {
+      if (!iso) return '';
+      return parseIso(iso).toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' });
+    }
+
+    function fmtLongNoYear(iso) {
+      return parseIso(iso).toLocaleDateString('en-US', { month: 'long', day: 'numeric' });
+    }
+
+    function fmtLong(iso) {
+      return parseIso(iso).toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' });
+    }
+
+    function addDays(iso, days) {
+      const d = parseIso(iso);
+      d.setDate(d.getDate() + days);
+      const y = d.getFullYear();
+      const m = String(d.getMonth() + 1).padStart(2, '0');
+      const day = String(d.getDate()).padStart(2, '0');
+      return `${y}-${m}-${day}`;
+    }
+
+    function daysDiff(isoA, isoB) {
+      const a = Date.parse(`${isoA}T00:00:00Z`);
+      const b = Date.parse(`${isoB}T00:00:00Z`);
+      return Math.floor((b - a) / 86_400_000);
+    }
+
+    function safeUrl(url) {
+      const u = String(url || '').trim();
+      return /^https?:\/\//i.test(u) ? u : '';
+    }
+
+    function cardTags(ev) {
+      const tags = [];
+      if (ev.admission === 'free' || ev.admission === 'mixed') tags.push('free');
+      if (ev.admission === 'paid' || ev.admission === 'mixed') tags.push('paid');
+      tags.push(ev.region === 'seattle' ? 'seattle' : 'eastside');
+      tags.push(ev.kind === 'seasonal' ? 'seasonal' : 'dated');
+      return tags.join(' ');
+    }
+
+    function priceBadgesHtml(ev) {
+      const raw = String(ev.priceBadge || '').trim();
+      if (ev.admission === 'mixed' && raw.includes('|')) {
+        const [freePart, paidPart] = raw.split('|').map((p) => p.trim());
+        return [
+          freePart ? `<span class="badge badge-free">${esc(freePart)}</span>` : '',
+          paidPart ? `<span class="badge badge-paid">${esc(paidPart)}</span>` : '',
+        ].join('');
+      }
+      if (!raw) return '';
+      const cls = ev.admission === 'free' ? 'badge-free' : 'badge-paid';
+      return `<span class="badge ${cls}">${esc(raw)}</span>`;
+    }
+
+    function renderCard(ev) {
+      const isSeasonal = ev.kind === 'seasonal';
+      const dateLabel = isSeasonal ? 'Hours:' : 'Date &amp; Time:';
+      const costLabel = isSeasonal ? 'Tickets &amp; Parking:' : 'Cost &amp; Parking:';
+      const url = safeUrl(ev.url);
+      const catBadges = (ev.categories || [])
+        .map((c) => `<span class="badge badge-cat">${esc(c)}</span>`)
+        .join('');
+      const warnBadge = ev.verified === false
+        ? '<span class="badge badge-warn">Needs verification</span>'
+        : '';
+      const noteHtml = ev.note
+        ? `<p class="card-note">&#9888; ${esc(ev.note)}</p>`
+        : '';
+      const linkHtml = url
+        ? `<a class="card-link" href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(ev.linkLabel || 'Event Details')} &rarr;</a>`
+        : '';
+
+      return `
+        <article class="card" data-tags="${esc(cardTags(ev))}">
+          <div>
+            <div class="badges">
+              ${priceBadgesHtml(ev)}
+              ${catBadges}
+              ${warnBadge}
+            </div>
+            <h3>${esc(ev.title)}</h3>
+            <p class="desc">${esc(ev.description)}</p>
+            ${noteHtml}
+            <ul class="meta">
+              <li><strong>${dateLabel}</strong> ${esc(ev.dateDisplay)}</li>
+              <li><strong>Location:</strong> ${esc(ev.location)}</li>
+              <li><strong>${costLabel}</strong> ${esc(ev.costAndParking)}</li>
+            </ul>
+          </div>
+          ${linkHtml}
+        </article>`;
+    }
+
+    // Header metadata
+    const rangeStr = `${fmtShort(DATA.windowStart)} – ${fmtShort(DATA.windowEnd)}`;
+    document.title = `Seattle & Puget Sound Local Events (${rangeStr})`;
+    document.getElementById('window-eyebrow').textContent = `${rangeStr} • Local Concierge Guide`;
+    document.getElementById('last-updated').textContent =
+      `Last updated ${fmtShort(DATA.lastUpdated)} · ${EVENTS.length} events`;
+    document.getElementById('dated-title').textContent = `Section A: Dated Events (${rangeStr})`;
+    document.getElementById('seasonal-subtitle').textContent =
+      `Ongoing displays, skating, markets, and museum exhibits open during ${rangeStr}.`;
+
+    // Section A: Dated events grouped into 7-day weeks from windowStart
+    const dated = EVENTS
+      .filter((e) => e.kind === 'dated')
+      .sort((a, b) => (a.startDate || '').localeCompare(b.startDate || '') || a.title.localeCompare(b.title));
+
+    const weekBuckets = new Map();
+    const baseStart = DATA.windowStart || DATA.lastUpdated;
+    dated.forEach((ev) => {
+      const diff = Math.max(0, daysDiff(baseStart, ev.startDate || baseStart));
+      const weekIdx = Math.floor(diff / 7);
+      if (!weekBuckets.has(weekIdx)) weekBuckets.set(weekIdx, []);
+      weekBuckets.get(weekIdx).push(ev);
+    });
+
+    const datedHtml = [...weekBuckets.keys()]
+      .sort((a, b) => a - b)
+      .map((weekIdx) => {
+        const wStart = addDays(baseStart, weekIdx * 7);
+        const wEnd = addDays(baseStart, weekIdx * 7 + 6);
+        const label = `Week ${weekIdx + 1}: ${fmtLongNoYear(wStart)} – ${fmtLong(wEnd)}`;
+        const cardsHtml = weekBuckets.get(weekIdx).map(renderCard).join('');
+        return `
+          <div class="week-group">
+            <h3 class="week-heading">${esc(label)}</h3>
+            <div class="grid">${cardsHtml}</div>
+          </div>`;
+      })
+      .join('');
+    document.getElementById('dated-container').innerHTML = datedHtml;
+
+    // Section B: Seasonal & ongoing
+    const seasonal = EVENTS
+      .filter((e) => e.kind === 'seasonal')
+      .sort((a, b) => (a.endDate || '').localeCompare(b.endDate || '') || a.title.localeCompare(b.title));
+    document.getElementById('seasonal-container').innerHTML = seasonal.map(renderCard).join('');
+
+    // Filter controls
     const buttons = document.querySelectorAll('.filter-btn');
-    const cards = document.querySelectorAll('.card');
+    const datedSection = document.getElementById('dated-events');
+    const seasonalSection = document.getElementById('seasonal-events');
+    const emptyEl = document.getElementById('empty-state');
+
+    function applyFilter(filter) {
+      let totalShown = 0;
+
+      document.querySelectorAll('.week-group').forEach((group) => {
+        let weekShown = 0;
+        group.querySelectorAll('.card').forEach((card) => {
+          const tags = (card.dataset.tags || '').split(' ');
+          const show = filter === 'all' || tags.includes(filter);
+          card.classList.toggle('hidden', !show);
+          if (show) weekShown += 1;
+        });
+        group.classList.toggle('hidden', weekShown === 0);
+        totalShown += weekShown;
+      });
+
+      let seasonalShown = 0;
+      seasonalSection.querySelectorAll('.card').forEach((card) => {
+        const tags = (card.dataset.tags || '').split(' ');
+        const show = filter === 'all' || tags.includes(filter);
+        card.classList.toggle('hidden', !show);
+        if (show) seasonalShown += 1;
+      });
+      totalShown += seasonalShown;
+
+      datedSection.classList.toggle('hidden', datedSection.querySelectorAll('.card:not(.hidden)').length === 0);
+      seasonalSection.classList.toggle('hidden', seasonalShown === 0);
+      emptyEl.classList.toggle('hidden', totalShown > 0);
+    }
 
     buttons.forEach((btn) => {
       btn.addEventListener('click', () => {
         buttons.forEach((b) => b.classList.remove('active'));
         btn.classList.add('active');
-
-        const filter = btn.dataset.filter;
-        cards.forEach((card) => {
-          const tags = card.dataset.tags.split(' ');
-          if (filter === 'all' || tags.includes(filter)) {
-            card.classList.remove('hidden');
-          } else {
-            card.classList.add('hidden');
-          }
-        });
+        applyFilter(btn.dataset.filter);
       });
     });
   </script>
