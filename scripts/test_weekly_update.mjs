@@ -19,6 +19,7 @@ import {
   applyVerificationResults,
   filterNewOpenings,
   prependChangelog,
+  parseAgyStreamJson,
 } from './weekly_update.mjs';
 
 function makeFixtureData() {
@@ -470,4 +471,81 @@ test('prependChangelog inserts new dated section and appends to existing date se
   });
   assert.equal(sameDate.split('## 2026-12-16').length - 1, 1);
   assert.match(sameDate, /Old Shop/);
+});
+
+test('parseAgyStreamJson extracts structured_output and live search_web queries', () => {
+  const ndjson = [
+    JSON.stringify({ event: 'init', conversation_id: 'c1', init: { cwd: '/tmp' } }),
+    JSON.stringify({
+      event: 'step_update',
+      step_update: {
+        step_index: 1,
+        state: 'DONE',
+        step_type: 'tool',
+        tool_name: 'search_web',
+        tool_info: { name: 'search_web', parameters: { query: 'Uwajimaya Seattle hours 2026' } },
+      },
+    }),
+    JSON.stringify({
+      event: 'result',
+      result: {
+        conversation_id: 'c1',
+        status: 'SUCCESS',
+        response: '{"results":[]}',
+        structured_output: { results: [{ name: 'Uwajimaya' }] },
+      },
+    }),
+  ].join('\n');
+
+  const out = parseAgyStreamJson(ndjson);
+  assert.deepEqual(out.parsed, { results: [{ name: 'Uwajimaya' }] });
+  assert.deepEqual(out.groundingQueries, ['Uwajimaya Seattle hours 2026']);
+  assert.equal(out.conversationId, 'c1');
+});
+
+test('parseAgyStreamJson returns empty groundingQueries when no web search tool ran', () => {
+  const ndjson = [
+    JSON.stringify({ event: 'init', conversation_id: 'c2' }),
+    JSON.stringify({
+      event: 'result',
+      result: {
+        conversation_id: 'c2',
+        status: 'SUCCESS',
+        structured_output: { results: [] },
+      },
+    }),
+  ].join('\n');
+
+  const out = parseAgyStreamJson(ndjson);
+  assert.deepEqual(out.groundingQueries, []);
+});
+
+test('parseAgyStreamJson flags authentication required errors as isAuthError and noRetry', () => {
+  const ndjson = JSON.stringify({
+    event: 'result',
+    result: {
+      conversation_id: 'c3',
+      status: 'ERROR',
+      error: 'authentication required: run agy interactively to sign in',
+    },
+  });
+
+  assert.throws(
+    () => parseAgyStreamJson(ndjson),
+    (err) => err.isAuthError === true && err.noRetry === true && /authentication required/i.test(err.message)
+  );
+});
+
+test('parseAgyStreamJson falls back to JSON.parse(result.response) when structured_output is absent', () => {
+  const ndjson = JSON.stringify({
+    event: 'result',
+    result: {
+      conversation_id: 'c4',
+      status: 'SUCCESS',
+      response: '{"results":[{"name":"KOBO"}]}',
+    },
+  });
+
+  const out = parseAgyStreamJson(ndjson);
+  assert.deepEqual(out.parsed, { results: [{ name: 'KOBO' }] });
 });

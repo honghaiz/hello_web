@@ -1,7 +1,7 @@
 #!/bin/bash
 set -euo pipefail
 
-export PATH="/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin"
+export PATH="/Users/honghaiz/.local/bin:/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin"
 
 ROOT="/Users/honghaiz/my_apps/hello_web"
 LOCK_DIR="$ROOT/.weekly_update.lock"
@@ -92,42 +92,37 @@ log_line "=== Starting weekly update (dry_run=$IS_DRY_RUN) ==="
 if [ "$NET_WAIT" -eq 1 ]; then
   net_ok=0
   for _ in $(seq 1 12); do
-    if curl -sI --max-time 5 https://generativelanguage.googleapis.com >/dev/null 2>&1; then
+    if curl -sI --max-time 5 https://antigravity.google >/dev/null 2>&1; then
       net_ok=1
       break
     fi
     sleep 5
   done
   if [ "$net_ok" -ne 1 ]; then
-    log_line "ERROR: Gemini API unreachable after 60s."
+    log_line "ERROR: Network unreachable (antigravity.google) after 60s."
     notify "hello_web update failed" "Network unreachable after wake; see logs/$TODAY.log"
     exit 1
   fi
 fi
 
-# Read Gemini API key from Keychain unless provided via env
-if [ -z "${GEMINI_API_KEY:-}" ]; then
-  set +e
-  KEYCHAIN_VAL="$(/usr/bin/security find-generic-password -a "$USER" -s "hello-web-gemini" -w 2>/dev/null)"
-  KEYCHAIN_RC=$?
-  set -e
-
-  if [ "$KEYCHAIN_RC" -ne 0 ] || [ -z "$KEYCHAIN_VAL" ]; then
-    if [ "$KEYCHAIN_RC" -eq 36 ]; then
-      log_line "ERROR: macOS Keychain is locked (exit 36); cannot read hello-web-gemini."
-      notify "hello_web update failed" "Keychain is locked; unlock Mac and retry"
-    elif [ "$KEYCHAIN_RC" -eq 44 ]; then
-      log_line "ERROR: Keychain item 'hello-web-gemini' not found (exit 44)."
-      notify "hello_web update failed" "API key not found in Keychain (hello-web-gemini)"
-    else
-      log_line "ERROR: Failed to read 'hello-web-gemini' from Keychain (exit $KEYCHAIN_RC)."
-      notify "hello_web update failed" "Keychain error $KEYCHAIN_RC; see logs/$TODAY.log"
+# Resolve executable Antigravity CLI (agy) binary
+if [ -z "${AGY_BIN:-}" ]; then
+  if [ -x "/Users/honghaiz/.local/bin/agy" ]; then
+    AGY_BIN="/Users/honghaiz/.local/bin/agy"
+  else
+    CANDIDATE="$(command -v agy 2>/dev/null || true)"
+    if [ -n "$CANDIDATE" ] && [ -x "$CANDIDATE" ]; then
+      AGY_BIN="$CANDIDATE"
     fi
-    exit 1
   fi
-  export GEMINI_API_KEY="$KEYCHAIN_VAL"
-  unset KEYCHAIN_VAL
 fi
+
+if [ -z "${AGY_BIN:-}" ] || [ ! -x "$AGY_BIN" ]; then
+  log_line "ERROR: Antigravity CLI (agy) not installed or not executable. Install with: curl -fsSL https://antigravity.google/cli/install.sh | bash && ~/.local/bin/agy"
+  notify "hello_web update failed" "Antigravity CLI (agy) not installed"
+  exit 1
+fi
+export AGY_BIN
 
 RUN_OUT_TMP="$(mktemp)"
 set +e
@@ -148,6 +143,10 @@ elif [ "$NODE_RC" -eq 2 ]; then
   notify "hello_web review needed" "${SUMMARY:-Review proposal in logs/}"
   log_line "=== Review needed (exit 2) ==="
   exit 2
+elif [ "$NODE_RC" -eq 3 ]; then
+  notify "hello_web sign-in needed" "Run 'agy' in Terminal to re-authenticate"
+  log_line "=== Authentication required (exit 3) ==="
+  exit 3
 else
   notify "hello_web update failed" "Exit $NODE_RC — see logs/$TODAY.log"
   log_line "=== Failed (exit $NODE_RC) ==="

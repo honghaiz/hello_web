@@ -51,17 +51,18 @@ The field reference is in the comment at the top of the data file.
 7. **Log the changes** in [`CHANGELOG.md`](CHANGELOG.md) under a new dated
    heading: Added / Removed / Updated, one line per business with the reason.
 
-### Automated macOS `launchd` + Gemini API job (Wednesdays at 5:00 PM)
+### Automated macOS `launchd` + Antigravity CLI (`agy`) job (Wednesdays at 5:00 PM)
 
 This repo runs an unattended weekly update every **Wednesday at 5:00 PM** via
 macOS `launchd` (`~/Library/LaunchAgents/com.honghaiz.hello-web-weekly.plist`)
 and [`scripts/run_weekly.sh`](scripts/run_weekly.sh) -> [`scripts/weekly_update.mjs`](scripts/weekly_update.mjs),
-calling the Direct Gemini API (`gemini-3.8-flash` with live Google Search
-grounding).
+invoking the Antigravity CLI (`agy`) in headless `stream-json` mode with
+`--json-schema` and live web search.
 
-- **Store API key in Keychain (one-time):**
+- **Install & sign in to `agy` (one-time):**
   ```bash
-  security add-generic-password -U -T /usr/bin/security -a "$USER" -s hello-web-gemini -w "<YOUR_GEMINI_API_KEY>"
+  curl -fsSL https://antigravity.google/cli/install.sh | bash
+  ~/.local/bin/agy   # sign in once, then /exit
   ```
 - **Dry-run test (checks 5 entries without editing files):**
   ```bash

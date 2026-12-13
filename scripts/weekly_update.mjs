@@ -1,13 +1,14 @@
 #!/usr/bin/env node
 /**
- * Weekly auto-updater for data/asian_businesses.js using the Direct Gemini API
- * with Google Search grounding and strict safety checks.
+ * Weekly auto-updater for data/asian_businesses.js using the Antigravity CLI (agy)
+ * in headless stream-json mode with live web search and strict safety checks.
  */
 
 import fs from 'node:fs';
+import os from 'node:os';
 import path from 'node:path';
 import vm from 'node:vm';
-import { execFileSync } from 'node:child_process';
+import { execFileSync, spawn } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 
 export const ALLOWED_CITIES = [
@@ -23,7 +24,9 @@ export const ALLOWED_CITIES = [
 
 export const MAX_AUTO_REMOVALS = 3;
 export const UNKNOWN_COOLDOWN_DAYS = 14;
-export const DEFAULT_MODEL = process.env.GEMINI_MODEL || 'gemini-3.8-flash';
+export const DEFAULT_MODEL = process.env.AGY_MODEL || '';
+export const DEFAULT_AGY_BIN =
+  process.env.AGY_BIN || path.join(os.homedir(), '.local', 'bin', 'agy');
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -62,6 +65,8 @@ export function parseArgs(argv) {
     skipDiscovery: false,
     noCommit: false,
     model: DEFAULT_MODEL,
+    agyBin: DEFAULT_AGY_BIN,
+    printTimeout: '5m',
   };
   for (let i = 0; i < argv.length; i += 1) {
     const arg = argv[i];
@@ -76,6 +81,10 @@ export function parseArgs(argv) {
       if (Number.isFinite(n) && n >= 1) opts.batchSize = n;
     } else if (arg === '--model' && argv[i + 1]) {
       opts.model = argv[++i];
+    } else if (arg === '--agy-bin' && argv[i + 1]) {
+      opts.agyBin = argv[++i];
+    } else if (arg === '--print-timeout' && argv[i + 1]) {
+      opts.printTimeout = argv[++i];
     }
   }
   return opts;
@@ -287,127 +296,212 @@ export function selectBatchCandidates(businesses, state, todayIso, limit) {
   return selected;
 }
 
-// -------------------- Gemini API Client --------------------
+// -------------------- Antigravity CLI (agy) Client --------------------
 
-export async function callGemini({
-  apiKey,
-  model = DEFAULT_MODEL,
-  prompt,
-  responseSchema,
-  retries = 1,
-  fetchImpl = fetch,
-}) {
-  const url = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:generateContent`;
-  const payload = {
-    contents: [{ parts: [{ text: prompt }] }],
-    tools: [{ google_search: {} }],
-    generationConfig: {
-      responseMimeType: 'application/json',
-      responseSchema,
-      temperature: 0.2,
-    },
-  };
+export function parseAgyStreamJson(ndjsonText) {
+  const groundingQueries = [];
+  let resultEvent = null;
 
-  let lastErr;
-  for (let attempt = 0; attempt <= retries; attempt += 1) {
+  for (const line of String(ndjsonText || '').split(/\r?\n/)) {
+    const trimmed = line.trim();
+    if (!trimmed) continue;
+    let ev;
     try {
-      const res = await fetchImpl(url, {
-        method: 'POST',
-        headers: {
-          'Content-Type': 'application/json',
-          'x-goog-api-key': apiKey,
-        },
-        body: JSON.stringify(payload),
-        signal: AbortSignal.timeout(90_000),
-      });
+      ev = JSON.parse(trimmed);
+    } catch {
+      continue;
+    }
 
-      if (!res.ok) {
-        const errBody = await res.text().catch(() => '');
-        const err = new Error(`Gemini HTTP ${res.status}: ${errBody.slice(0, 300)}`);
-        if ((res.status === 429 || res.status >= 500) && attempt < retries) {
-          lastErr = err;
-          await new Promise((r) => setTimeout(r, 3000));
-          continue;
-        }
-        throw err;
+    if (ev.event === 'step_update' && ev.step_update?.step_type === 'tool') {
+      const toolName = String(ev.step_update.tool_name || '');
+      if (/(search_web|web_search|google_search)/i.test(toolName)) {
+        const params = ev.step_update.tool_info?.parameters || {};
+        const q = params.query || params.Query || toolName;
+        groundingQueries.push(String(q));
       }
-
-      const json = await res.json();
-      const candidate = json?.candidates?.[0];
-      const text = candidate?.content?.parts?.map((p) => p.text || '').join('') || '';
-      if (!text) {
-        throw new Error('Empty Gemini response text');
-      }
-
-      const parsed = JSON.parse(text);
-      const gm = candidate?.groundingMetadata || {};
-      const groundingQueries = Array.isArray(gm.webSearchQueries) ? gm.webSearchQueries : [];
-      const groundingChunks = Array.isArray(gm.groundingChunks) ? gm.groundingChunks : [];
-      const groundingDomains = uniqueValidDomains(
-        groundingChunks.flatMap((c) => [c?.web?.title, c?.web?.uri])
-      );
-
-      return { parsed, groundingQueries, groundingDomains };
-    } catch (err) {
-      lastErr = err;
-      if (attempt < retries) {
-        await new Promise((r) => setTimeout(r, 3000));
-      }
+    } else if (ev.event === 'result' && ev.result) {
+      resultEvent = ev.result;
     }
   }
 
+  if (!resultEvent) {
+    throw new Error('No terminal result event in agy stream-json output');
+  }
+
+  if (resultEvent.status !== 'SUCCESS') {
+    const msg = resultEvent.error || `agy exited with status ${resultEvent.status}`;
+    const err = new Error(msg);
+    err.isAuthError = /authentication required/i.test(msg);
+    err.noRetry = err.isAuthError || /invalid model/i.test(msg);
+    throw err;
+  }
+
+  let parsed = resultEvent.structured_output;
+  if (parsed === undefined || parsed === null) {
+    if (!resultEvent.response) {
+      throw new Error('Empty agy result response');
+    }
+    parsed = JSON.parse(resultEvent.response);
+  }
+
+  return {
+    parsed,
+    groundingQueries,
+    groundingDomains: [],
+    conversationId: resultEvent.conversation_id || '',
+  };
+}
+
+function runAgyOnce({ agyBin, model, prompt, jsonSchema, printTimeout }) {
+  return new Promise((resolve, reject) => {
+    const args = [
+      '-p',
+      prompt,
+      '--output-format',
+      'stream-json',
+      '--json-schema',
+      JSON.stringify(jsonSchema),
+      '--print-timeout',
+      printTimeout,
+      '--disable-slash-commands',
+    ];
+    if (model) {
+      args.push('--model', model);
+    }
+
+    const child = spawn(agyBin, args, {
+      cwd: os.tmpdir(),
+      stdio: ['ignore', 'pipe', 'pipe'],
+    });
+
+    let stdout = '';
+    let stderr = '';
+    let timedOut = false;
+
+    const timer = setTimeout(() => {
+      timedOut = true;
+      child.kill('SIGKILL');
+    }, 360_000);
+
+    child.stdout.setEncoding('utf8');
+    child.stderr.setEncoding('utf8');
+    child.stdout.on('data', (chunk) => {
+      stdout += chunk;
+    });
+    child.stderr.on('data', (chunk) => {
+      stderr += chunk;
+    });
+
+    child.on('error', (err) => {
+      clearTimeout(timer);
+      err.noRetry = err.code === 'ENOENT' || err.code === 'EACCES';
+      reject(err);
+    });
+
+    child.on('close', (code) => {
+      clearTimeout(timer);
+      if (timedOut) {
+        return reject(new Error('agy process timed out after 360s'));
+      }
+      try {
+        const parsed = parseAgyStreamJson(stdout);
+        if (code !== 0) {
+          const err = new Error(`agy exited with code ${code}: ${stderr.trim().slice(0, 300)}`);
+          err.isAuthError = /authentication required/i.test(stderr);
+          err.noRetry = err.isAuthError || /invalid model/i.test(stderr);
+          return reject(err);
+        }
+        return resolve(parsed);
+      } catch (err) {
+        const combined = `${err.message} ${stderr}`.trim();
+        if (/authentication required/i.test(combined)) {
+          err.isAuthError = true;
+          err.noRetry = true;
+        } else if (/invalid model/i.test(combined)) {
+          err.noRetry = true;
+        }
+        if (stderr.trim() && !err.message.includes(stderr.trim().slice(0, 60))) {
+          err.message = `${err.message} (stderr: ${stderr.trim().slice(0, 250)})`;
+        }
+        return reject(err);
+      }
+    });
+  });
+}
+
+export async function callAgy({
+  agyBin = DEFAULT_AGY_BIN,
+  model = DEFAULT_MODEL,
+  prompt,
+  jsonSchema,
+  printTimeout = '5m',
+  retries = 1,
+}) {
+  let lastErr;
+  for (let attempt = 0; attempt <= retries; attempt += 1) {
+    try {
+      return await runAgyOnce({ agyBin, model, prompt, jsonSchema, printTimeout });
+    } catch (err) {
+      lastErr = err;
+      if (!err.noRetry && attempt < retries) {
+        await new Promise((r) => setTimeout(r, 3000));
+        continue;
+      }
+      throw err;
+    }
+  }
   throw lastErr;
 }
 
 // -------------------- Step A: Batch Verification --------------------
 
 export const VERIFY_SCHEMA = {
-  type: 'OBJECT',
+  type: 'object',
   properties: {
     results: {
-      type: 'ARRAY',
+      type: 'array',
       items: {
-        type: 'OBJECT',
+        type: 'object',
         properties: {
-          name: { type: 'STRING' },
-          website: { type: 'STRING' },
+          name: { type: 'string' },
+          website: { type: 'string' },
           locations: {
-            type: 'ARRAY',
+            type: 'array',
             items: {
-              type: 'OBJECT',
+              type: 'object',
               properties: {
-                locationIndex: { type: 'INTEGER' },
+                locationIndex: { type: 'integer' },
                 status: {
-                  type: 'STRING',
+                  type: 'string',
                   enum: ['open', 'closed', 'temporarily_closed', 'unknown'],
                 },
-                address: { type: 'STRING' },
-                phone: { type: 'STRING' },
-                note: { type: 'STRING' },
+                address: { type: 'string' },
+                phone: { type: 'string' },
+                note: { type: 'string' },
               },
               required: ['locationIndex', 'status', 'address', 'phone', 'note'],
             },
           },
           newLocations: {
-            type: 'ARRAY',
+            type: 'array',
             items: {
-              type: 'OBJECT',
+              type: 'object',
               properties: {
-                area: { type: 'STRING' },
-                neighborhood: { type: 'STRING' },
-                address: { type: 'STRING' },
-                phone: { type: 'STRING' },
+                area: { type: 'string' },
+                neighborhood: { type: 'string' },
+                address: { type: 'string' },
+                phone: { type: 'string' },
               },
               required: ['area', 'neighborhood', 'address', 'phone'],
             },
           },
           evidenceDomains: {
-            type: 'ARRAY',
-            items: { type: 'STRING' },
+            type: 'array',
+            items: { type: 'string' },
           },
-          evidenceSummary: { type: 'STRING' },
+          evidenceSummary: { type: 'string' },
           confidence: {
-            type: 'STRING',
+            type: 'string',
             enum: ['high', 'medium', 'low'],
           },
         },
@@ -441,9 +535,10 @@ export function buildVerifyPrompt(batch, todayIso) {
     })),
   }));
 
-  return `Today is ${todayIso}. Use Google Search to verify whether each Greater Seattle Asian business and EACH of its listed locations is currently operating, and whether address, phone, or website has changed.
+  return `Today is ${todayIso}. Use your web search tool (search_web) to verify whether each Greater Seattle Asian business and EACH of its listed locations is currently operating, and whether address, phone, or website has changed.
 
-Rules:
+Important constraints:
+- Do NOT edit any files or run any shell commands — only use web search and return JSON matching the required schema.
 - Return one object per business in "results" with the exact "name" from input.
 - For each location in "locations", check it individually and return its "locationIndex".
 - Set status to:
@@ -493,7 +588,7 @@ export function applyVerificationResults({ data, batch, apiResult, todayIso, sta
 
   if (!apiResult?.groundingQueries || apiResult.groundingQueries.length === 0) {
     report.warnings.push(
-      `Skipped batch (${batch.map((b) => b.name).join(', ')}): Gemini did not execute live web search.`
+      `Skipped batch (${batch.map((b) => b.name).join(', ')}): Antigravity CLI did not execute live web search.`
     );
     return report;
   }
@@ -678,40 +773,40 @@ export function applyVerificationResults({ data, batch, apiResult, todayIso, sta
 // -------------------- Step B: Discovery & Reopenings --------------------
 
 export const DISCOVERY_SCHEMA = {
-  type: 'OBJECT',
+  type: 'object',
   properties: {
     reopenedChecks: {
-      type: 'ARRAY',
+      type: 'array',
       items: {
-        type: 'OBJECT',
+        type: 'object',
         properties: {
-          name: { type: 'STRING' },
-          status: { type: 'STRING', enum: ['reopened', 'still_closed', 'unknown'] },
-          evidenceDomains: { type: 'ARRAY', items: { type: 'STRING' } },
-          evidenceSummary: { type: 'STRING' },
-          confidence: { type: 'STRING', enum: ['high', 'medium', 'low'] },
+          name: { type: 'string' },
+          status: { type: 'string', enum: ['reopened', 'still_closed', 'unknown'] },
+          evidenceDomains: { type: 'array', items: { type: 'string' } },
+          evidenceSummary: { type: 'string' },
+          confidence: { type: 'string', enum: ['high', 'medium', 'low'] },
         },
         required: ['name', 'status', 'evidenceDomains', 'evidenceSummary', 'confidence'],
       },
     },
     newOpenings: {
-      type: 'ARRAY',
+      type: 'array',
       items: {
-        type: 'OBJECT',
+        type: 'object',
         properties: {
-          name: { type: 'STRING' },
-          category: { type: 'STRING' },
-          subcategory: { type: 'STRING' },
-          culture: { type: 'STRING' },
-          knownFor: { type: 'STRING' },
-          price: { type: 'STRING' },
-          website: { type: 'STRING' },
-          area: { type: 'STRING' },
-          neighborhood: { type: 'STRING' },
-          address: { type: 'STRING' },
-          phone: { type: 'STRING' },
-          evidenceDomains: { type: 'ARRAY', items: { type: 'STRING' } },
-          confidence: { type: 'STRING', enum: ['high', 'medium', 'low'] },
+          name: { type: 'string' },
+          category: { type: 'string' },
+          subcategory: { type: 'string' },
+          culture: { type: 'string' },
+          knownFor: { type: 'string' },
+          price: { type: 'string' },
+          website: { type: 'string' },
+          area: { type: 'string' },
+          neighborhood: { type: 'string' },
+          address: { type: 'string' },
+          phone: { type: 'string' },
+          evidenceDomains: { type: 'array', items: { type: 'string' } },
+          confidence: { type: 'string', enum: ['high', 'medium', 'low'] },
         },
         required: [
           'name',
@@ -737,7 +832,7 @@ export const DISCOVERY_SCHEMA = {
 export function buildDiscoveryPrompt({ data, recheckExcluded, todayIso }) {
   const existingNames = data.businesses.map((b) => b.name);
   const excludedNames = data.excluded.map((e) => e.name);
-  return `Today is ${todayIso}. Use Google Search for two tasks:
+  return `Today is ${todayIso}. Use your web search tool (search_web) for two tasks. Do NOT edit any files or run any shell commands — only return JSON matching the schema.
 
 Task 1 (reopenedChecks): Check whether any of these temporarily closed or relocating Greater Seattle Asian businesses have reopened at a confirmed address:
 ${JSON.stringify(recheckExcluded, null, 2)}
@@ -760,7 +855,7 @@ export function filterNewOpenings({ data, apiResult, todayIso }) {
   const result = { added: [], reopenedFlags: [], warnings: [] };
 
   if (!apiResult?.groundingQueries || apiResult.groundingQueries.length === 0) {
-    result.warnings.push('Skipped discovery/reopened checks: Gemini did not execute live web search.');
+    result.warnings.push('Skipped discovery/reopened checks: Antigravity CLI did not execute live web search.');
     return result;
   }
 
@@ -856,7 +951,7 @@ export function prependChangelog(existingMd, todayIso, report) {
   }
   if (bullets.length === 0) {
     bullets.push(
-      `- **Verified:** Re-checked ${report.checkedCount} entries via Gemini Search; no address, phone, or status changes needed.`
+      `- **Verified:** Re-checked ${report.checkedCount} entries via Antigravity CLI (agy); no address, phone, or status changes needed.`
     );
   }
 
@@ -896,9 +991,11 @@ export async function main(argv = process.argv.slice(2), rootDir = DEFAULT_ROOT)
   const backupDir = path.join(rootDir, 'data', 'backups');
   const logsDir = path.join(rootDir, 'logs');
 
-  const apiKey = process.env.GEMINI_API_KEY?.trim();
-  if (!apiKey) {
-    throw new Error('GEMINI_API_KEY environment variable is not set.');
+  const agyBin = opts.agyBin || DEFAULT_AGY_BIN;
+  try {
+    fs.accessSync(agyBin, fs.constants.X_OK);
+  } catch {
+    throw new Error(`Antigravity CLI (agy) binary not executable at: ${agyBin}`);
   }
 
   const { data: originalData, headerComment } = loadDataFile(dataPath);
@@ -914,7 +1011,7 @@ export async function main(argv = process.argv.slice(2), rootDir = DEFAULT_ROOT)
   );
 
   console.log(
-    `[${timestamp}] Checking ${candidates.length} entries (model=${opts.model}, dryRun=${opts.dryRun})`
+    `[${timestamp}] Checking ${candidates.length} entries (agy=${agyBin}, model=${opts.model || 'default'}, dryRun=${opts.dryRun})`
   );
 
   const aggregate = {
@@ -931,11 +1028,12 @@ export async function main(argv = process.argv.slice(2), rootDir = DEFAULT_ROOT)
     const batchNum = Math.floor(i / opts.batchSize) + 1;
     console.log(`Batch ${batchNum}: ${batch.map((b) => b.name).join(', ')}`);
     try {
-      const apiResult = await callGemini({
-        apiKey,
+      const apiResult = await callAgy({
+        agyBin,
         model: opts.model,
         prompt: buildVerifyPrompt(batch, todayIso),
-        responseSchema: VERIFY_SCHEMA,
+        jsonSchema: VERIFY_SCHEMA,
+        printTimeout: opts.printTimeout,
       });
       const res = applyVerificationResults({
         data: workingData,
@@ -949,6 +1047,12 @@ export async function main(argv = process.argv.slice(2), rootDir = DEFAULT_ROOT)
       aggregate.checkedCount += res.checkedCount;
       aggregate.warnings.push(...res.warnings);
     } catch (err) {
+      if (err.isAuthError) {
+        console.error(`ERROR: ${err.message}`);
+        console.log('AUTH_REQUIRED=1');
+        process.exitCode = 3;
+        return aggregate;
+      }
       const msg = `Batch ${batchNum} failed (${err.message}); skipping.`;
       console.warn(msg);
       aggregate.warnings.push(msg);
@@ -960,11 +1064,12 @@ export async function main(argv = process.argv.slice(2), rootDir = DEFAULT_ROOT)
       /temporar|relocat/i.test(e.detail || '')
     );
     try {
-      const discResult = await callGemini({
-        apiKey,
+      const discResult = await callAgy({
+        agyBin,
         model: opts.model,
         prompt: buildDiscoveryPrompt({ data: workingData, recheckExcluded, todayIso }),
-        responseSchema: DISCOVERY_SCHEMA,
+        jsonSchema: DISCOVERY_SCHEMA,
+        printTimeout: opts.printTimeout,
       });
       const res = filterNewOpenings({
         data: workingData,
@@ -975,6 +1080,12 @@ export async function main(argv = process.argv.slice(2), rootDir = DEFAULT_ROOT)
       aggregate.reopenedFlags.push(...res.reopenedFlags);
       aggregate.warnings.push(...res.warnings);
     } catch (err) {
+      if (err.isAuthError) {
+        console.error(`ERROR: ${err.message}`);
+        console.log('AUTH_REQUIRED=1');
+        process.exitCode = 3;
+        return aggregate;
+      }
       const msg = `Discovery step failed (${err.message}); skipping.`;
       console.warn(msg);
       aggregate.warnings.push(msg);
