@@ -1,0 +1,5 @@
+logs/
+data/backups/
+.weekly_update.lock/
+data/*.tmp
+.DS_Store

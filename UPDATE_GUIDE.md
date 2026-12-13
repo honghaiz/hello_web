@@ -1,0 +1,89 @@
+# Update Guide
+
+How to keep the hello_web data pages current. These instructions are written so
+that a person **or** a scheduled AI agent (e.g. via `/schedule`) can follow them.
+
+---
+
+## Asian Businesses (`asian_businesses.html`)
+
+**Edit only [`data/asian_businesses.js`](data/asian_businesses.js).** The HTML
+page renders everything from that file; never put business data in the HTML.
+The field reference is in the comment at the top of the data file.
+
+### Scope rules
+
+- **Area:** Seattle (all neighborhoods, especially Chinatown-ID, Capitol Hill,
+  Beacon Hill), Bellevue, Kirkland, Bothell, Kenmore, Redmond, Lynnwood, Renton.
+  - Exceptions already approved: 99 Ranch Market (Edmonds, Kent) and Great Wall
+    Shopping Mall (Kent). Do not add other out-of-area places without asking.
+- **Culture:** Asian-owned or Asian-focused — Chinese, Taiwanese, Japanese,
+  Korean, Vietnamese, Thai, Filipino, Malaysian, Indonesian, etc.
+  - **Do not include Indian / South Asian businesses** (owner's request).
+- **Categories:** use the 9 in `categories`. Keep each category sorted by name
+  (the page sorts automatically, but keep the file tidy too).
+- **One entry per business.** Branches of the same business go in its
+  `locations` array — never create a second entry for another branch.
+- **Never guess.** Leave `address`, `phone` or `website` as `""` if it can't
+  be confirmed; set `verified: false` and explain in `note` when a key field
+  relies on a single or third-party source.
+- **Only list places that are open.** Permanently closed places move to
+  `excluded` with `reason: "closed"` so they are not re-added later.
+
+### Weekly update checklist
+
+1. **Re-verify the oldest entries first.** Sort by `lastChecked` and re-check
+   the ~25 oldest (rotate so every entry is checked about once a month).
+   For each one, confirm it is still open and that address/phone/website are
+   current. Then set `lastChecked` to today.
+2. **Closures:** remove permanently closed businesses (or closed branches from
+   `locations`) and add them to `excluded` with a short `detail`.
+   For *temporary* closures, keep the entry and explain in `note`.
+3. **New openings:** add up to ~5 notable new Asian businesses per week that
+   fit the scope rules (check `excluded` first). Fill every field you can
+   verify and cite `sources`.
+4. **Re-check `excluded` items marked "temporarily"** (e.g. Xi'an Noodles
+   U District) and restore them if they reopened.
+5. Set `lastUpdated` at the top of the data file to today's date.
+6. **Validate:** run
+   `node -e 'global.window={};require("./data/asian_businesses.js");console.log(window.ASIAN_BUSINESSES_DATA.businesses.length)'`
+   from the project folder. It must print a number (no syntax error).
+7. **Log the changes** in [`CHANGELOG.md`](CHANGELOG.md) under a new dated
+   heading: Added / Removed / Updated, one line per business with the reason.
+
+### Automated macOS `launchd` + Gemini API job (Wednesdays at 5:00 PM)
+
+This repo runs an unattended weekly update every **Wednesday at 5:00 PM** via
+macOS `launchd` (`~/Library/LaunchAgents/com.honghaiz.hello-web-weekly.plist`)
+and [`scripts/run_weekly.sh`](scripts/run_weekly.sh) -> [`scripts/weekly_update.mjs`](scripts/weekly_update.mjs),
+calling the Direct Gemini API (`gemini-3.8-flash` with live Google Search
+grounding).
+
+- **Store API key in Keychain (one-time):**
+  ```bash
+  security add-generic-password -U -T /usr/bin/security -a "$USER" -s hello-web-gemini -w "<YOUR_GEMINI_API_KEY>"
+  ```
+- **Dry-run test (checks 5 entries without editing files):**
+  ```bash
+  /Users/honghaiz/my_apps/hello_web/scripts/run_weekly.sh --dry-run --limit 5
+  ```
+- **Run unit tests:**
+  ```bash
+  node --test /Users/honghaiz/my_apps/hello_web/scripts/test_weekly_update.mjs
+  ```
+- **Load & test `launchd` schedule:**
+  ```bash
+  launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/com.honghaiz.hello-web-weekly.plist
+  launchctl kickstart -k gui/$(id -u)/com.honghaiz.hello-web-weekly
+  ```
+- **Inspect or undo weekly commits:**
+  ```bash
+  git -C /Users/honghaiz/my_apps/hello_web show --stat
+  git -C /Users/honghaiz/my_apps/hello_web revert HEAD
+  ```
+
+---
+
+## Seattle Events (`seattle_events.html`)
+
+_Not yet converted to the data-file format. To be added next._

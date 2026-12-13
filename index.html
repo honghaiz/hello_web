@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Introduction to Artificial Intelligence</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #1e293b;
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 2rem 1rem 2rem calc(240px + 1rem);
+    }
+
+    .sidebar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      bottom: 0;
+      width: 240px;
+      background-color: var(--card);
+      border-right: 1px solid #334155;
+      padding: 1.5rem 1rem;
+    }
+
+    .sidebar h2 {
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--muted);
+      margin-bottom: 0.75rem;
+      padding: 0 0.75rem;
+    }
+
+    .sidebar ul {
+      list-style: none;
+    }
+
+    .sidebar a {
+      display: block;
+      padding: 0.6rem 0.75rem;
+      border-radius: 8px;
+      color: var(--text);
+      text-decoration: none;
+      transition: background-color 0.2s ease, color 0.2s ease;
+    }
+
+    .sidebar a:hover,
+    .sidebar a:focus-visible {
+      background-color: rgba(56, 189, 248, 0.12);
+      color: var(--accent);
+      outline: none;
+    }
+
+    .sidebar a.active {
+      background-color: rgba(56, 189, 248, 0.18);
+      color: var(--accent);
+      font-weight: 600;
+    }
+
+    .sidebar li + li {
+      margin-top: 0.25rem;
+    }
+
+    .page-frame {
+      position: fixed;
+      top: 0;
+      left: 240px;
+      right: 0;
+      bottom: 0;
+      width: calc(100% - 240px);
+      height: 100%;
+      border: none;
+      background-color: #fff;
+    }
+
+    [hidden] {
+      display: none !important;
+    }
+
+    @media (max-width: 720px) {
+      body {
+        padding: 2rem 1rem;
+      }
+
+      .sidebar {
+        position: static;
+        width: auto;
+        border-right: none;
+        border: 1px solid #334155;
+        border-radius: 10px;
+        margin-bottom: 2rem;
+      }
+
+      .page-frame {
+        position: static;
+        width: 100%;
+        height: 100vh;
+        border-radius: 10px;
+      }
+    }
+
+    main {
+      max-width: 780px;
+      margin: 0 auto;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 2.5rem;
+    }
+
+    header h1 {
+      font-size: 2.4rem;
+      color: var(--accent);
+      margin-bottom: 0.75rem;
+    }
+
+    header p {
+      color: var(--muted);
+      font-size: 1.1rem;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1.25rem;
+      margin-bottom: 2rem;
+    }
+
+    .card {
+      background-color: var(--card);
+      border: 1px solid #334155;
+      border-radius: 10px;
+      padding: 1.5rem;
+    }
+
+    .card h2 {
+      font-size: 1.2rem;
+      color: var(--accent);
+      margin-bottom: 0.5rem;
+    }
+
+    .card p {
+      font-size: 0.95rem;
+      color: var(--text);
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+      margin-top: 2rem;
+    }
+  </style>
+</head>
+<body>
+  <aside class="sidebar">
+    <nav aria-label="Pages">
+      <h2>Pages</h2>
+      <ul>
+        <li><a id="nav-main" href="#main" data-view="main">Main</a></li>
+        <li><a id="nav-seattle-events" href="#seattle-events" data-view="seattle-events">Seattle Events</a></li>
+        <li><a id="nav-asian-businesses" href="#asian-businesses" data-view="asian-businesses">Asian Businesses</a></li>
+      </ul>
+    </nav>
+  </aside>
+
+  <iframe id="view-seattle-events" class="page-frame" title="Seattle Events" data-src="seattle_events.html" hidden></iframe>
+  <iframe id="view-asian-businesses" class="page-frame" title="Asian Businesses" data-src="asian_businesses.html" hidden></iframe>
+
+  <main id="view-main">
+    <header>
+      <h1>Artificial Intelligence</h1>
+      <p>Building systems that learn, reason, and solve problems alongside humans.</p>
+    </header>
+
+    <section class="card" style="margin-bottom: 1.5rem;">
+      <h2>What is AI?</h2>
+      <p>
+        Artificial Intelligence (AI) is a branch of computer science focused on creating
+        software capable of performing tasks that typically require human intelligence—such as
+        understanding language, recognizing patterns, making decisions, and generating content.
+      </p>
+    </section>
+
+    <section class="grid">
+      <div class="card">
+        <h2>Machine Learning</h2>
+        <p>
+          Instead of following rigid, hand-coded rules, ML models learn patterns directly from
+          data to make predictions and improve over time.
+        </p>
+      </div>
+
+      <div class="card">
+        <h2>Neural Networks</h2>
+        <p>
+          Inspired by the human brain, deep neural networks stack layers of connected nodes to
+          process complex inputs like images, audio, and text.
+        </p>
+      </div>
+
+      <div class="card">
+        <h2>Generative AI</h2>
+        <p>
+          Modern transformer models can write code, summarize documents, hold conversations,
+          and create images or video from plain-language prompts.
+        </p>
+      </div>
+    </section>
+
+    <footer>
+      Served locally &bull; Edit <code>index.html</code> and refresh to see changes.
+    </footer>
+  </main>
+
+  <script>
+    const views = {
+      'main': document.getElementById('view-main'),
+      'seattle-events': document.getElementById('view-seattle-events'),
+      'asian-businesses': document.getElementById('view-asian-businesses'),
+    };
+    const links = document.querySelectorAll('.sidebar a[data-view]');
+
+    function showView() {
+      const name = location.hash.slice(1) in views ? location.hash.slice(1) : 'main';
+      const target = views[name];
+
+      // Lazy-load iframe pages the first time they are shown.
+      if (target.tagName === 'IFRAME' && !target.getAttribute('src')) {
+        target.src = target.dataset.src;
+      }
+
+      for (const [key, el] of Object.entries(views)) {
+        el.hidden = key !== name;
+      }
+      links.forEach((a) => a.classList.toggle('active', a.dataset.view === name));
+      window.scrollTo(0, 0);
+    }
+
+    window.addEventListener('hashchange', showView);
+    showView();
+  </script>
+</body>
+</html>

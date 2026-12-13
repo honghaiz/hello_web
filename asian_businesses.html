@@ -1,0 +1,572 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Asian Businesses in Greater Seattle — Directory by Category</title>
+  <meta name="description" content="A curated directory of Asian-owned and Asian-focused restaurants, grocers, salons, spas, clinics, shops, services, cultural centers and entertainment across Seattle, Bellevue, Kirkland, Bothell, Kenmore, Redmond, Lynnwood and Renton." />
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #1e293b;
+      --card-hover: #243449;
+      --border: #334155;
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --warn: #fbbf24;
+      --ok: #34d399;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 2rem 1.25rem 3rem;
+    }
+
+    main {
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 2rem;
+    }
+
+    header h1 {
+      font-size: 2.3rem;
+      color: var(--accent);
+      margin-bottom: 0.5rem;
+    }
+
+    header p {
+      color: var(--muted);
+      font-size: 1.05rem;
+      max-width: 720px;
+      margin: 0 auto;
+    }
+
+    header p.updated {
+      margin-top: 0.75rem;
+      font-size: 0.85rem;
+      color: var(--accent);
+      opacity: 0.85;
+    }
+
+    a {
+      color: var(--accent);
+    }
+
+    /* ---------- Summary table ---------- */
+    .panel {
+      background-color: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1.25rem 1.5rem;
+      margin-bottom: 1.75rem;
+    }
+
+    .panel h2 {
+      font-size: 1.15rem;
+      color: var(--accent);
+      margin-bottom: 0.75rem;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.92rem;
+    }
+
+    th, td {
+      text-align: left;
+      padding: 0.5rem 0.6rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    th {
+      color: var(--muted);
+      font-weight: 600;
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    tr:last-child td {
+      border-bottom: none;
+    }
+
+    td.count {
+      font-variant-numeric: tabular-nums;
+      color: var(--accent);
+      font-weight: 600;
+    }
+
+    /* ---------- Filter bar ---------- */
+    .toolbar {
+      position: sticky;
+      top: 0;
+      z-index: 5;
+      background: linear-gradient(var(--bg) 85%, transparent);
+      padding: 0.75rem 0 1rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .filters {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-bottom: 0.75rem;
+    }
+
+    .chip {
+      font: inherit;
+      font-size: 0.85rem;
+      color: var(--text);
+      background-color: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 0.35rem 0.85rem;
+      cursor: pointer;
+      transition: background-color 0.2s, border-color 0.2s, color 0.2s;
+    }
+
+    .chip:hover {
+      border-color: var(--accent);
+    }
+
+    .chip.active {
+      background-color: rgba(56, 189, 248, 0.18);
+      border-color: var(--accent);
+      color: var(--accent);
+      font-weight: 600;
+    }
+
+    .chip .n {
+      color: var(--muted);
+      margin-left: 0.3rem;
+      font-weight: 400;
+    }
+
+    .search-row {
+      display: flex;
+      gap: 0.75rem;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    #search {
+      flex: 1;
+      min-width: 220px;
+      font: inherit;
+      font-size: 0.95rem;
+      color: var(--text);
+      background-color: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 0.55rem 0.85rem;
+    }
+
+    #search:focus {
+      outline: none;
+      border-color: var(--accent);
+    }
+
+    .result-count {
+      color: var(--muted);
+      font-size: 0.85rem;
+    }
+
+    /* ---------- Category sections & cards ---------- */
+    .category {
+      margin-bottom: 2.25rem;
+    }
+
+    .category h2 {
+      font-size: 1.35rem;
+      color: var(--accent);
+      margin-bottom: 0.9rem;
+      padding-bottom: 0.4rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .category h2 .n {
+      color: var(--muted);
+      font-size: 0.9rem;
+      font-weight: 400;
+      margin-left: 0.4rem;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+      gap: 1rem;
+    }
+
+    .card {
+      background-color: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1.1rem 1.2rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.45rem;
+      transition: transform 0.15s ease, background-color 0.15s ease, border-color 0.15s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-2px);
+      background-color: var(--card-hover);
+      border-color: #475569;
+    }
+
+    .card h3 {
+      font-size: 1.05rem;
+      line-height: 1.35;
+    }
+
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.35rem;
+    }
+
+    .tag {
+      font-size: 0.72rem;
+      padding: 0.1rem 0.5rem;
+      border-radius: 999px;
+      background-color: rgba(148, 163, 184, 0.15);
+      color: var(--muted);
+    }
+
+    .tag.culture {
+      background-color: rgba(56, 189, 248, 0.14);
+      color: var(--accent);
+    }
+
+    .tag.price {
+      background-color: rgba(52, 211, 153, 0.14);
+      color: var(--ok);
+      font-weight: 600;
+    }
+
+    .tag.unverified {
+      background-color: rgba(251, 191, 36, 0.15);
+      color: var(--warn);
+      font-weight: 600;
+    }
+
+    .known {
+      font-size: 0.92rem;
+    }
+
+    .meta {
+      font-size: 0.85rem;
+      color: var(--muted);
+      display: grid;
+      gap: 0.15rem;
+    }
+
+    .meta span strong {
+      color: var(--text);
+      font-weight: 500;
+    }
+
+    .meta .missing {
+      font-style: italic;
+      opacity: 0.75;
+    }
+
+    .note {
+      font-size: 0.8rem;
+      color: var(--warn);
+      opacity: 0.9;
+    }
+
+    .tag.multi {
+      background-color: rgba(167, 139, 250, 0.16);
+      color: #c4b5fd;
+      font-weight: 600;
+    }
+
+    .locs {
+      list-style: none;
+      display: grid;
+      gap: 0.4rem;
+      margin: 0.15rem 0 0.25rem;
+    }
+
+    .locs li {
+      padding: 0.4rem 0.6rem;
+      border-left: 2px solid var(--accent);
+      background-color: rgba(15, 23, 42, 0.45);
+      border-radius: 0 6px 6px 0;
+      line-height: 1.45;
+    }
+
+    .locs li strong {
+      color: var(--text);
+      font-weight: 500;
+    }
+
+    .source {
+      font-size: 0.75rem;
+      color: var(--muted);
+      margin-top: auto;
+      padding-top: 0.4rem;
+      border-top: 1px dashed var(--border);
+      word-break: break-word;
+    }
+
+    .empty {
+      text-align: center;
+      color: var(--muted);
+      padding: 3rem 0;
+    }
+
+    .notes ul {
+      padding-left: 1.2rem;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    .notes li + li {
+      margin-top: 0.35rem;
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.8rem;
+      margin-top: 2rem;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Asian Businesses in Greater Seattle</h1>
+      <p>
+        Asian-owned and Asian-focused businesses across Seattle (Chinatown-ID, Capitol Hill,
+        Beacon Hill and beyond), Bellevue, Kirkland, Bothell, Kenmore, Redmond, Lynnwood and Renton.
+      </p>
+      <p class="updated" id="last-updated"></p>
+    </header>
+
+    <section class="panel" aria-labelledby="summary-heading">
+      <h2 id="summary-heading">Summary</h2>
+      <table>
+        <thead>
+          <tr><th>Category</th><th>Businesses</th><th>Top areas</th></tr>
+        </thead>
+        <tbody id="summary-body"></tbody>
+      </table>
+    </section>
+
+    <div class="toolbar">
+      <nav class="filters" id="filters" aria-label="Filter by category"></nav>
+      <div class="search-row">
+        <input id="search" type="search" placeholder="Search name, cuisine, neighborhood… (e.g. Korean, Bellevue, pho)" aria-label="Search businesses" />
+        <span class="result-count" id="result-count"></span>
+      </div>
+    </div>
+
+    <div id="directory"></div>
+
+    <section class="panel notes" aria-labelledby="notes-heading">
+      <h2 id="notes-heading">Sources &amp; caveats</h2>
+      <ul>
+        <li>Researched with web searches citing official websites, Visit Seattle / city tourism sites, mall directories, Yelp/Google-derived listings and local news (NW Asian Weekly, KING 5, Seattle Times). Each card shows when it was last checked.</li>
+        <li>Entries marked <span class="tag unverified">Needs verification</span> rely on a single or third-party source, or have a field (address, phone, website, ownership) that could not be confirmed. Fields shown as "unverified" were intentionally left blank rather than guessed.</li>
+        <li>Prices ($–$$$$) are approximate; several are estimates rather than sourced values.</li>
+        <li>Nail salons are under-represented: Asian ownership is rarely stated online, so only studios advertising Japanese/Korean techniques are listed.</li>
+        <li><strong>Nearby but outside the requested area (not listed):</strong> <span id="excluded-outside"></span>. 99 Ranch Market and Great Wall Shopping Mall are listed even though they are in Edmonds and Kent.</li>
+        <li><strong>Closed (excluded):</strong> <span id="excluded-closed"></span>.</li>
+        <li>Always call ahead or check Google Maps for current hours before visiting.</li>
+      </ul>
+    </section>
+
+    <footer>Data: <code>data/asian_businesses.js</code> &bull; Change history: <code>CHANGELOG.md</code> &bull; Part of hello_web</footer>
+  </main>
+
+  <script src="data/asian_businesses.js"></script>
+  <script>
+    const DATA = window.ASIAN_BUSINESSES_DATA;
+    const CATEGORIES = DATA.categories;
+    const BUSINESSES = DATA.businesses;
+
+    // ---------- Helpers ----------
+    const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (ch) => ({
+      '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;',
+    }[ch]));
+    const slug = (s) => s.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '');
+    const byName = (a, b) => a.name.localeCompare(b.name);
+    const fmtDate = (iso) => iso
+      ? new Date(`${iso}T12:00:00`).toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' })
+      : 'unknown';
+
+    const grouped = Object.fromEntries(
+      CATEGORIES.map((cat) => [cat, BUSINESSES.filter((b) => b.category === cat).sort(byName)])
+    );
+
+    // ---------- Last updated + excluded lists ----------
+    document.getElementById('last-updated').textContent =
+      `Last updated ${fmtDate(DATA.lastUpdated)} · ${BUSINESSES.length} businesses`;
+
+    const excludedText = (reason) => DATA.excluded
+      .filter((e) => e.reason === reason)
+      .map((e) => `${e.name}${e.detail ? ` (${e.detail.replace(/\.$/, '')})` : ''}`)
+      .join('; ');
+    document.getElementById('excluded-outside').textContent = excludedText('outside-area') || 'none';
+    document.getElementById('excluded-closed').textContent = excludedText('closed') || 'none';
+
+    // ---------- Summary table ----------
+    function topAreas(list, max = 3) {
+      const counts = {};
+      list.forEach((b) => {
+        new Set(b.locations.map((l) => l.area)).forEach((area) => { counts[area] = (counts[area] || 0) + 1; });
+      });
+      return Object.entries(counts)
+        .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))
+        .slice(0, max)
+        .map(([area, n]) => `${area} (${n})`)
+        .join(', ');
+    }
+
+    document.getElementById('summary-body').innerHTML =
+      CATEGORIES.map((cat) => `
+        <tr>
+          <td><a href="#cat-${slug(cat)}" data-jump="${esc(cat)}">${esc(cat)}</a></td>
+          <td class="count">${grouped[cat].length}</td>
+          <td>${esc(topAreas(grouped[cat]))}</td>
+        </tr>`).join('') +
+      `<tr><td><strong>Total</strong></td><td class="count">${BUSINESSES.length}</td><td>${esc(topAreas(BUSINESSES, 4))}</td></tr>`;
+
+    // ---------- Filter chips ----------
+    let activeCat = 'All';
+    const filtersEl = document.getElementById('filters');
+    filtersEl.innerHTML = ['All', ...CATEGORIES].map((cat) => `
+      <button type="button" class="chip${cat === 'All' ? ' active' : ''}" id="filter-${slug(cat)}" data-cat="${esc(cat)}">
+        ${esc(cat)}<span class="n">${cat === 'All' ? BUSINESSES.length : grouped[cat].length}</span>
+      </button>`).join('');
+
+    filtersEl.addEventListener('click', (e) => {
+      const btn = e.target.closest('.chip');
+      if (!btn) return;
+      setCategory(btn.dataset.cat);
+    });
+
+    function setCategory(cat) {
+      activeCat = cat;
+      filtersEl.querySelectorAll('.chip').forEach((c) => c.classList.toggle('active', c.dataset.cat === cat));
+      render();
+    }
+
+    document.getElementById('summary-body').addEventListener('click', (e) => {
+      const link = e.target.closest('a[data-jump]');
+      if (!link) return;
+      e.preventDefault();
+      setCategory(link.dataset.jump);
+      document.getElementById('directory').scrollIntoView({ behavior: 'smooth' });
+    });
+
+    const searchEl = document.getElementById('search');
+    searchEl.addEventListener('input', render);
+
+    // ---------- Cards ----------
+    function field(label, value, html) {
+      return value
+        ? `<span>${label}: <strong>${html ?? esc(value)}</strong></span>`
+        : `<span>${label}: <span class="missing">unverified</span></span>`;
+    }
+
+    function phoneLink(ph) {
+      const tel = ph.replace(/[^0-9+]/g, '').slice(0, 11);
+      return `<a href="tel:${tel}">${esc(ph)}</a>`;
+    }
+
+    function locationsBlock(locs) {
+      if (locs.length === 1) {
+        const l = locs[0];
+        return `
+            <span>📍 <strong>${esc(l.neighborhood)}</strong></span>
+            ${field('Address', l.address)}
+            ${field('Phone', l.phone, l.phone ? phoneLink(l.phone) : null)}`;
+      }
+      return `
+            <span>📍 <strong>${locs.length} locations</strong></span>
+            <ul class="locs">
+              ${locs.map((l) => `
+                <li>
+                  <strong>${esc(l.neighborhood)}</strong><br />
+                  ${l.address ? esc(l.address) : '<span class="missing">Address unverified</span>'}
+                  ${l.phone ? `<br />${phoneLink(l.phone)}` : ''}
+                </li>`).join('')}
+            </ul>`;
+    }
+
+    function card(b) {
+      const site = b.website
+        ? `<a href="${esc(b.website)}" target="_blank" rel="noopener">${esc(b.website.replace(/^https?:\/\/(www\.)?/, ''))}</a>`
+        : null;
+      return `
+        <article class="card" id="biz-${slug(b.name)}">
+          <h3>${esc(b.name)}</h3>
+          <div class="tags">
+            <span class="tag culture">${esc(b.culture)}</span>
+            <span class="tag">${esc(b.subcategory)}</span>
+            ${b.price ? `<span class="tag price">${esc(b.price)}</span>` : ''}
+            ${b.locations.length > 1 ? `<span class="tag multi">${b.locations.length} locations</span>` : ''}
+            ${b.verified ? '' : '<span class="tag unverified">Needs verification</span>'}
+          </div>
+          <p class="known">${esc(b.knownFor)}</p>
+          <div class="meta">
+            ${locationsBlock(b.locations)}
+            ${field('Website', b.website, site)}
+          </div>
+          ${b.note ? `<p class="note">⚠ ${esc(b.note)}</p>` : ''}
+          <p class="source">Sources: ${esc(b.sources)}<br />Last checked: ${esc(fmtDate(b.lastChecked))}</p>
+        </article>`;
+    }
+
+    function matches(b, q) {
+      if (!q) return true;
+      const locText = b.locations.map((l) => `${l.neighborhood} ${l.area} ${l.address}`).join(' ');
+      return [b.name, b.subcategory, b.culture, b.knownFor, locText].join(' ').toLowerCase().includes(q);
+    }
+
+    function render() {
+      const q = searchEl.value.trim().toLowerCase();
+      const cats = activeCat === 'All' ? CATEGORIES : [activeCat];
+      let shown = 0;
+
+      const html = cats.map((cat) => {
+        const items = grouped[cat].filter((b) => matches(b, q));
+        shown += items.length;
+        if (!items.length) return '';
+        return `
+          <section class="category" id="cat-${slug(cat)}" aria-labelledby="h-${slug(cat)}">
+            <h2 id="h-${slug(cat)}">${esc(cat)}<span class="n">${items.length}</span></h2>
+            <div class="grid">${items.map(card).join('')}</div>
+          </section>`;
+      }).join('');
+
+      document.getElementById('directory').innerHTML =
+        html || '<p class="empty">No businesses match your filters.</p>';
+      document.getElementById('result-count').textContent =
+        `${shown} of ${BUSINESSES.length} businesses`;
+    }
+
+    render();
+  </script>
+</body>
+</html>
