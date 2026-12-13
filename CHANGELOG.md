@@ -21,3 +21,19 @@ All notable changes to the hello_web data pages. Newest first.
 - **Removed (out of scope — Indian / South Asian):** Kanishka, Spice Waala,
   India Supermarket, Mayuri Foods (2), Hindu Temple & Cultural Center, Tasveer.
 - **Initial build:** 9 categories, researched and verified via web search.
+
+### Seattle Events
+- **Updated:** WildLanterns (Nightly Ongoing) — dateDisplay updated (sources: zoo.org, seattleschild.com)
+- **Updated:** Sensory Station Pop-Ups — dateDisplay updated (sources: fryemuseum.org, outgoing.world)
+- **Added (dated):** Edmonds Museum Holiday Market (2026-12-19..2026-12-19; sources: historicedmonds.org, edmondsholidays.com)
+- **Added (dated):** Yuletide on Front Street (Make Music Day Winter) (2026-12-21..2026-12-21; sources: issaquahwa.gov, makemusicday.org)
+- **Added (dated):** Next Stop Comedy at Side Hustle Taproom (2026-12-26..2026-12-26; sources: nextstopcomedy.com, eventbrite.com)
+- **Added (dated):** Alaska Airlines New Year's at the Needle & Seattle Center NYE (2026-12-31..2027-01-01; sources: spaceneedle.com, seattlecenter.com, secretseattle.co)
+- **Added (dated):** Washington State Parks First Day Hikes (2027-01-01..2027-01-01; sources: wa.gov, mi-reporter.com, parentmap.com)
+- **Added (dated):** Everett Silvertips vs. Seattle Thunderbirds (New Year's Day Hockey) (2027-01-01..2027-01-01; sources: chl.ca, angelofthewindsarena.com, seatgeek.com, ticketmaster.com)
+- **Added (dated):** Pioneer Square First Thursday Art Walk & Free Museum Day (2027-01-07..2027-01-07; sources: pioneersquare.org, allianceforpioneersquare.org, greaterseattleonthecheap.com)
+- **Added (dated):** Seattle Symphony: Hook in Concert (35th Anniversary) (2027-01-07..2027-01-09; sources: benaroyahall.org, issuu.com)
+- **Added (seasonal):** George Balanchine's The Nutcracker (Pacific Northwest Ballet) (2026-12-12..2026-12-27; sources: pnb.org, mccawhall.com)
+- **Added (seasonal):** Point Defiance Zoo & Aquarium Zoolights (2026-12-12..2027-01-03; sources: pdza.org, parkstacoma.gov)
+- **Added (seasonal):** Redmond Lights (2026-12-12..2027-01-04; sources: redmond.gov, letsconnectredmond.com, seattleschild.com)
+- **Added (seasonal):** Museum of Glass Reopening & Lino Tagliapietra: Maestro (2026-12-12..2027-01-09; sources: museumofglass.org, urbanglass.org, greaterseattleonthecheap.com)
