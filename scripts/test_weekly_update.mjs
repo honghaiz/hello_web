@@ -14,9 +14,12 @@ import {
   isDuplicateName,
   extractAllowedCity,
   isIndianOrSouthAsian,
+  isChineseOrTaiwanese,
+  resolveCategory,
   isSeasonalOrEvent,
   selectBatchCandidates,
   applyVerificationResults,
+  buildDiscoveryPrompt,
   filterNewOpenings,
   prependChangelog,
   parseAgyStreamJson,
@@ -548,4 +551,169 @@ test('parseAgyStreamJson falls back to JSON.parse(result.response) when structur
 
   const out = parseAgyStreamJson(ndjson);
   assert.deepEqual(out.parsed, { results: [{ name: 'KOBO' }] });
+});
+
+test('buildDiscoveryPrompt includes scope, 9 categories, and >= 50% Chinese/Taiwanese rule with live counts', () => {
+  const data = makeFixtureData(); // 3 Restaurants & Cafés (Multi Bakery Taiwanese, Solo Noodle Chinese, Dough Zone Chinese)
+  const prompt = buildDiscoveryPrompt({
+    data,
+    recheckExcluded: [],
+    todayIso: '2026-12-12',
+  });
+  assert.match(prompt, /International District, Capitol Hill, Beacon Hill, Bellevue, Kirkland, Bothell, Kenmore, Redmond, Lynnwood, and Renton/);
+  assert.match(prompt, /currently 3 of 3 are Chinese or Taiwanese/);
+  assert.match(prompt, /1\. Restaurants & Cafés/);
+  assert.match(prompt, /9\. Entertainment/);
+  assert.match(prompt, /add others if you find businesses that don't fit/);
+});
+
+test('resolveCategory matches accent differences without duplicating and accepts clean new categories', () => {
+  const cats = ['Restaurants & Cafés', 'Grocery & Markets'];
+  assert.equal(resolveCategory('Restaurants & Cafes', cats), 'Restaurants & Cafés');
+  assert.equal(cats.length, 2);
+
+  assert.equal(resolveCategory('Pop-Up Markets', cats), 'Pop-Up Markets');
+  assert.deepEqual(cats, ['Restaurants & Cafés', 'Grocery & Markets', 'Pop-Up Markets']);
+
+  assert.equal(resolveCategory('Bad;Script<tag>', cats), null);
+  assert.equal(cats.length, 3);
+});
+
+test('filterNewOpenings enforces >= 50% Chinese/Taiwanese rule in Restaurants & Cafés and isolates categories on rejection', () => {
+  const data = makeFixtureData();
+  // Remove Dough Zone so Restaurants & Cafés has 2 CT out of 2 (100%).
+  data.businesses = data.businesses.filter((b) => b.name !== 'Dough Zone Dumpling House');
+  // Add 2 non-CT restaurants so CT is 2 / 4 (exactly 50%).
+  data.businesses.push(
+    {
+      name: 'Pho One',
+      category: 'Restaurants & Cafés',
+      subcategory: 'Pho',
+      culture: 'Vietnamese',
+      knownFor: 'Pho',
+      price: '$',
+      website: '',
+      locations: [{ area: 'Bellevue', neighborhood: 'Bellevue', address: '1 Main St, Bellevue, WA 98004', phone: '' }],
+      sources: 'phoone.example.com',
+      verified: true,
+      note: '',
+      lastChecked: '2026-12-12',
+    },
+    {
+      name: 'Sushi Two',
+      category: 'Restaurants & Cafés',
+      subcategory: 'Sushi',
+      culture: 'Japanese',
+      knownFor: 'Sushi',
+      price: '$$',
+      website: '',
+      locations: [{ area: 'Redmond', neighborhood: 'Redmond', address: '2 Main St, Redmond, WA 98052', phone: '' }],
+      sources: 'sushitwo.example.com',
+      verified: true,
+      note: '',
+      lastChecked: '2026-12-12',
+    }
+  );
+
+  // Batch has Korean restaurant listed BEFORE Taiwanese restaurant; sorting must accept Taiwanese first
+  // (3/5), then allow Korean (3/6 = 50%), then reject a second Korean restaurant (3/7 < 50%),
+  // while rejecting a bad-address new category without polluting data.categories and accepting a valid new category.
+  const res = filterNewOpenings({
+    data,
+    todayIso: '2026-12-12',
+    apiResult: {
+      groundingQueries: ['new bellevue restaurants 2026'],
+      parsed: {
+        reopenedChecks: [],
+        newOpenings: [
+          {
+            name: 'Seoul Grill',
+            category: 'Restaurants & Cafes',
+            subcategory: 'Korean BBQ',
+            culture: 'Korean',
+            knownFor: 'BBQ',
+            price: '$$',
+            website: '',
+            area: 'Bellevue',
+            neighborhood: 'Bellevue',
+            address: '10 NE 8th St, Bellevue, WA 98004',
+            phone: '',
+            evidenceDomains: ['seoulgrill.example.com'],
+            confidence: 'high',
+          },
+          {
+            name: 'Busan Tofu',
+            category: 'Restaurants & Cafés',
+            subcategory: 'Korean',
+            culture: 'Korean',
+            knownFor: 'Soft tofu stew',
+            price: '$$',
+            website: '',
+            area: 'Lynnwood',
+            neighborhood: 'Lynnwood',
+            address: '20 196th St SW, Lynnwood, WA 98036',
+            phone: '',
+            evidenceDomains: ['busantofu.example.com'],
+            confidence: 'high',
+          },
+          {
+            name: 'Formosa Bistro',
+            category: 'Restaurants & Cafés',
+            subcategory: 'Taiwanese',
+            culture: 'Taiwanese',
+            knownFor: 'Braised pork rice',
+            price: '$$',
+            website: '',
+            area: 'Bellevue',
+            neighborhood: 'Bellevue',
+            address: '30 Main St, Bellevue, WA 98004',
+            phone: '',
+            evidenceDomains: ['formosa.example.com'],
+            confidence: 'high',
+          },
+          {
+            name: 'Rejected New Cat',
+            category: 'Should Not Pollute',
+            subcategory: 'Pop-up',
+            culture: 'Japanese',
+            knownFor: 'Pop-up',
+            price: '$',
+            website: '',
+            area: 'Tukwila',
+            neighborhood: 'Tukwila',
+            address: '99 Mall Dr, Tukwila, WA 98188',
+            phone: '',
+            evidenceDomains: ['popup.example.com'],
+            confidence: 'high',
+          },
+          {
+            name: 'Bellevue Night Market',
+            category: 'Night Markets',
+            subcategory: 'Night market',
+            culture: 'Pan-Asian',
+            knownFor: 'Outdoor night market',
+            price: '$',
+            website: '',
+            area: 'Bellevue',
+            neighborhood: 'Downtown Bellevue',
+            address: '50 Bellevue Way NE, Bellevue, WA 98004',
+            phone: '',
+            evidenceDomains: ['bellevuenightmarket.example.com'],
+            confidence: 'high',
+          },
+        ],
+      },
+    },
+  });
+
+  assert.equal(isChineseOrTaiwanese({ culture: 'Taiwanese' }), true);
+  assert.deepEqual(
+    res.added.map((a) => a.name),
+    ['Formosa Bistro', 'Seoul Grill', 'Bellevue Night Market']
+  );
+  assert.equal(res.added[0].category, 'Restaurants & Cafés');
+  assert.equal(res.added[1].category, 'Restaurants & Cafés');
+  assert.ok(data.categories.includes('Night Markets'));
+  assert.equal(data.categories.includes('Should Not Pollute'), false);
+  assert.ok(res.warnings.some((w) => w.includes('Busan Tofu')));
 });

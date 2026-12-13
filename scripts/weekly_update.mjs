@@ -238,6 +238,40 @@ export function isIndianOrSouthAsian(item) {
   );
 }
 
+export function isChineseOrTaiwanese(item) {
+  const text = [item?.culture, item?.subcategory, item?.name].filter(Boolean).join(' ');
+  return /\b(chinese|taiwanese|hong\s+kong|sichuan|szechuan|cantonese|hunan|shaanxi|shanghainese|dongbei|dim\s+sum)\b/i.test(
+    text
+  );
+}
+
+export function resolveCategory(rawCategory, categories) {
+  const trimmed = String(rawCategory || '').trim();
+  if (!trimmed) return null;
+
+  const normalizeCat = (s) =>
+    s
+      .normalize('NFD')
+      .replace(/[\u0300-\u036f]/g, '')
+      .toLowerCase()
+      .replace(/\s+/g, ' ')
+      .trim();
+
+  const target = normalizeCat(trimmed);
+  const existing = (categories || []).find((c) => normalizeCat(c) === target);
+  if (existing) return existing;
+
+  if (
+    trimmed.length >= 2 &&
+    trimmed.length <= 40 &&
+    /^[\p{L}\p{N} &,'’\/\-]+$/u.test(trimmed)
+  ) {
+    categories.push(trimmed);
+    return trimmed;
+  }
+  return null;
+}
+
 export function isSeasonalOrEvent(business) {
   const text = [business?.note, business?.subcategory].filter(Boolean).join(' ');
   return /\b(seasonal|annual|recurring|event|varies)\b/i.test(text);
@@ -832,17 +866,36 @@ export const DISCOVERY_SCHEMA = {
 export function buildDiscoveryPrompt({ data, recheckExcluded, todayIso }) {
   const existingNames = data.businesses.map((b) => b.name);
   const excludedNames = data.excluded.map((e) => e.name);
+  const restaurants = data.businesses.filter((b) => b.category === 'Restaurants & Cafés');
+  const ctRestaurants = restaurants.filter(isChineseOrTaiwanese).length;
+  const totalRestaurants = restaurants.length;
+
   return `Today is ${todayIso}. Use your web search tool (search_web) for two tasks. Do NOT edit any files or run any shell commands — only return JSON matching the schema.
 
 Task 1 (reopenedChecks): Check whether any of these temporarily closed or relocating Greater Seattle Asian businesses have reopened at a confirmed address:
 ${JSON.stringify(recheckExcluded, null, 2)}
 
-Task 2 (newOpenings): Find up to 5 notable NEWLY OPENED or confirmed Asian-owned / Asian-focused businesses in ${ALLOWED_CITIES.join(', ')} (WA) across these categories:
-${JSON.stringify(data.categories)}
+Task 2 (newOpenings): Find Asian-owned or Asian-focused businesses in [Seattle, WA — including the International District, Capitol Hill, Beacon Hill, Bellevue, Kirkland, Bothell, Kenmore, Redmond, Lynnwood, and Renton], and group them by category (return up to 5 new additions not already listed).
+
+Scope:
+- Include businesses connected to any Asian culture: Chinese, Japanese, Korean, Vietnamese, Thai, Filipino, Taiwanese, Malaysian, Indonesian, etc.
+- Do NOT include Indian or South Asian businesses.
+- Keep at least half of the entries in "Restaurants & Cafés" to be Chinese or Taiwanese businesses (currently ${ctRestaurants} of ${totalRestaurants} are Chinese or Taiwanese; prioritize Chinese or Taiwanese restaurants/cafés whenever needed to stay >= 50%).
+- Only include businesses that are open now. Leave out any that are closed or that you can't confirm still exist.
+
+Categories (use these exact names when applicable; add others if you find businesses that don't fit):
+1. Restaurants & Cafés (by type: dim sum, ramen, pho, Korean BBQ, sushi, boba/tea, bakeries, etc.)
+2. Grocery & Markets (supermarkets, specialty food, butchers, seafood)
+3. Hair Salons & Barbershops
+4. Nail, Beauty & Spa (nail salons, skincare, massage, K-beauty shops)
+5. Health & Wellness (acupuncture, herbal medicine, Asian-language doctors and dentists)
+6. Retail & Shopping (gifts, home goods, books, stationery, clothing)
+7. Services (tax/accounting, real estate, insurance, travel agencies, translation, legal)
+8. Education & Culture (language schools, tutoring, martial arts, cultural centers, temples)
+9. Entertainment (karaoke, arcades, bookstores, event venues)
 
 Strict rules for newOpenings:
 - Must be inside one of: ${ALLOWED_CITIES.join(', ')} (with full street address including city and WA).
-- Do NOT include Indian or South Asian businesses.
 - Do NOT include any business already in existingNames or excludedNames (and do not add another branch of an existing chain here).
 - Do NOT guess addresses, phones, or websites — use "" if unconfirmed.
 - Only include businesses you can verify as currently open with real "evidenceDomains" (no "vertexaisearch.cloud.google.com").
@@ -877,14 +930,28 @@ export function filterNewOpenings({ data, apiResult, todayIso }) {
     ...data.businesses.map((b) => b.name),
     ...data.excluded.map((e) => e.name),
   ];
-  const candidates = Array.isArray(apiResult?.parsed?.newOpenings)
+  const rawCandidates = Array.isArray(apiResult?.parsed?.newOpenings)
     ? apiResult.parsed.newOpenings.slice(0, 5)
     : [];
+  const candidates = [...rawCandidates].sort((a, b) => {
+    const aIsCtRest =
+      resolveCategory(a.category, [...data.categories]) === 'Restaurants & Cafés' &&
+      isChineseOrTaiwanese(a)
+        ? 0
+        : 1;
+    const bIsCtRest =
+      resolveCategory(b.category, [...data.categories]) === 'Restaurants & Cafés' &&
+      isChineseOrTaiwanese(b)
+        ? 0
+        : 1;
+    return aIsCtRest - bIsCtRest;
+  });
 
   for (const cand of candidates) {
     const domains = uniqueValidDomains(cand.evidenceDomains || []);
     if (cand.confidence !== 'high' || domains.length < 1) continue;
-    if (!data.categories.includes(cand.category)) continue;
+    const resolvedCategory = resolveCategory(cand.category, [...data.categories]);
+    if (!resolvedCategory) continue;
     if (isIndianOrSouthAsian(cand)) continue;
     if (isDuplicateName(cand.name, allKnownNames)) continue;
 
@@ -892,13 +959,28 @@ export function filterNewOpenings({ data, apiResult, todayIso }) {
     const city = extractAllowedCity(address);
     if (!address || !city) continue;
 
+    if (resolvedCategory === 'Restaurants & Cafés' && !isChineseOrTaiwanese(cand)) {
+      const restaurants = data.businesses.filter((b) => b.category === 'Restaurants & Cafés');
+      const ctCount = restaurants.filter(isChineseOrTaiwanese).length;
+      if (ctCount * 2 < restaurants.length + 1) {
+        result.warnings.push(
+          `Skipped "${cand.name}" (${cand.culture}): adding non-Chinese/Taiwanese restaurant would drop Restaurants & Cafés below 50% Chinese/Taiwanese.`
+        );
+        continue;
+      }
+    }
+
+    if (!data.categories.includes(resolvedCategory)) {
+      data.categories.push(resolvedCategory);
+    }
+
     const website = /^https?:\/\//i.test(String(cand.website || '').trim())
       ? String(cand.website).trim()
       : '';
     const entry = {
       name: String(cand.name).trim(),
-      category: cand.category,
-      subcategory: String(cand.subcategory || '').trim() || cand.category,
+      category: resolvedCategory,
+      subcategory: String(cand.subcategory || '').trim() || resolvedCategory,
       culture: String(cand.culture || '').trim() || 'Pan-Asian',
       knownFor: String(cand.knownFor || '').trim(),
       price: ['$', '$$', '$$$', '$$$$'].includes(cand.price) ? cand.price : '',
