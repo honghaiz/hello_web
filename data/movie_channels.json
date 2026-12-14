@@ -175,6 +175,62 @@
       "defaultLanguage": "English",
       "defaultAiHint": "ai_generated",
       "notes": "Feature-length AI-generated narrative drama and sci-fi films."
+    },
+    {
+      "channelId": "UCm1J44tfhvKBZeYaTqmqPKQ",
+      "name": "拾夢短劇場",
+      "collection": "asian",
+      "defaultLanguage": "Mandarin",
+      "defaultAiHint": "ai_generated",
+      "notes": "Chinese AI-generated animated drama & fantasy omnibus full-length compilations."
+    },
+    {
+      "channelId": "UCnMOQyEij0VpIApyjuJ0EaA",
+      "name": "09爽劇俱樂部",
+      "collection": "asian",
+      "defaultLanguage": "Mandarin",
+      "defaultAiHint": "ai_generated",
+      "notes": "Chinese AI-generated manhua/short-drama full-length compilations."
+    },
+    {
+      "channelId": "UCF-LuMmsMsKiXo2REMRITLA",
+      "name": "万花筒剧场",
+      "collection": "asian",
+      "defaultLanguage": "Mandarin",
+      "defaultAiHint": "ai_generated",
+      "notes": "Chinese AI-generated full-length drama & animation omnibus releases."
+    },
+    {
+      "channelId": "UCYKZaytTyTh5dsH6Q2Hasxw",
+      "name": "GoMaxTV",
+      "collection": "asian",
+      "defaultLanguage": "Mandarin",
+      "defaultAiHint": "ai_generated",
+      "notes": "Mandarin AI-generated urban and fantasy cinema/series compilations."
+    },
+    {
+      "channelId": "UC5FCyk1QkTBLgWm-w866PGg",
+      "name": "Epic AI Films",
+      "collection": "ai_cinema",
+      "defaultLanguage": "English",
+      "defaultAiHint": "ai_generated",
+      "notes": "Feature-length AI-generated dark fantasy and action epics."
+    },
+    {
+      "channelId": "UCyDpUoFK6jvDXvOyfR5KnWQ",
+      "name": "AJI MOVIES",
+      "collection": "ai_cinema",
+      "defaultLanguage": "English",
+      "defaultAiHint": "ai_generated",
+      "notes": "Full-length AI-generated fantasy and sci-fi feature films."
+    },
+    {
+      "channelId": "UCictVgDWma8LVBJzebPDb_A",
+      "name": "OVIS AI",
+      "collection": "ai_cinema",
+      "defaultLanguage": "English",
+      "defaultAiHint": "ai_generated",
+      "notes": "4K feature-length AI-generated sci-fi and adventure movies."
     }
   ]
 }

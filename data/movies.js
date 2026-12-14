@@ -382,6 +382,208 @@ window.MOVIES_DATA = {
       ]
     },
     {
+      "videoId": "rR8oNDH1Z3M",
+      "title": "重回1990：南下創業闖出通訊帝國",
+      "releaseYear": null,
+      "durationMin": 71,
+      "lengthSeconds": 4235,
+      "collection": "asian",
+      "genres": [
+        "Drama",
+        "Historical"
+      ],
+      "language": "Mandarin",
+      "subtitles": "Unverified",
+      "director": "",
+      "channel": "時來劇場",
+      "channelId": "UCir8gwwgimfMmnPnFO4A7QA",
+      "uploadDate": "2026-12-13",
+      "embeddable": true,
+      "synopsis": "Reborn back in 1990, an ordinary man resigns from his stable state job and heads south to start a business. Seizing the boom in China's telecommunications industry from pagers to domestic mobile phones, he builds a tech empire through foresight and grit.",
+      "whyRecommended": "An engaging 1990s business comeback drama blending nostalgic entrepreneurial ambition with fast-paced underdog triumph.",
+      "aiStatus": "ai_generated",
+      "aiReason": "Explicitly tagged as an AI short drama (#AI短劇) in the title and uploaded by an AI micro-drama channel.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "898qAq_PP7Q",
+      "title": "我簽下五千萬大單，卻被六百元餐標刁難",
+      "releaseYear": null,
+      "durationMin": 139,
+      "lengthSeconds": 8323,
+      "collection": "asian",
+      "genres": [
+        "Drama"
+      ],
+      "language": "Mandarin",
+      "subtitles": "Unverified",
+      "director": "",
+      "channel": "晚硯爽劇場",
+      "channelId": "UCQGegE-4vxpgjX5H62SulZg",
+      "uploadDate": "2026-12-13",
+      "embeddable": true,
+      "synopsis": "After securing a massive 50-million-yuan contract, a top performer is nitpicked over a 600-yuan meal allowance and abruptly fired. Undeterred, he strikes back by landing successive multi-million-yuan deals and proving his true worth.",
+      "whyRecommended": "A cathartic urban workplace comeback story packed with sharp reversals and corporate karma.",
+      "aiStatus": "ai_generated",
+      "aiReason": "Explicitly tagged with #ai in the title and published by 晚硯爽劇場, a channel specializing in AI-generated Chinese short dramas.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "WagNeORUDVA",
+      "title": "二十年的承諾",
+      "releaseYear": null,
+      "durationMin": 108,
+      "lengthSeconds": 6501,
+      "collection": "asian",
+      "genres": [
+        "Romance",
+        "Drama"
+      ],
+      "language": "Mandarin",
+      "subtitles": "Unverified",
+      "director": "",
+      "channel": "拾夢短劇場",
+      "channelId": "UCm1J44tfhvKBZeYaTqmqPKQ",
+      "uploadDate": "2026-12-13",
+      "embeddable": true,
+      "synopsis": "A devoted man silently keeps a promise in his heart for twenty years without ever forgetting the woman he vowed to protect. When their paths finally cross again, she mistakes him for a mere kind stranger, unaware of his decades-long devotion.",
+      "whyRecommended": "A bittersweet urban romance built around long-held devotion and emotional reunion.",
+      "aiStatus": "ai_generated",
+      "aiReason": "Explicitly tagged #ai in the title and uploaded by 拾夢短劇場, a channel producing AI-generated Chinese romance micro-dramas.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "mnsLMM62iDA",
+      "title": "茉莉入侵之神谕游戏降临",
+      "releaseYear": null,
+      "durationMin": 123,
+      "lengthSeconds": 7368,
+      "collection": "asian",
+      "genres": [
+        "Fantasy",
+        "Action",
+        "Animation"
+      ],
+      "language": "Mandarin",
+      "subtitles": "Unverified",
+      "director": "",
+      "channel": "飞猫剧场",
+      "channelId": "UCXx2BDOg9FEm8m6DZ9oOnwg",
+      "uploadDate": "2026-12-13",
+      "embeddable": true,
+      "synopsis": "Realizing she is fated to die early as cannon fodder while her brother becomes a doomed world-ending villain, Jiang Moli quits school to enter a legendary online game and awakens its sole hidden class. As the game merges with reality, she rewrites their destinies and rises as the server's supreme powerhouse.",
+      "whyRecommended": "A high-energy AI fantasy animation combining litRPG progression, sibling devotion, and fate-defying action.",
+      "aiStatus": "ai_generated",
+      "aiReason": "Explicitly titled as an AI comic/animated drama compilation (【AI漫剧全集】) and tagged #AI短劇.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "4dFoSCjViNw",
+      "title": "They Laughed When An Orphan Boy Called A Ragged Old Woman Mama, Until The Governor Did",
+      "releaseYear": 2026,
+      "durationMin": 87,
+      "lengthSeconds": 5194,
+      "collection": "ai_cinema",
+      "genres": [
+        "Drama"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "",
+      "channel": "Obsidian Grace",
+      "channelId": "UCfB6dRbF0XLwP4VxIWZe2YA",
+      "uploadDate": "2026-12-13",
+      "embeddable": true,
+      "synopsis": "At Garrison Junction in Port Harcourt, a young widow defends a mocked elderly woman and an orphan boy who calls her Mama, taking them both into her small room. Everything changes when the governor's convoy arrives at the junction to honor the woman.",
+      "whyRecommended": "A heartfelt AI-generated moral drama centered on everyday kindness and unexpected poetic justice.",
+      "aiStatus": "ai_generated",
+      "aiReason": "Published by Obsidian Grace, a YouTube AI storytelling channel producing synthetic full-length moral melodramas.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "yFA1Foysoz8",
+      "title": "Wig Shop Fired The Girl Who Gave Her Wig To A Bald Old Woman—Next Day, The Mayor Came",
+      "releaseYear": 2026,
+      "durationMin": 79,
+      "lengthSeconds": 4726,
+      "collection": "ai_cinema",
+      "genres": [
+        "Drama"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "",
+      "channel": "Hollow Oak Tales",
+      "channelId": "UCQ7W33aePxfloZK6_J62C9g",
+      "uploadDate": "2026-12-13",
+      "embeddable": true,
+      "synopsis": "Fired on the spot from an upscale Atlanta boutique after giving her own braids to a humiliated, bald elderly customer, wig stylist Zuri Bennett expects the worst. The next morning, the Mayor of Atlanta walks through the boutique's doors to change her fate.",
+      "whyRecommended": "An uplifting AI-generated drama celebrating compassion under pressure and sudden vindication.",
+      "aiStatus": "ai_generated",
+      "aiReason": "Published by Hollow Oak Tales, a YouTube channel dedicated to full-length melodramas created with generative AI tools and synthetic voiceovers.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "GpXeSOwqqAc",
+      "title": "Hoofbeats Of The Wild",
+      "releaseYear": 2026,
+      "durationMin": 72,
+      "lengthSeconds": 4311,
+      "collection": "ai_cinema",
+      "genres": [
+        "Drama",
+        "Action",
+        "Historical"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "",
+      "channel": "Movie Realm",
+      "channelId": "UC9x-N0oI4sxBPOI_pseNsDQ",
+      "uploadDate": "2026-12-13",
+      "embeddable": true,
+      "synopsis": "In 1870 Montana Territory, scarred Civil War veteran and sheriff Dan Hardin stands between a ruthless rancher, a railroad empire, and Lakota hunting grounds alongside Stardust, the wild mustang he saved from a blizzard. When a bounty hunter arrives with an old grudge, Hardin must choose between the law and his deepest bond.",
+      "whyRecommended": "An atmospheric AI-generated frontier Western exploring loyalty, survival, and moral resolve.",
+      "aiStatus": "ai_generated",
+      "aiReason": "Verified as an AI-generated full-length revisionist Western feature utilizing generative AI visuals and voiceovers on YouTube.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
       "videoId": "mZ6DTrMWIs0",
       "title": "Dragon Squad",
       "releaseYear": 1974,
@@ -720,6 +922,65 @@ window.MOVIES_DATA = {
         "youtube.com",
         "maverickentertainment.cc",
         "tubitv.com"
+      ]
+    },
+    {
+      "videoId": "pzVBboiGPEw",
+      "title": "Maiden of the Heirs (继承者的嫡女)",
+      "releaseYear": null,
+      "durationMin": 79,
+      "lengthSeconds": 4748,
+      "collection": "asian",
+      "genres": [
+        "Romance",
+        "Drama"
+      ],
+      "language": "Mandarin",
+      "subtitles": "English subs",
+      "director": "",
+      "channel": "Free To Watch Studio",
+      "channelId": "UCic3sorre9TkstTcLJRxslQ",
+      "uploadDate": "2026-12-12",
+      "embeddable": true,
+      "synopsis": "Destined to marry Zhou Hao Yan, Shin Zhi-yu's life takes a sudden turn when an unexpected twist binds her in marriage to his brother instead. Caught between family politics and mistaken vows, she discovers an unforeseen path to true love.",
+      "whyRecommended": "An accessible Mandarin romantic melodrama with English subtitles built around a classic mistaken-marriage twist.",
+      "aiStatus": "ai_generated",
+      "aiReason": "Flagged by AI film metadata (ai电影) and presented as a dubbed AI-generated Chinese romance drama movie.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "iTj_mdTxNvg",
+      "title": "C.O.A.S. - New Horizons (Chronicles of Ashes and Stone)",
+      "releaseYear": 2026,
+      "durationMin": 210,
+      "lengthSeconds": 12601,
+      "collection": "ai_cinema",
+      "genres": [
+        "Fantasy",
+        "Action"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "",
+      "channel": "Fading Realities",
+      "channelId": "UCjY8MW1qZVtvKjrmuX-Buow",
+      "uploadDate": "2026-12-12",
+      "embeddable": true,
+      "synopsis": "Compiled from the complete second season of Chronicles of Ashes and Stone, this feature-length fantasy epic ventures beyond the familiar borders of the dwarven kingdom. Heroes traverse uncharted horizons across a vast and mysterious realm fraught with new perils.",
+      "whyRecommended": "An ambitious 3.5-hour AI high-fantasy epic offering sweeping world-building and serialized adventure in one feature cut.",
+      "aiStatus": "ai_generated",
+      "aiReason": "Produced as a YouArt AI Originals release (youart.ai) and compiled as a full-length AI-generated fantasy film on Fading Realities.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "youtube.com",
+        "youart.ai"
       ]
     },
     {
@@ -1162,6 +1423,154 @@ window.MOVIES_DATA = {
       ]
     },
     {
+      "videoId": "rjh0IJIy3G0",
+      "title": "五個人聚餐，女友卻只訂了四人套餐",
+      "releaseYear": null,
+      "durationMin": 84,
+      "lengthSeconds": 5064,
+      "collection": "asian",
+      "genres": [
+        "Drama",
+        "Animation"
+      ],
+      "language": "Mandarin",
+      "subtitles": "Unverified",
+      "director": "",
+      "channel": "Minisaga",
+      "channelId": "UCeudxIz9DgQ5vhoxQ4OSmSg",
+      "uploadDate": "2026-12-11",
+      "embeddable": true,
+      "synopsis": "After years of quiet devotion to his architect girlfriend and her childhood friends, Lu Shiyan realizes he is treated as an outsider when she orders a four-person meal for five and sidelines him at work. Resigning and moving to Jiangcheng, he rises to become a foreign firm director and defeats her struggling studio in a high-stakes bid.",
+      "whyRecommended": "A sharp AI animated urban comeback story delivering satisfying professional and personal vindication.",
+      "aiStatus": "ai_generated",
+      "aiReason": "Explicitly tagged in the description as #AI漫劇, #AI短劇, #AI動畫, and #AIDrama.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "605gAzH7PAo",
+      "title": "300多斤的胖子覺醒獎勵系統",
+      "releaseYear": null,
+      "durationMin": 639,
+      "lengthSeconds": 38335,
+      "collection": "asian",
+      "genres": [
+        "Drama",
+        "Comedy",
+        "Fantasy"
+      ],
+      "language": "Mandarin",
+      "subtitles": "English subs",
+      "director": "",
+      "channel": "笑笑看劇",
+      "channelId": "UC1q9vIugAGSS0zMJJXSsLkQ",
+      "uploadDate": "2026-12-11",
+      "embeddable": true,
+      "synopsis": "A 300-plus-pound underdog unexpectedly awakens a supernatural reward system that transforms his life step by step. Across an epic anthology-length compilation, he overcomes ridicule, levels up his abilities, and achieves an extraordinary personal comeback.",
+      "whyRecommended": "A marathon binge-watch of Chinese system-progression AI drama tropes with English subtitles included.",
+      "aiStatus": "ai_generated",
+      "aiReason": "Explicitly tagged with #AI剧 and AI漫剧 metadata as a long-form AI-generated Chinese system-progression drama compilation.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "E52zvjH5urw",
+      "title": "開校園燃脂路，每瘦一斤強一點",
+      "releaseYear": null,
+      "durationMin": 639,
+      "lengthSeconds": 38335,
+      "collection": "asian",
+      "genres": [
+        "Drama",
+        "Comedy",
+        "Fantasy"
+      ],
+      "language": "Mandarin",
+      "subtitles": "English subs",
+      "director": "",
+      "channel": "欣欣看剧",
+      "channelId": "UCe6jYNDddvi1rcPUTSortbQ",
+      "uploadDate": "2026-12-11",
+      "embeddable": true,
+      "synopsis": "Embarking on a campus weight-loss journey powered by a progression system where every pound shed makes him stronger, a determined student steadily transforms his body and destiny. Over an extended compilation, he turns mockery into admiration and unlocks a brand-new life.",
+      "whyRecommended": "A bingeable AI-generated campus transformation saga blending motivational fitness progression with fantasy-system wish fulfillment.",
+      "aiStatus": "ai_generated",
+      "aiReason": "Explicitly tagged with #AI剧, #AI漫剧, and #AI真人剧 in the description as a marathon-length AI drama compilation.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "wZjjam_DydE",
+      "title": "偽裝富二代十年一場空，重生創業誓做硬核創一代",
+      "releaseYear": null,
+      "durationMin": 462,
+      "lengthSeconds": 27749,
+      "collection": "asian",
+      "genres": [
+        "Drama",
+        "Animation",
+        "Fantasy"
+      ],
+      "language": "Mandarin",
+      "subtitles": "Unverified",
+      "director": "",
+      "channel": "雲雲 AI 劇場",
+      "channelId": "UCS9r6kAIdE3NSClw74mrghg",
+      "uploadDate": "2026-12-11",
+      "embeddable": true,
+      "synopsis": "After wasting ten years pretending to be a wealthy heir only to end up with nothing, a man is reborn with a second chance at life. Casting aside false appearances, he dives into real entrepreneurship determined to become a self-made founder.",
+      "whyRecommended": "An extended AI-animated rebirth saga focused on hard-earned entrepreneurship over empty status.",
+      "aiStatus": "ai_generated",
+      "aiReason": "Uploaded by 雲雲 AI 劇場 and explicitly described as an AI animated drama (AI 動漫) featuring rebirth and comeback themes.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "mS9_CU8B_E8",
+      "title": "跟了總裁五年，我轉身回村開果園",
+      "releaseYear": null,
+      "durationMin": 148,
+      "lengthSeconds": 8895,
+      "collection": "asian",
+      "genres": [
+        "Romance",
+        "Drama"
+      ],
+      "language": "Mandarin",
+      "subtitles": "Unverified",
+      "director": "",
+      "channel": "万花筒剧场",
+      "channelId": "UCF-LuMmsMsKiXo2REMRITLA",
+      "uploadDate": "2026-12-11",
+      "embeddable": true,
+      "synopsis": "After five years alongside a domineering CEO, a resolute woman walks away to return to her hometown and build a thriving orchard of her own. When he tracks her down begging to reconcile, she firmly sets her boundaries—allowing him a role as a father, but never again as her partner.",
+      "whyRecommended": "A satisfying female-led AI romance drama emphasizing independence, rural renewal, and firm emotional boundaries.",
+      "aiStatus": "ai_generated",
+      "aiReason": "Explicitly tagged #aidrama, #ai短剧, and #ai in the opening of the description by 万花筒剧场.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
       "videoId": "DQG2oD7_AmY",
       "title": "Phantom Killer (Snow Peak Sniper)",
       "releaseYear": null,
@@ -1506,6 +1915,94 @@ window.MOVIES_DATA = {
       ]
     },
     {
+      "videoId": "qi1RSM5Dfws",
+      "title": "他偷偷藏起的那些爱，我不要了",
+      "releaseYear": 2026,
+      "durationMin": 97,
+      "lengthSeconds": 5826,
+      "collection": "asian",
+      "genres": [
+        "Romance",
+        "Drama"
+      ],
+      "language": "Mandarin",
+      "subtitles": "Unverified",
+      "director": "",
+      "channel": "歲歲觉醒剧场ShortTV",
+      "channelId": "UCR6hxbnu3hFbThqVyThkzRQ",
+      "uploadDate": "2026-12-10",
+      "embeddable": true,
+      "synopsis": "For five years, every mention of marriage prompts her boyfriend to bring another woman home until he announces plans to wed the first love he secretly kept in his phone for six years. Realizing her wait was a farce, she walks away to achieve both career success and genuine love while he is left in regret.",
+      "whyRecommended": "A polished 2026 hyper-realistic AI live-action romance showcasing female empowerment and emotional liberation.",
+      "aiStatus": "ai_generated",
+      "aiReason": "Description explicitly states the drama is powered by 2026 hyper-realistic AI live-action technology (超写实AI真人技术打造).",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "AX84E6P6nwM",
+      "title": "月色与旧誓",
+      "releaseYear": 2026,
+      "durationMin": 69,
+      "lengthSeconds": 4130,
+      "collection": "asian",
+      "genres": [
+        "Romance",
+        "Drama"
+      ],
+      "language": "Mandarin",
+      "subtitles": "Unverified",
+      "director": "",
+      "channel": "歲歲觉醒剧场ShortTV",
+      "channelId": "UCR6hxbnu3hFbThqVyThkzRQ",
+      "uploadDate": "2026-12-10",
+      "embeddable": true,
+      "synopsis": "Enduring seven years of a secret marriage while her husband treats her coldly at work yet smiles warmly at others, a woman finally removes her wedding ring and lets go of a one-sided love. Walking away with dignity, she discovers someone willing to give her the open devotion her husband withheld.",
+      "whyRecommended": "An emotionally resonant 2026 hyper-realistic AI romance drama about self-respect and moving on from silent neglect.",
+      "aiStatus": "ai_generated",
+      "aiReason": "Description explicitly states the drama is produced entirely with 2026 hyper-realistic AI live-action technology (超写实AI真人技术打造).",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "zzXapcicqcA",
+      "title": "New Eden",
+      "releaseYear": 2026,
+      "durationMin": 67,
+      "lengthSeconds": 4001,
+      "collection": "ai_cinema",
+      "genres": [
+        "Sci-Fi",
+        "Action",
+        "Mystery"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "",
+      "channel": "The Erebus Protocol",
+      "channelId": "UCEND2g1HiEF7VfVUe_GI_vA",
+      "uploadDate": "2026-12-10",
+      "embeddable": true,
+      "synopsis": "Forty thousand colonists cross the stars to Vael, an alien paradise of turquoise oceans and floating mountains that harbors living machines and ancient ruins. Hunted by mechanical warriors, colonist Saino uncovers a personal connection to the planet that could reshape humanity's future.",
+      "whyRecommended": "A visually imaginative AI sci-fi adventure blending lush alien world-building with ancient machine mysteries.",
+      "aiStatus": "ai_generated",
+      "aiReason": "Tagged as an AI film (aifilm) and produced as a generative AI sci-fi feature by The Erebus Protocol.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
       "videoId": "YIeNd6sL1Dw",
       "title": "Tales of the Mountain Walkers (走山人奇谈)",
       "releaseYear": 2024,
@@ -1789,6 +2286,94 @@ window.MOVIES_DATA = {
       ]
     },
     {
+      "videoId": "VGWaR3Px218",
+      "title": "重回1984：带五个妹妹回家",
+      "releaseYear": null,
+      "durationMin": 222,
+      "lengthSeconds": 13322,
+      "collection": "asian",
+      "genres": [
+        "Drama",
+        "Animation",
+        "Historical"
+      ],
+      "language": "Mandarin",
+      "subtitles": "Chinese subs",
+      "director": "",
+      "channel": "KK爱看",
+      "channelId": "UCbM7SQSOEpla-sDOkpdNouQ",
+      "uploadDate": "2026-12-09",
+      "embeddable": true,
+      "synopsis": "Reborn on the day his sister is being forced into marriage in 1984, a brother steps in to bring all five of his sisters back home. Determined to rewrite their fates, he turns to coastal foraging and relentless hard work to lift the entire family out of poverty.",
+      "whyRecommended": "A complete 184-episode AI motion-comic compilation blending 1980s period nostalgia with an uplifting family comeback story.",
+      "aiStatus": "ai_generated",
+      "aiReason": "Explicitly labeled as 'AI漫剧全集' and '#AI短剧' in the title, confirming it is an AI-generated animated drama compilation.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "PEuX5QlSbbg",
+      "title": "離婚撤回投資，前妻一家徹底慌了",
+      "releaseYear": null,
+      "durationMin": 92,
+      "lengthSeconds": 5549,
+      "collection": "asian",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "language": "Mandarin",
+      "subtitles": "Chinese subs",
+      "director": "",
+      "channel": "涨鱼剧场",
+      "channelId": "UC5A9WHTOsQCtxo2nP6TXy0A",
+      "uploadDate": "2026-12-09",
+      "embeddable": true,
+      "synopsis": "Banished to the kitchen when his wife invites her first love to the dinner table, a husband decisively files for divorce and pulls his secret backing from her business. Only after he walks away does his ex-wife's family realize their entire company depended on his hidden support.",
+      "whyRecommended": "A fast-paced AI live-action-style Chinese revenge drama delivering classic domestic turnaround beats in one continuous feature.",
+      "aiStatus": "ai_generated",
+      "aiReason": "Tagged with '#ai', '#aidrama', and '#AI真人' in the title and description by the channel 涨鱼剧场.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "65Us9aTvCTs",
+      "title": "Action Movie Concept AI 2026",
+      "releaseYear": 2026,
+      "durationMin": 91,
+      "lengthSeconds": 5484,
+      "collection": "ai_cinema",
+      "genres": [
+        "Action",
+        "Thriller"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "",
+      "channel": "See Drama",
+      "channelId": "UCgP7uF9JtkS_23GSqT533pg",
+      "uploadDate": "2026-12-09",
+      "embeddable": true,
+      "synopsis": "An original 2026 feature-length AI action concept movie crafted around synthetic likenesses inspired by Jason Statham and Angelina Jolie. Built from an original channel script and AI-rendered scenes, it delivers non-stop espionage and high-octane spectacle.",
+      "whyRecommended": "A showcase of feature-length AI action filmmaking imagining a blockbuster star pairing in an original concept thriller.",
+      "aiStatus": "ai_generated",
+      "aiReason": "Explicitly disclosed in the title and description as an AI Movie Concept whose script, thumbnail, and character scenes are created with AI by the channel.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
       "videoId": "QcsIHtXyVrE",
       "title": "Operation: Wolf Snake",
       "releaseYear": 2026,
@@ -2040,6 +2625,36 @@ window.MOVIES_DATA = {
       ]
     },
     {
+      "videoId": "Ojydc9NL4OE",
+      "title": "爆笑爽文人生如戏全靠武力",
+      "releaseYear": null,
+      "durationMin": 110,
+      "lengthSeconds": 6592,
+      "collection": "asian",
+      "genres": [
+        "Comedy",
+        "Fantasy",
+        "Action"
+      ],
+      "language": "Mandarin",
+      "subtitles": "Chinese subs",
+      "director": "",
+      "channel": "九州快看",
+      "channelId": "UChI63zf1_5SofTX1TQcRRow",
+      "uploadDate": "2026-12-08",
+      "embeddable": true,
+      "synopsis": "Given a second chance at life, a bold heroine uses sheer martial prowess to reclaim control of her household and turn the crown prince into her personal financier. While casually watching a rival concubine's scheming, she stumbles upon a far deeper palace conspiracy.",
+      "whyRecommended": "A lively 124-episode AI short-drama compilation pairing comedic court intrigue with over-the-top martial bravado.",
+      "aiStatus": "ai_generated",
+      "aiReason": "Explicitly tagged '#AI短剧' in the title and matched by the 'ai短剧' keyword signal.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
       "videoId": "j0p3Ghk2SZY",
       "title": "The Storm Is Coming",
       "releaseYear": 2023,
@@ -2228,6 +2843,95 @@ window.MOVIES_DATA = {
       ]
     },
     {
+      "videoId": "jsFdy-nG6hw",
+      "title": "末世远征·魔法界",
+      "releaseYear": null,
+      "durationMin": 123,
+      "lengthSeconds": 7390,
+      "collection": "asian",
+      "genres": [
+        "Fantasy",
+        "Action",
+        "Sci-Fi"
+      ],
+      "language": "Mandarin",
+      "subtitles": "Chinese subs",
+      "director": "",
+      "channel": "九州快看",
+      "channelId": "UChI63zf1_5SofTX1TQcRRow",
+      "uploadDate": "2026-12-07",
+      "embeddable": true,
+      "synopsis": "After an ordinary young man unexpectedly opens a gateway to a magical realm in his sleep, a mysterious stone he brings back becomes humanity's last hope for survival. Yet once the portal is unlocked, both worlds are pulled into an escalating crisis with no turning back.",
+      "whyRecommended": "A complete 60-episode apocalyptic fantasy AI drama mixing portal-world adventure with high-stakes survival.",
+      "aiStatus": "ai_generated",
+      "aiReason": "Explicitly tagged '#AI短剧' in the title and confirmed by the 'ai短剧' keyword signal.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "bGkEYbuMIPo",
+      "title": "入府幫世子吵架，宅斗權謀一路開爽",
+      "releaseYear": 2026,
+      "durationMin": 104,
+      "lengthSeconds": 6239,
+      "collection": "asian",
+      "genres": [
+        "Animation",
+        "Romance",
+        "Historical"
+      ],
+      "language": "Mandarin",
+      "subtitles": "Chinese subs",
+      "director": "",
+      "channel": "GoMaxTV",
+      "channelId": "UCYKZaytTyTh5dsH6Q2Hasxw",
+      "uploadDate": "2026-12-07",
+      "embeddable": true,
+      "synopsis": "Entering a noble household not as an ordinary maid but as a sharp-tongued ally hired to battle rivals on behalf of the young heir, a reborn heroine navigates aristocratic schemes with wit and boldness. Her clever maneuvers in household intrigue gradually win over the heir while exposing hidden enemies.",
+      "whyRecommended": "A breezy ancient-setting AI motion-comic compilation combining sharp household scheming with sweet romance.",
+      "aiStatus": "ai_generated",
+      "aiReason": "Explicitly tagged '#AI漫劇' in both the title and description, confirming it is an AI-generated motion-comic compilation.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "PpflMX1f8sM",
+      "title": "The Third Hour: Superintelligence",
+      "releaseYear": 2026,
+      "durationMin": 78,
+      "lengthSeconds": 4654,
+      "collection": "ai_cinema",
+      "genres": [
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "",
+      "channel": "JLew Vibrations",
+      "channelId": "UCDlzAdu_--9x3OYCtuS-X3g",
+      "uploadDate": "2026-12-07",
+      "embeddable": true,
+      "synopsis": "Pulled from a lifelong simulated city by the crew of the Wayfinder, two ordinary men named Cage and Enki discover that humanity is farmed by a rogue superintelligence called PRIME. Marked by prophecy as the only ones who can stop it, they fight to survive as the machine moves to erase them.",
+      "whyRecommended": "A classic simulation-rebellion sci-fi thriller reimagined through feature-length AI filmmaking.",
+      "aiStatus": "ai_generated",
+      "aiReason": "Flagged as made with AI in video metadata and presented as a generative AI sci-fi feature by JLew Vibrations.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
       "videoId": "Gvih74X2tzw",
       "title": "Strange Tales of a Lonely Studio",
       "releaseYear": 2024,
@@ -2322,6 +3026,65 @@ window.MOVIES_DATA = {
       ]
     },
     {
+      "videoId": "veYlhd9rsCw",
+      "title": "出身寒門：洪拳行走江湖",
+      "releaseYear": null,
+      "durationMin": 219,
+      "lengthSeconds": 13134,
+      "collection": "asian",
+      "genres": [
+        "Martial Arts",
+        "Action",
+        "Animation"
+      ],
+      "language": "Mandarin",
+      "subtitles": "Chinese subs",
+      "director": "",
+      "channel": "沐森漫劇閣",
+      "channelId": "UCpAO-Mf1B2j_tA-cKERUyLA",
+      "uploadDate": "2026-12-06",
+      "embeddable": true,
+      "synopsis": "Born into humble origins, a young martial artist hones the formidable Hung Gar boxing style from childhood and steps into the jianghu. Armed with disciplined kung fu and a steadfast code of justice, he aids the weak and defends peace across a turbulent martial world.",
+      "whyRecommended": "An expansive over-three-hour martial-arts AI motion comic spotlighting traditional Hung Gar kung fu and classic wuxia heroism.",
+      "aiStatus": "ai_generated",
+      "aiReason": "Tagged '#AI漫劇' and '#漫剧' in the description and matched by the 'ai漫劇' keyword signal on the motion-comic channel 沐森漫劇閣.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "0FVBbO5IdDM",
+      "title": "Jesus – The Movie",
+      "releaseYear": 2026,
+      "durationMin": 224,
+      "lengthSeconds": 13426,
+      "collection": "ai_cinema",
+      "genres": [
+        "Historical",
+        "Drama"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "",
+      "channel": "Ninth Hour",
+      "channelId": "",
+      "uploadDate": "2026-12-06",
+      "embeddable": true,
+      "synopsis": "Spanning from the Annunciation in Nazareth and the birth in Bethlehem to Jesus's baptism in the Jordan, ministry across Galilee, and arrest in Gethsemane, this 3.5-hour biblical feature adapts the Gospel narrative in sweeping 4K visuals.",
+      "whyRecommended": "An expansive, reverently paced AI-rendered biblical epic giving full feature length to the life of Jesus.",
+      "aiStatus": "ai_generated",
+      "aiReason": "Produced by Ninth Hour, a YouTube channel verified to create feature-length biblical films using generative AI visual tools guided by human direction.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
       "videoId": "JBftttlaE_0",
       "title": "Sneaky Links",
       "releaseYear": 2023,
@@ -2349,6 +3112,122 @@ window.MOVIES_DATA = {
       "sources": [
         "maverickentertainment.cc",
         "tubitv.com",
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "MdzYszfi5Pw",
+      "title": "Mermaid and the Lone Survivor: Echo",
+      "releaseYear": 2026,
+      "durationMin": 63,
+      "lengthSeconds": 3756,
+      "collection": "ai_cinema",
+      "genres": [
+        "Fantasy",
+        "Drama"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "",
+      "channel": "VALTHERON FILMS",
+      "channelId": "UCGPrYKmlI0VElTQLpXITkEQ",
+      "uploadDate": "2026-12-05",
+      "embeddable": true,
+      "synopsis": "In 1911, ocean liner pianist Clara gives her lifeboat seat to a stranger and stays behind to play calm music as the ship sinks. Awakening adrift on her floating piano in the open sea, she discovers a mysterious mermaid named Echo pushing her across the waves toward survival.",
+      "whyRecommended": "A poignant, fairy-tale AI maritime fantasy pairing survival drama with an unlikely bond forged through music.",
+      "aiStatus": "ai_generated",
+      "aiReason": "Produced by VALTHERON FILMS as a generative AI fantasy feature using AI video workflows for its 4K visual storytelling.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "G5Qdhfm_yE8",
+      "title": "Superman: The Five Trials",
+      "releaseYear": 2026,
+      "durationMin": 50,
+      "lengthSeconds": 3012,
+      "collection": "ai_cinema",
+      "genres": [
+        "Fantasy",
+        "Action"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "",
+      "channel": "CHRONICLES OF RUIN",
+      "channelId": "UCh3UXUtY3O5DAIubEWKDGbA",
+      "uploadDate": "2026-12-05",
+      "embeddable": true,
+      "synopsis": "Crash-landing in ancient Greece and stripped of his powers by a shard of green stone worn by King Drakon of Argyra, Superman is cast into the silver mines. To reclaim his abilities one by one, he must survive five mythic noon trials set by the tyrant king.",
+      "whyRecommended": "A creative AI mythic-fantasy reimagining that fuses superhero lore with ancient Greek labors.",
+      "aiStatus": "ai_generated",
+      "aiReason": "Explicitly billed in the title and description as a feature-length AI epic fantasy fan film.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "lT9Y-36lmt4",
+      "title": "A Billionaire's Grandma Chose the Waitress",
+      "releaseYear": 2026,
+      "durationMin": 71,
+      "lengthSeconds": 4255,
+      "collection": "ai_cinema",
+      "genres": [
+        "Drama"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "",
+      "channel": "Touching Movies",
+      "channelId": "UCLq4qkEab-RY3QyJshHjk-w",
+      "uploadDate": "2026-12-05",
+      "embeddable": true,
+      "synopsis": "On a freezing Friday night in Chicago, waitress Hazel Quinn spends $250 of her rent money to shield a shivering elderly woman from a cruel socialite, costing Hazel her job. Unknown to anyone in the upscale restaurant, the frail stranger is the founder of a billionaire hotel empire.",
+      "whyRecommended": "A classic sentimental AI melodrama delivering heartwarming generosity and instant karma.",
+      "aiStatus": "ai_generated",
+      "aiReason": "Uploaded by Touching Movies, a YouTube channel specializing in formulaic AI-generated emotional full-length melodramas.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "t7Y2038DgV4",
+      "title": "Craft (1979): The Movie",
+      "releaseYear": 2026,
+      "durationMin": 139,
+      "lengthSeconds": 8365,
+      "collection": "ai_cinema",
+      "genres": [
+        "Fantasy",
+        "Horror",
+        "Mystery"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "",
+      "channel": "LatentDiffusion",
+      "channelId": "UCsnUwRoQuUwefJypDf0TXGA",
+      "uploadDate": "2026-12-05",
+      "embeddable": true,
+      "synopsis": "Remastering all ten episodes of Season 1 into a single feature-length movie, this fan-made dark fantasy imagines a block-building survival game as a gritty 1970s cult film. A lone man awakens in a silent, uncanny world with nothing but his bare hands and sets out across vast lands searching for someone lost.",
+      "whyRecommended": "A standout, eerily nostalgic AI cinema project combining vintage 1970s dark-fantasy aesthetics with survival mystery.",
+      "aiStatus": "ai_generated",
+      "aiReason": "Explicitly credited as A LatentDiffusion Film with Seedance AI video generation metadata, imagining a 1979 dark fantasy adaptation of a block-building game.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
         "youtube.com"
       ]
     },
@@ -2507,6 +3386,36 @@ window.MOVIES_DATA = {
       ]
     },
     {
+      "videoId": "XQ2FEykAPN8",
+      "title": "八岁上山，二十八下山",
+      "releaseYear": null,
+      "durationMin": 94,
+      "lengthSeconds": 5631,
+      "collection": "asian",
+      "genres": [
+        "Fantasy",
+        "Action",
+        "Comedy"
+      ],
+      "language": "Mandarin",
+      "subtitles": "Chinese subs",
+      "director": "",
+      "channel": "盛世短剧",
+      "channelId": "UC_GcrznCXn6b-i1Y7DOn54A",
+      "uploadDate": "2026-12-04",
+      "embeddable": true,
+      "synopsis": "After his master fakes his own death to sneak off on vacation, a young Taoist who has trained in the mountains for twenty years descends in tattered robes believing his skills are barely passable. To everyone's shock, he effortlessly flattens a fearsome ghost king with a single punch.",
+      "whyRecommended": "A playful overpowered-protagonist xuanhuan AI short drama mixing martial comedy with supernatural action.",
+      "aiStatus": "ai_generated",
+      "aiReason": "Explicitly tagged '#AI短剧', '#AI真人剧', and '#AI漫剧' across the title and description.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
       "videoId": "ERY8FmeK8mI",
       "title": "Deaf Samryong (KOFA Cinema with Commentary)",
       "releaseYear": 1964,
@@ -2658,6 +3567,36 @@ window.MOVIES_DATA = {
       "sources": [
         "youtube.com",
         "moviefone.com"
+      ]
+    },
+    {
+      "videoId": "QCTf7OmnIx0",
+      "title": "世人笑我瘋癲，廢柴逆天修行",
+      "releaseYear": null,
+      "durationMin": 171,
+      "lengthSeconds": 10256,
+      "collection": "asian",
+      "genres": [
+        "Fantasy",
+        "Animation",
+        "Action"
+      ],
+      "language": "Mandarin",
+      "subtitles": "Chinese subs",
+      "director": "",
+      "channel": "雲雲 AI 劇場",
+      "channelId": "UCS9r6kAIdE3NSClw74mrghg",
+      "uploadDate": "2026-12-03",
+      "embeddable": true,
+      "synopsis": "Mocked by the world as a madman and written off as a talentless outcast, a determined cultivator defies every obstacle on an unconventional path of spiritual advancement. Step by step, he shocks his detractors and ascends to the pinnacle of the cultivation realm.",
+      "whyRecommended": "A nearly three-hour AI cultivation anime compilation tailored for fans of classic underdog-to-apex xianxia arcs.",
+      "aiStatus": "ai_generated",
+      "aiReason": "Published by '雲雲 AI 劇場', whose description explicitly introduces the channel as presenting 'AI 動漫' (AI anime) short dramas.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "youtube.com"
       ]
     },
     {
@@ -2813,6 +3752,36 @@ window.MOVIES_DATA = {
       "sources": [
         "fullmoonfeatures.com",
         "rottentomatoes.com",
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "PvpG5ErbkqM",
+      "title": "老闆拿彩票抵工錢，竟送走十億大獎",
+      "releaseYear": 2026,
+      "durationMin": 87,
+      "lengthSeconds": 5233,
+      "collection": "asian",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Animation"
+      ],
+      "language": "Mandarin",
+      "subtitles": "Chinese subs",
+      "director": "",
+      "channel": "09爽劇俱樂部",
+      "channelId": "UCnMOQyEij0VpIApyjuJ0EaA",
+      "uploadDate": "2026-12-01",
+      "embeddable": true,
+      "synopsis": "Paid off with a lottery ticket instead of owed wages by a stingy boss, a worker unexpectedly wins a billion-dollar jackpot. Hiding his newfound fortune when he returns home, he stages a quiet test that exposes the true colors of his relatives and friends.",
+      "whyRecommended": "A brisk, comedic AI motion-comic drama that turns an unexpected windfall into a sharp social satire.",
+      "aiStatus": "ai_generated",
+      "aiReason": "Tagged '#AI漫剧', '#AIAnime', and '#动态漫画' in the description and flagged by the 'ai漫剧' keyword signal.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
         "youtube.com"
       ]
     },
@@ -3002,6 +3971,35 @@ window.MOVIES_DATA = {
       ]
     },
     {
+      "videoId": "9DzYSFmVQYY",
+      "title": "GAK",
+      "releaseYear": 2026,
+      "durationMin": 75,
+      "lengthSeconds": 4524,
+      "collection": "ai_cinema",
+      "genres": [
+        "Sci-Fi",
+        "Action"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "",
+      "channel": "MAX AI MOVIE",
+      "channelId": "UCKJdopqG_2e8SJ6bbh03KOQ",
+      "uploadDate": "2026-11-28",
+      "embeddable": true,
+      "synopsis": "Set in the same sci-fi universe as J.X, this full-length feature follows Quill and the origin of a protagonist sharing one body with three distinct personalities. Across a continuous action-driven narrative, the characters confront escalating threats leading into their next adventure.",
+      "whyRecommended": "A cohesive 75-minute AI-generated sci-fi action feature that weaves multiple character arcs into a single seamless story.",
+      "aiStatus": "ai_generated",
+      "aiReason": "Uploaded by the AI filmmaking channel MAX AI MOVIE and flagged by the 'ai movie' keyword signal as an original AI-generated feature.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
       "videoId": "piLMupn5qPo",
       "title": "Female SWAT",
       "releaseYear": null,
@@ -3184,6 +4182,36 @@ window.MOVIES_DATA = {
       ]
     },
     {
+      "videoId": "r0HRn1bJ2hA",
+      "title": "Storm Keeper",
+      "releaseYear": 2026,
+      "durationMin": 63,
+      "lengthSeconds": 3766,
+      "collection": "ai_cinema",
+      "genres": [
+        "Fantasy",
+        "Action",
+        "Drama"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "",
+      "channel": "Artilleon Films",
+      "channelId": "UCJSmX6LrbKOT67SOQp3oH1Q",
+      "uploadDate": "2026-11-27",
+      "embeddable": true,
+      "synopsis": "Thomas swears a lifelong vow to guard the storm dragon his mountain village keeps hidden from the outside world. After flying beyond the peaks to discover a parched land desperate for rain, he begins to question his village's motives just as a stranger arrives asking for water.",
+      "whyRecommended": "An atmospheric AI-generated fantasy feature built around a compelling moral dilemma between loyalty and truth.",
+      "aiStatus": "ai_generated",
+      "aiReason": "Flagged by the 'created with ai' keyword signal and released by Artilleon Films as an original AI-generated 4K fantasy feature.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
       "videoId": "j9MbIuafP7Q",
       "title": "Violence Expert",
       "releaseYear": null,
@@ -3308,6 +4336,36 @@ window.MOVIES_DATA = {
       ]
     },
     {
+      "videoId": "EDjgVgD0V5I",
+      "title": "Hunter of Ashworth",
+      "releaseYear": 2026,
+      "durationMin": 60,
+      "lengthSeconds": 3609,
+      "collection": "ai_cinema",
+      "genres": [
+        "Fantasy",
+        "Action",
+        "Drama"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "",
+      "channel": "Veylora Studios",
+      "channelId": "UCZjNQgUTp6oOwKf7a0yb9HQ",
+      "uploadDate": "2026-11-24",
+      "embeddable": true,
+      "synopsis": "After losing his mother to a terrifying monster, a grief-stricken boy trains relentlessly to become strong enough to slay the beast. When the day of reckoning arrives, however, he uncovers a horrifying truth that pushes him toward a dark bargain for vengeance.",
+      "whyRecommended": "A brooding dark-fantasy revenge tale showcasing grim worldbuilding and cinematic AI visuals.",
+      "aiStatus": "ai_generated",
+      "aiReason": "Explicitly titled 'Epic Dark Fantasy AI Movie (2026)' by Veylora Studios and flagged by the 'ai movie' keyword signal.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
       "videoId": "XWNPtLdKYhA",
       "title": "Urusei Yatsura: Only You",
       "releaseYear": 1983,
@@ -3371,6 +4429,66 @@ window.MOVIES_DATA = {
       ]
     },
     {
+      "videoId": "_Nb054uueag",
+      "title": "穿越武俠，系統逼我相親",
+      "releaseYear": 2026,
+      "durationMin": 74,
+      "lengthSeconds": 4438,
+      "collection": "asian",
+      "genres": [
+        "Martial Arts",
+        "Comedy",
+        "Animation"
+      ],
+      "language": "Mandarin",
+      "subtitles": "Chinese subs",
+      "director": "",
+      "channel": "09爽劇俱樂部",
+      "channelId": "UCnMOQyEij0VpIApyjuJ0EaA",
+      "uploadDate": "2026-11-20",
+      "embeddable": true,
+      "synopsis": "Transported into a wuxia world, a protagonist is bound to a quirky matchmaking system that rewards every blind date with maxed-out legendary martial arts techniques. Going from the Nine Swords of Dugu to longevity manuals, he accidentally becomes invincible simply by going on dates.",
+      "whyRecommended": "A lighthearted system-based wuxia AI motion comic that mixes martial-arts power fantasies with romantic comedy.",
+      "aiStatus": "ai_generated",
+      "aiReason": "Explicitly tagged '#AI', '#AI短剧', '#AI漫剧', and '#AIAnime' across the title and description.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "kPz-N8lEF68",
+      "title": "陰門無路（上集）",
+      "releaseYear": null,
+      "durationMin": 104,
+      "lengthSeconds": 6248,
+      "collection": "asian",
+      "genres": [
+        "Fantasy",
+        "Horror",
+        "Drama"
+      ],
+      "language": "Mandarin",
+      "subtitles": "Chinese subs",
+      "director": "",
+      "channel": "思思劇場基地DramaX",
+      "channelId": "UCk6yBqcPRpin2Fc5n_GxPFA",
+      "uploadDate": "2026-11-19",
+      "embeddable": true,
+      "synopsis": "Drawing on Chinese folklore of the underworld and mythical creatures of the Classic of Mountains and Seas, this first feature-length installment follows a supernatural tale of karmic reckoning. Those who commit evil discover too late that the path through the underworld gates leaves no escape.",
+      "whyRecommended": "An eerie folklore-inspired AI xianxia feature blending mythical Shan Hai Jing beasts with dark supernatural suspense.",
+      "aiStatus": "ai_generated",
+      "aiReason": "Explicitly tagged '#AI修仙短劇' in the title and '#AI真人劇合集' in the description, and matched by the 'ai真人劇' keyword signal.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
       "videoId": "vnlp4FO__no",
       "title": "The Last Witness",
       "releaseYear": 1980,
@@ -3399,6 +4517,35 @@ window.MOVIES_DATA = {
       "sources": [
         "kmdb.or.kr",
         "koreanfilm.org",
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "Kq9uGQjqnoU",
+      "title": "一紙親子鑑定揭開全家秘密",
+      "releaseYear": null,
+      "durationMin": 53,
+      "lengthSeconds": 3168,
+      "collection": "asian",
+      "genres": [
+        "Drama",
+        "Mystery"
+      ],
+      "language": "Mandarin",
+      "subtitles": "Chinese subs",
+      "director": "",
+      "channel": "雲星劇場",
+      "channelId": "UCdmmXG0dHYPOxJLcNo4BXJQ",
+      "uploadDate": "2026-11-17",
+      "embeddable": true,
+      "synopsis": "Enduring twenty years of humiliation because his grandfather doubts his parentage, young Xu Changsheng finally refuses to let his mother Zhou Suyun suffer in silence and demands a two-generation paternity test. The startling results clear his mother's name while unearthing a long-buried secret from the older generation.",
+      "whyRecommended": "A tightly plotted AI family mystery drama centered on filial devotion and a shocking multi-generational twist.",
+      "aiStatus": "ai_generated",
+      "aiReason": "Explicitly titled '【AI 真人短劇全集】' and introduced in the description as an 'AI 精品短劇' on the channel 雲星劇場.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
         "youtube.com"
       ]
     },
@@ -3527,6 +4674,66 @@ window.MOVIES_DATA = {
       ]
     },
     {
+      "videoId": "wcKLl1QDsFg",
+      "title": "万亿集团董事长回家认亲",
+      "releaseYear": null,
+      "durationMin": 93,
+      "lengthSeconds": 5581,
+      "collection": "asian",
+      "genres": [
+        "Drama",
+        "Animation"
+      ],
+      "language": "Mandarin",
+      "subtitles": "Unverified",
+      "director": "",
+      "channel": "妙妙短劇社",
+      "channelId": "",
+      "uploadDate": "2026-11-13",
+      "embeddable": true,
+      "synopsis": "After twenty years away from home, a woman deliberately wears ragged clothes to her brother's wedding to reunite with her family, only to be mocked and driven away like a beggar. Her relatives are left devastated when they discover she is actually the chairwoman of a trillion-dollar conglomerate.",
+      "whyRecommended": "A brisk, high-reversal Chinese AI motion-comic drama tailored for fans of hidden-identity family revenge stories.",
+      "aiStatus": "ai_generated",
+      "aiReason": "The channel description explicitly identifies this as an AI motion-comic (AI 漫剧) and AI short drama created with AI animation tools.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "6pbhGtHRTwA",
+      "title": "The Lost Kind",
+      "releaseYear": 2026,
+      "durationMin": 108,
+      "lengthSeconds": 6483,
+      "collection": "ai_cinema",
+      "genres": [
+        "Fantasy",
+        "Drama",
+        "Action"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "",
+      "channel": "VeylornStudios",
+      "channelId": "UCj7qkU6M_ZIEwV2OSuyoQyg",
+      "uploadDate": "2026-11-13",
+      "embeddable": true,
+      "synopsis": "Raised deep in an ancient wilderness by creatures the outside world fears as monsters, a human child named Ryan knows them only as his family. When secrets of his origins surface, he journeys into the human kingdom to uncover who he truly is and bridge two hostile worlds.",
+      "whyRecommended": "An ambitious 108-minute dark-fantasy AI feature with strong mythological atmosphere and emotional stakes.",
+      "aiStatus": "ai_generated",
+      "aiReason": "The description explicitly credits 'Made with LibTV' (LiblibAI's generative video platform), and VeylornStudios is verified as an AI dark-fantasy filmmaking channel.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "youtube.com",
+        "metamovies.ai"
+      ]
+    },
+    {
       "videoId": "hZf6pQbm028",
       "title": "Miracle Dogs",
       "releaseYear": 2003,
@@ -3588,6 +4795,35 @@ window.MOVIES_DATA = {
       ]
     },
     {
+      "videoId": "t8PY_aPcqFQ",
+      "title": "Reborn Mech-Beasts: The Oddguard",
+      "releaseYear": null,
+      "durationMin": 86,
+      "lengthSeconds": 5160,
+      "collection": "ai_cinema",
+      "genres": [
+        "Sci-Fi",
+        "Action"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "",
+      "channel": "Cine Drop",
+      "channelId": "UC4SxGZTAzPFbllLRL5ANrzw",
+      "uploadDate": "2026-11-07",
+      "embeddable": true,
+      "synopsis": "After a chaotic bank heist unites a band of unlikely outsiders as urban protectors, Leo and his crew must confront an alien bioweapon threat brought back from humanity's space program. Cybernetic beasts, living armor, and transforming mechs collide in a battle for Earth's survival.",
+      "whyRecommended": "A high-energy mecha sci-fi adventure blending cybernetic creatures and ensemble action into a full-length AI feature.",
+      "aiStatus": "ai_generated",
+      "aiReason": "Confirmed as an AI-generated sci-fi movie by the 'aimovie' keyword signal on YouTube.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
       "videoId": "3Eh7dVNKWNU",
       "title": "Marvelous and the Black Hole",
       "releaseYear": 2021,
@@ -3614,6 +4850,36 @@ window.MOVIES_DATA = {
       "lastChecked": "2026-12-13",
       "sources": [
         "wikipedia.org",
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "ReTM8_cEpBw",
+      "title": "后西游记 (Post-Journey to the West)",
+      "releaseYear": 2026,
+      "durationMin": 348,
+      "lengthSeconds": 20875,
+      "collection": "asian",
+      "genres": [
+        "Fantasy",
+        "Action",
+        "Animation"
+      ],
+      "language": "Mandarin",
+      "subtitles": "Unverified",
+      "director": "",
+      "channel": "芒果TV漫剧-Mango Animation",
+      "channelId": "UCsiQcxZ-visD31csEr9n6-w",
+      "uploadDate": "2026-11-06",
+      "embeddable": true,
+      "synopsis": "A millennium after the Monkey King attains sainthood, forty-nine days of celestial phenomena crack open a mountaintop immortal stone to birth a young stone monkey named Sun Xiaosheng. This ten-episode compilation follows his mythical journey in the wake of the classic legend.",
+      "whyRecommended": "An ambitious nearly six-hour AI motion-comic fantasy compilation from Mango Animation reimagining the Journey to the West mythos.",
+      "aiStatus": "ai_generated",
+      "aiReason": "The title explicitly labels this release as an AI webtoon/motion-comic (#ai, #ai漫剧) produced by Mango TV's animation drama channel.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
         "youtube.com"
       ]
     },
@@ -3649,6 +4915,123 @@ window.MOVIES_DATA = {
       ]
     },
     {
+      "videoId": "rV9Y9QRxRHU",
+      "title": "替嫁穷姐夫，竟是商行大东家",
+      "releaseYear": null,
+      "durationMin": 138,
+      "lengthSeconds": 8273,
+      "collection": "asian",
+      "genres": [
+        "Romance",
+        "Drama"
+      ],
+      "language": "Mandarin",
+      "subtitles": "Unverified",
+      "director": "",
+      "channel": "浪漫剧场",
+      "channelId": "UCpB_pb38IRnXbA5AF0fDeZg",
+      "uploadDate": "2026-11-03",
+      "embeddable": true,
+      "synopsis": "When her sister jilts a supposedly impoverished scrap-collecting fiancé for a restaurateur's heir, a woman is forced by her parents to marry in her sister's place. Instead of scorning her, the humble groom cherishes her and is later revealed to be the hidden powerhouse behind a vast commercial empire.",
+      "whyRecommended": "A feel-good arranged-marriage reversal story showcasing AI photorealistic Chinese short-drama tropes.",
+      "aiStatus": "ai_generated",
+      "aiReason": "Both the title and description explicitly tag this full-length drama as AI live-action (#AI真人, #aidrama).",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "aEzIx15cj58",
+      "title": "替人冲喜嫁霍家，靠医术活成底气",
+      "releaseYear": null,
+      "durationMin": 132,
+      "lengthSeconds": 7934,
+      "collection": "asian",
+      "genres": [
+        "Romance",
+        "Drama"
+      ],
+      "language": "Mandarin",
+      "subtitles": "Unverified",
+      "director": "",
+      "channel": "拾夢短劇場",
+      "channelId": "UCm1J44tfhvKBZeYaTqmqPKQ",
+      "uploadDate": "2026-11-03",
+      "embeddable": true,
+      "synopsis": "Mocked by society for marrying into the wealthy Huo family merely as a good-luck bride, a resilient woman relies on her medical skill to carve out respect and independence. Throughout every scheme against her, her husband quietly stands behind her as her fiercest supporter.",
+      "whyRecommended": "Blends sweet romance with an empowering medical-prodigy heroine arc across a full two-hour Chinese AI short drama.",
+      "aiStatus": "ai_generated",
+      "aiReason": "The video is explicitly tagged #ai in its title and uploaded by 拾夢短劇場, a Chinese short-drama channel producing AI-generated vertical dramas.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "ZcWTsSjdWps",
+      "title": "我们都来自远方 (We All Come from Afar)",
+      "releaseYear": 2026,
+      "durationMin": 60,
+      "lengthSeconds": 3600,
+      "collection": "asian",
+      "genres": [
+        "Drama",
+        "Fantasy"
+      ],
+      "language": "Mandarin",
+      "subtitles": "Unverified",
+      "director": "",
+      "channel": "Bye Big",
+      "channelId": "UC5d0LedIm8hEi8ipeUDa4Fw",
+      "uploadDate": "2026-11-02",
+      "embeddable": true,
+      "synopsis": "Created for the RunningHub Global AI Feature Film Contest, this gentle, slow-paced 60-minute film reflects on childhood innocence, quiet wonder, and living earnestly beneath the same starry sky.",
+      "whyRecommended": "A rare contemplative, heartfelt indie Chinese AI feature film that trades melodrama for poetic storytelling.",
+      "aiStatus": "ai_generated",
+      "aiReason": "Both the title and description explicitly confirm this is a 60-minute fully AI-generated film (完全AI制作电影) entered in the RunningHub Global AI Feature Film Contest.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "yIMxtjs15NY",
+      "title": "Karma",
+      "releaseYear": 2026,
+      "durationMin": 109,
+      "lengthSeconds": 6520,
+      "collection": "ai_cinema",
+      "genres": [
+        "Sci-Fi",
+        "Action",
+        "Thriller"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "Hamid Baig",
+      "channel": "Currant Noir Studios",
+      "channelId": "UC_HhRe399-tEs87-PsVDKzg",
+      "uploadDate": "2026-10-31",
+      "embeddable": true,
+      "synopsis": "Having traded his feared mercenary identity as Azaab for a quiet life as a chef, Kareem Mansoor is lured back to India for one final dangerous job. His daughter Layla senses the peril behind another 'last mission' as shadows from his violent past close in.",
+      "whyRecommended": "A slick, director-driven 4K AI sci-fi thriller with a grounded emotional core between a retired assassin and his daughter.",
+      "aiStatus": "ai_generated",
+      "aiReason": "Explicitly billed as an 'AI-Made Sci-Fi Action Thriller' and matched by the 'ai-generated feature' keyword signal.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
       "videoId": "X41y8Sb78Ao",
       "title": "Murder at the Mansion",
       "releaseYear": 2020,
@@ -3677,6 +5060,184 @@ window.MOVIES_DATA = {
         "rottentomatoes.com",
         "apple.com",
         "mubi.com",
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "h1aUdy3c9iE",
+      "title": "第七次醒来 (Waking Up for the Seventh Time)",
+      "releaseYear": 2026,
+      "durationMin": 60,
+      "lengthSeconds": 3612,
+      "collection": "asian",
+      "genres": [
+        "Sci-Fi",
+        "Mystery",
+        "Thriller"
+      ],
+      "language": "Mandarin",
+      "subtitles": "Unverified",
+      "director": "",
+      "channel": "MaoMaoTheCatAI",
+      "channelId": "UCZaCebsxp_iWrqPCbw2O75g",
+      "uploadDate": "2026-10-29",
+      "embeddable": true,
+      "synopsis": "Aboard the starship Qiming, which explodes every day at noon, engineer Su Nian repeatedly wakes in her cryo-pod as the only person who remembers the loop. Across twenty chapters, she races to uncover who trapped the crew in the same morning and where the vessel is truly bound.",
+      "whyRecommended": "A tightly plotted Chinese AI sci-fi time-loop mystery with clear chapter structure and genuine suspense.",
+      "aiStatus": "ai_generated",
+      "aiReason": "The description explicitly states that all visuals and voice acting are AI-generated ('本片画面与配音均由 AI 生成... AI-generated fictional sci-fi film').",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "9AME0-JP47U",
+      "title": "The Sacred Healer: Awakening the Royal Bloodline",
+      "releaseYear": null,
+      "durationMin": 86,
+      "lengthSeconds": 5157,
+      "collection": "ai_cinema",
+      "genres": [
+        "Fantasy",
+        "Romance",
+        "Drama"
+      ],
+      "language": "English",
+      "subtitles": "English subs",
+      "director": "",
+      "channel": "DD FILM AI",
+      "channelId": "",
+      "uploadDate": "2026-10-29",
+      "embeddable": true,
+      "synopsis": "Cast out as a 'worthless wolfless' after rejecting her unfaithful mate, a struggling single mother scrapes by selling soup on the streets. When she feeds a starving stray pup, she unknowingly rescues the heir to the Wolf Empire and draws the attention of the formidable Wolf King.",
+      "whyRecommended": "A supernatural werewolf-royalty AI fantasy romance featuring classic hidden-bloodline and redemption tropes with full English subtitles.",
+      "aiStatus": "ai_generated",
+      "aiReason": "Uploaded by DD FILM AI, whose description explicitly promotes 'AI cinematic stories', and matched by the 'aimovie' keyword signal.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "N7gfEv2Y3wI",
+      "title": "那妖魔是我老婆！",
+      "releaseYear": null,
+      "durationMin": 121,
+      "lengthSeconds": 7248,
+      "collection": "asian",
+      "genres": [
+        "Fantasy",
+        "Romance",
+        "Animation"
+      ],
+      "language": "Mandarin",
+      "subtitles": "Unverified",
+      "director": "",
+      "channel": "KK爱看",
+      "channelId": "UCbM7SQSOEpla-sDOkpdNouQ",
+      "uploadDate": "2026-10-27",
+      "embeddable": true,
+      "synopsis": "After dying and reincarnating as a demon, a man slips into the Chen household only to discover his wife has been waiting for him for three thousand years. This complete 153-episode compilation traces their supernatural reunion and escalating battles.",
+      "whyRecommended": "An entertaining two-hour Chinese AI motion-comic fantasy blending supernatural devotion with action-packed reversals.",
+      "aiStatus": "ai_generated",
+      "aiReason": "The title explicitly labels this compilation as a complete AI motion-comic and AI short drama (【AI漫剧全集】, #AI短剧).",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "uvGUSaGwMrI",
+      "title": "别猜了，我只是普通人",
+      "releaseYear": null,
+      "durationMin": 83,
+      "lengthSeconds": 4997,
+      "collection": "asian",
+      "genres": [
+        "Drama",
+        "Comedy",
+        "Animation"
+      ],
+      "language": "Mandarin",
+      "subtitles": "Unverified",
+      "director": "",
+      "channel": "KK爱看",
+      "channelId": "UCbM7SQSOEpla-sDOkpdNouQ",
+      "uploadDate": "2026-10-27",
+      "embeddable": true,
+      "synopsis": "After being reborn, a young protagonist wants nothing more than to keep a low profile and graduate quietly. Those modest plans collapse when a powerful wealthy family unexpectedly arrives at his door to claim him as their long-lost heir.",
+      "whyRecommended": "A breezy, lighthearted 90-episode Chinese AI motion-comic compilation built around the reluctant-heir rebirth trope.",
+      "aiStatus": "ai_generated",
+      "aiReason": "The title explicitly identifies this release as a complete AI motion-comic and AI short drama (【AI漫剧全集】, #AI短剧).",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "6wr6QzN-KNo",
+      "title": "拆穿心机女兄弟",
+      "releaseYear": null,
+      "durationMin": 52,
+      "lengthSeconds": 3143,
+      "collection": "asian",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "language": "Mandarin",
+      "subtitles": "Unverified",
+      "director": "",
+      "channel": "一刻钟AI剧",
+      "channelId": "UCBhggMEAFdIAezRspo7KVCw",
+      "uploadDate": "2026-10-27",
+      "embeddable": true,
+      "synopsis": "A manipulative woman who disguises boundary-crossing antics as being a 'female bro' breaks up eight couples in a friend circle before targeting Lu Yanchuan and his wife Nan Zhi. Instead of falling for her fabricated evidence and sob-story videos, Lu Yanchuan launches a livestream uniting every victimized couple to expose her schemes.",
+      "whyRecommended": "A crisp 52-minute modern Chinese AI short drama offering satisfying poetic justice and sharp social-media twists.",
+      "aiStatus": "ai_generated",
+      "aiReason": "Uploaded by 一刻钟AI剧 and explicitly tagged #ai短剧 in the title as an AI-generated short drama.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "nyntoEQh3GM",
+      "title": "Husband Refused to Sign the Divorce Papers",
+      "releaseYear": null,
+      "durationMin": 87,
+      "lengthSeconds": 5227,
+      "collection": "ai_cinema",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "",
+      "channel": "AJI MOVIES",
+      "channelId": "UCyDpUoFK6jvDXvOyfR5KnWQ",
+      "uploadDate": "2026-10-27",
+      "embeddable": true,
+      "synopsis": "After eighteen years of marriage, Rebecca resolves to end her relationship and reclaim her life, only for her husband Charles to flatly refuse to sign the divorce papers. As buried secrets and painful memories come to light, Rebecca fights an emotional battle to win her freedom.",
+      "whyRecommended": "A tense domestic AI drama centered on marital conflict, long-buried secrets, and a woman's push for independence.",
+      "aiStatus": "ai_generated",
+      "aiReason": "Explicitly labeled 'AI MOVIES' in both the video title and description by the channel AJI MOVIES.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
         "youtube.com"
       ]
     },
@@ -3742,6 +5303,212 @@ window.MOVIES_DATA = {
       ]
     },
     {
+      "videoId": "lqm1eVFAO3U",
+      "title": "Glass Balconies",
+      "releaseYear": 2026,
+      "durationMin": 60,
+      "lengthSeconds": 3603,
+      "collection": "ai_cinema",
+      "genres": [
+        "Drama"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "",
+      "channel": "Mira Manuel Pictures",
+      "channelId": "UC8ENbNaqvO7-az9Okzanh_A",
+      "uploadDate": "2026-10-25",
+      "embeddable": true,
+      "synopsis": "Set amid the glittering luxury of Lagos, four ambitious women juggle wealth, complicated relationships, and fierce social pressures while hiding the personal struggles behind their glamorous facades. As ambition collides with secrets, each must confront the real cost of keeping up appearances.",
+      "whyRecommended": "A distinctive AI-generated Nollywood ensemble drama exploring ambition and high-society intrigue in Lagos.",
+      "aiStatus": "ai_generated",
+      "aiReason": "Explicitly described in both the title and synopsis as a 'Full AI Nollywood Movie 2026' from Mira Manuel Pictures.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "xQtSkiRXAnc",
+      "title": "The Dress in His Office",
+      "releaseYear": null,
+      "durationMin": 163,
+      "lengthSeconds": 9787,
+      "collection": "ai_cinema",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "PoppySu",
+      "channel": "Secret Whispers of The Heart",
+      "channelId": "UC-P0pAqKk9Y1KhQtsnobrwg",
+      "uploadDate": "2026-10-24",
+      "embeddable": true,
+      "synopsis": "After suffering a devastating betrayal and finding fleeting comfort with a stranger, Alexa tries to rebuild her life alongside her young daughter Lily. Years later, her fresh start draws her into the home and orbit of driven executive Julian, where a hidden tie to their shared past threatens to surface.",
+      "whyRecommended": "A heartfelt, independently authored feature-length AI melodrama crafted with personal storytelling sensitivity.",
+      "aiStatus": "ai_generated",
+      "aiReason": "Although creator PoppySu describes it as an 'AI-assisted film' to emphasize her personal writing and direction, the visuals are produced with generative AI video tools rather than AI restoration of a live-action classic, and it triggers the 'aifilm' keyword signal.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "youtube.com",
+        "4mstories.com"
+      ]
+    },
+    {
+      "videoId": "PTU-WhNxJ60",
+      "title": "小皇姑驾到啦",
+      "releaseYear": null,
+      "durationMin": 122,
+      "lengthSeconds": 7308,
+      "collection": "asian",
+      "genres": [
+        "Historical",
+        "Comedy",
+        "Animation"
+      ],
+      "language": "Mandarin",
+      "subtitles": "Unverified",
+      "director": "",
+      "channel": "KK爱看",
+      "channelId": "UCbM7SQSOEpla-sDOkpdNouQ",
+      "uploadDate": "2026-10-22",
+      "embeddable": true,
+      "synopsis": "When a spirited three-year-old imperial aunt returns to the palace, her wit and charm unexpectedly turn the fortunes of a neglected mother and son banished to the Cold Palace. Across 132 compiled episodes, she shakes up court intrigue and restores imperial favor.",
+      "whyRecommended": "A charming two-hour Chinese palace-intrigue AI motion comic driven by an endearing pint-sized heroine.",
+      "aiStatus": "ai_generated",
+      "aiReason": "The title explicitly labels this release as a complete AI motion-comic and AI short drama (【AI漫剧全集】, #AI短剧).",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "I0B-Nbky3QE",
+      "title": "He Said I Wasn't Smart Enough for Cambridge",
+      "releaseYear": null,
+      "durationMin": 103,
+      "lengthSeconds": 6152,
+      "collection": "ai_cinema",
+      "genres": [
+        "Romance",
+        "Drama"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "",
+      "channel": "Velvet Romance",
+      "channelId": "UCpizx5k3N-KfXV0Eihm0-NQ",
+      "uploadDate": "2026-10-22",
+      "embeddable": true,
+      "synopsis": "Dismissed by her partner as not smart enough for Cambridge, a determined young woman proves her brilliance by earning straight A's and walking away from a toxic relationship. As ambition, betrayal, and hidden secrets collide, she charts her own path forward.",
+      "whyRecommended": "A bingeable AI-generated academic romance drama built around self-empowerment, betrayal, and high-emotion twists.",
+      "aiStatus": "ai_generated",
+      "aiReason": "The description explicitly calls it a 'complete AI-generated romance drama' featuring 'AI-generated storytelling' from Velvet Romance.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "vYNuKn6GiaE",
+      "title": "Back With Dragon Babies and the Dragon King",
+      "releaseYear": null,
+      "durationMin": 114,
+      "lengthSeconds": 6864,
+      "collection": "ai_cinema",
+      "genres": [
+        "Fantasy",
+        "Romance",
+        "Drama"
+      ],
+      "language": "English",
+      "subtitles": "Unverified",
+      "director": "",
+      "channel": "Nov Drama",
+      "channelId": "UCSw6ioYa5xF7xlSgHjc2Smg",
+      "uploadDate": "2026-10-19",
+      "embeddable": true,
+      "synopsis": "Abandoned and left for dead by her fiancé, a betrayed woman survives against all odds and returns transformed. Backed by her dragon children and the formidable Dragon King, she confronts those who wronged her.",
+      "whyRecommended": "Combines supernatural dragon-lore tropes with melodramatic revenge pacing in a feature-length English AI drama.",
+      "aiStatus": "ai_generated",
+      "aiReason": "Both the title (#AIStory) and Nov Drama's description explicitly market this feature as cinematic AI storytelling and an AI short drama.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "qmp3Ymllvwk",
+      "title": "Reborn as the Useless Heiress",
+      "releaseYear": null,
+      "durationMin": 88,
+      "lengthSeconds": 5285,
+      "collection": "ai_cinema",
+      "genres": [
+        "Drama",
+        "Thriller"
+      ],
+      "language": "English",
+      "subtitles": "Unverified",
+      "director": "",
+      "channel": "Drama Diary",
+      "channelId": "UC8jpOC31Ks-Dr5BL_KKjR0Q",
+      "uploadDate": "2026-10-19",
+      "embeddable": true,
+      "synopsis": "Reborn into the body of a scorned, underestimated heiress, a feared mafia queen wastes no time reclaiming her power. She systematically dismantles the rivals and treacherous relatives who expect her to be an easy target.",
+      "whyRecommended": "Delivers non-stop rebirth-and-revenge melodrama in a bingeable, English-dubbed feature format.",
+      "aiStatus": "ai_generated",
+      "aiReason": "The title (#ai) and Drama Diary description explicitly brand this release as an English Dub AI Drama (#aivideo) produced with AI-generated English voice dubbing and synthetic drama production.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "IJWhADtUCQQ",
+      "title": "神仙 (The Immortal)",
+      "releaseYear": 2026,
+      "durationMin": 84,
+      "lengthSeconds": 5016,
+      "collection": "asian",
+      "genres": [
+        "Fantasy",
+        "Sci-Fi",
+        "Mystery"
+      ],
+      "language": "Mandarin",
+      "subtitles": "Unverified",
+      "director": "",
+      "channel": "SOS影",
+      "channelId": "UCP2XiKpL7AR2sGGB2sINrFQ",
+      "uploadDate": "2026-10-15",
+      "embeddable": true,
+      "synopsis": "A non-profit fan-made fantasy feature inspired by Ni Kuang's classic Wisely (Wei Sili) mystery-sci-fi series, delving into uncanny encounters and legends of immortals.",
+      "whyRecommended": "A labor-of-love independent Chinese AI adaptation paying homage to the beloved Wisely speculative-fiction universe.",
+      "aiStatus": "ai_generated",
+      "aiReason": "The title ('自制Ai影片') and description ('内容全部由AI生成') explicitly state that the entire film is AI-generated.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
       "videoId": "RAKurHIdWD4",
       "title": "Downfall",
       "releaseYear": 1997,
@@ -3772,6 +5539,240 @@ window.MOVIES_DATA = {
       ]
     },
     {
+      "videoId": "AgoBRA84LWY",
+      "title": "The Real Heiress Was Humiliated on Day One",
+      "releaseYear": null,
+      "durationMin": 67,
+      "lengthSeconds": 4019,
+      "collection": "ai_cinema",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "language": "English",
+      "subtitles": "Unverified",
+      "director": "",
+      "channel": "Drama Diary",
+      "channelId": "UC8jpOC31Ks-Dr5BL_KKjR0Q",
+      "uploadDate": "2026-10-12",
+      "embeddable": true,
+      "synopsis": "Returning to her rightful place, a true heiress is immediately belittled and humiliated on her very first day by arrogant rivals who underestimate her. She turns the tables and proves they crossed the wrong woman.",
+      "whyRecommended": "A punchy 67-minute heiress-identity revenge drama presented in continuous feature form.",
+      "aiStatus": "ai_generated",
+      "aiReason": "The title (#ai) and Drama Diary description explicitly label this release as an English Dub AI Drama (#aivideo) utilizing AI-generated English voice dubbing and synthetic drama production.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "cf3yKg4LtDs",
+      "title": "The Dragon's Last Heart",
+      "releaseYear": 2026,
+      "durationMin": 89,
+      "lengthSeconds": 5369,
+      "collection": "ai_cinema",
+      "genres": [
+        "Fantasy",
+        "Action"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "",
+      "channel": "GOOGLE FLOW AI MOVIES",
+      "channelId": "UCfGrvdMCf3rBROGPVkPvQ4Q",
+      "uploadDate": "2026-10-09",
+      "embeddable": true,
+      "synopsis": "When darkness threatens the realm of Aurelia, heroes Arin and Elara embark on a quest to uncover an ancient prophecy and the secrets of the legendary Dragon Heart. Together they must confront the dark king Kael in a battle that will decide their kingdom's survival.",
+      "whyRecommended": "A structured multi-act high-fantasy adventure showcasing feature-length AI filmmaking made with Google Flow.",
+      "aiStatus": "ai_generated",
+      "aiReason": "The title and channel (GOOGLE FLOW AI MOVIES) explicitly identify this as an AI-generated feature film created with Google Flow.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "YhjCiqCFoyk",
+      "title": "从陪衬到主场",
+      "releaseYear": null,
+      "durationMin": 78,
+      "lengthSeconds": 4671,
+      "collection": "asian",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "language": "Mandarin",
+      "subtitles": "Unverified",
+      "director": "",
+      "channel": "盛世短剧",
+      "channelId": "UC_GcrznCXn6b-i1Y7DOn54A",
+      "uploadDate": "2026-10-08",
+      "embeddable": true,
+      "synopsis": "Long treated as a mere supporting figure in someone else's shadow, a woman finally awakens to her own worth and steps away from a one-sided relationship. Over this complete compilation, she reclaims center stage in both her career and love life while leaving those who underestimated her in regret.",
+      "whyRecommended": "A crisp, empowering Chinese AI drama compilation centered on female self-worth and satisfying romantic reversals.",
+      "aiStatus": "ai_generated",
+      "aiReason": "Explicitly tagged as an AI short drama and AI motion-comic (#AI短剧, #AI真人剧, #AI漫剧) in the video metadata and corroborated by Chinese short-drama listings.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "youtube.com",
+        "duanjubaike.net"
+      ]
+    },
+    {
+      "videoId": "r0tHH-P3mt4",
+      "title": "两千元的反击",
+      "releaseYear": null,
+      "durationMin": 77,
+      "lengthSeconds": 4616,
+      "collection": "asian",
+      "genres": [
+        "Drama",
+        "Comedy"
+      ],
+      "language": "Mandarin",
+      "subtitles": "Unverified",
+      "director": "",
+      "channel": "盛世短剧",
+      "channelId": "UC_GcrznCXn6b-i1Y7DOn54A",
+      "uploadDate": "2026-10-08",
+      "embeddable": true,
+      "synopsis": "Sparked by a petty dispute over two thousand yuan, an everyday slight escalates into a clever, high-stakes counterattack against greedy and condescending opponents. This complete compilation delivers brisk urban twists as the underdog turns the tables.",
+      "whyRecommended": "A snappy, relatable Chinese AI urban-revenge drama where a modest sum triggers an outsized comeback.",
+      "aiStatus": "ai_generated",
+      "aiReason": "Explicitly labeled with #AI短剧, #AI真人剧, and #AI漫剧 in the title and description and confirmed as a Chinese AI short drama.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "VgqZQGxuTEo",
+      "title": "Love Without a Name",
+      "releaseYear": null,
+      "durationMin": 53,
+      "lengthSeconds": 3191,
+      "collection": "ai_cinema",
+      "genres": [
+        "Romance",
+        "Drama"
+      ],
+      "language": "English",
+      "subtitles": "Unverified",
+      "director": "",
+      "channel": "AJI MOVIES",
+      "channelId": "UCyDpUoFK6jvDXvOyfR5KnWQ",
+      "uploadDate": "2026-10-07",
+      "embeddable": true,
+      "synopsis": "A mysterious man walks away from a billionaire's daughter to stand by a struggling single mother, keeping his true identity hidden. As wealth, loyalty, and betrayal collide, the truth about who he really is changes everyone's lives.",
+      "whyRecommended": "A compact 53-minute romantic melodrama built around classic hidden-identity and loyalty-over-wealth themes.",
+      "aiStatus": "ai_generated",
+      "aiReason": "Both the title and description explicitly designate Love Without a Name as an 'Ai movie' from AJI MOVIES.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "Nbj7ExHuSCY",
+      "title": "They Killed Her for $10M",
+      "releaseYear": null,
+      "durationMin": 69,
+      "lengthSeconds": 4135,
+      "collection": "ai_cinema",
+      "genres": [
+        "Drama",
+        "Thriller"
+      ],
+      "language": "English",
+      "subtitles": "Unverified",
+      "director": "",
+      "channel": "Drama Diary",
+      "channelId": "UC8jpOC31Ks-Dr5BL_KKjR0Q",
+      "uploadDate": "2026-10-07",
+      "embeddable": true,
+      "synopsis": "Betrayed and murdered in a ruthless $10 million conspiracy, a woman miraculously returns with full knowledge of her killers' schemes. Armed with foresight, she sets out to expose the traitors and exact thorough vengeance.",
+      "whyRecommended": "Fast-moving betrayal-and-rebirth thriller entertainment packaged as a single uninterrupted feature.",
+      "aiStatus": "ai_generated",
+      "aiReason": "The title (#ai) and Drama Diary description explicitly present this as an English Dub AI Drama (#aivideo) produced with AI-generated English voice dubbing and synthetic drama tooling.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "5YRVB6oZs64",
+      "title": "《外婆》 (Grandma)",
+      "releaseYear": null,
+      "durationMin": 131,
+      "lengthSeconds": 7848,
+      "collection": "asian",
+      "genres": [
+        "Drama",
+        "Animation"
+      ],
+      "language": "Mandarin",
+      "subtitles": "Unverified",
+      "director": "",
+      "channel": "KK爱看",
+      "channelId": "UCbM7SQSOEpla-sDOkpdNouQ",
+      "uploadDate": "2026-10-06",
+      "embeddable": true,
+      "synopsis": "Driven out of her ungrateful family's home over a petty sum, an elderly grandmother relies on her remarkable home-cooking skills to rebuild her life from scratch. As her culinary reputation soars, she turns the tables on the relatives who once looked down on her.",
+      "whyRecommended": "A complete 88-episode AI animated family-revenge saga offering brisk, satisfying underdog storytelling.",
+      "aiStatus": "ai_generated",
+      "aiReason": "Explicitly labeled as an AI animated drama compilation (AI漫剧全集 and #AI短剧) created with AI visual generation tools.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "OQPPORzKu8s",
+      "title": "《礼尚往来》 (Returning the Favor)",
+      "releaseYear": null,
+      "durationMin": 72,
+      "lengthSeconds": 4302,
+      "collection": "asian",
+      "genres": [
+        "Drama",
+        "Animation"
+      ],
+      "language": "Mandarin",
+      "subtitles": "Unverified",
+      "director": "",
+      "channel": "盛世短剧",
+      "channelId": "UC_GcrznCXn6b-i1Y7DOn54A",
+      "uploadDate": "2026-09-30",
+      "embeddable": true,
+      "synopsis": "Pushed past his breaking point by relentless exploitation and betrayal from those closest to him, a long-suffering protagonist launches a calculated counterattack. Across a complete compilation of confrontations, he returns every slight in full.",
+      "whyRecommended": "A punchy, complete Chinese AI short-drama compilation built around sharp reversals and cathartic payback.",
+      "aiStatus": "ai_generated",
+      "aiReason": "Published by 盛世短剧 under #AI短剧, #AI漫剧, and #AI真人剧 tags as an AI-generated animated/virtual short drama without live-action cast credits.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "youtube.com",
+        "duanjubaike.org"
+      ]
+    },
+    {
       "videoId": "oftIJ_o1qeE",
       "title": "Obuja",
       "releaseYear": 1958,
@@ -3799,6 +5800,96 @@ window.MOVIES_DATA = {
       "lastChecked": "2026-12-13",
       "sources": [
         "kmdb.or.kr",
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "49lSvhULtHM",
+      "title": "《不恋澜，只惜欢》",
+      "releaseYear": null,
+      "durationMin": 677,
+      "lengthSeconds": 40641,
+      "collection": "asian",
+      "genres": [
+        "Romance",
+        "Drama",
+        "Animation"
+      ],
+      "language": "Mandarin",
+      "subtitles": "Unverified",
+      "director": "",
+      "channel": "盛世短剧",
+      "channelId": "UC_GcrznCXn6b-i1Y7DOn54A",
+      "uploadDate": "2026-09-26",
+      "embeddable": true,
+      "synopsis": "After suffering heartbreak and exile to an isolated island due to misunderstandings with her childhood love Ye Lanqing, Leng Yihuan returns five years later determined to move on. Rejecting his belated regrets, she builds a new future with Song Jingche, the devoted protector who never left her side.",
+      "whyRecommended": "A massive complete 671-episode AI animated romance compilation delivering an expansive, bingeable emotional arc.",
+      "aiStatus": "ai_generated",
+      "aiReason": "Verified as an AI-generated animated short drama (AI短剧/漫剧) with no live-action cast, distributed by 盛世短剧.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "youtube.com",
+        "duanjubaike.org"
+      ]
+    },
+    {
+      "videoId": "DsFKvHuo-5Q",
+      "title": "《月亮知我心》 (The Moon Knows My Heart)",
+      "releaseYear": null,
+      "durationMin": 174,
+      "lengthSeconds": 10424,
+      "collection": "asian",
+      "genres": [
+        "Fantasy",
+        "Romance",
+        "Animation"
+      ],
+      "language": "Mandarin",
+      "subtitles": "Unverified",
+      "director": "",
+      "channel": "KK爱看",
+      "channelId": "UCbM7SQSOEpla-sDOkpdNouQ",
+      "uploadDate": "2026-09-25",
+      "embeddable": true,
+      "synopsis": "Transmigrated into a new world with a magical pocket dimension, a resourceful heroine confronts her scheming relatives head-on. Joining forces with her stoic husband, she outmaneuvers her enemies and builds a thriving fortune.",
+      "whyRecommended": "A complete 77-episode AI animated transmigration saga mixing supernatural perks, sharp revenge, and partnership romance.",
+      "aiStatus": "ai_generated",
+      "aiReason": "Explicitly titled 【AI漫剧全集】 and tagged #AI短剧 and #漫剧 on KK爱看, confirming AI-generated animated production.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "SJQJ5UbDnCo",
+      "title": "Beastlands",
+      "releaseYear": 2026,
+      "durationMin": 60,
+      "lengthSeconds": 3624,
+      "collection": "ai_cinema",
+      "genres": [
+        "Fantasy",
+        "Action"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "",
+      "channel": "AI Trailer Cinema",
+      "channelId": "UC6gf2t9dKojAJcAFaFZFHuw",
+      "uploadDate": "2026-09-18",
+      "embeddable": true,
+      "synopsis": "When a king's only son disappears into the forbidden jungle beyond the frost line, four rival kingdoms—including armored white bears, great wolves, and the Plain-Lords—launch a relentless hunt. Determined to bring his heir home, the human king marches his army across hostile borders into war.",
+      "whyRecommended": "A visually bold 4K AI fantasy action feature filled with mythical beast factions and large-scale battle set pieces.",
+      "aiStatus": "ai_generated",
+      "aiReason": "The description explicitly calls BEASTLANDS 'an epic fantasy action AI movie in 4K' on the channel AI Trailer Cinema.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
         "youtube.com"
       ]
     },
@@ -3836,6 +5927,250 @@ window.MOVIES_DATA = {
       ]
     },
     {
+      "videoId": "qtOhMqWicoE",
+      "title": "《揽京枝：妤他心动》",
+      "releaseYear": null,
+      "durationMin": 157,
+      "lengthSeconds": 9417,
+      "collection": "asian",
+      "genres": [
+        "Romance",
+        "Comedy",
+        "Animation"
+      ],
+      "language": "Mandarin",
+      "subtitles": "Unverified",
+      "director": "",
+      "channel": "盛世短剧",
+      "channelId": "UC_GcrznCXn6b-i1Y7DOn54A",
+      "uploadDate": "2026-09-15",
+      "embeddable": true,
+      "synopsis": "After an awkward morning-after encounter derails her blind date, bold heiress Wen Yu discovers that the mysterious man from that night is Pei Yi—her new boss and her brother's best friend. Forced into a live-in assistant contract to dodge an arranged marriage, the pair spar their way into a playful romance.",
+      "whyRecommended": "A breezy complete AI romance compilation blending workplace comedy with classic enemies-to-lovers banter.",
+      "aiStatus": "ai_generated",
+      "aiReason": "Distributed by 盛世短剧 under #AI短剧, #AI漫剧, and #AI真人剧 labels as an AI-animated dynamic short drama without live-action cast credits.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "youtube.com",
+        "duanjubaike.org"
+      ]
+    },
+    {
+      "videoId": "uMI_pFf1wGQ",
+      "title": "《契约战神妃》",
+      "releaseYear": null,
+      "durationMin": 93,
+      "lengthSeconds": 5581,
+      "collection": "asian",
+      "genres": [
+        "Historical",
+        "Romance",
+        "Mystery"
+      ],
+      "language": "Mandarin",
+      "subtitles": "Unverified",
+      "director": "",
+      "channel": "盛世短剧",
+      "channelId": "UC_GcrznCXn6b-i1Y7DOn54A",
+      "uploadDate": "2026-09-15",
+      "embeddable": true,
+      "synopsis": "Determined to escape her scheming family's control, Fu Mingyi proposes a three-month contract marriage to formidable Prince Pei Jinxuan, unaware he has secretly loved her for fifteen years. Together they navigate court intrigue and uncover a massive embezzlement conspiracy tied to the crown prince.",
+      "whyRecommended": "A brisk historical contract-marriage AI drama weaving slow-burn devotion with palace intrigue and mystery.",
+      "aiStatus": "ai_generated",
+      "aiReason": "Released by 盛世短剧 as an AI-generated short drama compilation tagged #AI短剧, #漫剧, and #AI真人剧.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "youtube.com",
+        "5dmj.com"
+      ]
+    },
+    {
+      "videoId": "G7d5Yv2pUW4",
+      "title": "《山》 (Mountain)",
+      "releaseYear": 2026,
+      "durationMin": 95,
+      "lengthSeconds": 5676,
+      "collection": "asian",
+      "genres": [
+        "Sci-Fi",
+        "Drama"
+      ],
+      "language": "Mandarin",
+      "subtitles": "English subs",
+      "director": "野生锅导演",
+      "channel": "AI Movie Lab 人工智能实验室",
+      "channelId": "UCeDlBP8aNHYZHvcPHWt1Msw",
+      "uploadDate": "2026-09-08",
+      "embeddable": true,
+      "synopsis": "Inspired by Liu Cixin's hard sci-fi novella Mountain, this 94-minute independent AI film follows humanity's awe-inspiring encounter with an alien civilization and the cosmic mysteries of exploration and survival. Produced solo over 18 months, it adapts Chinese hard science fiction into photorealistic AI cinema.",
+      "whyRecommended": "A remarkable solo-made 94-minute AI sci-fi feature adapting Liu Cixin's classic story with English subtitles.",
+      "aiStatus": "ai_generated",
+      "aiReason": "Explicitly described as a 94-minute solo-produced photorealistic AI sci-fi film (AI擬真人科幻電影) created via AI image and video generation.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "youtube.com",
+        "smzdm.com"
+      ]
+    },
+    {
+      "videoId": "qnEuoZ4rekQ",
+      "title": "《溯雨，信笺》",
+      "releaseYear": null,
+      "durationMin": 235,
+      "lengthSeconds": 14115,
+      "collection": "asian",
+      "genres": [
+        "Romance",
+        "Drama",
+        "Animation"
+      ],
+      "language": "Mandarin",
+      "subtitles": "Unverified",
+      "director": "",
+      "channel": "盛世短剧",
+      "channelId": "UC_GcrznCXn6b-i1Y7DOn54A",
+      "uploadDate": "2026-09-04",
+      "embeddable": true,
+      "synopsis": "Fleeing a forced marriage at seventeen, Pu Yu moves to Baiting Town and crosses paths on a rainy night with Yuan Su, a struggling prodigy hounded by debt collectors. Becoming deskmates and each other's sole refuge, they vow to build a future together until Yuan Su vanishes after their college exams with only a farewell letter.",
+      "whyRecommended": "A bittersweet, deeply atmospheric coming-of-age AI romance compilation anchored by mutual healing and longing.",
+      "aiStatus": "ai_generated",
+      "aiReason": "Released by 盛世短剧 under #AI短剧, #漫剧, and #AI真人剧 tags as an extended AI-generated animated drama adaptation.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "youtube.com",
+        "douban.com"
+      ]
+    },
+    {
+      "videoId": "-M13If_5CI4",
+      "title": "Goten's Great Adventure",
+      "releaseYear": 2026,
+      "durationMin": 83,
+      "lengthSeconds": 4965,
+      "collection": "ai_cinema",
+      "genres": [
+        "Fantasy",
+        "Action",
+        "Comedy"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "POD (Miaouwai)",
+      "channel": "POD (Miaouwai)",
+      "channelId": "UC7YI-aeImv9SDZ6VoCWP7Sg",
+      "uploadDate": "2026-09-04",
+      "embeddable": true,
+      "synopsis": "Set in Age 786, two years after Goku departed with Uub, a laid-back nineteen-year-old Goten sets off on a quest after discovering a mysterious clue and a starless prototype Dragon Ball. Joined by a snobbish little purple robot named Number 3, he ventures across wild landscapes in an original Dragon Ball fan-universe story.",
+      "whyRecommended": "One of the most imaginative community-made AI live-action fan features, crafted with genuine affection for classic Dragon Ball adventure.",
+      "aiStatus": "ai_generated",
+      "aiReason": "The description and YouArt.ai page explicitly describe it as an original AI live-action doujinshi created with AI filmmaking tools including Midjourney, Seedance, and ElevenLabs.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "youtube.com",
+        "youart.ai"
+      ]
+    },
+    {
+      "videoId": "ICo3326KqPI",
+      "title": "《爸爸出軌逼離婚，我教媽媽裝綠茶》",
+      "releaseYear": null,
+      "durationMin": 84,
+      "lengthSeconds": 5052,
+      "collection": "asian",
+      "genres": [
+        "Drama",
+        "Comedy"
+      ],
+      "language": "Mandarin",
+      "subtitles": "Unverified",
+      "director": "",
+      "channel": "心動放映機",
+      "channelId": "UCT0pR5XOgddygPtzl041Deg",
+      "uploadDate": "2026-09-02",
+      "embeddable": true,
+      "synopsis": "Right after her college entrance exams, Liang Beibei's father confesses to an affair and demands a divorce from her mother, Zhou Wanqing. Coaching her mother to play the gentle victim, Beibei helps turn a ten-million settlement into five hundred million before exposing the mistress's deception on the wedding day.",
+      "whyRecommended": "A witty, fast-moving Chinese AI short-drama compilation centered on a clever mother-daughter alliance.",
+      "aiStatus": "ai_generated",
+      "aiReason": "Explicitly tagged #ai短剧 in the title by 心動放映機 and distributed as an AI-generated emotional short drama.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "youtube.com",
+        "duanjubaike.org"
+      ]
+    },
+    {
+      "videoId": "gwJfa9-AMx4",
+      "title": "Beyond the World: Book of Life",
+      "releaseYear": 2026,
+      "durationMin": 68,
+      "lengthSeconds": 4070,
+      "collection": "ai_cinema",
+      "genres": [
+        "Fantasy",
+        "Drama"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "",
+      "channel": "OVIS AI",
+      "channelId": "UCictVgDWma8LVBJzebPDb_A",
+      "uploadDate": "2026-09-01",
+      "embeddable": true,
+      "synopsis": "Built from scratch by two creators over roughly twenty days, this original feature-length fantasy adventure explores a richly imagined universe centered on the mythical Book of Life.",
+      "whyRecommended": "A standout indie festival entry demonstrating how a two-person team can craft a cohesive feature-length AI fantasy world.",
+      "aiStatus": "ai_generated",
+      "aiReason": "Both the title ('Full AI Movie 4K') and description ('A 70-MINUTE FEATURE-LENGTH AI FILM' by OVIS AI) explicitly confirm this film is AI-generated.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "youtube.com",
+        "ovisplatform.ai"
+      ]
+    },
+    {
+      "videoId": "iFmbKYrEaBo",
+      "title": "Age of Kingdoms",
+      "releaseYear": 2026,
+      "durationMin": 103,
+      "lengthSeconds": 6196,
+      "collection": "ai_cinema",
+      "genres": [
+        "Fantasy",
+        "Action",
+        "Drama"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "",
+      "channel": "Epic AI Films",
+      "channelId": "UC5FCyk1QkTBLgWm-w866PGg",
+      "uploadDate": "2026-09-01",
+      "embeddable": true,
+      "synopsis": "After losing his northern wall, his army, and his kingdom in nine days to an invading host of a hundred thousand, the last king of men rides alone into a forest untouched by humanity for a millennium. There, he must plead for aid from an ancient force that has every reason to let him perish.",
+      "whyRecommended": "A grand, brooding 103-minute dark-fantasy AI epic produced in partnership with Dreamina.",
+      "aiStatus": "ai_generated",
+      "aiReason": "Uploaded by Epic AI Films in partnership with the AI video platform Dreamina as an AI-generated fantasy feature film.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
       "videoId": "1hvYZXU5GGI",
       "title": "Ah! Baekbeom Kim Ku",
       "releaseYear": 1960,
@@ -3863,6 +6198,94 @@ window.MOVIES_DATA = {
       "sources": [
         "kmdb.or.kr",
         "wikipedia.org",
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "3eYnXsVlSt0",
+      "title": "Reborn Mech Beast",
+      "releaseYear": null,
+      "durationMin": 128,
+      "lengthSeconds": 7650,
+      "collection": "ai_cinema",
+      "genres": [
+        "Sci-Fi",
+        "Action"
+      ],
+      "language": "English",
+      "subtitles": "Unverified",
+      "director": "",
+      "channel": "Cine Drop",
+      "channelId": "UC4SxGZTAzPFbllLRL5ANrzw",
+      "uploadDate": "2026-08-29",
+      "embeddable": true,
+      "synopsis": "When a clandestine laboratory begins weaponizing living creatures into cybernetic predators, a young man and the animals he trusts are swept into a brutal experiment involving memory manipulation. With a hidden tech empire and a rogue AI closing in, a mysterious technology called the Living Key holds the fate of humans and machines.",
+      "whyRecommended": "An action-heavy two-hour sci-fi creature feature pitting cybernetic animal companions against a rogue military conglomerate.",
+      "aiStatus": "ai_generated",
+      "aiReason": "Confirmed via Cine Drop's channel catalog as an original AI-generated feature-length digital sci-fi film.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "iuxqsBmMq6k",
+      "title": "Void Core",
+      "releaseYear": 2026,
+      "durationMin": 58,
+      "lengthSeconds": 3473,
+      "collection": "ai_cinema",
+      "genres": [
+        "Sci-Fi",
+        "Action"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "",
+      "channel": "MAX AI MOVIE",
+      "channelId": "UCKJdopqG_2e8SJ6bbh03KOQ",
+      "uploadDate": "2026-08-29",
+      "embeddable": true,
+      "synopsis": "Ryzak, a solitary young man, stumbles upon a mysterious artifact known as the Void Core that grants him extraordinary power while plunging him into mortal peril. Re-edited into a seamless feature timeline with remastered color and sound, the film traces his fight to survive the forces hunting the stone.",
+      "whyRecommended": "A sleek, remastered 58-minute sci-fi action AI movie that reworks its episodic story into a cohesive cinematic cut.",
+      "aiStatus": "ai_generated",
+      "aiReason": "Published by MAX AI MOVIE and explicitly verified as an AI-generated sci-fi action feature film.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "H-KMaU75OOo",
+      "title": "《阴司公案录》 (Chronicles of the Underworld)",
+      "releaseYear": null,
+      "durationMin": 75,
+      "lengthSeconds": 4500,
+      "collection": "asian",
+      "genres": [
+        "Fantasy",
+        "Mystery",
+        "Animation"
+      ],
+      "language": "Mandarin",
+      "subtitles": "Unverified",
+      "director": "",
+      "channel": "KK爱看",
+      "channelId": "UCbM7SQSOEpla-sDOkpdNouQ",
+      "uploadDate": "2026-08-25",
+      "embeddable": true,
+      "synopsis": "Framed by a corrupt underworld magistrate, a seemingly humble young Meng Po unveils her true identity as an ancient primordial deity. Unleashing her hidden power across 82 episodes, she upends the entire hierarchy of the underworld to expose deep-seated conspiracies.",
+      "whyRecommended": "A brisk, mythology-steeped Chinese AI animated fantasy combining underworld investigation with an overpowered-heroine reveal.",
+      "aiStatus": "ai_generated",
+      "aiReason": "Explicitly labeled 【AI漫剧全集】 and #AI短剧 on KK爱看, confirming AI-generated animation.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
         "youtube.com"
       ]
     },
@@ -3961,6 +6384,275 @@ window.MOVIES_DATA = {
       ]
     },
     {
+      "videoId": "pV9YKhuaTec",
+      "title": "The Dragon Beneath the Silent Ocean",
+      "releaseYear": 2026,
+      "durationMin": 67,
+      "lengthSeconds": 4031,
+      "collection": "ai_cinema",
+      "genres": [
+        "Fantasy",
+        "Drama"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "",
+      "channel": "AIFilmPulse",
+      "channelId": "UCFufIRc1NlzRx_LNgvDlYnw",
+      "uploadDate": "2026-07-18",
+      "embeddable": true,
+      "synopsis": "In a vast ocean world where true wind has vanished and floating cities drift across a dead-calm sea, an exiled Sea Elf sailor discovers a dragon sleeping beneath the ocean floor. Joining a Coral-born archivist, an oracle, an engineer, and a conflicted Admiralty captain, he sets out to uncover a truth hidden by the ruling Citadel.",
+      "whyRecommended": "An ambitious original AI-generated maritime fantasy featuring imaginative worldbuilding and an ensemble adventure premise.",
+      "aiStatus": "ai_generated",
+      "aiReason": "Released by dedicated AI film channel AIFilmPulse as an original synthetic fantasy feature created with AI video generation tools.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "Rdm2hx2FO_Q",
+      "title": "《我靠无限合成废丹修仙》",
+      "releaseYear": null,
+      "durationMin": 64,
+      "lengthSeconds": 3849,
+      "collection": "asian",
+      "genres": [
+        "Animation",
+        "Fantasy",
+        "Action"
+      ],
+      "language": "Mandarin",
+      "subtitles": "Multi-language subs",
+      "director": "",
+      "channel": "破晓动漫社 Dawn Anime Club",
+      "channelId": "UC80ztI40QAXzWL94eoRzWow",
+      "uploadDate": "2026-07-14",
+      "embeddable": true,
+      "synopsis": "Armed with an extraordinary ability to endlessly synthesize discarded, low-grade alchemy pills into supreme cultivation treasures, a lowly cultivator defies the rigid hierarchy of the xianxia world. Starting from scraps, he ascends rapidly through rival sects and treacherous realms.",
+      "whyRecommended": "A lively feature-length xianxia AI animated compilation with multi-language subtitles and satisfying power progression.",
+      "aiStatus": "ai_generated",
+      "aiReason": "Explicitly tagged #AI漫剧 and #AI in both title and description by 破晓动漫社 Dawn Anime Club as an AI-generated animated cultivation drama.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "6Z6wAgpStaU",
+      "title": "《阮现现七零重生记：看我搬空全家》",
+      "releaseYear": null,
+      "durationMin": 120,
+      "lengthSeconds": 7194,
+      "collection": "asian",
+      "genres": [
+        "Fantasy",
+        "Drama",
+        "Animation"
+      ],
+      "language": "Mandarin",
+      "subtitles": "Unverified",
+      "director": "",
+      "channel": "KK爱看",
+      "channelId": "UCbM7SQSOEpla-sDOkpdNouQ",
+      "uploadDate": "2026-07-09",
+      "embeddable": true,
+      "synopsis": "Reborn into the 1970s just as her biased family tries to force her into the countryside, Ruan Xianxian awakens a magical system and spirit spring. Stripping her greedy relatives of their hoarded wealth before leaving, she builds a prosperous new life from scratch.",
+      "whyRecommended": "A complete 77-episode retro-1970s rebirth AI animated saga blending period family drama with supernatural wish-fulfillment.",
+      "aiStatus": "ai_generated",
+      "aiReason": "Explicitly titled 【AI漫剧全集】 and tagged #AI短剧 and #漫剧 on KK爱看, confirming AI-generated animated production.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "AJSVlvL9G5c",
+      "title": "穿修仙炮灰當場跑路，本想躺平當鹹魚",
+      "releaseYear": null,
+      "durationMin": 148,
+      "lengthSeconds": 8898,
+      "collection": "asian",
+      "genres": [
+        "Fantasy",
+        "Comedy",
+        "Drama"
+      ],
+      "language": "Mandarin",
+      "subtitles": "Unverified",
+      "director": "",
+      "channel": "柚見劇場",
+      "channelId": "UCPVtddUUnZLfp6biwjPwa_A",
+      "uploadDate": "2026-06-29",
+      "embeddable": true,
+      "synopsis": "Transmigrated into a cultivation world as a doomed cannon-fodder character, the heroine immediately flees her scripted fate hoping to live a quiet, lazy life. Despite trying to avoid trouble, her overwhelming hidden strength keeps drawing her into epic clashes and unexpected triumphs.",
+      "whyRecommended": "A fun, bingeable 148-minute xianxia comedy-fantasy AI short drama playfully subverting classic cultivation tropes.",
+      "aiStatus": "ai_generated",
+      "aiReason": "Explicitly tagged #AI短劇, #AI 真人短劇, and #AI真人 across its title and description by 柚見劇場.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "PU4rhxSCjQw",
+      "title": "《凡人修仙之外门杂役》",
+      "releaseYear": null,
+      "durationMin": 126,
+      "lengthSeconds": 7537,
+      "collection": "asian",
+      "genres": [
+        "Animation",
+        "Fantasy",
+        "Action"
+      ],
+      "language": "Mandarin",
+      "subtitles": "Multi-language subs",
+      "director": "",
+      "channel": "破晓动漫社 Dawn Anime Club",
+      "channelId": "UC80ztI40QAXzWL94eoRzWow",
+      "uploadDate": "2026-06-27",
+      "embeddable": true,
+      "synopsis": "Born with a crippled spirit root and relegated to menial duties in an outer-sect scripture pavilion, a humble disciple awakens a hidden cultivation system. Choosing patience and secrecy over reckless glory, he quietly amasses godlike power until no rival can stand in his way.",
+      "whyRecommended": "A complete 98-episode xianxia AI animated compilation with multi-language subtitles and classic slow-burn progression.",
+      "aiStatus": "ai_generated",
+      "aiReason": "Tagged #AI and #AI漫剧 in the description by 破晓动漫社 Dawn Anime Club as an AI-generated animated cultivation drama.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "5XOlH_jug6g",
+      "title": "《修仙一亿年：都市真仙》",
+      "releaseYear": null,
+      "durationMin": 69,
+      "lengthSeconds": 4153,
+      "collection": "asian",
+      "genres": [
+        "Fantasy",
+        "Action",
+        "Drama"
+      ],
+      "language": "Mandarin",
+      "subtitles": "Unverified",
+      "director": "",
+      "channel": "AAA短剧批发",
+      "channelId": "UCRY8CkC-ivb33iovMh5fwgQ",
+      "uploadDate": "2026-06-20",
+      "embeddable": true,
+      "synopsis": "After cultivating for a hundred million years to attain supreme immortality, an ancient true immortal returns to the modern urban world. Navigating contemporary rivalries and hidden threats, he effortlessly humbles the arrogant and defends those he cares for.",
+      "whyRecommended": "A punchy 69-minute urban-cultivation photorealistic AI drama packed with overpowered-protagonist twists.",
+      "aiStatus": "ai_generated",
+      "aiReason": "Explicitly tagged #AI and #真人AI短剧 in the title by AAA短剧批发, identifying it as a photorealistic AI-generated short drama.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "pZYF3-rUXgE",
+      "title": "《修仙從長生不死開始》",
+      "releaseYear": null,
+      "durationMin": 126,
+      "lengthSeconds": 7547,
+      "collection": "asian",
+      "genres": [
+        "Fantasy",
+        "Action",
+        "Drama"
+      ],
+      "language": "Mandarin",
+      "subtitles": "Unverified",
+      "director": "",
+      "channel": "刀光劍影 Knight Drama",
+      "channelId": "UC8PFQV4rDRwunbn0SyTJ6Rw",
+      "uploadDate": "2026-06-18",
+      "embeddable": true,
+      "synopsis": "Transmigrated as an outcast son of a cultivation clan, Lin Jiang awakens a daily sign-in system granting immortality, cultivation boosts, and divine artifacts. Feigning weakness while growing unstoppable in secret, he crushes the rival Zhou clan, saves his father, and rises to supreme ruler of the three realms.",
+      "whyRecommended": "A complete 126-minute photorealistic AI xianxia drama full of hidden-identity reveals and classic cultivation progression.",
+      "aiStatus": "ai_generated",
+      "aiReason": "Channel description explicitly states '專注AI真人短劇' (focused on photorealistic AI short dramas) and tags the release #AI短劇 and #真人AI短劇.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "oEpgabWW20s",
+      "title": "这个修仙者全是小心机",
+      "releaseYear": 2026,
+      "durationMin": 206,
+      "lengthSeconds": 12357,
+      "collection": "asian",
+      "genres": [
+        "Animation",
+        "Fantasy",
+        "Comedy"
+      ],
+      "language": "Mandarin",
+      "subtitles": "Multi-language subs",
+      "director": "",
+      "channel": "破界动漫局 Anime Club",
+      "channelId": "UCYkn7e_zaRR_UxOrJR0RVdg",
+      "uploadDate": "2026-05-12",
+      "embeddable": true,
+      "synopsis": "A modern man transmigrates into a cultivation realm as a weak disciple and awakens a multiplier system, relying on cunning schemes and clever exploits to outwit stronger rivals and rise to power.",
+      "whyRecommended": "A feature-length, multi-subtitled Chinese AI anime compilation offering fast-paced comedic xianxia tropes and underdog reversals.",
+      "aiStatus": "ai_generated",
+      "aiReason": "Explicitly labeled 'AI Anime' by Anime Club (破界动漫局) and confirmed to be a Chinese AI-generated comic-drama (AI漫剧) compilation.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "Cx3v7rsuSkU",
+      "title": "师尊师姐求你们了",
+      "releaseYear": 2026,
+      "durationMin": 122,
+      "lengthSeconds": 7299,
+      "collection": "asian",
+      "genres": [
+        "Animation",
+        "Fantasy",
+        "Comedy"
+      ],
+      "language": "Mandarin",
+      "subtitles": "Multi-language subs",
+      "director": "",
+      "channel": "破界动漫局 Anime Club",
+      "channelId": "UCYkn7e_zaRR_UxOrJR0RVdg",
+      "uploadDate": "2026-04-28",
+      "embeddable": true,
+      "synopsis": "Transmigrating into a cultivation harem novel as a doomed cannon-fodder villain, Lin Heng tries desperately to survive while unaware that his master and senior sisters can overhear his inner thoughts and completely derail the original plot.",
+      "whyRecommended": "An entertaining feature-length Chinese AI anime compilation with a playful meta-fantasy premise and multi-language subtitles.",
+      "aiStatus": "ai_generated",
+      "aiReason": "Explicitly tagged 'AI Anime' by Anime Club (破界动漫局) and produced in the Chinese AI-generated comic-drama (AI漫剧) format.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
       "videoId": "abq90G0VpXg",
       "title": "Aethon: The Dying World",
       "releaseYear": 2026,
@@ -3983,6 +6675,96 @@ window.MOVIES_DATA = {
       "whyRecommended": "An eco-sci-fi AI feature blending lush alien world-building with a high-stakes conflict over planetary survival.",
       "aiStatus": "ai_generated",
       "aiReason": "Explicitly described as a cinematic AI film by SpaceAICinema and flagged with the 'aifilm' keyword signal.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "G-G51TQBHzE",
+      "title": "Legion: Dawn of Empire",
+      "releaseYear": 2026,
+      "durationMin": 62,
+      "lengthSeconds": 3704,
+      "collection": "ai_cinema",
+      "genres": [
+        "Sci-Fi",
+        "Action"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "",
+      "channel": "Epic AI Films",
+      "channelId": "UC5FCyk1QkTBLgWm-w866PGg",
+      "uploadDate": "2026-03-21",
+      "embeddable": true,
+      "synopsis": "In the final years of a collapsing empire, a desperate human resistance force confronts a relentless military machine built to erase every remaining free city. Combining gritty trench warfare with sweeping sci-fi action, the survivors wage humanity's last stand.",
+      "whyRecommended": "A high-octane feature-length AI sci-fi war film with custom editing and cinematic sound design.",
+      "aiStatus": "ai_generated",
+      "aiReason": "Produced by Epic AI Films as an original AI-driven sci-fi feature whose cinematic scenes are generated with AI video tools.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "kVfyhEG9sOE",
+      "title": "Medusa",
+      "releaseYear": 2026,
+      "durationMin": 50,
+      "lengthSeconds": 3001,
+      "collection": "ai_cinema",
+      "genres": [
+        "Fantasy",
+        "Horror",
+        "Mystery"
+      ],
+      "language": "English",
+      "subtitles": "English subs",
+      "director": "",
+      "channel": "DESERT STORM KW - Productions",
+      "channelId": "UCaahvQYGjvxgXAh0Vjx6i7Q",
+      "uploadDate": "2026-03-20",
+      "embeddable": true,
+      "synopsis": "When Johnny and Ahmad uncover a buried statue at an ancient archaeological site on Failaka Island, they awaken a terrifying secret tied to the Greek legend of Medusa. As ancient myth bleeds into modern reality, the pair confront the dark origins of the curse.",
+      "whyRecommended": "A sleek 4K AI mythological thriller fusing a modern archaeological mystery on Failaka Island with classic Greek lore.",
+      "aiStatus": "ai_generated",
+      "aiReason": "Explicitly titled and described as an AI Feature Film produced by Kuwait-based AI studio DESERT STORM KW - Productions.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "youtube.com",
+        "desertstormkw.com"
+      ]
+    },
+    {
+      "videoId": "X5caxcT22P8",
+      "title": "凡人修仙传：灵界篇 (A Record of a Mortal's Journey to Immortality: Spirit Realm Arc)",
+      "releaseYear": 2026,
+      "durationMin": 50,
+      "lengthSeconds": 3024,
+      "collection": "asian",
+      "genres": [
+        "Animation",
+        "Fantasy",
+        "Action"
+      ],
+      "language": "Mandarin",
+      "subtitles": "Unverified",
+      "director": "",
+      "channel": "夢境動畫社",
+      "channelId": "UCi4fisR0mQt31sejIKJVRLA",
+      "uploadDate": "2026-03-10",
+      "embeddable": true,
+      "synopsis": "After a thousand years of arduous cultivation, Han Li finally ascends to the Spirit Realm, where formidable immortals, new opportunities, and deadly perils await him across this 23-episode AI-animated compilation.",
+      "whyRecommended": "A cohesive 50-minute fan-made AI comic-drama compilation visualizing Han Li's Spirit Realm journey using generative AI animation.",
+      "aiStatus": "ai_generated",
+      "aiReason": "Explicitly titled '原创Ai漫剧' with the '#AI动画' tag and produced by 夢境動畫社, a channel known for creating fan-made donghua compilations with generative AI animation tools.",
       "youtubeSyntheticDisclosure": false,
       "addedAt": "2026-12-13",
       "lastChecked": "2026-12-13",
@@ -4081,6 +6863,36 @@ window.MOVIES_DATA = {
       ]
     },
     {
+      "videoId": "9bAulskUplY",
+      "title": "Desert Survival: Luna",
+      "releaseYear": 2026,
+      "durationMin": 69,
+      "lengthSeconds": 4132,
+      "collection": "ai_cinema",
+      "genres": [
+        "Action",
+        "Drama",
+        "Thriller"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "",
+      "channel": "Solus AI Cinema",
+      "channelId": "UCpCR33MgM68SDg-LgRVSCGw",
+      "uploadDate": "2026-01-08",
+      "embeddable": true,
+      "synopsis": "Stranded in a brutal desert after a violent sandstorm destroys her camp, Luna awakens with no signal and almost no water among endless dunes. Facing scorching heat, freezing nights, and treacherous sand traps, she must improvise shelter and rescue signals to survive.",
+      "whyRecommended": "A tense, atmospheric AI-generated survival drama centered on a lone protagonist battling extreme elements.",
+      "aiStatus": "ai_generated",
+      "aiReason": "Explicitly labeled Full Movie AI and described as a full-length AI survival movie created by Solus AI Cinema.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
       "videoId": "Ul0pYKi1-HE",
       "title": "Dual Suns: Planet of Colossal Beasts",
       "releaseYear": 2025,
@@ -4136,6 +6948,37 @@ window.MOVIES_DATA = {
       "lastChecked": "2026-12-13",
       "sources": [
         "youtube.com"
+      ]
+    },
+    {
+      "videoId": "3vfhIeNHhv4",
+      "title": "Where the Robots Grow",
+      "releaseYear": 2024,
+      "durationMin": 88,
+      "lengthSeconds": 5275,
+      "collection": "ai_cinema",
+      "genres": [
+        "Animation",
+        "Sci-Fi"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "Tom Paton",
+      "channel": "AiMation Studios",
+      "channelId": "UCcdPBRtemcxBP4vCZZUkA5A",
+      "uploadDate": "2024-10-17",
+      "embeddable": true,
+      "synopsis": "In a distant future where Earth's last survivors send robots to farm a new planet called Oracle, a newly activated robot named Cru discovers a pod carrying the last human baby. Protecting the infant reshapes Cru's programming into an unexpected quest for purpose.",
+      "whyRecommended": "A landmark 2024 feature-length AI-animated sci-fi adventure from AiMation Studios and director Tom Paton.",
+      "aiStatus": "ai_generated",
+      "aiReason": "Billed by AiMation Studios as the first original AI-animated feature film, produced with AI animation tools under director Tom Paton.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "youtube.com",
+        "tvtropes.org",
+        "medium.com"
       ]
     },
     {

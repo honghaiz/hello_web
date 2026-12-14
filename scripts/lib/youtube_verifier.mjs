@@ -82,8 +82,19 @@ export function parseIsoDurationSeconds(iso) {
   return h * 3600 + min * 60 + s;
 }
 
-export function detectKeywordAiSignal(title, description) {
-  const text = `${title || ''}\n${description || ''}`;
+export function parseLengthTextSeconds(text) {
+  if (!text || typeof text !== 'string') return 0;
+  const clean = text.trim();
+  if (!/^\d+(?::\d{2}){1,2}$/.test(clean)) return 0;
+  const parts = clean.split(':').map((n) => Number.parseInt(n, 10));
+  if (parts.some((n) => !Number.isFinite(n))) return 0;
+  if (parts.length === 2) return parts[0] * 60 + parts[1];
+  if (parts.length === 3) return parts[0] * 3600 + parts[1] * 60 + parts[2];
+  return 0;
+}
+
+export function detectKeywordAiSignal(title, description, channel = '') {
+  const text = `${title || ''}\n${description || ''}\n${channel || ''}`;
   const lower = text.toLowerCase();
 
   // Check AI-remaster/upscale first so a 1965 classic upscaled in 4K isn't mislabeled AI-generated.
@@ -105,7 +116,11 @@ export function detectKeywordAiSignal(title, description) {
     /\bfull\s+ai\s+(movie|film)\b/i,
     /\bmade\s+(entirely\s+|100%\s+)?with\s+ai\b/i,
     /\bcreated\s+(entirely\s+|100%\s+)?with\s+ai\b/i,
-    /\b(sora\s*2?|veo\s*[23]?|kling\s*(?:ai|1\.\d|2\.\d)?|runway\s*gen[- ]?\d?|hailuo\s*ai|minimax\s*hailuo|pika\s*ai|seedance|luma\s*dream\s*machine|longstories\.ai|midjourney)\b/i,
+    /ai\s*(漫剧|漫劇|短剧|短劇|电影|電影|大电影|大電影|动画|動畫|真人剧|真人劇|生成|剧场|劇場|制作|製作)/i,
+    /ai\s*(영화|드라마)/i,
+    /ai\s*(映画|アニメ)/i,
+    /\b(epic\s+ai\s+films|ai\s+cinema|ai\s+movie\s+channel|ai\s+studios?)\b/i,
+    /\b(sora\s*2?|veo\s*[23]?|kling\s*(?:ai|1\.\d|2\.\d)?|runway\s*gen[- ]?\d?|hailuo\s*ai|minimax\s*hailuo|pika\s*ai|seedance|luma\s*dream\s*machine|longstories\.ai|midjourney|higgsfield)\b/i,
   ];
   for (const re of generatedPatterns) {
     const match = lower.match(re);
@@ -531,7 +546,7 @@ export async function verifyYouTubeVideo(videoId, seedMeta = {}, fetchImpl = fet
   const keywordAiSignal =
     watch.keywordAiSignal?.signal !== 'none'
       ? watch.keywordAiSignal
-      : detectKeywordAiSignal(title, description);
+      : detectKeywordAiSignal(title, description, channel);
 
   const passesDurationGate =
     exists === true && !watch.isLiveContent && lengthSeconds >= MIN_MOVIE_SECONDS;
@@ -583,6 +598,103 @@ export async function fetchChannelFeed(channelEntry, fetchImpl = fetch) {
     return { ok: true, status: res.status, entries, channel: channelEntry.name };
   } catch (err) {
     return { ok: false, status: 0, entries: [], channel: channelEntry.name, error: err.message };
+  } finally {
+    clearTimeout(timer);
+  }
+}
+
+export function parseSearchResponseJson(json) {
+  const seen = new Set();
+  const out = [];
+
+  function walk(node) {
+    if (!node || typeof node !== 'object') return;
+    if (node.videoRenderer && node.videoRenderer.videoId) {
+      const v = node.videoRenderer;
+      const vid = String(v.videoId || '').trim();
+      if (isValidVideoId(vid) && !seen.has(vid)) {
+        seen.add(vid);
+        const title =
+          v.title?.runs?.map((r) => r.text).join('') ||
+          v.title?.simpleText ||
+          '';
+        const lengthText = v.lengthText?.simpleText || '';
+        const lengthSeconds = parseLengthTextSeconds(lengthText);
+        const channel = v.ownerText?.runs?.[0]?.text || '';
+        const channelId =
+          v.ownerText?.runs?.[0]?.navigationEndpoint?.browseEndpoint?.browseId || '';
+        const publishedTimeText = v.publishedTimeText?.simpleText || '';
+        out.push({
+          videoId: vid,
+          title: title.trim(),
+          lengthText,
+          lengthSeconds,
+          channel: channel.trim(),
+          channelId: String(channelId).trim(),
+          publishedTimeText,
+        });
+      }
+    }
+    for (const val of Object.values(node)) {
+      if (val && typeof val === 'object') walk(val);
+    }
+  }
+
+  walk(json);
+  return out;
+}
+
+export async function searchYouTubeLongVideos(
+  query,
+  { fetchImpl = fetch, defaultCollection = '', defaultLanguage = '', minSeconds = MIN_MOVIE_SECONDS } = {}
+) {
+  const url = 'https://www.youtube.com/youtubei/v1/search';
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), 12_000);
+  try {
+    const res = await fetchImpl(url, {
+      method: 'POST',
+      signal: controller.signal,
+      headers: {
+        'Content-Type': 'application/json',
+        'Accept-Language': 'en-US,en;q=0.9',
+      },
+      body: JSON.stringify({
+        query,
+        params: 'EgIYAg%3D%3D',
+        context: {
+          client: {
+            clientName: 'WEB',
+            clientVersion: '2.20250101.00.00',
+            hl: 'en',
+            gl: 'US',
+          },
+        },
+      }),
+    });
+    if (!res.ok) {
+      return { ok: false, status: res.status, entries: [], query };
+    }
+    const json = await res.json();
+    const raw = parseSearchResponseJson(json);
+    const entries = raw
+      .filter((it) => it.lengthSeconds >= minSeconds)
+      .map((it) => ({
+        videoId: it.videoId,
+        title: it.title,
+        channel: it.channel,
+        channelId: it.channelId,
+        publishedAt: '',
+        description: '',
+        views: null,
+        lengthSeconds: it.lengthSeconds,
+        defaultCollection,
+        defaultLanguage,
+        defaultAiHint: 'ai_generated',
+      }));
+    return { ok: true, status: res.status, entries, totalRaw: raw.length, query };
+  } catch (err) {
+    return { ok: false, status: 0, entries: [], query, error: err.message };
   } finally {
     clearTimeout(timer);
   }

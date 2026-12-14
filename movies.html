@@ -856,7 +856,11 @@
         const watchedSet = new Set(local.watched);
 
         const list = ALL_MOVIES.filter((m) => {
-          if (state.collection !== 'all' && m.collection !== state.collection) return false;
+          if (state.collection === 'ai_cinema') {
+            if (m.collection !== 'ai_cinema' && m.aiStatus !== 'ai_generated') return false;
+          } else if (state.collection !== 'all' && m.collection !== state.collection) {
+            return false;
+          }
           if (state.aiOrigin !== 'all' && m.aiStatus !== state.aiOrigin) return false;
           if (state.genre !== 'all' && !(m.genres || []).includes(state.genre)) return false;
 

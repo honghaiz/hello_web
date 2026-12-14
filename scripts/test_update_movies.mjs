@@ -11,6 +11,8 @@ import {
   parseIsoDurationSeconds,
   detectKeywordAiSignal,
   parseRssFeedXml,
+  parseLengthTextSeconds,
+  parseSearchResponseJson,
   parseWatchPageHtml,
   parsePlayerApiJson,
   verifyYouTubeVideo,
@@ -55,6 +57,62 @@ test('parseIsoDurationSeconds and detectKeywordAiSignal classify AI-generated vs
     detectKeywordAiSignal('Deaf Samryongi (1964) Full Film', 'Restored 35mm print from archive').signal,
     'none'
   );
+  assert.equal(
+    detectKeywordAiSignal('【AI漫剧全集】外婆 第1~88集', 'KK爱看').signal,
+    'ai_generated'
+  );
+  assert.equal(
+    detectKeywordAiSignal('[FULL MOVIE] CODENAME J #AI드라마', 'MoistenAI').signal,
+    'ai_generated'
+  );
+  assert.equal(
+    detectKeywordAiSignal('AI映画 長編フル', '').signal,
+    'ai_generated'
+  );
+});
+
+test('parseLengthTextSeconds and parseSearchResponseJson handle search videoRenderer items', () => {
+  assert.equal(parseLengthTextSeconds('1:04:55'), 3895);
+  assert.equal(parseLengthTextSeconds('50:44'), 3044);
+  assert.equal(parseLengthTextSeconds('LIVE'), 0);
+
+  const parsed = parseSearchResponseJson({
+    contents: {
+      twoColumnSearchResultsRenderer: {
+        primaryContents: {
+          sectionListRenderer: {
+            contents: [
+              {
+                itemSectionRenderer: {
+                  contents: [
+                    {
+                      videoRenderer: {
+                        videoId: 'm4RKxKEFnNA',
+                        title: { runs: [{ text: '【AI漫剧全集】假意渐生情' }] },
+                        lengthText: { simpleText: '50:44' },
+                        ownerText: {
+                          runs: [
+                            {
+                              text: 'KK爱看',
+                              navigationEndpoint: { browseEndpoint: { browseId: 'UCabc123def456ghi789jkl' } },
+                            },
+                          ],
+                        },
+                      },
+                    },
+                  ],
+                },
+              },
+            ],
+          },
+        },
+      },
+    },
+  });
+  assert.equal(parsed.length, 1);
+  assert.equal(parsed[0].videoId, 'm4RKxKEFnNA');
+  assert.equal(parsed[0].lengthSeconds, 3044);
+  assert.equal(parsed[0].channel, 'KK爱看');
 });
 
 test('parseRssFeedXml parses YouTube Atom feed entries and decodes XML entities', () => {
@@ -215,7 +273,38 @@ test('applyClassifiedMovies enforces isMovie, >=50m, synthetic disclosure guardr
       },
     ],
     [
+      'asianAi1234',
+      {
+        videoId: 'asianAi1234',
+        passesDurationGate: true,
+        durationMin: 72,
+        lengthSeconds: 4320,
+        uploadDate: '2026-12-06',
+        channel: 'KK爱看',
+        channelId: 'UC456',
+        embeddable: true,
+        youtubeSyntheticDisclosure: false,
+        keywordAiSignal: { signal: 'ai_generated', matchedTerm: 'AI漫剧' },
+      },
+    ],
+    [
       'podcast1234',
+      {
+        videoId: 'asianAi1234',
+        isMovie: true,
+        title: 'False Love Turns True',
+        releaseYear: 2026,
+        collection: 'asian',
+        genres: ['Romance', 'Drama'],
+        language: 'Mandarin',
+        subtitles: 'Chinese subs',
+        director: '',
+        synopsis: 'An AI-generated animated series omnibus.',
+        whyRecommended: 'Full-length Mandarin AI cinema compilation.',
+        aiStatus: 'ai_generated',
+        aiReason: 'Explicitly labeled AI漫剧全集.',
+        sources: ['youtube.com'],
+      },
       {
         videoId: 'podcast1234',
         passesDurationGate: true,
@@ -257,6 +346,22 @@ test('applyClassifiedMovies enforces isMovie, >=50m, synthetic disclosure guardr
         whyRecommended: 'Ambitious 64-minute AI sci-fi feature.',
         aiStatus: 'human',
         aiReason: 'Looks cinematic.',
+        sources: ['youtube.com'],
+      },
+      {
+        videoId: 'asianAi1234',
+        isMovie: true,
+        title: 'False Love Turns True',
+        releaseYear: 2026,
+        collection: 'asian',
+        genres: ['Romance', 'Drama'],
+        language: 'Mandarin',
+        subtitles: 'Chinese subs',
+        director: '',
+        synopsis: 'An AI-generated animated series omnibus.',
+        whyRecommended: 'Full-length Mandarin AI cinema compilation.',
+        aiStatus: 'ai_generated',
+        aiReason: 'Explicitly labeled AI漫剧全集.',
         sources: ['youtube.com'],
       },
       {
@@ -310,9 +415,11 @@ test('applyClassifiedMovies enforces isMovie, >=50m, synthetic disclosure guardr
     ],
   });
 
-  assert.equal(applied.added.length, 1);
+  assert.equal(applied.added.length, 2);
   assert.equal(applied.added[0].aiStatus, 'ai_generated');
   assert.equal(applied.added[0].collection, 'ai_cinema');
+  assert.equal(applied.added[1].aiStatus, 'ai_generated');
+  assert.equal(applied.added[1].collection, 'asian');
   assert.equal(applied.rejected.length, 3);
 });
 
