@@ -7,6 +7,9 @@ All notable changes to the hello_web data pages. Newest first.
 ### Movies
 - **Added (122):** Thor vs Hrungnir: The Wound of Victory [AI, 84m], Burst Rider [Human, 76m], Animal Crackers (Colorized) [Human, 98m], Aethon: The Dying World [AI, 63m], Snake Beauty [Human, 87m], Crestwalker [AI, 61m], Snowstorm [Human, 91m], Adam Resurrected [Human, 106m] (+114 more)
 
+### Movies
+- **Added (51):** Angel of Slaughter [Human, 67m], Female SWAT [Human, 58m], Violence Expert [Human, 103m], The Regina Pierce Affair [Human, 55m], Sunny [Human, 79m], The Silver Star [Human, 74m], Three Desperate Men [Human, 70m], Deputy Marshal [Human, 69m] (+43 more)
+
 ## 2026-12-12
 
 ### Asian Businesses

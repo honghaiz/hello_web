@@ -145,9 +145,9 @@ The Wednesday 5:00 PM `launchd` runner [`scripts/run_weekly.sh`](scripts/run_wee
 
 ### Scope & Option A Verification Rules
 - **Minimum duration:** Every video is deterministically verified in [`scripts/lib/youtube_verifier.mjs`](scripts/lib/youtube_verifier.mjs) (`lengthSeconds >= 3000`, strictly **>= 50 minutes**) via `youtube.com/oembed` + watch-page metadata — **no YouTube API key required**.
-- **Focus & recency:** ~100 curated films across **Asian Cinema** (Chinese, Taiwanese, Hong Kong, Korean, Japanese), **English Classics**, and **AI Cinema**, strongly prioritizing more recent uploads/restorations.
+- **Focus & recency:** Curated full-length films across **Asian Cinema** (Chinese, Taiwanese, Hong Kong, Korean, Japanese), **English Classics**, and **AI Cinema**, strongly prioritizing more recent uploads/restorations.
 - **Explicit AI-origin labels:** Every entry carries `aiStatus` (`human` | `ai_generated` | `ai_assisted` | `unknown`) plus `aiReason`. YouTube's *"Altered or synthetic content"* disclosure cannot be downgraded to `human`.
-- **Link-rot & safety guard:** Each Wednesday re-checks the 25 oldest `lastChecked` videos via `oEmbed`, moves confirmed 404s to `removed` (preserving transient network failures), and adds up to 15 newly verified recent films (`maxMovies: 120`). If > 25% fail or < 10 survive, writes `logs/movies-proposal-*.json` (`exit 2`).
+- **Link-rot & safety guard:** Each Wednesday re-checks the 25 oldest `lastChecked` videos via `oEmbed`, moves confirmed 404s to `removed` (preserving transient network failures), and adds up to 15 newly verified recent films (`maxMovies: 500`, keeping all verified full-length films without trimming to 100). If > 25% fail or < 10 survive, writes `logs/movies-proposal-*.json` (`exit 2`).
 
 ### Commands
 - **Dry-run Movies only:**

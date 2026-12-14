@@ -8,7 +8,7 @@
  */
 window.MOVIES_DATA = {
   lastUpdated: '2026-12-13',
-  maxMovies: 120,
+  maxMovies: 500,
   minDurationMin: 50,
   collections: [
     {
@@ -2785,6 +2785,38 @@ window.MOVIES_DATA = {
       ]
     },
     {
+      "videoId": "StYKIPEcZhI",
+      "title": "The Regina Pierce Affair",
+      "releaseYear": 2001,
+      "durationMin": 55,
+      "lengthSeconds": 3289,
+      "collection": "english_classic",
+      "genres": [
+        "Romance",
+        "Thriller",
+        "Drama"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "Madison Monroe",
+      "channel": "Full Moon Features",
+      "channelId": "UCHi9aY-Fv7rvllbCCA78W3Q",
+      "uploadDate": "2026-12-01",
+      "embeddable": true,
+      "synopsis": "When priceless vintage movie posters belonging to wealthy art patron Regina Pierce are stolen from a museum, straight-arrow detective Dan investigates her as the prime suspect. Their cat-and-mouse game soon turns into a risky romantic entanglement.",
+      "whyRecommended": "A breezy early-2000s cult heist-romance thriller directly from the Full Moon Features catalog.",
+      "aiStatus": "human",
+      "aiReason": "Verified 2001 live-action feature released by Full Moon Features with human cast and director and no AI signals.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "fullmoonfeatures.com",
+        "rottentomatoes.com",
+        "youtube.com"
+      ]
+    },
+    {
       "videoId": "CZKQAGqhZsM",
       "title": "Women Placed Above Men",
       "releaseYear": 1969,
@@ -2879,6 +2911,36 @@ window.MOVIES_DATA = {
       ]
     },
     {
+      "videoId": "Mm4l2WKocts",
+      "title": "Sunny",
+      "releaseYear": 1930,
+      "durationMin": 79,
+      "lengthSeconds": 4766,
+      "collection": "english_classic",
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "William A. Seiter",
+      "channel": "PizzaFlix",
+      "channelId": "UCE34fwgW7kWr7tc7YiOWtRw",
+      "uploadDate": "2026-11-30",
+      "embeddable": true,
+      "synopsis": "Bareback circus rider Sunny Peters stows away on a transatlantic ocean liner to follow the wealthy young man she loves, triggering a string of romantic misunderstandings and marital mix-ups. Adapted from the hit 1925 Broadway show, it preserves stage legend Marilyn Miller's signature musical charm.",
+      "whyRecommended": "A rare early-talkie screen showcase for Broadway sensation Marilyn Miller featuring classic Jerome Kern and Oscar Hammerstein II songs.",
+      "aiStatus": "human",
+      "aiReason": "Verified 1930 First National Pictures studio musical comedy directed by William A. Seiter with no AI signals.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "wikipedia.org",
+        "youtube.com"
+      ]
+    },
+    {
       "videoId": "eZBUu4QTkag",
       "title": "Ninja White Part 2",
       "releaseYear": null,
@@ -2906,6 +2968,470 @@ window.MOVIES_DATA = {
       "sources": [
         "youtube.com",
         "thewutangcollection.com"
+      ]
+    },
+    {
+      "videoId": "tUEmnR_F0dk",
+      "title": "Angel of Slaughter",
+      "releaseYear": null,
+      "durationMin": 67,
+      "lengthSeconds": 4005,
+      "collection": "asian",
+      "genres": [
+        "Action",
+        "Martial Arts",
+        "Thriller"
+      ],
+      "language": "Mandarin",
+      "subtitles": "Unverified",
+      "director": "",
+      "channel": "iQIYI Action Movie - Get the iQIYI APP",
+      "channelId": "UCwy7vUQNbyuj8E3_A7VQiEw",
+      "uploadDate": "2026-11-28",
+      "embeddable": true,
+      "synopsis": "After a ruthless criminal syndicate murders her husband, a fiercely trained female martial artist becomes a nocturnal vigilante. Operating in the city's shadows, she systematically hunts down every member of the gang to exact revenge.",
+      "whyRecommended": "A brisk, revenge-driven Chinese martial arts actioner tailored for fans of gritty nocturnal vigilante thrillers.",
+      "aiStatus": "human",
+      "aiReason": "Live-action Chinese streaming movie distributed on iQIYI's official action film channel with no AI disclosures or synthetic indicators.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "youtube.com",
+        "iq.com"
+      ]
+    },
+    {
+      "videoId": "piLMupn5qPo",
+      "title": "Female SWAT",
+      "releaseYear": null,
+      "durationMin": 58,
+      "lengthSeconds": 3478,
+      "collection": "asian",
+      "genres": [
+        "Action",
+        "Thriller"
+      ],
+      "language": "Mandarin",
+      "subtitles": "Unverified",
+      "director": "",
+      "channel": "iQIYI Action Movie - Get the iQIYI APP",
+      "channelId": "UCwy7vUQNbyuj8E3_A7VQiEw",
+      "uploadDate": "2026-11-27",
+      "embeddable": true,
+      "synopsis": "When heavily armed criminals seize a downtown commercial building and take dozens of civilians hostage, an elite female SWAT operative leads the tactical assault. Using precision marksmanship and close-quarters combat skills, she fights through enemy ambushes to rescue the hostages and neutralize the gang leader.",
+      "whyRecommended": "A fast-paced, compact tactical gunplay film centered on a high-stakes hostage rescue mission.",
+      "aiStatus": "human",
+      "aiReason": "Live-action Chinese action feature distributed on iQIYI's official movie channel with no AI disclosures or synthetic signals.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "youtube.com",
+        "iq.com"
+      ]
+    },
+    {
+      "videoId": "a646MMMN3Y0",
+      "title": "The Silver Star",
+      "releaseYear": 1955,
+      "durationMin": 74,
+      "lengthSeconds": 4418,
+      "collection": "english_classic",
+      "genres": [
+        "Action",
+        "Drama"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "Richard Bartlett",
+      "channel": "PizzaFlix",
+      "channelId": "UCE34fwgW7kWr7tc7YiOWtRw",
+      "uploadDate": "2026-11-27",
+      "embeddable": true,
+      "synopsis": "A reluctant third-generation lawman pinned with the sheriff's badge must confront his self-doubt when three ruthless hired gunmen ride into town to kill him. As townspeople waver, he faces a tense frontier test of courage.",
+      "whyRecommended": "A lean, character-driven 1950s B-Western boasting strong supporting turns by Edgar Buchanan, Marie Windsor, and Lon Chaney Jr.",
+      "aiStatus": "human",
+      "aiReason": "Verified 1955 Lippert Pictures B-Western directed by Richard Bartlett with no AI disclosures or restoration signals.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "wikipedia.org",
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "RAPmbE_Y9ds",
+      "title": "Three Desperate Men",
+      "releaseYear": 1951,
+      "durationMin": 70,
+      "lengthSeconds": 4174,
+      "collection": "english_classic",
+      "genres": [
+        "Action",
+        "Drama"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "Sam Newfield",
+      "channel": "PizzaFlix",
+      "channelId": "UCE34fwgW7kWr7tc7YiOWtRw",
+      "uploadDate": "2026-11-27",
+      "embeddable": true,
+      "synopsis": "Two honest Texas deputy marshals become fugitives themselves after breaking their younger brother out of jail to prevent a wrongful hanging, during which a guard is accidentally killed. Pursued across the frontier, the three brothers are forced into an outlaw life they never wanted.",
+      "whyRecommended": "A brisk, emotionally grounded postwar B-Western about brotherhood and frontier justice starring Preston Foster and Jim Davis.",
+      "aiStatus": "human",
+      "aiReason": "Verified 1951 Lippert Pictures Western directed by Sam Newfield with no synthetic disclosure or AI-processing signals.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "wikipedia.org",
+        "rottentomatoes.com",
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "uxlvxFMcdMU",
+      "title": "Deputy Marshal",
+      "releaseYear": 1949,
+      "durationMin": 69,
+      "lengthSeconds": 4124,
+      "collection": "english_classic",
+      "genres": [
+        "Action",
+        "Mystery"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "William Berke",
+      "channel": "PizzaFlix",
+      "channelId": "UCE34fwgW7kWr7tc7YiOWtRw",
+      "uploadDate": "2026-11-27",
+      "embeddable": true,
+      "synopsis": "A federal deputy marshal rides into a small Wyoming town tracking outlaws, only to uncover a murder mystery tied to a corrupt railroad land-grab scheme. Teaming with local allies, he exposes the double-dealing conspirators before ranchers lose everything.",
+      "whyRecommended": "A punchy, no-frills 1949 Lippert Western combining frontier mystery with Jon Hall's breezy heroics and musical interludes from Frances Langford.",
+      "aiStatus": "human",
+      "aiReason": "Verified 1949 Lippert Productions Western directed by William Berke with no AI-generation or restoration signals.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "dWt0S_WSX4o",
+      "title": "Renegade Girl",
+      "releaseYear": 1946,
+      "durationMin": 67,
+      "lengthSeconds": 4033,
+      "collection": "english_classic",
+      "genres": [
+        "Action",
+        "Drama",
+        "Historical"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "William Berke",
+      "channel": "PizzaFlix",
+      "channelId": "UCE34fwgW7kWr7tc7YiOWtRw",
+      "uploadDate": "2026-11-27",
+      "embeddable": true,
+      "synopsis": "In 1864 Missouri, fiercely independent Jean Shelby seeks vengeance after Union forces target her Confederate-sympathizing family and joins Quantrill's guerrilla raiders. Her loyalties are torn when she falls in love with a principled Union cavalry officer.",
+      "whyRecommended": "Film noir icon Ann Savage brings fierce intensity to this brisk Civil War-era revenge Western.",
+      "aiStatus": "human",
+      "aiReason": "Verified 1946 Affiliated Productions Western directed by William Berke with no AI disclosures or synthetic signals.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "wikipedia.org",
+        "rottentomatoes.com",
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "qZbf1yDVX8I",
+      "title": "My Best Friend's Christmas",
+      "releaseYear": 2019,
+      "durationMin": 91,
+      "lengthSeconds": 5435,
+      "collection": "english_classic",
+      "genres": [
+        "Romance",
+        "Comedy"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "Jake Helgren",
+      "channel": "FilmRise Movies",
+      "channelId": "UC8IHAQMuiJdY6ALuhG7iU8Q",
+      "uploadDate": "2026-11-27",
+      "embeddable": true,
+      "synopsis": "Returning home for the holidays only to discover her ex-boyfriend has already moved on to someone new, a woman recruits her loyal best friend to pose as her fake boyfriend. Over the festive season, their pretend romance begins to feel genuinely real.",
+      "whyRecommended": "A cozy, lighthearted holiday romantic comedy built around the classic friends-to-lovers fake-dating trope.",
+      "aiStatus": "human",
+      "aiReason": "Verified 2019 live-action romantic comedy feature directed by Jake Helgren and distributed by FilmRise with no AI indicators.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "youtube.com",
+        "fandom.com"
+      ]
+    },
+    {
+      "videoId": "j9MbIuafP7Q",
+      "title": "Violence Expert",
+      "releaseYear": null,
+      "durationMin": 103,
+      "lengthSeconds": 6154,
+      "collection": "asian",
+      "genres": [
+        "Action",
+        "Martial Arts",
+        "Thriller"
+      ],
+      "language": "Mandarin",
+      "subtitles": "Unverified",
+      "director": "",
+      "channel": "iQIYI Action Movie - Get the iQIYI APP",
+      "channelId": "UCwy7vUQNbyuj8E3_A7VQiEw",
+      "uploadDate": "2026-11-26",
+      "embeddable": true,
+      "synopsis": "Raised in a kung fu family, undercover police officer Chen Xue earns the underworld moniker 'Violence Expert' after fighting her way out of captivity when her cover is blown. Now targeted by a ruthless gang lord's elite assassins, she must survive a relentless wave of hand-to-hand showdowns.",
+      "whyRecommended": "A hard-hitting Chinese undercover crime action film featuring a physically formidable martial arts heroine.",
+      "aiStatus": "human",
+      "aiReason": "Live-action Chinese action movie uploaded on iQIYI's official action film channel with no synthetic or AI indicators.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "youtube.com",
+        "iq.com"
+      ]
+    },
+    {
+      "videoId": "UeBGEzDR4NQ",
+      "title": "Destination Space",
+      "releaseYear": 1959,
+      "durationMin": 51,
+      "lengthSeconds": 3060,
+      "collection": "english_classic",
+      "genres": [
+        "Sci-Fi",
+        "Drama"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "Joseph Pevney",
+      "channel": "PizzaFlix",
+      "channelId": "UCE34fwgW7kWr7tc7YiOWtRw",
+      "uploadDate": "2026-11-26",
+      "embeddable": true,
+      "synopsis": "Set aboard a rotating Earth-orbiting space station preparing for a lunar launch, U.S. space program director James Benedict battles meteor hazards, malfunctioning nuclear engines, and skeptical Senate budget oversight. Produced by Paramount as a standalone 1959 television film and unsold series pilot, it blends space-race drama with vintage model effects.",
+      "whyRecommended": "A fascinating time capsule of late-1950s space-race sci-fi featuring John Agar, Edward Platt, and effects reused from Conquest of Space.",
+      "aiStatus": "human",
+      "aiReason": "Verified 1959 Paramount/CBS science-fiction television film directed by Joseph Pevney with no synthetic or AI indicators.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "wikipedia.org",
+        "sf-encyclopedia.com",
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "8YqmPJiaLIs",
+      "title": "Dancing Pirate",
+      "releaseYear": 1936,
+      "durationMin": 80,
+      "lengthSeconds": 4814,
+      "collection": "english_classic",
+      "genres": [
+        "Comedy",
+        "Romance",
+        "Historical"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "Lloyd Corrigan",
+      "channel": "PizzaFlix",
+      "channelId": "UCE34fwgW7kWr7tc7YiOWtRw",
+      "uploadDate": "2026-11-26",
+      "embeddable": true,
+      "synopsis": "Shanghaied aboard a pirate ship in the 1820s, mild-mannered Boston dance teacher Jonathan Pride escapes to Spanish California only to be mistaken for a notorious buccaneer and sentenced to hang. He buys time—and wins hearts—by teaching the local townswomen to waltz, sparking a swashbuckling musical romp.",
+      "whyRecommended": "Historic as the first musical shot entirely in three-strip Technicolor, featuring Rodgers and Hart songs, Frank Morgan, and an early appearance by Rita Hayworth.",
+      "aiStatus": "human",
+      "aiReason": "Verified 1936 Pioneer Pictures three-strip Technicolor feature directed by Lloyd Corrigan with no AI-generation or AI-colorization signals.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "wikipedia.org",
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "5wk_r_sOSis",
+      "title": "A Very Corgi Christmas",
+      "releaseYear": 2019,
+      "durationMin": 90,
+      "lengthSeconds": 5420,
+      "collection": "english_classic",
+      "genres": [
+        "Romance",
+        "Comedy",
+        "Drama"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "Andrew Cymek",
+      "channel": "FilmRise Movies",
+      "channelId": "UC8IHAQMuiJdY6ALuhG7iU8Q",
+      "uploadDate": "2026-11-24",
+      "embeddable": true,
+      "synopsis": "A single father enlists the help of a single mother to hide a surprise Corgi puppy Christmas gift from his daughter, sparking a warm holiday romance between the two parents.",
+      "whyRecommended": "A lighthearted, family-friendly holiday romance centered around an adorable Corgi puppy and second-chance love.",
+      "aiStatus": "human",
+      "aiReason": "Verified 2019 human-made holiday television film directed by Andrew Cymek and distributed by FilmRise with no synthetic content indicators.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "rottentomatoes.com",
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "XWNPtLdKYhA",
+      "title": "Urusei Yatsura: Only You",
+      "releaseYear": 1983,
+      "durationMin": 104,
+      "lengthSeconds": 6229,
+      "collection": "asian",
+      "genres": [
+        "Animation",
+        "Sci-Fi",
+        "Comedy"
+      ],
+      "language": "English (dubbed from Japanese)",
+      "subtitles": "English dub",
+      "director": "Mamoru Oshii",
+      "channel": "Midnight Pulp",
+      "channelId": "UCkL074VkFaNIJuhRa7TUEEQ",
+      "uploadDate": "2026-11-21",
+      "embeddable": true,
+      "synopsis": "Chaos erupts in Tomobiki Town when alien Princess Elle arrives to claim perennial lecher Ataru Moroboshi as her groom due to a childhood game of shadow-tag. Furious alien sweetheart Lum and the eccentric locals launch a wild intergalactic chase to crash the royal wedding.",
+      "whyRecommended": "Mamoru Oshii's theatrical feature debut is a joyful, kinetic 1980s sci-fi anime comedy bursting with surreal visual gags.",
+      "aiStatus": "human",
+      "aiReason": "Verified 1983 hand-drawn Japanese theatrical anime film directed by Mamoru Oshii with no synthetic or AI indicators.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "wikipedia.org",
+        "animenewsnetwork.com",
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "c45TWzwITKM",
+      "title": "Christmas Lights",
+      "releaseYear": 2004,
+      "durationMin": 70,
+      "lengthSeconds": 4227,
+      "collection": "english_classic",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "Paul Seed",
+      "channel": "FilmRise Movies",
+      "channelId": "UC8IHAQMuiJdY6ALuhG7iU8Q",
+      "uploadDate": "2026-11-20",
+      "embeddable": true,
+      "synopsis": "Two competitive suburban brothers-in-law and next-door neighbors spiral into an escalating battle over who can mount the most extravagant Christmas lights display on their street.",
+      "whyRecommended": "A sharp British holiday comedy-drama propelled by Robson Green and Mark Benton's escalating neighborhood rivalry.",
+      "aiStatus": "human",
+      "aiReason": "Verified 2004 British ITV comedy-drama television movie directed by Paul Seed and starring Robson Green and Mark Benton, with no AI generation signals.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "wikipedia.org",
+        "apple.com",
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "vnlp4FO__no",
+      "title": "The Last Witness",
+      "releaseYear": 1980,
+      "durationMin": 155,
+      "lengthSeconds": 9290,
+      "collection": "asian",
+      "genres": [
+        "Mystery",
+        "Noir",
+        "Drama"
+      ],
+      "language": "Korean",
+      "subtitles": "English subs",
+      "director": "Lee Doo-yong",
+      "channel": "한국고전영화 Korean Classic Film",
+      "channelId": "UCvH6u_Qzn5RQdz9W198umDw",
+      "uploadDate": "2026-11-18",
+      "embeddable": true,
+      "synopsis": "Investigating the murder of a brewery owner, determined detective Oh Byung-ho uncovers a sprawling web of betrayal, trauma, and buried secrets stretching back to the Korean War. As he tracks down the elusive witnesses, the inquiry exposes the deep historical scars left by ideological violence.",
+      "whyRecommended": "Widely acclaimed as Lee Doo-yong's masterwork, this 155-minute restored version restores a landmark Korean neo-noir mystery to its full glory.",
+      "aiStatus": "human",
+      "aiReason": "Verified 1980 South Korean classic directed by Lee Doo-yong and presented via the Korean Film Archive's 4K archival restoration with no AI signals.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "kmdb.or.kr",
+        "koreanfilm.org",
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "difxuFbSbRA",
+      "title": "Upside Down",
+      "releaseYear": 2012,
+      "durationMin": 108,
+      "lengthSeconds": 6489,
+      "collection": "english_classic",
+      "genres": [
+        "Sci-Fi",
+        "Romance",
+        "Fantasy"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "Juan Diego Solanas",
+      "channel": "FilmRise Movies",
+      "channelId": "UC8IHAQMuiJdY6ALuhG7iU8Q",
+      "uploadDate": "2026-11-16",
+      "embeddable": true,
+      "synopsis": "Separated by class and opposing planetary gravities on twin stacked worlds, a young man risks everything a decade later to cross into the upper world and reunite with his lost love.",
+      "whyRecommended": "A visually inventive sci-fi romance built around striking dual-gravity worldbuilding and committed leads Jim Sturgess and Kirsten Dunst.",
+      "aiStatus": "human",
+      "aiReason": "Verified 2012 international theatrical co-production directed by Juan Diego Solanas starring Jim Sturgess and Kirsten Dunst, distributed by FilmRise.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "wikipedia.org",
+        "rottentomatoes.com",
+        "youtube.com"
       ]
     },
     {
@@ -2939,6 +3465,470 @@ window.MOVIES_DATA = {
         "douban.com",
         "qq.com",
         "baidu.com"
+      ]
+    },
+    {
+      "videoId": "aLfxu9I-918",
+      "title": "Gunsmoke Ranch",
+      "releaseYear": 1937,
+      "durationMin": 53,
+      "lengthSeconds": 3168,
+      "collection": "english_classic",
+      "genres": [
+        "Action",
+        "Drama"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "Joseph Kane",
+      "channel": "CineVault Classics",
+      "channelId": "UCXqF4IGvE6dKsbqAB7UM3gw",
+      "uploadDate": "2026-11-13",
+      "embeddable": true,
+      "synopsis": "After a devastating flood leaves ranch families homeless, the Three Mesquiteers—Stony Brooke, Tucson Smith, and Lullaby Joslin—ride in to foil a crooked politician's land swindle.",
+      "whyRecommended": "A brisk, classic 1937 Republic Pictures Western showcasing the iconic Three Mesquiteers trio in vintage form.",
+      "aiStatus": "human",
+      "aiReason": "Verified 1937 Republic Pictures B-Western directed by Joseph Kane in The Three Mesquiteers series, with no AI generation or AI-upscaling indicators.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "wikipedia.org",
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "fSWQRS3nty4",
+      "title": "Morvern Callar",
+      "releaseYear": 2002,
+      "durationMin": 98,
+      "lengthSeconds": 5862,
+      "collection": "english_classic",
+      "genres": [
+        "Drama"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "Lynne Ramsay",
+      "channel": "FilmRise Movies",
+      "channelId": "UC8IHAQMuiJdY6ALuhG7iU8Q",
+      "uploadDate": "2026-11-13",
+      "embeddable": true,
+      "synopsis": "After her boyfriend dies by suicide in a quiet Scottish port town, a young supermarket clerk claims authorship of his unpublished novel and escapes to Spain with her best friend.",
+      "whyRecommended": "Lynne Ramsay's hypnotic, Cannes-honored indie masterpiece features a transcendent performance by Samantha Morton and an unforgettable soundtrack.",
+      "aiStatus": "human",
+      "aiReason": "Verified 2002 acclaimed British independent drama directed by Lynne Ramsay and starring Samantha Morton, distributed officially by FilmRise.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "wikipedia.org",
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "hZf6pQbm028",
+      "title": "Miracle Dogs",
+      "releaseYear": 2003,
+      "durationMin": 94,
+      "lengthSeconds": 5646,
+      "collection": "english_classic",
+      "genres": [
+        "Drama"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "Craig Clyde",
+      "channel": "FilmRise Movies",
+      "channelId": "UC8IHAQMuiJdY6ALuhG7iU8Q",
+      "uploadDate": "2026-11-11",
+      "embeddable": true,
+      "synopsis": "Inspired by a real-life story, a family rallies around their beloved Springer Spaniel, Annie, as she battles cancer and brings hope and healing to those around her.",
+      "whyRecommended": "A heartfelt, family-oriented animal drama inspired by an uplifting true story of resilience.",
+      "aiStatus": "human",
+      "aiReason": "Verified 2003 Animal Planet family feature directed by Craig Clyde, officially distributed by FilmRise with no synthetic content signals.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "apple.com",
+        "fandom.com",
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "H9Yjuul5GIU",
+      "title": "Stuck in Love",
+      "releaseYear": 2012,
+      "durationMin": 97,
+      "lengthSeconds": 5825,
+      "collection": "english_classic",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "Josh Boone",
+      "channel": "FilmRise Movies",
+      "channelId": "UC8IHAQMuiJdY6ALuhG7iU8Q",
+      "uploadDate": "2026-11-10",
+      "embeddable": true,
+      "synopsis": "Over one eventful year, an acclaimed novelist still pining for his ex-wife and his two teenage aspiring-writer children navigate the messy realities of first love, heartbreak, and family healing.",
+      "whyRecommended": "A sharp, literary-minded ensemble dramedy anchored by warm performances from Greg Kinnear, Jennifer Connelly, Lily Collins, and Logan Lerman.",
+      "aiStatus": "human",
+      "aiReason": "Verified 2012 American independent comedy-drama directed by Josh Boone starring Greg Kinnear, Jennifer Connelly, and Lily Collins, distributed by FilmRise.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "wikipedia.org",
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "3Eh7dVNKWNU",
+      "title": "Marvelous and the Black Hole",
+      "releaseYear": 2021,
+      "durationMin": 82,
+      "lengthSeconds": 4901,
+      "collection": "english_classic",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "Kate Tsang",
+      "channel": "FilmRise Movies",
+      "channelId": "UC8IHAQMuiJdY6ALuhG7iU8Q",
+      "uploadDate": "2026-11-06",
+      "embeddable": true,
+      "synopsis": "A grieving, rebellious Asian American teenager forms an unlikely bond with a prickly children's party magician who helps her channel her pain through sleight-of-hand and self-expression.",
+      "whyRecommended": "A quirky, deeply felt Sundance coming-of-age indie highlighted by Miya Cech and Rhea Perlman's winning odd-couple chemistry.",
+      "aiStatus": "human",
+      "aiReason": "Verified 2021 Sundance-premiering independent feature directed by Kate Tsang, officially licensed and distributed by FilmRise with no AI indicators.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "wikipedia.org",
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "IV1no2B0g5I",
+      "title": "Trancers",
+      "releaseYear": 1984,
+      "durationMin": 77,
+      "lengthSeconds": 4614,
+      "collection": "english_classic",
+      "genres": [
+        "Sci-Fi",
+        "Action",
+        "Thriller"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "Charles Band",
+      "channel": "FilmRise Movies",
+      "channelId": "UC8IHAQMuiJdY6ALuhG7iU8Q",
+      "uploadDate": "2026-11-04",
+      "embeddable": true,
+      "synopsis": "A hard-boiled 23rd-century trooper travels back in time to 1985 Los Angeles to stop a psychic cult leader who turns ordinary citizens into mindless killers called Trancers.",
+      "whyRecommended": "A lean, endlessly entertaining 1980s sci-fi noir cult classic starring Tim Thomerson and a young Helen Hunt.",
+      "aiStatus": "human",
+      "aiReason": "Verified 1984 Empire Pictures cult sci-fi feature directed by Charles Band and starring Tim Thomerson and Helen Hunt, distributed by FilmRise.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "wikipedia.org",
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "X41y8Sb78Ao",
+      "title": "Murder at the Mansion",
+      "releaseYear": 2020,
+      "durationMin": 89,
+      "lengthSeconds": 5333,
+      "collection": "english_classic",
+      "genres": [
+        "Thriller",
+        "Mystery"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "Sam Irvin",
+      "channel": "FilmRise Movies",
+      "channelId": "UC8IHAQMuiJdY6ALuhG7iU8Q",
+      "uploadDate": "2026-10-30",
+      "embeddable": true,
+      "synopsis": "While planning her wedding at her fiancé's isolated countryside estate, a bride-to-be uncovers dark family secrets and realizes someone in the household wants her dead.",
+      "whyRecommended": "A breezy, twist-filled manor thriller tailor-made for fans of glossy TV whodunits and domestic suspense.",
+      "aiStatus": "human",
+      "aiReason": "Verified 2020 television thriller (also titled Engaged to a Psycho) directed by Sam Irvin and distributed by FilmRise with no AI signals.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "rottentomatoes.com",
+        "apple.com",
+        "mubi.com",
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "2H9nilHwmLQ",
+      "title": "The Three Hen-pecked Generations",
+      "releaseYear": 1967,
+      "durationMin": 104,
+      "lengthSeconds": 6255,
+      "collection": "asian",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "language": "Korean",
+      "subtitles": "English subs",
+      "director": "Yu Hyun-mok",
+      "channel": "한국고전영화 Korean Classic Film",
+      "channelId": "UCvH6u_Qzn5RQdz9W198umDw",
+      "uploadDate": "2026-10-26",
+      "embeddable": true,
+      "synopsis": "In a household where three generations of husbands are thoroughly dominated by their strong-willed wives, the matriarch trains her new granddaughter-in-law in the family tradition. Frustrated by the domestic pecking order, the men stumble into romantic misadventures and comic rebellions.",
+      "whyRecommended": "A lively social satire from Korean cinema master Yu Hyun-mok, starring golden-age icon Shin Seong-il in a crisp 4K archival transfer.",
+      "aiStatus": "human",
+      "aiReason": "Verified 1967 South Korean classic directed by Yu Hyun-mok and preserved in 4K by the Korean Film Archive with no AI signals.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "kmdb.or.kr",
+        "koreafilm.or.kr",
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "mzHsEll-Fxo",
+      "title": "The Perfect Stalker",
+      "releaseYear": 2016,
+      "durationMin": 89,
+      "lengthSeconds": 5354,
+      "collection": "english_classic",
+      "genres": [
+        "Thriller",
+        "Drama"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "Curtis Crawford",
+      "channel": "FilmRise Movies",
+      "channelId": "UC8IHAQMuiJdY6ALuhG7iU8Q",
+      "uploadDate": "2026-10-26",
+      "embeddable": true,
+      "synopsis": "After murdering her husband, a manipulative woman invents an imaginary stalker to draw her unsuspecting neighbor into a web of protection, romance, and deadly deceit.",
+      "whyRecommended": "A soapy psychological thriller anchored by an unhinged, gaslighting femme-fatale premise.",
+      "aiStatus": "human",
+      "aiReason": "Verified 2016 television psychological thriller directed by Curtis Crawford and starring Danielle Savre, distributed by FilmRise with no synthetic indicators.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "fandom.com",
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "RAKurHIdWD4",
+      "title": "Downfall",
+      "releaseYear": 1997,
+      "durationMin": 107,
+      "lengthSeconds": 6422,
+      "collection": "asian",
+      "genres": [
+        "Drama"
+      ],
+      "language": "Korean",
+      "subtitles": "English subs",
+      "director": "Im Kwon-taek",
+      "channel": "한국고전영화 Korean Classic Film",
+      "channelId": "UCvH6u_Qzn5RQdz9W198umDw",
+      "uploadDate": "2026-10-13",
+      "embeddable": true,
+      "synopsis": "Set against South Korea's rapidly changing red-light districts from the 1970s onward, 17-year-old Young-eun is trapped in the violent, exploitative world of sex work. Across decades of hardship and fleeting tenderness, the film traces her endurance and the grim social history surrounding her.",
+      "whyRecommended": "An unflinching work of Korean social realism from legendary director Im Kwon-taek, anchored by Shin Eun-kyung's award-winning performance.",
+      "aiStatus": "human",
+      "aiReason": "Verified 1997 South Korean feature directed by Im Kwon-taek and officially preserved by the Korean Film Archive with no AI signals.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "kmdb.or.kr",
+        "wikipedia.org",
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "oftIJ_o1qeE",
+      "title": "Obuja",
+      "releaseYear": 1958,
+      "durationMin": 108,
+      "lengthSeconds": 6504,
+      "collection": "asian",
+      "genres": [
+        "Comedy",
+        "Romance",
+        "Drama"
+      ],
+      "language": "Korean",
+      "subtitles": "English subs",
+      "director": "Gwon Yeong-sun",
+      "channel": "한국고전영화 Korean Classic Film",
+      "channelId": "UCvH6u_Qzn5RQdz9W198umDw",
+      "uploadDate": "2026-09-28",
+      "embeddable": true,
+      "synopsis": "A cheerful widower father and his four sons—named Yeong, Ung, Ho, and Geol—live harmoniously together until each brother falls in love one by one. Their parallel courtships and comic misunderstandings build toward a celebratory joint wedding.",
+      "whyRecommended": "A charming 1950s Korean family comedy showcasing classic comic ensemble legends Kim Hee-kap and Koo Bong-seo in an official 4K archive transfer.",
+      "aiStatus": "human",
+      "aiReason": "Verified 1958 South Korean classic directed by Gwon Yeong-sun and scanned in 4K by the Korean Film Archive with original print wear intact and no AI signals.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "kmdb.or.kr",
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "_1qpiMzEvrA",
+      "title": "The Gingko Bed",
+      "releaseYear": 1996,
+      "durationMin": 88,
+      "lengthSeconds": 5272,
+      "collection": "asian",
+      "genres": [
+        "Fantasy",
+        "Romance",
+        "Horror"
+      ],
+      "language": "Korean",
+      "subtitles": "English subs",
+      "director": "Kang Je-gyu",
+      "channel": "한국고전영화 Korean Classic Film",
+      "channelId": "UCvH6u_Qzn5RQdz9W198umDw",
+      "uploadDate": "2026-09-15",
+      "embeddable": true,
+      "synopsis": "A college art instructor acquires an antique wooden bed carved from an ancient gingko tree, awakening a thousand-year-old love triangle involving a princess's trapped spirit and a vengeful general.",
+      "whyRecommended": "Kang Je-gyu's landmark 1996 fantasy-romance blockbuster blends supernatural folklore with pioneering Korean visual effects in a crisp 4K archive restoration.",
+      "aiStatus": "human",
+      "aiReason": "Verified 1996 South Korean studio feature directed by Kang Je-gyu, presented via the Korean Film Archive's traditional 4K archival restoration with no AI disclosure.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "kmdb.or.kr",
+        "wikipedia.org",
+        "koreanfilm.or.kr",
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "1hvYZXU5GGI",
+      "title": "Ah! Baekbeom Kim Ku",
+      "releaseYear": 1960,
+      "durationMin": 144,
+      "lengthSeconds": 8618,
+      "collection": "asian",
+      "genres": [
+        "Historical",
+        "Drama"
+      ],
+      "language": "Korean",
+      "subtitles": "English subs",
+      "director": "Jeon Chang-keun",
+      "channel": "한국고전영화 Korean Classic Film",
+      "channelId": "UCvH6u_Qzn5RQdz9W198umDw",
+      "uploadDate": "2026-08-31",
+      "embeddable": true,
+      "synopsis": "Based on his autobiography, this biographical epic chronicles independence leader Kim Ku's struggle against Japanese colonial rule from the Donghak Peasant Revolution through the Korean Provisional Government in China.",
+      "whyRecommended": "A sweeping 1960 Korean historical biopic starring and directed by Jeon Chang-keun, preserved by the Korean Film Archive.",
+      "aiStatus": "human",
+      "aiReason": "Verified 1960 South Korean historical biopic archived by the Korean Film Archive (KMDb K/00622) with full human production credits and no AI signals.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "kmdb.or.kr",
+        "wikipedia.org",
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "05sUNRYPfXY",
+      "title": "A Neckless Beauty",
+      "releaseYear": 1966,
+      "durationMin": 93,
+      "lengthSeconds": 5596,
+      "collection": "asian",
+      "genres": [
+        "Horror",
+        "Mystery",
+        "Thriller"
+      ],
+      "language": "Korean",
+      "subtitles": "English subs",
+      "director": "Lee Yong-min",
+      "channel": "한국고전영화 Korean Classic Film",
+      "channelId": "UCvH6u_Qzn5RQdz9W198umDw",
+      "uploadDate": "2026-08-17",
+      "embeddable": true,
+      "synopsis": "After a greedy man murders his comrade to steal a hidden cache of Japanese wartime gold, a terrifying bandaged figure returns years later to exact vengeance on the culprits.",
+      "whyRecommended": "An atmospheric 1966 Korean gothic horror-mystery from genre pioneer Lee Yong-min, newly available in 4K via the Korean Film Archive.",
+      "aiStatus": "human",
+      "aiReason": "Verified 1966 South Korean genre film directed by Lee Yong-min and cataloged by the Korean Film Archive (KMDb K/01321) as a traditional 4K archival restoration.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "kmdb.or.kr",
+        "wikipedia.org",
+        "koreafilm.or.kr",
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "_AZ8Td3vx_8",
+      "title": "Night Blues",
+      "releaseYear": 1966,
+      "durationMin": 108,
+      "lengthSeconds": 6505,
+      "collection": "asian",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "language": "Korean",
+      "subtitles": "English subs",
+      "director": "No Pil",
+      "channel": "한국고전영화 Korean Classic Film",
+      "channelId": "UCvH6u_Qzn5RQdz9W198umDw",
+      "uploadDate": "2026-07-27",
+      "embeddable": true,
+      "synopsis": "When a popular male singer marries a club pianist instead of his devoted duet partner, heartbreak, professional decline, and a record executive's sabotage test everyone involved.",
+      "whyRecommended": "A poignant 1966 Korean musical melodrama featuring Golden Age star Choi Moo-ryong, restored in 4K by the Korean Film Archive.",
+      "aiStatus": "human",
+      "aiReason": "Verified 1966 South Korean melodrama directed by No Pil and archived by the Korean Film Archive (KMDb K/01303) with standard 4K archival restoration.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "kmdb.or.kr",
+        "wikipedia.org",
+        "cine21.com",
+        "youtube.com"
       ]
     },
     {
@@ -3145,6 +4135,601 @@ window.MOVIES_DATA = {
       "addedAt": "2026-12-13",
       "lastChecked": "2026-12-13",
       "sources": [
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "bopJV_Xk_Ls",
+      "title": "A Birder's Guide to Everything",
+      "releaseYear": 2013,
+      "durationMin": 86,
+      "lengthSeconds": 5183,
+      "collection": "english_classic",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "Rob Meyer",
+      "channel": "Popcornflix",
+      "channelId": "UCVFYikepF-avelvuIaQ_lHA",
+      "uploadDate": "2024-06-25",
+      "embeddable": true,
+      "synopsis": "On the eve of his father's remarriage, a 15-year-old birding obsessive leads his best friends on a chaotic road trip across Connecticut to prove he spotted an extinct duck.",
+      "whyRecommended": "A charming, sweet-natured coming-of-age road comedy lifted by Kodi Smit-McPhee, Alex Wolff, and Ben Kingsley.",
+      "aiStatus": "human",
+      "aiReason": "Verified 2013 Tribeca-premiering indie comedy-drama directed by Rob Meyer starring Kodi Smit-McPhee, Alex Wolff, and Ben Kingsley, officially streamed on Popcornflix.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "wikipedia.org",
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "NG4UEfI2qes",
+      "title": "Fever",
+      "releaseYear": 1999,
+      "durationMin": 89,
+      "lengthSeconds": 5317,
+      "collection": "english_classic",
+      "genres": [
+        "Thriller",
+        "Mystery",
+        "Drama"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "Alex Winter",
+      "channel": "Popcornflix",
+      "channelId": "UCVFYikepF-avelvuIaQ_lHA",
+      "uploadDate": "2024-06-18",
+      "embeddable": true,
+      "synopsis": "After moving into a gritty Brooklyn tenement where his landlord is brutally murdered, a struggling artist spirals into paranoia while investigating the enigmatic tenant upstairs.",
+      "whyRecommended": "Alex Winter crafts a claustrophobic, Polanski-tinged 1990s urban thriller led by an intense performance from Henry Thomas.",
+      "aiStatus": "human",
+      "aiReason": "Verified 1999 Cannes-premiering psychological thriller written and directed by Alex Winter starring Henry Thomas and Teri Hatcher, streamed on Popcornflix.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "wikipedia.org",
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "wgBnLO4Pnb0",
+      "title": "Saturn 3",
+      "releaseYear": 1980,
+      "durationMin": 87,
+      "lengthSeconds": 5231,
+      "collection": "english_classic",
+      "genres": [
+        "Sci-Fi",
+        "Thriller",
+        "Horror"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "Stanley Donen",
+      "channel": "Popcornflix",
+      "channelId": "UCVFYikepF-avelvuIaQ_lHA",
+      "uploadDate": "2024-06-11",
+      "embeddable": true,
+      "synopsis": "Two researchers living in peaceful isolation on a moon of Saturn are terrorized when an unstable Earth official arrives with Hector, a towering, homicidal prototype robot.",
+      "whyRecommended": "A delightfully eccentric 1980 sci-fi cult classic featuring memorable practical robot design and star turns from Kirk Douglas, Farrah Fawcett, and Harvey Keitel.",
+      "aiStatus": "human",
+      "aiReason": "Verified 1980 British science-fiction thriller directed by Stanley Donen starring Kirk Douglas, Farrah Fawcett, and Harvey Keitel, streamed on Popcornflix.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "wikipedia.org",
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "ra0vF8YSvps",
+      "title": "Rendel: Dark Vengeance",
+      "releaseYear": 2017,
+      "durationMin": 105,
+      "lengthSeconds": 6324,
+      "collection": "english_classic",
+      "genres": [
+        "Action",
+        "Thriller"
+      ],
+      "language": "Finnish, English",
+      "subtitles": "Unverified",
+      "director": "Jesse Haaja",
+      "channel": "Popcornflix",
+      "channelId": "UCVFYikepF-avelvuIaQ_lHA",
+      "uploadDate": "2024-06-04",
+      "embeddable": true,
+      "synopsis": "In Finland's first full-length superhero movie, a masked vigilante driven by personal tragedy wages a brutal one-man war against a ruthless pharmaceutical crime syndicate called VALA.",
+      "whyRecommended": "A gritty, dark Nordic vigilante action film notable as Finland's first homegrown superhero feature.",
+      "aiStatus": "human",
+      "aiReason": "Verified 2017 Finnish indie superhero feature written and directed by Jesse Haaja, officially distributed on Popcornflix with no AI generation signals.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "wikipedia.org",
+        "screenanarchy.com",
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "oOzODYq1i1A",
+      "title": "Hijack",
+      "releaseYear": 1998,
+      "durationMin": 91,
+      "lengthSeconds": 5430,
+      "collection": "english_classic",
+      "genres": [
+        "Action",
+        "Thriller"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "Worth Keeter",
+      "channel": "Popcornflix",
+      "channelId": "UCVFYikepF-avelvuIaQ_lHA",
+      "uploadDate": "2024-05-31",
+      "embeddable": true,
+      "synopsis": "When an armed militia seizes a passenger train carrying a U.S. senator and plants a nuclear device on board, a lone government operative fights to save the hostages.",
+      "whyRecommended": "A classic late-1990s direct-to-video train-hijacking action thriller featuring dependable genre veterans Jeff Fahey and Ernie Hudson.",
+      "aiStatus": "human",
+      "aiReason": "Verified 1998 American action-thriller directed by Worth Keeter starring Jeff Fahey and Ernie Hudson, officially distributed on Popcornflix.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "tvguide.com",
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "B7RsU9_DTfU",
+      "title": "Knightriders",
+      "releaseYear": 1981,
+      "durationMin": 147,
+      "lengthSeconds": 8792,
+      "collection": "english_classic",
+      "genres": [
+        "Drama",
+        "Action"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "George A. Romero",
+      "channel": "Popcornflix",
+      "channelId": "UCVFYikepF-avelvuIaQ_lHA",
+      "uploadDate": "2024-05-28",
+      "embeddable": true,
+      "synopsis": "A traveling troupe of modern-day Renaissance fair performers jousts on motorcycles under a strict Arthurian code of honor, even as commercial pressures threaten to tear them apart.",
+      "whyRecommended": "One of George A. Romero's most personal and ambitious non-horror works, anchored by a magnetic early starring turn from Ed Harris.",
+      "aiStatus": "human",
+      "aiReason": "Verified 1981 American theatrical drama written and directed by George A. Romero starring Ed Harris, officially distributed on Popcornflix.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "wikipedia.org",
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "eXPFCTYqCag",
+      "title": "Halo 4: Forward Unto Dawn",
+      "releaseYear": 2012,
+      "durationMin": 91,
+      "lengthSeconds": 5483,
+      "collection": "english_classic",
+      "genres": [
+        "Sci-Fi",
+        "Action"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "Stewart Hendler",
+      "channel": "Popcornflix",
+      "channelId": "UCVFYikepF-avelvuIaQ_lHA",
+      "uploadDate": "2024-05-21",
+      "embeddable": true,
+      "synopsis": "When the alien Covenant launches a sudden assault on an elite UNSC military academy, conflicted cadet Thomas Lasky must find his courage alongside supersoldier Master Chief to survive.",
+      "whyRecommended": "A high-production-value live-action sci-fi war drama that stands out as one of the strongest video game adaptations of its era.",
+      "aiStatus": "human",
+      "aiReason": "Verified 2012 live-action Microsoft Studios / 343 Industries feature cut directed by Stewart Hendler, distributed commercially as a movie and streamed on Popcornflix.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "wikipedia.org",
+        "rottentomatoes.com",
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "RNhrBGZZ_Tc",
+      "title": "Fallout",
+      "releaseYear": 1999,
+      "durationMin": 95,
+      "lengthSeconds": 5694,
+      "collection": "english_classic",
+      "genres": [
+        "Action",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "Rodney McDonald",
+      "channel": "Popcornflix",
+      "channelId": "UCVFYikepF-avelvuIaQ_lHA",
+      "uploadDate": "2024-05-14",
+      "embeddable": true,
+      "synopsis": "A joint American-Russian orbital space station is hijacked by a rogue cosmonaut and his terrorist faction, who threaten to detonate nuclear weapons on Earth. Retired test pilot J.J. Hendricks must lead a desperate mission to stop them.",
+      "whyRecommended": "A brisk late-90s space-station action thriller featuring Daniel Baldwin and Frank Zagarino in a classic high-stakes hostage scenario.",
+      "aiStatus": "human",
+      "aiReason": "Verified 1999 human-made live-action feature film directed by Rodney McDonald and distributed on Popcornflix with no synthetic disclosure or AI signals.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "wikipedia.org",
+        "mubi.com",
+        "rottentomatoes.com",
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "paIAWYmmRb4",
+      "title": "Eyes of a Witness",
+      "releaseYear": 1991,
+      "durationMin": 95,
+      "lengthSeconds": 5681,
+      "collection": "english_classic",
+      "genres": [
+        "Thriller",
+        "Mystery",
+        "Drama"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "Peter R. Hunt",
+      "channel": "Popcornflix",
+      "channelId": "UCVFYikepF-avelvuIaQ_lHA",
+      "uploadDate": "2024-05-07",
+      "embeddable": true,
+      "synopsis": "While visiting his doctor daughter in Kenya to persuade her to return home, an abrasive American businessman is framed for murder amid local poaching violence. To prove his innocence, he must rely on a fearful young Maasai boy who witnessed the crime.",
+      "whyRecommended": "Directed by James Bond veteran Peter R. Hunt, this tense 1991 mystery thriller pairs Daniel J. Travanti and Jennifer Grey against striking Kenyan locations.",
+      "aiStatus": "human",
+      "aiReason": "Verified 1991 human-made television thriller directed by Peter R. Hunt and distributed on Popcornflix with no synthetic disclosure or AI signals.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "apple.com",
+        "blu-ray.com",
+        "tubitv.com",
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "LE2NLUd92sQ",
+      "title": "Fugitive Rage",
+      "releaseYear": 1996,
+      "durationMin": 84,
+      "lengthSeconds": 5053,
+      "collection": "english_classic",
+      "genres": [
+        "Action",
+        "Thriller"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "Fred Olen Ray",
+      "channel": "Popcornflix",
+      "channelId": "UCVFYikepF-avelvuIaQ_lHA",
+      "uploadDate": "2024-05-03",
+      "embeddable": true,
+      "synopsis": "After shooting the mobster acquitted of murdering her younger sister in open court, a woman is sent to prison where she bonds with a tough fellow inmate. Federal agents later offer her freedom in exchange for going undercover to bring down the crime boss.",
+      "whyRecommended": "A quintessential 1990s B-movie action thriller from prolific indie filmmaker Fred Olen Ray blending women-in-prison drama with revenge intrigue.",
+      "aiStatus": "human",
+      "aiReason": "Verified 1996 human-made direct-to-video action film directed by Fred Olen Ray and licensed to Popcornflix with no AI signals.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "wikipedia.org",
+        "rottentomatoes.com",
+        "primevideo.com",
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "lfxmhvRHzkI",
+      "title": "Nightmare at the End of the Hall",
+      "releaseYear": 2008,
+      "durationMin": 90,
+      "lengthSeconds": 5386,
+      "collection": "english_classic",
+      "genres": [
+        "Horror",
+        "Thriller",
+        "Mystery"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "George Mendeluk",
+      "channel": "Popcornflix",
+      "channelId": "UCVFYikepF-avelvuIaQ_lHA",
+      "uploadDate": "2024-04-30",
+      "embeddable": true,
+      "synopsis": "Bestselling novelist Courtney Snow returns as an artist-in-residence to the elite boarding school where her best friend died by suicide years earlier. Eerie encounters with a student who uncannily resembles her late friend leave Courtney questioning whether she is haunted or losing her mind.",
+      "whyRecommended": "An atmospheric Lifetime supernatural thriller anchored by Sara Rue in a gothic boarding-school mystery.",
+      "aiStatus": "human",
+      "aiReason": "Verified 2008 human-made Canadian television thriller directed by George Mendeluk and distributed via Popcornflix with no AI signals.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "wikipedia.org",
+        "justwatch.com",
+        "primevideo.com",
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "_9uzCpsANQs",
+      "title": "Lair",
+      "releaseYear": 2021,
+      "durationMin": 90,
+      "lengthSeconds": 5383,
+      "collection": "english_classic",
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "Adam Ethan Crow",
+      "channel": "Popcornflix",
+      "channelId": "UCVFYikepF-avelvuIaQ_lHA",
+      "uploadDate": "2024-04-23",
+      "embeddable": true,
+      "synopsis": "When his friend Ben is accused of murder and insists a demonic force possessed him, skeptical occult debunker Steven Caramore investigates the claim. His inquiry triggers a chain of sinister events that traps an unsuspecting family in a terrifying battle for survival.",
+      "whyRecommended": "A modern indie possession horror film featuring Corey Johnson and Oded Fehr that puts a grounded, skeptical twist on haunted-apartment terror.",
+      "aiStatus": "human",
+      "aiReason": "Verified 2021 human-made independent horror feature written and directed by Adam Ethan Crow and uploaded by Popcornflix with no AI signals.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "cineamo.com",
+        "cinepunx.com",
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "QRqB4T28fuU",
+      "title": "Preservation",
+      "releaseYear": 2014,
+      "durationMin": 79,
+      "lengthSeconds": 4756,
+      "collection": "english_classic",
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "Christopher Denham",
+      "channel": "Popcornflix",
+      "channelId": "UCVFYikepF-avelvuIaQ_lHA",
+      "uploadDate": "2024-04-21",
+      "embeddable": true,
+      "synopsis": "A married couple's weekend hunting trip in a closed nature preserve with the husband's military-veteran brother turns into a nightmare when their gear vanishes. Pursued by masked assailants in the wilderness, the trio must fight to survive.",
+      "whyRecommended": "A taut survivalist horror-thriller directed by Christopher Denham and featuring a gripping performance by Pablo Schreiber.",
+      "aiStatus": "human",
+      "aiReason": "Verified 2014 human-made independent horror thriller directed by Christopher Denham and distributed on Popcornflix with no AI signals.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "wikipedia.org",
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "oWMJSl_ARSA",
+      "title": "The Canterville Ghost",
+      "releaseYear": 1996,
+      "durationMin": 92,
+      "lengthSeconds": 5503,
+      "collection": "english_classic",
+      "genres": [
+        "Fantasy",
+        "Comedy",
+        "Mystery"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "Sydney Macartney",
+      "channel": "Popcornflix",
+      "channelId": "UCVFYikepF-avelvuIaQ_lHA",
+      "uploadDate": "2024-04-09",
+      "embeddable": true,
+      "synopsis": "In this adaptation of Oscar Wilde's classic story, a pragmatic American family moves into an English castle haunted by the centuries-old spirit of Sir Simon de Canterville. While the family refuses to be frightened, their teenage daughter seeks to help the tormented ghost find peace.",
+      "whyRecommended": "Patrick Stewart and Neve Campbell bring charm and heart to this witty 1996 television adaptation of Oscar Wilde's beloved ghost story.",
+      "aiStatus": "human",
+      "aiReason": "Verified 1996 human-made television film directed by Sydney Macartney and distributed by Popcornflix with no synthetic disclosure or AI signals.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "wikipedia.org",
+        "warped-perspective.com",
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "3sZpzJLmtFs",
+      "title": "The Ranger, the Cook and a Hole in the Sky",
+      "releaseYear": 1995,
+      "durationMin": 93,
+      "lengthSeconds": 5575,
+      "collection": "english_classic",
+      "genres": [
+        "Drama",
+        "Historical"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "John Kent Harrison",
+      "channel": "Popcornflix",
+      "channelId": "UCVFYikepF-avelvuIaQ_lHA",
+      "uploadDate": "2024-04-02",
+      "embeddable": true,
+      "synopsis": "In the rugged Montana wilderness of 1919, a cocky teenage forestry recruit takes a summer job with the U.S. Forest Service. Under the tough guidance of a veteran ranger, he learns hard lessons about grit, perseverance, and coming of age.",
+      "whyRecommended": "Adapted from Norman Maclean's semi-autobiographical novella, this warm 1995 period drama pairs Sam Elliott and Jerry O'Connell in a memorable mentorship story.",
+      "aiStatus": "human",
+      "aiReason": "Verified 1995 human-made television drama directed by John Kent Harrison and distributed by Popcornflix with no AI signals.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "wikipedia.org",
+        "rottentomatoes.com",
+        "tvinsider.com",
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "Mox7rlraJ88",
+      "title": "Gulliver's Travels",
+      "releaseYear": 1939,
+      "durationMin": 76,
+      "lengthSeconds": 4587,
+      "collection": "english_classic",
+      "genres": [
+        "Animation",
+        "Fantasy",
+        "Comedy"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "Dave Fleischer",
+      "channel": "Public Domain Movies",
+      "channelId": "UCTeNZL-qNpXaMMda964Ez2g",
+      "uploadDate": "2017-09-06",
+      "embeddable": true,
+      "synopsis": "Shipwrecked sailor Lemuel Gulliver washes ashore on the island of Lilliput, where the tiny inhabitants initially fear him as a giant. He soon becomes embroiled in mediating a comical war between Lilliput and neighboring Blefuscu sparked by an argument over a wedding song.",
+      "whyRecommended": "A landmark 1939 Technicolor animated feature from Fleischer Studios and the second American theatrical animated feature film ever produced.",
+      "aiStatus": "human",
+      "aiReason": "Verified 1939 hand-drawn Technicolor animated feature directed by Dave Fleischer for Fleischer Studios, archived in the public domain with no AI upscaling claims.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "wikipedia.org",
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "C-s0Xuf24Rs",
+      "title": "House on Haunted Hill",
+      "releaseYear": 1959,
+      "durationMin": 75,
+      "lengthSeconds": 4483,
+      "collection": "english_classic",
+      "genres": [
+        "Horror",
+        "Mystery"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "William Castle",
+      "channel": "Public Domain Movies",
+      "channelId": "UCTeNZL-qNpXaMMda964Ez2g",
+      "uploadDate": "2016-12-07",
+      "embeddable": true,
+      "synopsis": "Eccentric millionaire Frederick Loren invites five strangers to spend the night locked inside a notoriously haunted mansion, offering $10,000 to anyone who survives until morning. As midnight strikes, ghostly scares and deadly murder plots turn the party into a sinister trap.",
+      "whyRecommended": "Vincent Price revels in campy menace in William Castle's iconic 1959 public-domain haunted-house classic.",
+      "aiStatus": "human",
+      "aiReason": "Verified 1959 human-made studio horror classic directed by William Castle, uploaded as a black-and-white public domain print with no AI signals.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "wikipedia.org",
+        "rottentomatoes.com",
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "GXP5SyiJBSE",
+      "title": "Nosferatu: A Symphony of Horror",
+      "releaseYear": 1922,
+      "durationMin": 92,
+      "lengthSeconds": 5514,
+      "collection": "english_classic",
+      "genres": [
+        "Horror",
+        "Fantasy"
+      ],
+      "language": "Silent",
+      "subtitles": "Unverified",
+      "director": "F. W. Murnau",
+      "channel": "Public Domain Movies",
+      "channelId": "UCTeNZL-qNpXaMMda964Ez2g",
+      "uploadDate": "2016-12-06",
+      "embeddable": true,
+      "synopsis": "Estate agent Thomas Hutter travels to the Carpathian Mountains to arrange a property sale for the reclusive Count Orlok, only to discover his client is a deadly vampire. When Orlok sails to Germany bringing plague in his wake, Hutter's wife Ellen becomes the only one who can stop him.",
+      "whyRecommended": "F. W. Murnau's haunting 1922 German Expressionist masterpiece remains one of the most influential horror films in cinema history.",
+      "aiStatus": "human",
+      "aiReason": "Verified 1922 human-made German silent horror film directed by F. W. Murnau, uploaded in black and white from public domain archives with no AI signals.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "wikipedia.org",
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "b7948xMbylU",
+      "title": "Detour",
+      "releaseYear": 1945,
+      "durationMin": 68,
+      "lengthSeconds": 4058,
+      "collection": "english_classic",
+      "genres": [
+        "Noir",
+        "Thriller",
+        "Drama"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "Edgar G. Ulmer",
+      "channel": "Public Domain Movies",
+      "channelId": "UCTeNZL-qNpXaMMda964Ez2g",
+      "uploadDate": "2016-11-28",
+      "embeddable": true,
+      "synopsis": "Hitchhiking west to reunite with his girlfriend in Los Angeles, down-on-his-luck nightclub pianist Al Roberts assumes the identity of a driver who unexpectedly dies in the car. His bad luck turns catastrophic when he picks up Vera, a ruthless drifter who sees through his lie and blackmails him.",
+      "whyRecommended": "Selected for the National Film Registry, Edgar G. Ulmer's bleak 1945 Poverty Row thriller is widely celebrated as one of the purest masterpieces of film noir.",
+      "aiStatus": "human",
+      "aiReason": "Verified 1945 human-made Poverty Row film noir directed by Edgar G. Ulmer, uploaded as a public domain print in 2016 with no AI signals or upscaling claims.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-13",
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "wikipedia.org",
+        "rottentomatoes.com",
+        "rogerebert.com",
         "youtube.com"
       ]
     }

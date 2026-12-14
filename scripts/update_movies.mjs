@@ -32,8 +32,8 @@ import {
 } from './lib/youtube_verifier.mjs';
 
 export const MIN_DURATION_MIN = 50;
-export const DEFAULT_MAX_MOVIES = 120;
-export const DEFAULT_SEED_TARGET = 100;
+export const DEFAULT_MAX_MOVIES = 500;
+export const DEFAULT_SEED_TARGET = 200;
 export const DEFAULT_VERIFY_BATCH = 25;
 export const DEFAULT_CLASSIFY_BATCH = 25;
 export const MAX_NEW_PER_WEEKLY_RUN = 15;
@@ -71,6 +71,7 @@ export function parseArgs(argv) {
     skipVerify: false,
     skipDiscovery: false,
     noCommit: false,
+    targetCountSpecified: false,
     targetCount: DEFAULT_SEED_TARGET,
     maxMovies: DEFAULT_MAX_MOVIES,
     batchSize: DEFAULT_CLASSIFY_BATCH,
@@ -88,10 +89,13 @@ export function parseArgs(argv) {
     else if (arg === '--no-commit') opts.noCommit = true;
     else if (arg === '--target-count' && argv[i + 1]) {
       const n = Number.parseInt(argv[++i], 10);
-      if (Number.isFinite(n) && n >= 10 && n <= 300) opts.targetCount = n;
+      if (Number.isFinite(n) && n >= 10 && n <= 1000) {
+        opts.targetCount = n;
+        opts.targetCountSpecified = true;
+      }
     } else if (arg === '--max-movies' && argv[i + 1]) {
       const n = Number.parseInt(argv[++i], 10);
-      if (Number.isFinite(n) && n >= 10 && n <= 300) opts.maxMovies = n;
+      if (Number.isFinite(n) && n >= 10 && n <= 1000) opts.maxMovies = n;
     } else if ((arg === '--batch-size' || arg === '--limit') && argv[i + 1]) {
       const n = Number.parseInt(argv[++i], 10);
       if (Number.isFinite(n) && n >= 1 && n <= 100) opts.batchSize = n;
@@ -836,7 +840,7 @@ export async function main(argv = process.argv.slice(2), overrides = {}) {
     arr.sort((a, b) => (b.uploadDate || '').localeCompare(a.uploadDate || ''));
   }
   const perColCap = opts.seed
-    ? { ai_cinema: 40, asian: Math.ceil(opts.targetCount * 0.65), english_classic: Math.ceil(opts.targetCount * 0.6) }
+    ? { ai_cinema: 100, asian: 200, english_classic: 200 }
     : { ai_cinema: 20, asian: 25, english_classic: 25 };
   const passedRss = [];
   let idx = 0;
@@ -857,11 +861,13 @@ export async function main(argv = process.argv.slice(2), overrides = {}) {
   );
 
   // Step 3: Classify RSS pool via agy in batches
+  const effectiveCap =
+    opts.seed && opts.targetCountSpecified ? opts.targetCount : opts.maxMovies;
   const maxAdd = opts.seed
-    ? Math.max(opts.targetCount - workingData.movies.length, 0)
+    ? Math.max(effectiveCap - workingData.movies.length, 0)
     : MAX_NEW_PER_WEEKLY_RUN;
 
-  if (passedRss.length > 0 && workingData.movies.length < (opts.seed ? opts.targetCount : opts.maxMovies)) {
+  if (passedRss.length > 0 && workingData.movies.length < effectiveCap) {
     try {
       const clsRes = await classifyBatches({
         verifiedCandidates: passedRss,
@@ -871,7 +877,7 @@ export async function main(argv = process.argv.slice(2), overrides = {}) {
         model: opts.model,
         printTimeout: opts.printTimeout,
         data: workingData,
-        maxAdd: opts.seed ? opts.targetCount + 40 : maxAdd,
+        maxAdd,
         warnings: aggregate.warnings,
       });
       aggregate.added.push(...clsRes.added);
@@ -961,8 +967,8 @@ export async function main(argv = process.argv.slice(2), overrides = {}) {
     }
   }
 
-  // Step 5: Select top movies keeping recency & collection balance
-  const cap = opts.seed ? opts.targetCount : opts.maxMovies;
+  // Step 5: Keep movies sorted by recency & balance up to effectiveCap
+  const cap = effectiveCap;
   workingData.movies = selectTopMovies(workingData.movies, cap);
   workingData.lastUpdated = todayIso;
   workingData.maxMovies = opts.maxMovies;
