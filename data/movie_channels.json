@@ -1,0 +1,180 @@
+{
+  "channels": [
+    {
+      "channelId": "UCvH6u_Qzn5RQdz9W198umDw",
+      "name": "Korean Classic Film (KOFA)",
+      "collection": "asian",
+      "defaultLanguage": "Korean",
+      "defaultAiHint": "human",
+      "notes": "Official Korean Film Archive channel hosting restored Korean classics with multi-language subtitles."
+    },
+    {
+      "channelId": "UCE2UHXGOlqotRJgEWl_tiMw",
+      "name": "YOUKU Movie",
+      "collection": "asian",
+      "defaultLanguage": "Mandarin",
+      "defaultAiHint": "human",
+      "notes": "Official YOUKU Movie channel with full Chinese feature films and action/romance releases."
+    },
+    {
+      "channelId": "UCURj-jQd2vi6_BmY6vUrdpg",
+      "name": "Tencent Video Movie (WeTV)",
+      "collection": "asian",
+      "defaultLanguage": "Mandarin",
+      "defaultAiHint": "human",
+      "notes": "Official Tencent Video / WeTV movie channel featuring full-length Chinese web and theatrical films."
+    },
+    {
+      "channelId": "UC8qWVOUymYRt0GhRNmA_d8A",
+      "name": "MGTV Movie",
+      "collection": "asian",
+      "defaultLanguage": "Mandarin",
+      "defaultAiHint": "human",
+      "notes": "Official Mango TV movie channel publishing Chinese full-length films."
+    },
+    {
+      "channelId": "UCZ8ZJNzzIiDQFuGxdGTyWcQ",
+      "name": "iQIYI Movie Theater",
+      "collection": "asian",
+      "defaultLanguage": "Mandarin",
+      "defaultAiHint": "human",
+      "notes": "Official iQIYI Movie Theater channel with full-length Chinese movies and subtitles."
+    },
+    {
+      "channelId": "UCwy7vUQNbyuj8E3_A7VQiEw",
+      "name": "iQIYI Action Movie",
+      "collection": "asian",
+      "defaultLanguage": "Mandarin",
+      "defaultAiHint": "human",
+      "notes": "Official iQIYI Action & Martial Arts movie channel."
+    },
+    {
+      "channelId": "UCUpbgPbDccjoB9PxI-nI7oA",
+      "name": "Wu Tang Collection",
+      "collection": "asian",
+      "defaultLanguage": "Cantonese / Mandarin",
+      "defaultAiHint": "human",
+      "notes": "Curated Hong Kong, Taiwanese, and Chinese martial arts and kung fu feature films."
+    },
+    {
+      "channelId": "UC8n-7kb2RGV7TidMWzHl7EQ",
+      "name": "AsianCrush",
+      "collection": "asian",
+      "defaultLanguage": "Japanese / Korean / Mandarin",
+      "defaultAiHint": "human",
+      "notes": "Official Asian cinema distributor featuring Korean, Japanese, Hong Kong, and Taiwanese films."
+    },
+    {
+      "channelId": "UCkL074VkFaNIJuhRa7TUEEQ",
+      "name": "Midnight Pulp",
+      "collection": "asian",
+      "defaultLanguage": "Japanese / Korean / English",
+      "defaultAiHint": "human",
+      "notes": "Official cult, genre, and Asian action cinema channel."
+    },
+    {
+      "channelId": "UCvE8nyjdQG0_rgx9u3oqadw",
+      "name": "Well Go USA Entertainment",
+      "collection": "asian",
+      "defaultLanguage": "Mandarin / Cantonese / Korean / Japanese",
+      "defaultAiHint": "human",
+      "notes": "Official Asian action and drama distributor (includes trailers and full-length free releases)."
+    },
+    {
+      "channelId": "UCE34fwgW7kWr7tc7YiOWtRw",
+      "name": "PizzaFlix",
+      "collection": "english_classic",
+      "defaultLanguage": "English",
+      "defaultAiHint": "human",
+      "notes": "Long-running archive of public-domain and classic Hollywood full-length movies."
+    },
+    {
+      "channelId": "UCycDFnpMeWzaITQSD1dWsOA",
+      "name": "Cult Cinema Classics",
+      "collection": "english_classic",
+      "defaultLanguage": "English",
+      "defaultAiHint": "human",
+      "notes": "Restored vintage Hollywood noir, sci-fi, westerns, and classic world cinema."
+    },
+    {
+      "channelId": "UC8IHAQMuiJdY6ALuhG7iU8Q",
+      "name": "FilmRise Movies",
+      "collection": "english_classic",
+      "defaultLanguage": "English",
+      "defaultAiHint": "human",
+      "notes": "Official ad-supported full movies channel across drama, thriller, comedy, and classics."
+    },
+    {
+      "channelId": "UCVFYikepF-avelvuIaQ_lHA",
+      "name": "Popcornflix",
+      "collection": "english_classic",
+      "defaultLanguage": "English",
+      "defaultAiHint": "human",
+      "notes": "Official free full-length feature films and studio catalog releases."
+    },
+    {
+      "channelId": "UCpHaAKu74UHvcYCi2g_PvBQ",
+      "name": "Shout! Studios",
+      "collection": "english_classic",
+      "defaultLanguage": "English",
+      "defaultAiHint": "human",
+      "notes": "Official Shout! Studios cult classics, vintage sci-fi, and restored feature releases."
+    },
+    {
+      "channelId": "UCGBzBkV-MinlBvHBzZawfLQ",
+      "name": "Movie Central",
+      "collection": "english_classic",
+      "defaultLanguage": "English",
+      "defaultAiHint": "human",
+      "notes": "Official full-length independent and studio movies."
+    },
+    {
+      "channelId": "UC2u3R3pjOiPZu4LtTlKkxdw",
+      "name": "Maverick Movies",
+      "collection": "english_classic",
+      "defaultLanguage": "English",
+      "defaultAiHint": "human",
+      "notes": "Official distributor of full-length thriller, action, and drama movies."
+    },
+    {
+      "channelId": "UCXqF4IGvE6dKsbqAB7UM3gw",
+      "name": "CineVault Classics",
+      "collection": "english_classic",
+      "defaultLanguage": "English",
+      "defaultAiHint": "human",
+      "notes": "Classic Hollywood films, film noir, and restored vintage cinema."
+    },
+    {
+      "channelId": "UCTeNZL-qNpXaMMda964Ez2g",
+      "name": "Public Domain Movies",
+      "collection": "english_classic",
+      "defaultLanguage": "English",
+      "defaultAiHint": "human",
+      "notes": "Restored classic English public-domain feature films."
+    },
+    {
+      "channelId": "UCHi9aY-Fv7rvllbCCA78W3Q",
+      "name": "Full Moon Features",
+      "collection": "english_classic",
+      "defaultLanguage": "English",
+      "defaultAiHint": "human",
+      "notes": "Official indie genre and sci-fi/horror studio channel."
+    },
+    {
+      "channelId": "UCIFmc9vba0lq8yv_bDBftbw",
+      "name": "SpaceAICinema",
+      "collection": "ai_cinema",
+      "defaultLanguage": "English",
+      "defaultAiHint": "ai_generated",
+      "notes": "Feature-length AI-generated sci-fi and space adventure films."
+    },
+    {
+      "channelId": "UCkhyoJiqwsMhAceefN3jDLA",
+      "name": "Zyvora Films",
+      "collection": "ai_cinema",
+      "defaultLanguage": "English",
+      "defaultAiHint": "ai_generated",
+      "notes": "Feature-length AI-generated narrative drama and sci-fi films."
+    }
+  ]
+}

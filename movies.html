@@ -1,0 +1,1221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Curated YouTube Movies — Asian Cinema, English Classics &amp; AI Cinema</title>
+  <meta name="description" content="A HackerTube-inspired curated catalog of verified full-length YouTube movies (>= 50 minutes), focused on Asian cinema, English classics, and AI-generated cinema." />
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #1e293b;
+      --card-hover: #243449;
+      --border: #334155;
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --human: #34d399;
+      --human-soft: rgba(52, 211, 153, 0.14);
+      --ai: #c084fc;
+      --ai-soft: rgba(192, 132, 252, 0.16);
+      --assisted: #fbbf24;
+      --assisted-soft: rgba(251, 191, 36, 0.15);
+      --unknown: #94a3b8;
+      --unknown-soft: rgba(148, 163, 184, 0.14);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+      padding: 2rem 1.25rem 3.5rem;
+    }
+
+    main {
+      max-width: 1220px;
+      margin: 0 auto;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 1.5rem;
+    }
+
+    header h1 {
+      font-size: 2.25rem;
+      color: var(--accent);
+      margin-bottom: 0.4rem;
+    }
+
+    header p {
+      color: var(--muted);
+      font-size: 1.02rem;
+      max-width: 760px;
+      margin: 0 auto;
+    }
+
+    .stats-bar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.65rem;
+      margin-top: 0.9rem;
+      font-size: 0.84rem;
+    }
+
+    .stat-pill {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 0.25rem 0.75rem;
+      color: var(--muted);
+    }
+
+    .stat-pill strong {
+      color: var(--text);
+    }
+
+    .stat-pill.human strong { color: var(--human); }
+    .stat-pill.ai strong { color: var(--ai); }
+    .stat-pill.assisted strong { color: var(--assisted); }
+    .stat-pill.updated strong { color: var(--accent); }
+
+    /* ---------- Sticky Filter & Controls Bar ---------- */
+    .toolbar {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: linear-gradient(var(--bg) 88%, rgba(15, 23, 42, 0.85) 95%, transparent);
+      padding: 0.75rem 0 1rem;
+      margin-bottom: 1.25rem;
+    }
+
+    .toolbar-panel {
+      background: rgba(30, 41, 59, 0.94);
+      backdrop-filter: blur(8px);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 0.9rem 1rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+    }
+
+    .toolbar-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .search-wrap {
+      position: relative;
+      flex: 1 1 260px;
+      min-width: 210px;
+    }
+
+    .search-input {
+      width: 100%;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      color: var(--text);
+      font: inherit;
+      font-size: 0.92rem;
+      padding: 0.48rem 2.2rem 0.48rem 0.75rem;
+    }
+
+    .search-input:focus {
+      outline: 2px solid rgba(56, 189, 248, 0.45);
+      border-color: var(--accent);
+    }
+
+    .kbd-hint {
+      position: absolute;
+      right: 0.55rem;
+      top: 50%;
+      transform: translateY(-50%);
+      font-size: 0.72rem;
+      color: var(--muted);
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      padding: 0.05rem 0.35rem;
+      pointer-events: none;
+    }
+
+    select.ctrl-select {
+      background: var(--bg);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      font: inherit;
+      font-size: 0.86rem;
+      padding: 0.46rem 0.65rem;
+      cursor: pointer;
+    }
+
+    .btn, .pill-btn {
+      font: inherit;
+      font-size: 0.83rem;
+      background: var(--bg);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 0.34rem 0.78rem;
+      cursor: pointer;
+      transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+      white-space: nowrap;
+    }
+
+    .btn {
+      border-radius: 8px;
+      padding: 0.45rem 0.78rem;
+    }
+
+    .btn:hover, .pill-btn:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    .pill-btn.active, .btn.active {
+      background: rgba(56, 189, 248, 0.18);
+      border-color: var(--accent);
+      color: var(--accent);
+      font-weight: 600;
+    }
+
+    .pill-btn[data-ai="human"].active {
+      background: var(--human-soft);
+      border-color: var(--human);
+      color: var(--human);
+    }
+
+    .pill-btn[data-ai="ai_generated"].active {
+      background: var(--ai-soft);
+      border-color: var(--ai);
+      color: var(--ai);
+    }
+
+    .pill-btn[data-ai="ai_assisted"].active {
+      background: var(--assisted-soft);
+      border-color: var(--assisted);
+      color: var(--assisted);
+    }
+
+    .group-label {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+      margin-right: 0.15rem;
+    }
+
+    .divider {
+      width: 1px;
+      height: 20px;
+      background: var(--border);
+      margin: 0 0.25rem;
+    }
+
+    .results-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-bottom: 0.9rem;
+      font-size: 0.86rem;
+      color: var(--muted);
+    }
+
+    /* ---------- Movie Card Grid ---------- */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
+      gap: 1.15rem;
+    }
+
+    .movie-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.15s ease, border-color 0.15s ease, background-color 0.15s ease;
+    }
+
+    .movie-card:hover {
+      background: var(--card-hover);
+      border-color: #475569;
+    }
+
+    .movie-card.kbd-focus {
+      outline: 2px solid var(--accent);
+      outline-offset: 2px;
+    }
+
+    .movie-card.is-watched {
+      opacity: 0.76;
+    }
+
+    .thumb-wrap {
+      position: relative;
+      aspect-ratio: 16 / 9;
+      background: #020617;
+      cursor: pointer;
+      overflow: hidden;
+    }
+
+    .thumb-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.25s ease;
+    }
+
+    .thumb-wrap:hover img {
+      transform: scale(1.03);
+    }
+
+    .thumb-play {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: rgba(2, 6, 23, 0.25);
+      opacity: 0;
+      transition: opacity 0.15s ease;
+    }
+
+    .thumb-wrap:hover .thumb-play {
+      opacity: 1;
+    }
+
+    .play-circle {
+      width: 52px;
+      height: 52px;
+      border-radius: 50%;
+      background: rgba(15, 23, 42, 0.88);
+      border: 2px solid var(--accent);
+      color: var(--accent);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.2rem;
+      padding-left: 3px;
+    }
+
+    .badge-ai {
+      position: absolute;
+      top: 0.55rem;
+      left: 0.55rem;
+      font-size: 0.73rem;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      padding: 0.2rem 0.55rem;
+      border-radius: 6px;
+      backdrop-filter: blur(6px);
+      border: 1px solid transparent;
+    }
+
+    .badge-ai.human {
+      background: rgba(15, 23, 42, 0.85);
+      color: var(--human);
+      border-color: rgba(52, 211, 153, 0.45);
+    }
+
+    .badge-ai.ai_generated {
+      background: rgba(24, 14, 42, 0.9);
+      color: var(--ai);
+      border-color: rgba(192, 132, 252, 0.65);
+    }
+
+    .badge-ai.ai_assisted {
+      background: rgba(34, 24, 10, 0.88);
+      color: var(--assisted);
+      border-color: rgba(251, 191, 36, 0.55);
+    }
+
+    .badge-ai.unknown {
+      background: rgba(15, 23, 42, 0.86);
+      color: var(--unknown);
+      border-color: rgba(148, 163, 184, 0.45);
+    }
+
+    .badge-runtime {
+      position: absolute;
+      bottom: 0.55rem;
+      right: 0.55rem;
+      background: rgba(2, 6, 23, 0.86);
+      color: #f8fafc;
+      font-size: 0.76rem;
+      font-weight: 600;
+      font-variant-numeric: tabular-nums;
+      padding: 0.16rem 0.48rem;
+      border-radius: 5px;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+    }
+
+    .card-body {
+      padding: 0.95rem 1rem 0.85rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+      flex: 1;
+    }
+
+    .card-title-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 0.5rem;
+    }
+
+    .card-title {
+      font-size: 1.04rem;
+      font-weight: 700;
+      color: var(--text);
+      line-height: 1.32;
+      cursor: pointer;
+    }
+
+    .card-title:hover {
+      color: var(--accent);
+    }
+
+    .year-chip {
+      font-size: 0.76rem;
+      color: var(--muted);
+      border: 1px solid var(--border);
+      border-radius: 5px;
+      padding: 0.08rem 0.4rem;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .card-submeta {
+      font-size: 0.8rem;
+      color: var(--muted);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.35rem 0.65rem;
+    }
+
+    .tag-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.35rem;
+    }
+
+    .tag {
+      font-size: 0.72rem;
+      background: rgba(15, 23, 42, 0.65);
+      border: 1px solid var(--border);
+      color: var(--muted);
+      border-radius: 5px;
+      padding: 0.1rem 0.45rem;
+    }
+
+    .tag.col-asian { color: #7dd3fc; border-color: rgba(56, 189, 248, 0.3); }
+    .tag.col-english_classic { color: #fde68a; border-color: rgba(251, 191, 36, 0.3); }
+    .tag.col-ai_cinema { color: #e9d5ff; border-color: rgba(192, 132, 252, 0.38); }
+
+    .synopsis {
+      font-size: 0.87rem;
+      color: #cbd5e1;
+      display: -webkit-box;
+      -webkit-line-clamp: 3;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    .ai-note {
+      font-size: 0.77rem;
+      color: var(--muted);
+      background: rgba(15, 23, 42, 0.55);
+      border-left: 2px solid var(--border);
+      padding: 0.3rem 0.55rem;
+      border-radius: 0 6px 6px 0;
+    }
+
+    .ai-note.human { border-left-color: var(--human); }
+    .ai-note.ai_generated { border-left-color: var(--ai); }
+    .ai-note.ai_assisted { border-left-color: var(--assisted); }
+
+    .card-actions {
+      margin-top: auto;
+      padding-top: 0.55rem;
+      border-top: 1px solid rgba(51, 65, 85, 0.65);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.4rem;
+    }
+
+    .act-btn {
+      font: inherit;
+      font-size: 0.78rem;
+      background: var(--bg);
+      color: var(--muted);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 0.3rem 0.58rem;
+      cursor: pointer;
+    }
+
+    .act-btn:hover {
+      color: var(--text);
+      border-color: var(--accent);
+    }
+
+    .act-btn.primary {
+      background: rgba(56, 189, 248, 0.16);
+      color: var(--accent);
+      border-color: rgba(56, 189, 248, 0.45);
+      font-weight: 600;
+    }
+
+    .act-btn.on {
+      background: var(--human-soft);
+      color: var(--human);
+      border-color: rgba(52, 211, 153, 0.45);
+    }
+
+    .act-btn.fav.on {
+      background: var(--assisted-soft);
+      color: var(--assisted);
+      border-color: rgba(251, 191, 36, 0.45);
+    }
+
+    .empty-state {
+      text-align: center;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 2.5rem 1.25rem;
+      color: var(--muted);
+    }
+
+    /* ---------- Modal Player ---------- */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 50;
+      background: rgba(2, 6, 23, 0.85);
+      backdrop-filter: blur(4px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 1.25rem;
+    }
+
+    .modal-backdrop[hidden] {
+      display: none !important;
+    }
+
+    .modal-dialog {
+      width: 100%;
+      max-width: 960px;
+      max-height: 92vh;
+      overflow-y: auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 1.1rem 1.25rem 1.35rem;
+    }
+
+    .modal-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 1rem;
+      margin-bottom: 0.85rem;
+    }
+
+    .modal-head h2 {
+      font-size: 1.25rem;
+      color: var(--text);
+    }
+
+    .modal-close {
+      font: inherit;
+      background: var(--bg);
+      color: var(--muted);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 0.3rem 0.7rem;
+      cursor: pointer;
+    }
+
+    .modal-close:hover {
+      color: var(--text);
+      border-color: var(--accent);
+    }
+
+    .player-frame-wrap {
+      position: relative;
+      aspect-ratio: 16 / 9;
+      background: #020617;
+      border-radius: 10px;
+      overflow: hidden;
+      margin-bottom: 0.95rem;
+      border: 1px solid var(--border);
+    }
+
+    .player-frame-wrap iframe {
+      width: 100%;
+      height: 100%;
+      border: none;
+    }
+
+    .no-embed-box {
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 1.5rem;
+      gap: 0.8rem;
+      color: var(--muted);
+    }
+
+    .modal-details {
+      display: flex;
+      flex-direction: column;
+      gap: 0.55rem;
+      font-size: 0.92rem;
+    }
+
+    .modal-footer {
+      margin-top: 0.75rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 2.5rem;
+      color: var(--muted);
+      font-size: 0.82rem;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Curated YouTube Movies</h1>
+      <p>
+        HackerTube-style algorithm-free film catalog — every film is verified live on YouTube,
+        strictly &ge; 50 minutes long, and explicitly labeled Human-Made, AI-Generated, or AI-Remastered.
+      </p>
+      <div class="stats-bar" id="stats-bar"></div>
+    </header>
+
+    <section class="toolbar" aria-label="Movie filters and controls">
+      <div class="toolbar-panel">
+        <div class="toolbar-row">
+          <div class="search-wrap">
+            <input
+              id="search-input"
+              class="search-input"
+              type="search"
+              placeholder="Search title, director, channel, language, synopsis..."
+              aria-label="Search movies"
+            />
+            <span class="kbd-hint">/</span>
+          </div>
+
+          <select id="genre-select" class="ctrl-select" aria-label="Filter by genre">
+            <option value="all">All Genres</option>
+          </select>
+
+          <select id="runtime-select" class="ctrl-select" aria-label="Filter by runtime">
+            <option value="all">Runtime: All (&ge; 50m)</option>
+            <option value="50-90">50–90 min</option>
+            <option value="90-120">90–120 min</option>
+            <option value="120+">120+ min</option>
+          </select>
+
+          <select id="sort-select" class="ctrl-select" aria-label="Sort movies">
+            <option value="upload_desc">Sort: Newest on YouTube</option>
+            <option value="year_desc">Sort: Release Year (Newest)</option>
+            <option value="year_asc">Sort: Classic Year (Oldest)</option>
+            <option value="duration_desc">Sort: Longest First</option>
+            <option value="duration_asc">Sort: Shortest First (&ge; 50m)</option>
+            <option value="title_asc">Sort: Title (A–Z)</option>
+          </select>
+        </div>
+
+        <div class="toolbar-row" id="collection-pills">
+          <span class="group-label">Collection</span>
+          <button type="button" class="pill-btn active" data-collection="all">All</button>
+          <button type="button" class="pill-btn" data-collection="asian">Asian Cinema</button>
+          <button type="button" class="pill-btn" data-collection="english_classic">English Classics</button>
+          <button type="button" class="pill-btn" data-collection="ai_cinema">AI Cinema</button>
+
+          <span class="divider"></span>
+          <span class="group-label">AI Origin</span>
+          <button type="button" class="pill-btn active" data-ai="all">All</button>
+          <button type="button" class="pill-btn" data-ai="human">Human-Made</button>
+          <button type="button" class="pill-btn" data-ai="ai_generated">AI-Generated</button>
+          <button type="button" class="pill-btn" data-ai="ai_assisted">AI-Remastered</button>
+        </div>
+
+        <div class="toolbar-row">
+          <button type="button" id="btn-midpoint" class="btn active" title="Show neutral ~50% video midpoint frames instead of clickbait thumbnails">
+            Midpoint Thumbnails: ON
+          </button>
+          <button type="button" id="btn-watchlist" class="btn">Watchlist Only (0)</button>
+          <button type="button" id="btn-hide-watched" class="btn">Hide Watched</button>
+          <button type="button" id="btn-random" class="btn">Random Pick</button>
+          <button type="button" id="btn-export" class="btn">Export JSON</button>
+        </div>
+      </div>
+    </section>
+
+    <div class="results-meta" id="results-meta"></div>
+
+    <section class="grid" id="movies-grid" aria-live="polite"></section>
+
+    <footer>
+      State (Watchlist, Watched, Favorites, Thumbnail preference) stays local in your browser &bull;
+      Shortcuts: <code>/</code> search, <code>j</code>/<code>k</code> step cards, <code>Enter</code> play, <code>w</code> watchlist, <code>Esc</code> close
+    </footer>
+  </main>
+
+  <div class="modal-backdrop" id="player-modal" hidden role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-dialog">
+      <div class="modal-head">
+        <div>
+          <h2 id="modal-title"></h2>
+          <div class="card-submeta" id="modal-submeta" style="margin-top: 0.25rem;"></div>
+        </div>
+        <button type="button" id="modal-close" class="modal-close">Close (Esc)</button>
+      </div>
+      <div class="player-frame-wrap" id="modal-player-wrap"></div>
+      <div class="modal-details" id="modal-details"></div>
+      <div class="modal-footer" id="modal-footer"></div>
+    </div>
+  </div>
+
+  <script src="data/movies.js"></script>
+  <script>
+    (function () {
+      const STORAGE_KEY = 'hello_web_movies_state_v1';
+      const DATA = window.MOVIES_DATA || { lastUpdated: '', movies: [], genres: [] };
+      const ALL_MOVIES = (DATA.movies || []).filter((m) => Number(m.durationMin) >= 50);
+
+      function loadLocalState() {
+        try {
+          const parsed = JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}');
+          return {
+            watchlist: Array.isArray(parsed.watchlist) ? parsed.watchlist : [],
+            watched: Array.isArray(parsed.watched) ? parsed.watched : [],
+            favorites: Array.isArray(parsed.favorites) ? parsed.favorites : [],
+            midpointThumbs: parsed.midpointThumbs !== false,
+          };
+        } catch {
+          return { watchlist: [], watched: [], favorites: [], midpointThumbs: true };
+        }
+      }
+
+      const local = loadLocalState();
+      const state = {
+        collection: 'all',
+        aiOrigin: 'all',
+        genre: 'all',
+        runtime: 'all',
+        sort: 'upload_desc',
+        query: '',
+        watchlistOnly: false,
+        hideWatched: false,
+        focusedIdx: -1,
+        filtered: [],
+        openMovie: null,
+      };
+
+      function saveLocalState() {
+        try {
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(local));
+        } catch {
+          // Ignore quota/storage errors in private contexts
+        }
+      }
+
+      function escapeHtml(str) {
+        return String(str || '')
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;')
+          .replace(/'/g, '&#39;');
+      }
+
+      function safeId(id) {
+        return /^[A-Za-z0-9_-]{11}$/.test(String(id || '')) ? id : '';
+      }
+
+      function formatRuntime(min) {
+        const m = Math.round(Number(min) || 0);
+        const h = Math.floor(m / 60);
+        const rem = m % 60;
+        return h > 0 ? `${h}h ${String(rem).padStart(2, '0')}m` : `${m}m`;
+      }
+
+      function aiLabel(status) {
+        if (status === 'ai_generated') return 'AI-Generated';
+        if (status === 'ai_assisted') return 'AI-Remastered';
+        if (status === 'human') return 'Human-Made';
+        return 'Unverified';
+      }
+
+      function collectionLabel(col) {
+        if (col === 'asian') return 'Asian Cinema';
+        if (col === 'english_classic') return 'English Classics';
+        if (col === 'ai_cinema') return 'AI Cinema';
+        return col;
+      }
+
+      function thumbUrl(videoId) {
+        const id = safeId(videoId);
+        if (!id) return '';
+        return local.midpointThumbs
+          ? `https://i.ytimg.com/vi/${id}/2.jpg`
+          : `https://i.ytimg.com/vi/${id}/hqdefault.jpg`;
+      }
+
+      // Populate stats bar and genre dropdown
+      function renderStatsAndGenres() {
+        const counts = { human: 0, ai_generated: 0, ai_assisted: 0, unknown: 0 };
+        const genreSet = new Set();
+        for (const m of ALL_MOVIES) {
+          counts[m.aiStatus] = (counts[m.aiStatus] || 0) + 1;
+          for (const g of m.genres || []) genreSet.add(g);
+        }
+
+        document.getElementById('stats-bar').innerHTML = [
+          `<span class="stat-pill"><strong>${ALL_MOVIES.length}</strong> Verified Movies (&ge; 50m)</span>`,
+          `<span class="stat-pill human"><strong>${counts.human}</strong> Human-Made</span>`,
+          `<span class="stat-pill ai"><strong>${counts.ai_generated}</strong> AI-Generated</span>`,
+          `<span class="stat-pill assisted"><strong>${counts.ai_assisted}</strong> AI-Remastered</span>`,
+          `<span class="stat-pill updated">Updated <strong>${escapeHtml(DATA.lastUpdated || 'N/A')}</strong></span>`,
+        ].join('');
+
+        const genreSel = document.getElementById('genre-select');
+        const sortedGenres = [...genreSet].sort((a, b) => a.localeCompare(b));
+        genreSel.innerHTML =
+          '<option value="all">All Genres</option>' +
+          sortedGenres.map((g) => `<option value="${escapeHtml(g)}">${escapeHtml(g)}</option>`).join('');
+      }
+
+      function applyFiltersAndSort() {
+        const q = state.query.trim().toLowerCase();
+        const watchlistSet = new Set(local.watchlist);
+        const watchedSet = new Set(local.watched);
+
+        const list = ALL_MOVIES.filter((m) => {
+          if (state.collection !== 'all' && m.collection !== state.collection) return false;
+          if (state.aiOrigin !== 'all' && m.aiStatus !== state.aiOrigin) return false;
+          if (state.genre !== 'all' && !(m.genres || []).includes(state.genre)) return false;
+
+          const dur = Number(m.durationMin) || 0;
+          if (state.runtime === '50-90' && (dur < 50 || dur >= 90)) return false;
+          if (state.runtime === '90-120' && (dur < 90 || dur > 120)) return false;
+          if (state.runtime === '120+' && dur <= 120) return false;
+
+          if (state.watchlistOnly && !watchlistSet.has(m.videoId)) return false;
+          if (state.hideWatched && watchedSet.has(m.videoId)) return false;
+
+          if (q) {
+            const hay = [
+              m.title,
+              m.director,
+              m.channel,
+              m.language,
+              m.synopsis,
+              m.whyRecommended,
+              m.aiReason,
+              ...(m.genres || []),
+            ]
+              .join(' ')
+              .toLowerCase();
+            if (!hay.includes(q)) return false;
+          }
+          return true;
+        });
+
+        list.sort((a, b) => {
+          if (state.sort === 'upload_desc') {
+            return (b.uploadDate || '').localeCompare(a.uploadDate || '') || a.title.localeCompare(b.title);
+          }
+          if (state.sort === 'year_desc') {
+            return (b.releaseYear || 0) - (a.releaseYear || 0) || a.title.localeCompare(b.title);
+          }
+          if (state.sort === 'year_asc') {
+            return (a.releaseYear || 9999) - (b.releaseYear || 9999) || a.title.localeCompare(b.title);
+          }
+          if (state.sort === 'duration_desc') {
+            return (b.lengthSeconds || 0) - (a.lengthSeconds || 0);
+          }
+          if (state.sort === 'duration_asc') {
+            return (a.lengthSeconds || 0) - (b.lengthSeconds || 0);
+          }
+          return a.title.localeCompare(b.title);
+        });
+
+        state.filtered = list;
+        if (state.focusedIdx >= list.length) state.focusedIdx = list.length - 1;
+      }
+
+      function renderControls() {
+        const midBtn = document.getElementById('btn-midpoint');
+        midBtn.textContent = `Midpoint Thumbnails: ${local.midpointThumbs ? 'ON' : 'OFF'}`;
+        midBtn.classList.toggle('active', local.midpointThumbs);
+
+        const wlBtn = document.getElementById('btn-watchlist');
+        wlBtn.textContent = `Watchlist Only (${local.watchlist.length})`;
+        wlBtn.classList.toggle('active', state.watchlistOnly);
+
+        const hwBtn = document.getElementById('btn-hide-watched');
+        hwBtn.classList.toggle('active', state.hideWatched);
+      }
+
+      function renderGrid() {
+        applyFiltersAndSort();
+        renderControls();
+
+        const list = state.filtered;
+        document.getElementById('results-meta').innerHTML = `
+          <span>Showing <strong>${list.length}</strong> of ${ALL_MOVIES.length} verified movies</span>
+          <span>Watched: ${local.watched.length} &bull; Favorites: ${local.favorites.length}</span>
+        `;
+
+        const grid = document.getElementById('movies-grid');
+        if (list.length === 0) {
+          grid.innerHTML = `<div class="empty-state" style="grid-column: 1 / -1;">
+            No movies match the current filters. Try clearing your search or resetting AI Origin / Collection filters.
+          </div>`;
+          return;
+        }
+
+        const watchlistSet = new Set(local.watchlist);
+        const watchedSet = new Set(local.watched);
+        const favSet = new Set(local.favorites);
+
+        grid.innerHTML = list
+          .map((m, idx) => {
+            const vid = safeId(m.videoId);
+            const inWl = watchlistSet.has(vid);
+            const isWatched = watchedSet.has(vid);
+            const isFav = favSet.has(vid);
+            const focusCls = idx === state.focusedIdx ? ' kbd-focus' : '';
+            const watchedCls = isWatched ? ' is-watched' : '';
+            const badgeCls = escapeHtml(m.aiStatus || 'unknown');
+            const genresHtml = (m.genres || [])
+              .map((g) => `<span class="tag">${escapeHtml(g)}</span>`)
+              .join('');
+
+            return `
+              <article class="movie-card${focusCls}${watchedCls}" data-idx="${idx}" data-id="${escapeHtml(vid)}">
+                <div class="thumb-wrap" data-action="play" data-id="${escapeHtml(vid)}">
+                  <img
+                    src="${escapeHtml(thumbUrl(vid))}"
+                    alt="${escapeHtml(m.title)}"
+                    loading="lazy"
+                    onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/${escapeHtml(vid)}/hqdefault.jpg';"
+                  />
+                  <div class="thumb-play"><div class="play-circle">&#9654;</div></div>
+                  <span class="badge-ai ${badgeCls}">${escapeHtml(aiLabel(m.aiStatus))}</span>
+                  <span class="badge-runtime">${escapeHtml(formatRuntime(m.durationMin))}</span>
+                </div>
+                <div class="card-body">
+                  <div class="card-title-row">
+                    <h3 class="card-title" data-action="play" data-id="${escapeHtml(vid)}">${escapeHtml(m.title)}</h3>
+                    ${m.releaseYear ? `<span class="year-chip">${escapeHtml(String(m.releaseYear))}</span>` : ''}
+                  </div>
+                  <div class="card-submeta">
+                    <span>${escapeHtml(m.channel || 'YouTube')}</span>
+                    <span>&bull; Uploaded ${escapeHtml(m.uploadDate || '')}</span>
+                    <span>&bull; ${escapeHtml(m.language || '')}${m.subtitles && m.subtitles !== 'Native English' && m.subtitles !== 'Unverified' ? ` (${escapeHtml(m.subtitles)})` : ''}</span>
+                  </div>
+                  <div class="tag-row">
+                    <span class="tag col-${escapeHtml(m.collection)}">${escapeHtml(collectionLabel(m.collection))}</span>
+                    ${genresHtml}
+                  </div>
+                  <p class="synopsis">${escapeHtml(m.synopsis)}</p>
+                  <div class="ai-note ${badgeCls}">${escapeHtml(m.aiReason)}</div>
+                  <div class="card-actions">
+                    <button type="button" class="act-btn primary" data-action="play" data-id="${escapeHtml(vid)}">
+                      ${m.embeddable ? 'Play' : 'Details / YouTube'}
+                    </button>
+                    <button type="button" class="act-btn ${inWl ? 'on' : ''}" data-action="watchlist" data-id="${escapeHtml(vid)}">
+                      ${inWl ? 'In Watchlist' : '+ Watchlist'}
+                    </button>
+                    <button type="button" class="act-btn ${isWatched ? 'on' : ''}" data-action="watched" data-id="${escapeHtml(vid)}">
+                      ${isWatched ? 'Watched' : 'Mark Watched'}
+                    </button>
+                    <button type="button" class="act-btn fav ${isFav ? 'on' : ''}" data-action="fav" data-id="${escapeHtml(vid)}" title="Favorite">
+                      ${isFav ? '&#9733;' : '&#9734;'}
+                    </button>
+                  </div>
+                </div>
+              </article>
+            `;
+          })
+          .join('');
+      }
+
+      function toggleArrayItem(arr, val) {
+        const idx = arr.indexOf(val);
+        if (idx >= 0) arr.splice(idx, 1);
+        else arr.push(val);
+      }
+
+      function openPlayerModal(videoId) {
+        const movie = ALL_MOVIES.find((m) => m.videoId === videoId);
+        if (!movie) return;
+        const vid = safeId(movie.videoId);
+        state.openMovie = movie;
+
+        document.getElementById('modal-title').textContent = movie.releaseYear
+          ? `${movie.title} (${movie.releaseYear})`
+          : movie.title;
+        document.getElementById('modal-submeta').innerHTML = `
+          <span>${escapeHtml(collectionLabel(movie.collection))}</span>
+          <span>&bull; ${escapeHtml(formatRuntime(movie.durationMin))} (${movie.durationMin} min)</span>
+          <span>&bull; ${escapeHtml(aiLabel(movie.aiStatus))}</span>
+          <span>&bull; Channel: ${escapeHtml(movie.channel)}</span>
+          <span>&bull; Uploaded ${escapeHtml(movie.uploadDate)}</span>
+        `;
+
+        const playerWrap = document.getElementById('modal-player-wrap');
+        if (movie.embeddable && vid) {
+          playerWrap.innerHTML = `<iframe
+            src="https://www.youtube-nocookie.com/embed/${escapeHtml(vid)}?autoplay=1&rel=0"
+            title="${escapeHtml(movie.title)}"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen
+          ></iframe>`;
+        } else {
+          playerWrap.innerHTML = `<div class="no-embed-box">
+            <p><strong>Embedding disabled by this channel.</strong></p>
+            <p>You can still watch the full ${movie.durationMin}-minute film directly on YouTube.</p>
+            <a class="act-btn primary" href="https://www.youtube.com/watch?v=${escapeHtml(vid)}" target="_blank" rel="noopener noreferrer">
+              Watch on YouTube &rarr;
+            </a>
+          </div>`;
+        }
+
+        document.getElementById('modal-details').innerHTML = `
+          <p><strong>Synopsis:</strong> ${escapeHtml(movie.synopsis)}</p>
+          ${movie.director ? `<p><strong>Director:</strong> ${escapeHtml(movie.director)}</p>` : ''}
+          <p><strong>Why recommended:</strong> ${escapeHtml(movie.whyRecommended)}</p>
+          <p><strong>AI-Origin Note (${escapeHtml(aiLabel(movie.aiStatus))}):</strong> ${escapeHtml(movie.aiReason)}</p>
+        `;
+
+        const inWl = local.watchlist.includes(vid);
+        const isWatched = local.watched.includes(vid);
+        document.getElementById('modal-footer').innerHTML = `
+          <div style="display:flex;gap:0.5rem;flex-wrap:wrap;">
+            <button type="button" class="act-btn ${inWl ? 'on' : ''}" id="modal-wl-btn">
+              ${inWl ? 'In Watchlist' : '+ Watchlist'}
+            </button>
+            <button type="button" class="act-btn ${isWatched ? 'on' : ''}" id="modal-watched-btn">
+              ${isWatched ? 'Watched' : 'Mark Watched'}
+            </button>
+          </div>
+          <a class="act-btn primary" href="https://www.youtube.com/watch?v=${escapeHtml(vid)}" target="_blank" rel="noopener noreferrer">
+            Open on YouTube &#8599;
+          </a>
+        `;
+
+        document.getElementById('modal-wl-btn').onclick = () => {
+          toggleArrayItem(local.watchlist, vid);
+          saveLocalState();
+          renderGrid();
+          openPlayerModal(vid);
+        };
+        document.getElementById('modal-watched-btn').onclick = () => {
+          toggleArrayItem(local.watched, vid);
+          saveLocalState();
+          renderGrid();
+          openPlayerModal(vid);
+        };
+
+        document.getElementById('player-modal').hidden = false;
+      }
+
+      function closePlayerModal() {
+        const modal = document.getElementById('player-modal');
+        if (modal.hidden) return;
+        modal.hidden = true;
+        document.getElementById('modal-player-wrap').innerHTML = '';
+        state.openMovie = null;
+      }
+
+      // Wire events
+      document.getElementById('search-input').addEventListener('input', (e) => {
+        state.query = e.target.value;
+        state.focusedIdx = -1;
+        renderGrid();
+      });
+
+      document.getElementById('genre-select').addEventListener('change', (e) => {
+        state.genre = e.target.value;
+        renderGrid();
+      });
+
+      document.getElementById('runtime-select').addEventListener('change', (e) => {
+        state.runtime = e.target.value;
+        renderGrid();
+      });
+
+      document.getElementById('sort-select').addEventListener('change', (e) => {
+        state.sort = e.target.value;
+        renderGrid();
+      });
+
+      document.getElementById('collection-pills').addEventListener('click', (e) => {
+        const colBtn = e.target.closest('button[data-collection]');
+        if (colBtn) {
+          state.collection = colBtn.dataset.collection;
+          document
+            .querySelectorAll('#collection-pills button[data-collection]')
+            .forEach((b) => b.classList.toggle('active', b === colBtn));
+          renderGrid();
+          return;
+        }
+        const aiBtn = e.target.closest('button[data-ai]');
+        if (aiBtn) {
+          state.aiOrigin = aiBtn.dataset.ai;
+          document
+            .querySelectorAll('#collection-pills button[data-ai]')
+            .forEach((b) => b.classList.toggle('active', b === aiBtn));
+          renderGrid();
+        }
+      });
+
+      document.getElementById('btn-midpoint').addEventListener('click', () => {
+        local.midpointThumbs = !local.midpointThumbs;
+        saveLocalState();
+        renderGrid();
+      });
+
+      document.getElementById('btn-watchlist').addEventListener('click', () => {
+        state.watchlistOnly = !state.watchlistOnly;
+        renderGrid();
+      });
+
+      document.getElementById('btn-hide-watched').addEventListener('click', () => {
+        state.hideWatched = !state.hideWatched;
+        renderGrid();
+      });
+
+      document.getElementById('btn-random').addEventListener('click', () => {
+        const watchedSet = new Set(local.watched);
+        const candidates = state.filtered.filter((m) => !watchedSet.has(m.videoId));
+        const pool = candidates.length > 0 ? candidates : state.filtered;
+        if (pool.length === 0) return;
+        const pick = pool[Math.floor(Math.random() * pool.length)];
+        openPlayerModal(pick.videoId);
+      });
+
+      document.getElementById('btn-export').addEventListener('click', () => {
+        const payload = {
+          exportedAt: new Date().toISOString(),
+          count: state.filtered.length,
+          movies: state.filtered,
+        };
+        const blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = `curated_movies_${DATA.lastUpdated || 'export'}.json`;
+        a.click();
+        URL.revokeObjectURL(url);
+      });
+
+      document.getElementById('movies-grid').addEventListener('click', (e) => {
+        const el = e.target.closest('[data-action][data-id]');
+        if (!el) return;
+        const { action, id } = el.dataset;
+        if (action === 'play') openPlayerModal(id);
+        else if (action === 'watchlist') {
+          toggleArrayItem(local.watchlist, id);
+          saveLocalState();
+          renderGrid();
+        } else if (action === 'watched') {
+          toggleArrayItem(local.watched, id);
+          saveLocalState();
+          renderGrid();
+        } else if (action === 'fav') {
+          toggleArrayItem(local.favorites, id);
+          saveLocalState();
+          renderGrid();
+        }
+      });
+
+      document.getElementById('modal-close').addEventListener('click', closePlayerModal);
+      document.getElementById('player-modal').addEventListener('click', (e) => {
+        if (e.target.id === 'player-modal') closePlayerModal();
+      });
+
+      document.addEventListener('keydown', (e) => {
+        const tag = (e.target.tagName || '').toLowerCase();
+        const inInput = tag === 'input' || tag === 'textarea' || tag === 'select';
+
+        if (e.key === 'Escape') {
+          closePlayerModal();
+          return;
+        }
+        if (inInput) return;
+
+        if (e.key === '/') {
+          e.preventDefault();
+          document.getElementById('search-input').focus();
+        } else if (e.key === 'j' && state.filtered.length > 0) {
+          state.focusedIdx = Math.min(state.focusedIdx + 1, state.filtered.length - 1);
+          renderGrid();
+          document.querySelector('.movie-card.kbd-focus')?.scrollIntoView({ block: 'nearest' });
+        } else if (e.key === 'k' && state.filtered.length > 0) {
+          state.focusedIdx = Math.max(state.focusedIdx - 1, 0);
+          renderGrid();
+          document.querySelector('.movie-card.kbd-focus')?.scrollIntoView({ block: 'nearest' });
+        } else if (e.key === 'Enter' && state.focusedIdx >= 0 && state.filtered[state.focusedIdx]) {
+          openPlayerModal(state.filtered[state.focusedIdx].videoId);
+        } else if (e.key === 'w' && state.focusedIdx >= 0 && state.filtered[state.focusedIdx]) {
+          toggleArrayItem(local.watchlist, state.filtered[state.focusedIdx].videoId);
+          saveLocalState();
+          renderGrid();
+        }
+      });
+
+      renderStatsAndGenres();
+      renderGrid();
+    })();
+  </script>
+</body>
+</html>

@@ -40,12 +40,12 @@ while [ $# -gt 0 ]; do
       ;;
     --only)
       if [ $# -lt 2 ]; then
-        echo "Missing value for --only (expected: businesses or events)" >&2
+        echo "Missing value for --only (expected: businesses, events, or movies)" >&2
         exit 1
       fi
       MODE="$2"
-      if [ "$MODE" != "businesses" ] && [ "$MODE" != "events" ]; then
-        echo "Invalid --only value: $MODE (expected: businesses or events)" >&2
+      if [ "$MODE" != "businesses" ] && [ "$MODE" != "events" ] && [ "$MODE" != "movies" ]; then
+        echo "Invalid --only value: $MODE (expected: businesses, events, or movies)" >&2
         exit 1
       fi
       shift 2
@@ -103,8 +103,8 @@ for lf in "$LOG_DIR/launchd.out.log" "$LOG_DIR/launchd.err.log"; do
     tail -n 500 "$lf" > "$lf.tmp" && mv "$lf.tmp" "$lf"
   fi
 done
-find "$LOG_DIR" -maxdepth 1 \( -name '20*.log' -o -name 'proposal-*.json' -o -name 'events-proposal-*.json' \) -mtime +84 -delete 2>/dev/null || true
-find "$BACKUP_DIR" -maxdepth 1 \( -name 'asian_businesses.*.js' -o -name 'seattle_events.*.js' \) -mtime +84 -delete 2>/dev/null || true
+find "$LOG_DIR" -maxdepth 1 \( -name '20*.log' -o -name 'proposal-*.json' -o -name 'events-proposal-*.json' -o -name 'movies-proposal-*.json' \) -mtime +84 -delete 2>/dev/null || true
+find "$BACKUP_DIR" -maxdepth 1 \( -name 'asian_businesses.*.js' -o -name 'seattle_events.*.js' -o -name 'movies.*.js' \) -mtime +84 -delete 2>/dev/null || true
 
 log_line "=== Starting weekly update (mode=$MODE, dry_run=$IS_DRY_RUN) ==="
 
@@ -188,6 +188,10 @@ fi
 
 if [ "$MODE" = "all" ] || [ "$MODE" = "events" ]; then
   run_job "Events" "$ROOT/scripts/update_events.mjs"
+fi
+
+if [ "$MODE" = "all" ] || [ "$MODE" = "movies" ]; then
+  run_job "Movies" "$ROOT/scripts/update_movies.mjs"
 fi
 
 if [ "$HAS_FAIL" -ne 0 ]; then

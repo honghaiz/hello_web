@@ -2,6 +2,11 @@
 
 All notable changes to the hello_web data pages. Newest first.
 
+## 2026-12-13
+
+### Movies
+- **Added (122):** Thor vs Hrungnir: The Wound of Victory [AI, 84m], Burst Rider [Human, 76m], Animal Crackers (Colorized) [Human, 98m], Aethon: The Dying World [AI, 63m], Snake Beauty [Human, 87m], Crestwalker [AI, 61m], Snowstorm [Human, 91m], Adam Resurrected [Human, 106m] (+114 more)
+
 ## 2026-12-12
 
 ### Asian Businesses

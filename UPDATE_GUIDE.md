@@ -107,9 +107,9 @@ updates **both** Asian Businesses and Seattle Events together by default.
   ```bash
   /Users/honghaiz/my_apps/hello_web/scripts/run_weekly.sh
   ```
-- **Run all unit tests (businesses + events + stocks):**
+- **Run all unit tests (businesses + events + stocks + movies):**
   ```bash
-  node --test /Users/honghaiz/my_apps/hello_web/scripts/test_weekly_update.mjs /Users/honghaiz/my_apps/hello_web/scripts/test_update_events.mjs /Users/honghaiz/my_apps/hello_web/scripts/test_update_stocks.mjs
+  node --test /Users/honghaiz/my_apps/hello_web/scripts/test_weekly_update.mjs /Users/honghaiz/my_apps/hello_web/scripts/test_update_events.mjs /Users/honghaiz/my_apps/hello_web/scripts/test_update_stocks.mjs /Users/honghaiz/my_apps/hello_web/scripts/test_update_movies.mjs
   ```
 
 ---
@@ -134,4 +134,27 @@ via [`scripts/run_daily_stocks.sh`](scripts/run_daily_stocks.sh) using `agy`.
   ```bash
   launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/com.honghaiz.hello-web-daily-stocks.plist
   launchctl kickstart -k gui/$(id -u)/com.honghaiz.hello-web-daily-stocks
+  ```
+
+---
+
+## Movies (`movies.html`)
+
+**Edit only [`data/movies.js`](data/movies.js) and [`data/movie_channels.json`](data/movie_channels.json)** (or let [`scripts/update_movies.mjs`](scripts/update_movies.mjs) maintain `data/movies.js`).
+The Wednesday 5:00 PM `launchd` runner [`scripts/run_weekly.sh`](scripts/run_weekly.sh) updates **Asian Businesses**, **Seattle Events**, and **Movies** together by default.
+
+### Scope & Option A Verification Rules
+- **Minimum duration:** Every video is deterministically verified in [`scripts/lib/youtube_verifier.mjs`](scripts/lib/youtube_verifier.mjs) (`lengthSeconds >= 3000`, strictly **>= 50 minutes**) via `youtube.com/oembed` + watch-page metadata — **no YouTube API key required**.
+- **Focus & recency:** ~100 curated films across **Asian Cinema** (Chinese, Taiwanese, Hong Kong, Korean, Japanese), **English Classics**, and **AI Cinema**, strongly prioritizing more recent uploads/restorations.
+- **Explicit AI-origin labels:** Every entry carries `aiStatus` (`human` | `ai_generated` | `ai_assisted` | `unknown`) plus `aiReason`. YouTube's *"Altered or synthetic content"* disclosure cannot be downgraded to `human`.
+- **Link-rot & safety guard:** Each Wednesday re-checks the 25 oldest `lastChecked` videos via `oEmbed`, moves confirmed 404s to `removed` (preserving transient network failures), and adds up to 15 newly verified recent films (`maxMovies: 120`). If > 25% fail or < 10 survive, writes `logs/movies-proposal-*.json` (`exit 2`).
+
+### Commands
+- **Dry-run Movies only:**
+  ```bash
+  /Users/honghaiz/my_apps/hello_web/scripts/run_weekly.sh --only movies --dry-run
+  ```
+- **Run all unit tests (businesses + events + stocks + movies):**
+  ```bash
+  node --test /Users/honghaiz/my_apps/hello_web/scripts/test_weekly_update.mjs /Users/honghaiz/my_apps/hello_web/scripts/test_update_events.mjs /Users/honghaiz/my_apps/hello_web/scripts/test_update_stocks.mjs /Users/honghaiz/my_apps/hello_web/scripts/test_update_movies.mjs
   ```
