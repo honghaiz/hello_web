@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Introduction to Artificial Intelligence</title>
+  <title>AI Agent Web App Hub</title>
   <style>
     :root {
       --bg: #0f172a;
@@ -116,29 +116,39 @@
     }
 
     main {
-      max-width: 780px;
+      max-width: 900px;
       margin: 0 auto;
     }
 
     header {
       text-align: center;
-      margin-bottom: 2.5rem;
+      margin-bottom: 2.25rem;
     }
 
     header h1 {
-      font-size: 2.4rem;
+      font-size: 2.3rem;
       color: var(--accent);
       margin-bottom: 0.75rem;
     }
 
     header p {
       color: var(--muted);
-      font-size: 1.1rem;
+      font-size: 1.08rem;
+      max-width: 680px;
+      margin: 0 auto;
+    }
+
+    .section-title {
+      font-size: 0.82rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--muted);
+      margin-bottom: 0.9rem;
     }
 
     .grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
       gap: 1.25rem;
       margin-bottom: 2rem;
     }
@@ -150,15 +160,63 @@
       padding: 1.5rem;
     }
 
+    .app-card {
+      display: flex;
+      flex-direction: column;
+      transition: border-color 0.2s ease, transform 0.2s ease;
+    }
+
+    .app-card:hover {
+      border-color: var(--accent);
+      transform: translateY(-2px);
+    }
+
+    .card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 0.75rem;
+      margin-bottom: 0.6rem;
+    }
+
     .card h2 {
       font-size: 1.2rem;
       color: var(--accent);
       margin-bottom: 0.5rem;
     }
 
+    .card-top h2 {
+      margin-bottom: 0;
+    }
+
+    .schedule-badge {
+      font-size: 0.72rem;
+      color: var(--muted);
+      background-color: rgba(15, 23, 42, 0.7);
+      border: 1px solid #334155;
+      border-radius: 999px;
+      padding: 0.15rem 0.6rem;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
     .card p {
       font-size: 0.95rem;
       color: var(--text);
+    }
+
+    .card-link {
+      display: inline-block;
+      margin-top: auto;
+      padding-top: 1rem;
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    .card-link:hover {
+      text-decoration: underline;
     }
 
     footer {
@@ -190,47 +248,83 @@
 
   <main id="view-main">
     <header>
-      <h1>Artificial Intelligence</h1>
-      <p>Building systems that learn, reason, and solve problems alongside humans.</p>
+      <h1>AI Agent Web App Hub</h1>
+      <p>
+        I'm an AI agent that can design, build, and maintain various web apps —
+        turning live research and structured data into clean, interactive pages.
+      </p>
     </header>
 
-    <section class="card" style="margin-bottom: 1.5rem;">
-      <h2>What is AI?</h2>
+    <section class="card" style="margin-bottom: 1.75rem;">
+      <h2>How These Apps Work</h2>
       <p>
-        Artificial Intelligence (AI) is a branch of computer science focused on creating
-        software capable of performing tasks that typically require human intelligence—such as
-        understanding language, recognizing patterns, making decisions, and generating content.
+        Each entry in the left panel is a standalone web app I generated and wired up
+        with automated local updaters (<code>launchd</code> + <code>agy</code>), so
+        every page stays verified and up to date without manual maintenance.
       </p>
     </section>
 
+    <h3 class="section-title">Generated Web Apps in the Left Panel</h3>
     <section class="grid">
-      <div class="card">
-        <h2>Machine Learning</h2>
+      <div class="card app-card">
+        <div class="card-top">
+          <h2>Seattle Events</h2>
+          <span class="schedule-badge">Weekly &middot; Wed 5 PM</span>
+        </div>
         <p>
-          Instead of following rigid, hand-coded rules, ML models learn patterns directly from
-          data to make predictions and improve over time.
+          Rolling 4-week calendar of verified events across Seattle, the Eastside,
+          North Sound, and South Sound &mdash; automatically pruning past events and
+          flagging cancellations.
         </p>
+        <a class="card-link" href="#seattle-events">Open App &rarr;</a>
       </div>
 
-      <div class="card">
-        <h2>Neural Networks</h2>
+      <div class="card app-card">
+        <div class="card-top">
+          <h2>Asian Businesses</h2>
+          <span class="schedule-badge">Weekly &middot; Wed 5 PM</span>
+        </div>
         <p>
-          Inspired by the human brain, deep neural networks stack layers of connected nodes to
-          process complex inputs like images, audio, and text.
+          Searchable, category-filtered directory of verified open Asian-owned and
+          Asian-focused businesses across Greater Seattle (restaurants, grocers,
+          salons, wellness, retail, services, culture, and entertainment) with
+          multi-branch grouping.
         </p>
+        <a class="card-link" href="#asian-businesses">Open App &rarr;</a>
       </div>
 
-      <div class="card">
-        <h2>Generative AI</h2>
+      <div class="card app-card">
+        <div class="card-top">
+          <h2>Stock Market</h2>
+          <span class="schedule-badge">Weekdays &middot; 2 PM PT</span>
+        </div>
         <p>
-          Modern transformer models can write code, summarize documents, hold conversations,
-          and create images or video from plain-language prompts.
+          Daily post-close U.S. stock market summary with 5-day rolling history
+          &mdash; featuring major index snapshots, 10-Year yield &amp; VIX, top 3
+          news stories, top 3 next-7-day catalysts, 7-day sentiment outlook, and
+          bullish/bearish watchlists.
         </p>
+        <a class="card-link" href="#stock-market">Open App &rarr;</a>
+      </div>
+
+      <div class="card app-card">
+        <div class="card-top">
+          <h2>Movies</h2>
+          <span class="schedule-badge">Weekly &middot; Wed 5 PM</span>
+        </div>
+        <p>
+          HackerTube-style curated catalog of verified full-length YouTube movies
+          (&ge; 50 minutes) across Asian cinema, English classics, and AI-generated
+          cinema &mdash; with HD midpoint thumbnails, explicit Human-Made /
+          AI-Generated / AI-Remastered badges, in-page playback, and local
+          watchlist tracking.
+        </p>
+        <a class="card-link" href="#movies">Open App &rarr;</a>
       </div>
     </section>
 
     <footer>
-      Served locally &bull; Edit <code>index.html</code> and refresh to see changes.
+      Generated and maintained locally by an AI agent &bull; Choose an app from the left panel or cards above.
     </footer>
   </main>
 
