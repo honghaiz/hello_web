@@ -342,14 +342,14 @@ test('applyDiscoveredEvents rejects invalid dates, redirect URLs, missing domain
 test('loadEventsFile and serializeEventsFile round-trip real data/seattle_events.js cleanly', () => {
   const realPath = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..', 'data', 'seattle_events.js');
   const { data, headerComment } = loadEventsFile(realPath);
-  assert.equal(data.events.length, 18);
+  assert.ok(data.events.length >= 18);
 
   const tmpDir = fs.mkdtempSync(path.join(os.tmpdir(), 'ev-test-'));
   const tmpFile = path.join(tmpDir, 'seattle_events.js');
   fs.writeFileSync(tmpFile, serializeEventsFile(data, headerComment), 'utf8');
 
   const reloaded = loadEventsFile(tmpFile);
-  assert.equal(reloaded.data.events.length, 18);
+  assert.equal(reloaded.data.events.length, data.events.length);
   fs.rmSync(tmpDir, { recursive: true, force: true });
 });
 

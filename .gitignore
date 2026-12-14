@@ -1,5 +1,6 @@
 logs/
 data/backups/
 .weekly_update.lock/
+.daily_stocks.lock/
 data/*.tmp
 .DS_Store

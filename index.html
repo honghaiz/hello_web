@@ -177,12 +177,14 @@
         <li><a id="nav-main" href="#main" data-view="main">Main</a></li>
         <li><a id="nav-seattle-events" href="#seattle-events" data-view="seattle-events">Seattle Events</a></li>
         <li><a id="nav-asian-businesses" href="#asian-businesses" data-view="asian-businesses">Asian Businesses</a></li>
+        <li><a id="nav-stock-market" href="#stock-market" data-view="stock-market">Stock Market</a></li>
       </ul>
     </nav>
   </aside>
 
   <iframe id="view-seattle-events" class="page-frame" title="Seattle Events" data-src="seattle_events.html" hidden></iframe>
   <iframe id="view-asian-businesses" class="page-frame" title="Asian Businesses" data-src="asian_businesses.html" hidden></iframe>
+  <iframe id="view-stock-market" class="page-frame" title="Stock Market" data-src="stock_market.html" hidden></iframe>
 
   <main id="view-main">
     <header>
@@ -235,6 +237,7 @@
       'main': document.getElementById('view-main'),
       'seattle-events': document.getElementById('view-seattle-events'),
       'asian-businesses': document.getElementById('view-asian-businesses'),
+      'stock-market': document.getElementById('view-stock-market'),
     };
     const links = document.querySelectorAll('.sidebar a[data-view]');
 

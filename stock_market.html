@@ -1,0 +1,629 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Daily U.S. Stock Market Summary</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #1e293b;
+      --card-hover: #243449;
+      --border: #334155;
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --up: #34d399;
+      --up-soft: rgba(52, 211, 153, 0.14);
+      --down: #f87171;
+      --down-soft: rgba(248, 113, 113, 0.14);
+      --warn: #fbbf24;
+      --warn-soft: rgba(251, 191, 36, 0.14);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 2rem 1.25rem 3.5rem;
+    }
+
+    main {
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 1.75rem;
+    }
+
+    header h1 {
+      font-size: 2.2rem;
+      color: var(--accent);
+      margin-bottom: 0.4rem;
+    }
+
+    header p {
+      color: var(--muted);
+      font-size: 1rem;
+    }
+
+    header p.updated {
+      margin-top: 0.55rem;
+      font-size: 0.85rem;
+      color: var(--accent);
+      opacity: 0.9;
+    }
+
+    /* ---------- 5-Day History Bar ---------- */
+    .history-bar {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      background: linear-gradient(var(--bg) 85%, transparent);
+      padding: 0.75rem 0 1.15rem;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+    }
+
+    .history-label {
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+      margin-right: 0.25rem;
+    }
+
+    .day-btn {
+      font: inherit;
+      font-size: 0.86rem;
+      color: var(--text);
+      background-color: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 0.4rem 0.9rem;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+    }
+
+    .day-btn:hover {
+      border-color: var(--accent);
+    }
+
+    .day-btn.active {
+      background-color: rgba(56, 189, 248, 0.18);
+      border-color: var(--accent);
+      color: var(--accent);
+      font-weight: 600;
+    }
+
+    .dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      display: inline-block;
+    }
+
+    .dot.up { background-color: var(--up); }
+    .dot.down { background-color: var(--down); }
+    .dot.flat { background-color: var(--warn); }
+
+    /* ---------- Sections & Cards ---------- */
+    section {
+      margin-bottom: 2rem;
+    }
+
+    .section-heading {
+      font-size: 1.25rem;
+      color: var(--accent);
+      margin-bottom: 0.9rem;
+      padding-bottom: 0.35rem;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    .section-heading span.sub {
+      font-size: 0.85rem;
+      color: var(--muted);
+      font-weight: 400;
+    }
+
+    .card {
+      background-color: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1.2rem 1.35rem;
+    }
+
+    /* ---------- Sentiment Banner ---------- */
+    .sentiment-card {
+      display: grid;
+      gap: 0.85rem;
+    }
+
+    .sentiment-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.65rem;
+    }
+
+    .pill {
+      font-size: 0.78rem;
+      font-weight: 600;
+      padding: 0.25rem 0.7rem;
+      border-radius: 999px;
+      letter-spacing: 0.02em;
+    }
+
+    .pill.up { background-color: var(--up-soft); color: var(--up); }
+    .pill.down { background-color: var(--down-soft); color: var(--down); }
+    .pill.flat { background-color: var(--warn-soft); color: var(--warn); }
+    .pill.neutral { background-color: rgba(148, 163, 184, 0.16); color: var(--muted); }
+    .pill.accent { background-color: rgba(56, 189, 248, 0.14); color: var(--accent); }
+
+    .drivers {
+      padding-left: 1.2rem;
+      font-size: 0.94rem;
+    }
+
+    .drivers li + li {
+      margin-top: 0.35rem;
+    }
+
+    .invalidation {
+      background-color: rgba(251, 191, 36, 0.08);
+      border-left: 3px solid var(--warn);
+      padding: 0.6rem 0.85rem;
+      border-radius: 0 8px 8px 0;
+      font-size: 0.9rem;
+    }
+
+    .invalidation strong {
+      color: var(--warn);
+    }
+
+    /* ---------- Market Snapshot Grid ---------- */
+    .snap-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+      gap: 0.9rem;
+    }
+
+    .snap-tile {
+      background-color: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1rem 1.1rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.35rem;
+    }
+
+    .snap-tile .label {
+      font-size: 0.82rem;
+      color: var(--muted);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    .snap-tile .row {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 0.5rem;
+    }
+
+    .snap-tile .val {
+      font-size: 1.35rem;
+      font-weight: 700;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .snap-tile .takeaway {
+      font-size: 0.84rem;
+      color: var(--muted);
+    }
+
+    /* ---------- News & Week Ahead ---------- */
+    .three-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 1rem;
+    }
+
+    .item-card {
+      display: flex;
+      flex-direction: column;
+      gap: 0.55rem;
+    }
+
+    .item-card h3 {
+      font-size: 1.04rem;
+      line-height: 1.35;
+    }
+
+    .item-card p {
+      font-size: 0.91rem;
+    }
+
+    .callout {
+      font-size: 0.86rem;
+      color: var(--muted);
+      border-top: 1px solid var(--border);
+      padding-top: 0.55rem;
+    }
+
+    .callout strong {
+      color: var(--text);
+    }
+
+    .sources {
+      margin-top: auto;
+      padding-top: 0.45rem;
+      border-top: 1px dashed var(--border);
+      font-size: 0.76rem;
+      color: var(--muted);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.3rem;
+    }
+
+    .src-chip {
+      background-color: rgba(15, 23, 42, 0.55);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 0.08rem 0.5rem;
+    }
+
+    /* ---------- Bullish vs Bearish Watchlists ---------- */
+    .watchlists {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+      gap: 1.25rem;
+    }
+
+    .watch-col {
+      display: grid;
+      gap: 0.9rem;
+      align-content: start;
+    }
+
+    .watch-col h3.col-title {
+      font-size: 1.05rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .watch-col.bull h3.col-title { color: var(--up); }
+    .watch-col.bear h3.col-title { color: var(--down); }
+
+    .stock-card {
+      background-color: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1.05rem 1.2rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.45rem;
+    }
+
+    .watch-col.bull .stock-card { border-left: 3px solid var(--up); }
+    .watch-col.bear .stock-card { border-left: 3px solid var(--down); }
+
+    .stock-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 0.5rem;
+    }
+
+    .stock-id {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      flex-wrap: wrap;
+    }
+
+    .ticker {
+      font-weight: 700;
+      font-size: 0.95rem;
+      padding: 0.15rem 0.55rem;
+      border-radius: 6px;
+      background-color: rgba(56, 189, 248, 0.14);
+      color: var(--accent);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .company {
+      font-weight: 600;
+      font-size: 1rem;
+    }
+
+    .sector {
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+
+    .price-box {
+      text-align: right;
+      white-space: nowrap;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .price-box .px {
+      font-weight: 700;
+      font-size: 1rem;
+    }
+
+    .disclaimer {
+      font-size: 0.84rem;
+      color: var(--muted);
+      text-align: center;
+      font-style: italic;
+    }
+
+    .empty {
+      text-align: center;
+      color: var(--muted);
+      padding: 3rem 1rem;
+      background-color: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.82rem;
+      margin-top: 2rem;
+    }
+
+    footer code {
+      background-color: var(--card);
+      padding: 0.1rem 0.35rem;
+      border-radius: 4px;
+      color: var(--accent);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>U.S. Stock Market Daily</h1>
+      <p>Market snapshot, top news, 7-day catalysts, sentiment forecast, and bullish/bearish watchlists.</p>
+      <p class="updated" id="last-updated"></p>
+    </header>
+
+    <nav class="history-bar" id="history-bar" aria-label="5-day report history"></nav>
+
+    <div id="report-view"></div>
+
+    <footer>Data: <code>data/stock_market.js</code> (5-day rolling history) &bull; Change history: <code>CHANGELOG.md</code> &bull; Part of hello_web</footer>
+  </main>
+
+  <script src="data/stock_market.js"></script>
+  <script>
+    const DATA = window.STOCK_MARKET_DATA || { reports: [], maxReports: 5 };
+    const REPORTS = DATA.reports || [];
+
+    const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (ch) => ({
+      '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;',
+    }[ch]));
+
+    function fmtShort(iso) {
+      if (!iso) return '';
+      return new Date(`${iso}T12:00:00`).toLocaleDateString('en-US', {
+        month: 'short', day: 'numeric',
+      });
+    }
+
+    function fmtLong(iso) {
+      if (!iso) return '';
+      return new Date(`${iso}T12:00:00`).toLocaleDateString('en-US', {
+        weekday: 'short', month: 'short', day: 'numeric', year: 'numeric',
+      });
+    }
+
+    function sentimentTone(rating) {
+      const r = String(rating || '').toLowerCase();
+      if (r.includes('bullish')) return 'up';
+      if (r.includes('bearish')) return 'down';
+      return 'flat';
+    }
+
+    function moveTone(move) {
+      const s = String(move || '').trim();
+      if (s.startsWith('+')) return 'up';
+      if (s.startsWith('-')) return 'down';
+      return 'neutral';
+    }
+
+    function renderSources(list) {
+      if (!Array.isArray(list) || list.length === 0) return '';
+      return `<div class="sources">${list.map((d) => `<span class="src-chip">${esc(d)}</span>`).join('')}</div>`;
+    }
+
+    function renderStockCard(s, isBull) {
+      const riskLabel = isBull ? 'Key risk' : 'Key upside risk';
+      return `
+        <article class="stock-card">
+          <div class="stock-head">
+            <div>
+              <div class="stock-id">
+                <span class="ticker">${esc(s.ticker)}</span>
+                <span class="company">${esc(s.company)}</span>
+              </div>
+              <div class="sector">${esc(s.sector)}</div>
+            </div>
+            <div class="price-box">
+              <div class="px">${esc(s.price)}</div>
+              <span class="pill ${moveTone(s.move)}">${esc(s.move)}</span>
+            </div>
+          </div>
+          <p>${esc(s.thesis)}</p>
+          <div class="callout"><strong>${riskLabel}:</strong> ${esc(s.keyRisk)}</div>
+          ${renderSources(s.sources)}
+        </article>`;
+    }
+
+    let selectedDate = (REPORTS[0] && REPORTS[0].date) || '';
+    const hashDate = location.hash.slice(1);
+    if (REPORTS.some((r) => r.date === hashDate)) {
+      selectedDate = hashDate;
+    }
+
+    function renderHistoryBar() {
+      const bar = document.getElementById('history-bar');
+      if (!REPORTS.length) {
+        bar.innerHTML = '';
+        return;
+      }
+      bar.innerHTML =
+        `<span class="history-label">History (${REPORTS.length}/${DATA.maxReports || 5})</span>` +
+        REPORTS.map((r, idx) => {
+          const tone = sentimentTone(r.sentiment?.rating);
+          const label = idx === 0 ? `${fmtShort(r.date)} (Latest)` : fmtShort(r.date);
+          return `
+            <button type="button" class="day-btn${r.date === selectedDate ? ' active' : ''}" data-date="${esc(r.date)}">
+              <span class="dot ${tone}" aria-hidden="true"></span>
+              ${esc(label)}
+            </button>`;
+        }).join('');
+    }
+
+    function renderReport() {
+      const container = document.getElementById('report-view');
+      const updatedEl = document.getElementById('last-updated');
+      const r = REPORTS.find((item) => item.date === selectedDate) || REPORTS[0];
+
+      if (!r) {
+        updatedEl.textContent = 'No reports available yet.';
+        container.innerHTML = '<p class="empty">Run scripts/update_stocks.mjs to generate the first daily report.</p>';
+        return;
+      }
+
+      updatedEl.textContent =
+        `Report: ${fmtLong(r.date)} · Market data as of ${r.asOfSession} · ${REPORTS.length} of ${DATA.maxReports || 5} days stored`;
+
+      const tone = sentimentTone(r.sentiment?.rating);
+      const driversHtml = (r.sentiment?.drivers || []).map((d) => `<li>${esc(d)}</li>`).join('');
+
+      const snapHtml = (r.snapshot || []).map((m) => `
+        <div class="snap-tile">
+          <div class="label">${esc(m.name)}</div>
+          <div class="row">
+            <span class="val">${esc(m.value)}</span>
+            <span class="pill ${m.direction === 'up' || m.direction === 'down' ? m.direction : 'flat'}">${esc(m.change)}</span>
+          </div>
+          <div class="takeaway">${esc(m.takeaway)}</div>
+        </div>`).join('');
+
+      const newsHtml = (r.topNews || []).map((n) => `
+        <article class="card item-card">
+          <div class="sentiment-top">
+            <span class="pill neutral">${esc(n.date)}</span>
+          </div>
+          <h3>${esc(n.headline)}</h3>
+          <p>${esc(n.summary)}</p>
+          <div class="callout"><strong>Why it matters:</strong> ${esc(n.marketImpact)}</div>
+          ${renderSources(n.sources)}
+        </article>`).join('');
+
+      const weekHtml = (r.weekAhead || []).map((w) => `
+        <article class="card item-card">
+          <div class="sentiment-top">
+            <span class="pill accent">${esc(w.dateAndTime)}</span>
+          </div>
+          <h3>${esc(w.event)}</h3>
+          <div class="callout"><strong>Expectation:</strong> ${esc(w.expectation)}</div>
+          <div class="callout"><strong>Potential impact:</strong> ${esc(w.impact)}</div>
+          ${renderSources(w.sources)}
+        </article>`).join('');
+
+      container.innerHTML = `
+        <section aria-labelledby="h-sentiment">
+          <h2 class="section-heading" id="h-sentiment">
+            Overall Sentiment Outlook
+            <span class="sub">${esc(r.sentiment?.horizon || 'Next 7 days')}</span>
+          </h2>
+          <div class="card sentiment-card">
+            <div class="sentiment-top">
+              <span class="pill ${tone}">${esc(r.sentiment?.rating)}</span>
+              <span class="pill accent">Confidence: ${esc(r.sentiment?.confidence)}</span>
+            </div>
+            <ul class="drivers">${driversHtml}</ul>
+            <div class="invalidation"><strong>Invalidation risk:</strong> ${esc(r.sentiment?.invalidationRisk)}</div>
+          </div>
+        </section>
+
+        <section aria-labelledby="h-snapshot">
+          <h2 class="section-heading" id="h-snapshot">
+            Market Snapshot
+            <span class="sub">As of ${esc(r.asOfSession)}</span>
+          </h2>
+          <div class="snap-grid">${snapHtml}</div>
+        </section>
+
+        <section aria-labelledby="h-news">
+          <h2 class="section-heading" id="h-news">Top 3 Financial &amp; Market News</h2>
+          <div class="three-grid">${newsHtml}</div>
+        </section>
+
+        <section aria-labelledby="h-week">
+          <h2 class="section-heading" id="h-week">Top 3 Things to Watch (Next 7 Days)</h2>
+          <div class="three-grid">${weekHtml}</div>
+        </section>
+
+        <section aria-labelledby="h-watchlists">
+          <h2 class="section-heading" id="h-watchlists">Stock Watchlists (7-Day Outlook)</h2>
+          <div class="watchlists">
+            <div class="watch-col bull">
+              <h3 class="col-title">&#9650; Top 3 Upside Potential (Bullish)</h3>
+              ${(r.bullishStocks || []).map((s) => renderStockCard(s, true)).join('')}
+            </div>
+            <div class="watch-col bear">
+              <h3 class="col-title">&#9660; Top 3 Downside Risk (Bearish)</h3>
+              ${(r.bearishStocks || []).map((s) => renderStockCard(s, false)).join('')}
+            </div>
+          </div>
+        </section>
+
+        <section class="card disclaimer">${esc(r.disclaimer)}</section>`;
+    }
+
+    document.getElementById('history-bar').addEventListener('click', (e) => {
+      const btn = e.target.closest('.day-btn');
+      if (!btn) return;
+      selectedDate = btn.dataset.date;
+      if (history.replaceState) {
+        history.replaceState(null, '', `#${selectedDate}`);
+      }
+      renderHistoryBar();
+      renderReport();
+    });
+
+    renderHistoryBar();
+    renderReport();
+  </script>
+</body>
+</html>

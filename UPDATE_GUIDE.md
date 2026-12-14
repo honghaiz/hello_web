@@ -107,7 +107,31 @@ updates **both** Asian Businesses and Seattle Events together by default.
   ```bash
   /Users/honghaiz/my_apps/hello_web/scripts/run_weekly.sh
   ```
-- **Run all unit tests (businesses + events):**
+- **Run all unit tests (businesses + events + stocks):**
   ```bash
-  node --test /Users/honghaiz/my_apps/hello_web/scripts/test_weekly_update.mjs /Users/honghaiz/my_apps/hello_web/scripts/test_update_events.mjs
+  node --test /Users/honghaiz/my_apps/hello_web/scripts/test_weekly_update.mjs /Users/honghaiz/my_apps/hello_web/scripts/test_update_events.mjs /Users/honghaiz/my_apps/hello_web/scripts/test_update_stocks.mjs
+  ```
+
+---
+
+## Stock Market (`stock_market.html`)
+
+**Edit only [`data/stock_market.js`](data/stock_market.js)** (or let [`scripts/update_stocks.mjs`](scripts/update_stocks.mjs) update it).
+A separate `launchd` job runs **Monday–Friday at 6:00 AM PT** (`~/Library/LaunchAgents/com.honghaiz.hello-web-daily-stocks.plist`)
+via [`scripts/run_daily_stocks.sh`](scripts/run_daily_stocks.sh) using `agy`.
+
+### Scope & rules
+- **5-day rolling history:** Upserts today's report by `date` and keeps the newest **5 reports** (`maxReports: 5`).
+- **6 sections per daily report:** Market snapshot, top 3 news stories, top 3 next-7-day catalysts, 7-day sentiment prediction, top 3 bullish stocks, and top 3 bearish stocks.
+- **Validation guard:** Rejects reports without live `search_web` execution, missing sections, missing source domains, or overlapping tickers across bullish/bearish lists, saving invalid output to `logs/stocks-proposal-*.json` (`exit 2`).
+
+### Commands
+- **Dry-run Stock Market update:**
+  ```bash
+  /Users/honghaiz/my_apps/hello_web/scripts/run_daily_stocks.sh --dry-run
+  ```
+- **Load & test the weekday 6:00 AM `launchd` schedule:**
+  ```bash
+  launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/com.honghaiz.hello-web-daily-stocks.plist
+  launchctl kickstart -k gui/$(id -u)/com.honghaiz.hello-web-daily-stocks
   ```
