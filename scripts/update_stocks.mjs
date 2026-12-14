@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * Daily pre-market U.S. stock market updater for data/stock_market.js
+ * Daily post-close U.S. stock market updater for data/stock_market.js
  * using the Antigravity CLI (agy) in headless stream-json mode.
  * Keeps up to 5 rolling days of history.
  */
@@ -201,11 +201,11 @@ export const STOCK_REPORT_SCHEMA = {
 };
 
 export function buildStockPrompt(todayIso) {
-  return `Create a daily U.S. stock market summary for ${todayIso} (generated pre-market around 6:00 AM PT). Use your web search tool (search_web) to verify every figure, date, headline, and catalyst. Do NOT edit any files or run any shell commands — only use web search and return JSON matching the schema. Do not guess prices, earnings dates, or economic release numbers — if a detail cannot be confirmed, write "unverified".
+  return `Create a daily U.S. stock market summary for ${todayIso} (generated after the U.S. market close around 2:00 PM PT / 5:00 PM ET). Use your web search tool (search_web) to verify every figure, date, headline, and catalyst. Do NOT edit any files or run any shell commands — only use web search and return JSON matching the schema. Do not guess prices, earnings dates, or economic release numbers — if a detail cannot be confirmed, write "unverified".
 
 1. Market Snapshot (Latest Close) — "snapshot" & "asOfSession"
 - Summarize the latest completed U.S. trading session for: S&P 500, Nasdaq Composite, Dow Jones, Russell 2000, 10-Year U.S. Treasury yield, and CBOE VIX (close value, % or bps change, direction "up"|"down"|"flat", and one-sentence takeaway).
-- Set "asOfSession" clearly (e.g., "Friday, Dec 11, 2026"; if markets are closed on a weekend/holiday or pre-market before the 6:30 AM PT open, cite the last completed session).
+- Set "asOfSession" clearly (e.g., "Friday, Dec 11, 2026"; on trading days cite today's completed U.S. session close, and on weekends/holidays cite the last completed trading session).
 
 2. Top 3 Financial & Market News Stories — "topNews" (exactly 3)
 - Pick the 3 highest-impact stories moving markets right now (macro, Fed, earnings, M&A, sector shifts, geopolitics).

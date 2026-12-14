@@ -117,7 +117,7 @@ updates **both** Asian Businesses and Seattle Events together by default.
 ## Stock Market (`stock_market.html`)
 
 **Edit only [`data/stock_market.js`](data/stock_market.js)** (or let [`scripts/update_stocks.mjs`](scripts/update_stocks.mjs) update it).
-A separate `launchd` job runs **Monday–Friday at 6:00 AM PT** (`~/Library/LaunchAgents/com.honghaiz.hello-web-daily-stocks.plist`)
+A separate `launchd` job runs **Monday–Friday at 2:00 PM PT** (after U.S. market close) (`~/Library/LaunchAgents/com.honghaiz.hello-web-daily-stocks.plist`)
 via [`scripts/run_daily_stocks.sh`](scripts/run_daily_stocks.sh) using `agy`.
 
 ### Scope & rules
@@ -130,7 +130,7 @@ via [`scripts/run_daily_stocks.sh`](scripts/run_daily_stocks.sh) using `agy`.
   ```bash
   /Users/honghaiz/my_apps/hello_web/scripts/run_daily_stocks.sh --dry-run
   ```
-- **Load & test the weekday 6:00 AM `launchd` schedule:**
+- **Load & test the weekday 2:00 PM `launchd` schedule:**
   ```bash
   launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/com.honghaiz.hello-web-daily-stocks.plist
   launchctl kickstart -k gui/$(id -u)/com.honghaiz.hello-web-daily-stocks

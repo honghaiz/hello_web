@@ -2,7 +2,7 @@
  * Data for stock_market.html — Daily U.S. Stock Market Summary (5-day rolling history).
  *
  * EDIT THIS FILE (or run scripts/update_stocks.mjs), not the HTML.
- * See UPDATE_GUIDE.md for the weekday 6:00 AM PT launchd job and retention rules,
+ * See UPDATE_GUIDE.md for the weekday 2:00 PM PT launchd job and retention rules,
  * and record updates in CHANGELOG.md.
  *
  * Structure:
