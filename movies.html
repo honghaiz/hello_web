@@ -799,13 +799,32 @@
         return col;
       }
 
-      function thumbUrl(videoId) {
+      function thumbChain() {
+        return local.midpointThumbs
+          ? ['maxres2.jpg', 'sd2.jpg', 'hq2.jpg', 'hqdefault.jpg']
+          : ['maxresdefault.jpg', 'sddefault.jpg', 'hqdefault.jpg'];
+      }
+
+      function thumbUrl(videoId, step = 0) {
         const id = safeId(videoId);
         if (!id) return '';
-        return local.midpointThumbs
-          ? `https://i.ytimg.com/vi/${id}/2.jpg`
-          : `https://i.ytimg.com/vi/${id}/hqdefault.jpg`;
+        const chain = thumbChain();
+        const variant = chain[step] || chain[chain.length - 1];
+        return `https://i.ytimg.com/vi/${id}/${variant}`;
       }
+
+      window.__movieThumbNext = function (img, fromError) {
+        if (!img || !img.dataset) return;
+        const id = safeId(img.dataset.vid);
+        if (!id) return;
+        // Skip fallback when we already loaded an image sharper than YouTube's 120px placeholder
+        if (!fromError && img.naturalWidth > 120) return;
+        const chain = thumbChain();
+        const nextStep = (Number.parseInt(img.dataset.step || '0', 10) || 0) + 1;
+        if (nextStep >= chain.length) return;
+        img.dataset.step = String(nextStep);
+        img.src = `https://i.ytimg.com/vi/${id}/${chain[nextStep]}`;
+      };
 
       // Populate stats bar and genre dropdown
       function renderStatsAndGenres() {
@@ -942,10 +961,13 @@
               <article class="movie-card${focusCls}${watchedCls}" data-idx="${idx}" data-id="${escapeHtml(vid)}">
                 <div class="thumb-wrap" data-action="play" data-id="${escapeHtml(vid)}">
                   <img
-                    src="${escapeHtml(thumbUrl(vid))}"
+                    src="${escapeHtml(thumbUrl(vid, 0))}"
+                    data-vid="${escapeHtml(vid)}"
+                    data-step="0"
                     alt="${escapeHtml(m.title)}"
                     loading="lazy"
-                    onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/${escapeHtml(vid)}/hqdefault.jpg';"
+                    onload="window.__movieThumbNext(this, false)"
+                    onerror="window.__movieThumbNext(this, true)"
                   />
                   <div class="thumb-play"><div class="play-circle">&#9654;</div></div>
                   <span class="badge-ai ${badgeCls}">${escapeHtml(aiLabel(m.aiStatus))}</span>
