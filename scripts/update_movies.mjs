@@ -29,6 +29,7 @@ import {
   searchYouTubeLongVideos,
   verifyYouTubeVideo,
   checkOembed,
+  fetchPlayerApiMeta,
   mapWithConcurrency,
 } from './lib/youtube_verifier.mjs';
 
@@ -68,6 +69,7 @@ const DEFAULT_ROOT = path.resolve(__dirname, '..');
 export function parseArgs(argv) {
   const opts = {
     seed: false,
+    pruneUnavailable: false,
     addAiMovies: 0,
     minAsianAi: 55,
     maxPerChannel: 8,
@@ -87,7 +89,11 @@ export function parseArgs(argv) {
   for (let i = 0; i < argv.length; i += 1) {
     const arg = argv[i];
     if (arg === '--seed') opts.seed = true;
-    else if (arg === '--add-ai-movies' && argv[i + 1]) {
+    else if (arg === '--prune-unavailable') opts.pruneUnavailable = true;
+    else if (arg === '--verify-limit' && argv[i + 1]) {
+      const n = Number.parseInt(argv[++i], 10);
+      if (Number.isFinite(n) && n >= 1 && n <= 1000) opts.verifyLimit = n;
+    } else if (arg === '--add-ai-movies' && argv[i + 1]) {
       const n = Number.parseInt(argv[++i], 10);
       if (Number.isFinite(n) && n >= 1 && n <= 500) opts.addAiMovies = n;
     } else if (arg === '--min-asian-ai' && argv[i + 1]) {
@@ -774,20 +780,49 @@ export async function main(argv = process.argv.slice(2), overrides = {}) {
     totalCount: startCount,
   };
 
-  // Step 1: Link-rot verification on existing movies
+  // Step 1: Link-rot & availability verification on existing movies
   if (!opts.skipVerify && workingData.movies.length > 0) {
-    const batch = selectLinkRotBatch(workingData.movies, opts.verifyLimit);
+    const limit = opts.pruneUnavailable ? workingData.movies.length : opts.verifyLimit;
+    const batch = selectLinkRotBatch(workingData.movies, limit);
     const checkResults = await mapWithConcurrency(
       batch,
       5,
       async (movie) => {
         const res = await checkOembed(movie.videoId);
+        if (res.exists === false) {
+          return {
+            videoId: movie.videoId,
+            exists: false,
+            embeddable: false,
+            transientError: false,
+            reason: `oembed_http_${res.status}`,
+          };
+        }
+        if (res.transientError || res.exists === null) {
+          return {
+            videoId: movie.videoId,
+            exists: null,
+            embeddable: null,
+            transientError: true,
+            reason: '',
+          };
+        }
+        const player = await fetchPlayerApiMeta(movie.videoId);
+        if (!player.fetchFailed && player.unavailable) {
+          return {
+            videoId: movie.videoId,
+            exists: false,
+            embeddable: false,
+            transientError: false,
+            reason: player.unavailableReason || 'player_unavailable',
+          };
+        }
         return {
           videoId: movie.videoId,
-          exists: res.exists,
+          exists: true,
           embeddable: res.embeddable,
-          transientError: res.transientError,
-          reason: res.exists === false ? `oembed_http_${res.status}` : '',
+          transientError: false,
+          reason: '',
         };
       },
       100
@@ -822,7 +857,11 @@ export async function main(argv = process.argv.slice(2), overrides = {}) {
   const effectiveCap =
     opts.seed && opts.targetCountSpecified ? opts.targetCount : opts.maxMovies;
 
-  if (opts.addAiMovies > 0) {
+  if (opts.pruneUnavailable) {
+    console.log(
+      `Prune-unavailable scan complete: checked=${aggregate.checked.length}, removed=${aggregate.removed.length}, transientSkipped=${aggregate.transientSkipped.length}`
+    );
+  } else if (opts.addAiMovies > 0) {
     const ASIAN_AI_QUERIES = [
       'AI漫剧 全集 完整版',
       'AI短剧 全集 合集 2026',

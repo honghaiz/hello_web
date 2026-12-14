@@ -199,37 +199,6 @@ window.MOVIES_DATA = {
       ]
     },
     {
-      "videoId": "ynsu4M6lgOo",
-      "title": "Suspicion",
-      "releaseYear": 1987,
-      "durationMin": 96,
-      "lengthSeconds": 5757,
-      "collection": "english_classic",
-      "genres": [
-        "Thriller",
-        "Mystery",
-        "Drama"
-      ],
-      "language": "English",
-      "subtitles": "Native English",
-      "director": "Andrew Grieve",
-      "channel": "Cult Cinema Classics",
-      "channelId": "UCycDFnpMeWzaITQSD1dWsOA",
-      "uploadDate": "2026-12-13",
-      "embeddable": true,
-      "synopsis": "Sheltered heiress Lina McLaidlaw elopes with charming playboy Johnnie Aysgarth, only to discover he is buried in gambling debts and deception. When his business partner dies mysteriously and Johnnie begins inquiring about untraceable poisons, Lina fears she may be his next target.",
-      "whyRecommended": "An atmospheric 1987 American Playhouse television film adaptation of Francis Iles' novel featuring Anthony Andrews and Jane Curtin.",
-      "aiStatus": "human",
-      "aiReason": "Verified 1987 live-action television thriller directed by Andrew Grieve and starring Anthony Andrews and Jane Curtin.",
-      "youtubeSyntheticDisclosure": false,
-      "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-13",
-      "sources": [
-        "youtube.com",
-        "rottentomatoes.com"
-      ]
-    },
-    {
       "videoId": "x4JAw2-hsCE",
       "title": "Mistletoe Mixup",
       "releaseYear": 2021,
@@ -1044,69 +1013,6 @@ window.MOVIES_DATA = {
         "youtube.com",
         "douban.com",
         "baike.com"
-      ]
-    },
-    {
-      "videoId": "iG5xfjshurU",
-      "title": "Kunlun Realm (昆仑境)",
-      "releaseYear": 2023,
-      "durationMin": 93,
-      "lengthSeconds": 5565,
-      "collection": "asian",
-      "genres": [
-        "Action",
-        "Fantasy",
-        "Mystery"
-      ],
-      "language": "Mandarin",
-      "subtitles": "Unverified",
-      "director": "Luo Le",
-      "channel": "YOUKU MOVIE-Get APP now",
-      "channelId": "UCE2UHXGOlqotRJgEWl_tiMw",
-      "uploadDate": "2026-12-11",
-      "embeddable": true,
-      "synopsis": "Haunted by the mysterious disappearance of his parents during a scientific expedition, Li Xiang investigates the ancient Kunlun Mirror. After a freak car accident, he and two close friends are transported through the mirror into a perilous parallel realm filled with mythical beasts.",
-      "whyRecommended": "A brisk Chinese fantasy-adventure blending parallel-world exploration with ancient mythology and monster-survival stakes.",
-      "aiStatus": "human",
-      "aiReason": "Verified 2023 live-action Chinese streaming fantasy-action film released by Youku with no synthetic disclosure or AI signals.",
-      "youtubeSyntheticDisclosure": false,
-      "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-13",
-      "sources": [
-        "youtube.com",
-        "douban.com"
-      ]
-    },
-    {
-      "videoId": "JZXScJUvrvU",
-      "title": "Blade of Fury (捉刀人)",
-      "releaseYear": 2024,
-      "durationMin": 85,
-      "lengthSeconds": 5104,
-      "collection": "asian",
-      "genres": [
-        "Action",
-        "Martial Arts",
-        "Historical"
-      ],
-      "language": "Mandarin",
-      "subtitles": "English subs",
-      "director": "Qin Pengfei",
-      "channel": "爱奇艺大电影 iQIYI MOVIE THEATER - Get the iQIYI APP",
-      "channelId": "UCZ8ZJNzzIiDQFuGxdGTyWcQ",
-      "uploadDate": "2026-12-11",
-      "embeddable": true,
-      "synopsis": "Pei Xing, a notoriously resilient bounty hunter known as \"Jackal,\" lives a cold and ruthless existence until his righteous friend is murdered by powerful oppressors. Awakened by a renewed sense of chivalry, he embarks on a bloody crusade of vengeance against corrupt authorities and rival swordsmen.",
-      "whyRecommended": "Starring martial arts veteran Ashton Chen, this kinetic wuxia spinoff set in the Eye for an Eye universe delivers hard-hitting blade choreography.",
-      "aiStatus": "human",
-      "aiReason": "Verified 2024 live-action Chinese wuxia streaming film from iQIYI directed by Qin Pengfei with real cast credits and no AI disclosure.",
-      "youtubeSyntheticDisclosure": false,
-      "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-13",
-      "sources": [
-        "youtube.com",
-        "douban.com",
-        "maoyan.com"
       ]
     },
     {
@@ -4582,39 +4488,6 @@ window.MOVIES_DATA = {
       ]
     },
     {
-      "videoId": "NSk7xkfw8nI",
-      "title": "Island of War Heroes",
-      "releaseYear": 2026,
-      "durationMin": 116,
-      "lengthSeconds": 6960,
-      "collection": "ai_cinema",
-      "genres": [
-        "Sci-Fi",
-        "Action",
-        "Fantasy"
-      ],
-      "language": "Mandarin",
-      "subtitles": "Unverified",
-      "director": "Li Zepeng",
-      "channel": "企鹅大影院 - Get the WeTV APP",
-      "channelId": "UCURj-jQd2vi6_BmY6vUrdpg",
-      "uploadDate": "2026-11-14",
-      "embeddable": true,
-      "synopsis": "In 2035, a multinational arena deploys AI-reconstructed Spirit Mechas modeled on legendary historical warriors such as Guan Yu, Lu Bu, and Oda Nobunaga. When a wormhole opens on opening day and giant alien beasts attack, veteran soldier Lin Yibei battles alongside the awakened mechas to defend Earth.",
-      "whyRecommended": "A feature-length 2026 Tencent Video generative-AI sci-fi mecha spectacle combining historical warlords with kaiju combat.",
-      "aiStatus": "ai_generated",
-      "aiReason": "The WeTV description explicitly discloses that this film was produced using generative AI technology, corroborated by the 'aimovie' keyword signal and Tencent Video release coverage.",
-      "youtubeSyntheticDisclosure": false,
-      "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-13",
-      "sources": [
-        "youtube.com",
-        "douban.com",
-        "qq.com",
-        "baidu.com"
-      ]
-    },
-    {
       "videoId": "aLfxu9I-918",
       "title": "Gunsmoke Ranch",
       "releaseYear": 1937,
@@ -7262,38 +7135,6 @@ window.MOVIES_DATA = {
       ]
     },
     {
-      "videoId": "LE2NLUd92sQ",
-      "title": "Fugitive Rage",
-      "releaseYear": 1996,
-      "durationMin": 84,
-      "lengthSeconds": 5053,
-      "collection": "english_classic",
-      "genres": [
-        "Action",
-        "Thriller"
-      ],
-      "language": "English",
-      "subtitles": "Native English",
-      "director": "Fred Olen Ray",
-      "channel": "Popcornflix",
-      "channelId": "UCVFYikepF-avelvuIaQ_lHA",
-      "uploadDate": "2024-05-03",
-      "embeddable": true,
-      "synopsis": "After shooting the mobster acquitted of murdering her younger sister in open court, a woman is sent to prison where she bonds with a tough fellow inmate. Federal agents later offer her freedom in exchange for going undercover to bring down the crime boss.",
-      "whyRecommended": "A quintessential 1990s B-movie action thriller from prolific indie filmmaker Fred Olen Ray blending women-in-prison drama with revenge intrigue.",
-      "aiStatus": "human",
-      "aiReason": "Verified 1996 human-made direct-to-video action film directed by Fred Olen Ray and licensed to Popcornflix with no AI signals.",
-      "youtubeSyntheticDisclosure": false,
-      "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-13",
-      "sources": [
-        "wikipedia.org",
-        "rottentomatoes.com",
-        "primevideo.com",
-        "youtube.com"
-      ]
-    },
-    {
       "videoId": "lfxmhvRHzkI",
       "title": "Nightmare at the End of the Hall",
       "releaseYear": 2008,
@@ -7578,5 +7419,36 @@ window.MOVIES_DATA = {
     }
   ],
 
-  removed: [],
+  removed: [
+    {
+      "videoId": "ynsu4M6lgOo",
+      "title": "Suspicion",
+      "reason": "geo_blocked_US",
+      "removedAt": "2026-12-13"
+    },
+    {
+      "videoId": "iG5xfjshurU",
+      "title": "Kunlun Realm (昆仑境)",
+      "reason": "geo_blocked_US",
+      "removedAt": "2026-12-13"
+    },
+    {
+      "videoId": "JZXScJUvrvU",
+      "title": "Blade of Fury (捉刀人)",
+      "reason": "geo_blocked_US",
+      "removedAt": "2026-12-13"
+    },
+    {
+      "videoId": "NSk7xkfw8nI",
+      "title": "Island of War Heroes",
+      "reason": "geo_blocked_US",
+      "removedAt": "2026-12-13"
+    },
+    {
+      "videoId": "LE2NLUd92sQ",
+      "title": "Fugitive Rage",
+      "reason": "geo_blocked_US",
+      "removedAt": "2026-12-13"
+    }
+  ],
 };

@@ -8,6 +8,7 @@
  */
 
 export const MIN_MOVIE_SECONDS = 3000;
+export const DEFAULT_REGION = 'US';
 
 const VIDEO_ID_RE = /^[A-Za-z0-9_-]{11}$/;
 
@@ -178,7 +179,7 @@ export function parseRssFeedXml(xmlText, channelMeta = {}) {
   return entries;
 }
 
-export function parseWatchPageHtml(htmlText, videoId = '') {
+export function parseWatchPageHtml(htmlText, videoId = '', { region = DEFAULT_REGION } = {}) {
   const empty = {
     videoId,
     lengthSeconds: 0,
@@ -190,15 +191,42 @@ export function parseWatchPageHtml(htmlText, videoId = '') {
     playableInEmbed: true,
     youtubeSyntheticDisclosure: false,
     keywordAiSignal: { signal: 'none', matchedTerm: '' },
+    regionBlocked: false,
+    membersOnly: false,
     unavailable: false,
+    unavailableReason: '',
   };
   if (!htmlText || typeof htmlText !== 'string') return empty;
 
-  const unavailable =
-    /"status"\s*:\s*"ERROR"/.test(htmlText) ||
+  const hasStatusError = /"status"\s*:\s*"ERROR"/.test(htmlText);
+  const textUnavailable =
     /"reason"\s*:\s*"Video unavailable"/.test(htmlText) ||
     /"reason"\s*:\s*"This video is private"/.test(htmlText) ||
-    /"reason"\s*:\s*"This video has been removed/.test(htmlText);
+    /"reason"\s*:\s*"This video has been removed/.test(htmlText) ||
+    /not available in your country/i.test(htmlText);
+  const membersOnly =
+    /members[- ]only|join this channel|channel.?s members/i.test(htmlText) &&
+    /"playabilityStatus"[\s\S]{0,600}"status"\s*:\s*"UNPLAYABLE"/.test(htmlText);
+
+  let regionBlocked = false;
+  const countriesMatch = htmlText.match(/"availableCountries"\s*:\s*\[([^\]]*)\]/);
+  if (countriesMatch) {
+    const list = [...countriesMatch[1].matchAll(/"([A-Z]{2})"/g)].map((m) => m[1]);
+    if (list.length > 0 && !list.includes(region)) {
+      regionBlocked = true;
+    }
+  }
+
+  const unavailable = hasStatusError || textUnavailable || regionBlocked || membersOnly;
+  const unavailableReason = regionBlocked
+    ? `geo_blocked_${region}`
+    : membersOnly
+      ? 'members_only'
+      : textUnavailable
+        ? 'video_unavailable'
+        : hasStatusError
+          ? 'player_error'
+          : '';
 
   let lengthSeconds = 0;
   const lenMatch = htmlText.match(/"lengthSeconds"\s*:\s*"(\d+)"/);
@@ -263,7 +291,10 @@ export function parseWatchPageHtml(htmlText, videoId = '') {
     playableInEmbed,
     youtubeSyntheticDisclosure,
     keywordAiSignal,
+    regionBlocked,
+    membersOnly,
     unavailable,
+    unavailableReason,
   };
 }
 
@@ -335,7 +366,7 @@ export async function checkOembed(videoId, fetchImpl = fetch) {
   }
 }
 
-export function parsePlayerApiJson(json, videoId = '') {
+export function parsePlayerApiJson(json, videoId = '', { region = DEFAULT_REGION } = {}) {
   const empty = {
     videoId,
     lengthSeconds: 0,
@@ -347,7 +378,10 @@ export function parsePlayerApiJson(json, videoId = '') {
     playableInEmbed: true,
     youtubeSyntheticDisclosure: false,
     keywordAiSignal: { signal: 'none', matchedTerm: '' },
+    regionBlocked: false,
+    membersOnly: false,
     unavailable: false,
+    unavailableReason: '',
   };
   if (!json || typeof json !== 'object') return empty;
 
@@ -356,11 +390,47 @@ export function parsePlayerApiJson(json, videoId = '') {
   const playability = json.playabilityStatus || {};
 
   const status = String(playability.status || '');
-  const reason = String(playability.reason || '');
+  const renderer = playability.errorScreen?.playerErrorMessageRenderer || {};
+  const reason = String(playability.reason || renderer.reason?.simpleText || '');
+  const subreason = String(
+    renderer.subreason?.simpleText ||
+      (Array.isArray(renderer.subreason?.runs) ? renderer.subreason.runs.map((r) => r.text).join('') : '') ||
+      ''
+  );
+
+  const availableCountries = micro.availableCountries;
+  const regionBlocked =
+    Array.isArray(availableCountries) &&
+    availableCountries.length > 0 &&
+    !availableCountries.includes(region);
+
+  const membersOnly = /members[- ]only|join this channel|channel.?s members/i.test(
+    JSON.stringify(playability)
+  );
+
+  const textUnavailable =
+    /video unavailable|this video is private|this video has been removed|not available in your country|account.*terminated|purchase|pay to watch/i.test(
+      `${reason} ${subreason}`
+    );
+
   const unavailable =
     status === 'ERROR' ||
     Boolean(details.isPrivate) ||
-    /Video unavailable|This video is private|This video has been removed/i.test(reason);
+    regionBlocked ||
+    membersOnly ||
+    textUnavailable;
+
+  const unavailableReason = regionBlocked
+    ? `geo_blocked_${region}`
+    : membersOnly
+      ? 'members_only'
+      : textUnavailable
+        ? 'video_unavailable'
+        : status === 'ERROR'
+          ? 'player_error'
+          : details.isPrivate
+            ? 'private'
+            : '';
 
   const lengthSeconds =
     Number.parseInt(details.lengthSeconds || micro.lengthSeconds || '0', 10) || 0;
@@ -400,7 +470,10 @@ export function parsePlayerApiJson(json, videoId = '') {
     playableInEmbed,
     youtubeSyntheticDisclosure,
     keywordAiSignal,
+    regionBlocked,
+    membersOnly,
     unavailable,
+    unavailableReason,
   };
 }
 
@@ -522,7 +595,7 @@ export async function verifyYouTubeVideo(videoId, seedMeta = {}, fetchImpl = fet
     };
   }
 
-  if (watch.unavailable && oembed.exists !== true) {
+  if (watch.unavailable) {
     return {
       videoId: cleanId,
       exists: false,
@@ -531,7 +604,7 @@ export async function verifyYouTubeVideo(videoId, seedMeta = {}, fetchImpl = fet
       durationMin: 0,
       passesDurationGate: false,
       transientError: false,
-      reason: 'watch_page_unavailable',
+      reason: watch.unavailableReason || 'watch_page_unavailable',
     };
   }
 

@@ -186,6 +186,61 @@ test('parsePlayerApiJson extracts lengthSeconds, publishDate, and synthetic hint
   assert.equal(apiRes.uploadDate, '2026-12-03');
   assert.equal(apiRes.author, 'Korean Classic Film');
   assert.equal(apiRes.unavailable, false);
+
+  // Geo-blocked / "Video unavailable" outside US must be flagged unavailable
+  const blockedRes = parsePlayerApiJson(
+    {
+      videoDetails: { videoId: 'iG5xfjshurU', title: 'Kunlun Realm', lengthSeconds: '5565' },
+      microformat: { playerMicroformatRenderer: { availableCountries: ['HK', 'MO', 'TW'] } },
+      playabilityStatus: { status: 'UNPLAYABLE', reason: 'Video unavailable' },
+    },
+    'iG5xfjshurU'
+  );
+  assert.equal(blockedRes.regionBlocked, true);
+  assert.equal(blockedRes.unavailable, true);
+  assert.equal(blockedRes.unavailableReason, 'geo_blocked_US');
+
+  // Regular US-playable video with WEB client's generic "The page needs to be reloaded." stays valid
+  const usPlayableRes = parsePlayerApiJson(
+    {
+      videoDetails: { videoId: 'tqysLsCQQos', title: 'Burst Rider', lengthSeconds: '4560' },
+      microformat: { playerMicroformatRenderer: { availableCountries: ['US', 'CA', 'GB'] } },
+      playabilityStatus: { status: 'UNPLAYABLE', reason: 'The page needs to be reloaded.' },
+    },
+    'tqysLsCQQos'
+  );
+  assert.equal(usPlayableRes.regionBlocked, false);
+  assert.equal(usPlayableRes.unavailable, false);
+});
+
+test('verifyYouTubeVideo rejects geo-blocked unavailable video even when oEmbed returns 200', async () => {
+  const mockFetch = async (url) => {
+    if (url.includes('/oembed')) {
+      return {
+        status: 200,
+        ok: true,
+        async json() {
+          return { title: 'Kunlun Realm', author_name: 'YOUKU MOVIE' };
+        },
+      };
+    }
+    return {
+      status: 200,
+      ok: true,
+      async json() {
+        return {
+          videoDetails: { videoId: 'iG5xfjshurU', title: 'Kunlun Realm', lengthSeconds: '5565' },
+          microformat: { playerMicroformatRenderer: { availableCountries: ['HK', 'TW'] } },
+          playabilityStatus: { status: 'UNPLAYABLE', reason: 'Video unavailable' },
+        };
+      },
+    };
+  };
+
+  const res = await verifyYouTubeVideo('iG5xfjshurU', {}, mockFetch);
+  assert.equal(res.exists, false);
+  assert.equal(res.passesDurationGate, false);
+  assert.equal(res.reason, 'geo_blocked_US');
 });
 
 test('verifyYouTubeVideo enforces strict >= 50 min gate and oEmbed status checks', async () => {

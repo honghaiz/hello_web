@@ -13,6 +13,13 @@ All notable changes to the hello_web data pages. Newest first.
 ### Movies
 - **Added (96):** 重回1990：南下創業闖出通訊帝國 [AI, 71m], 我簽下五千萬大單，卻被六百元餐標刁難 [AI, 139m], 二十年的承諾 [AI, 108m], 茉莉入侵之神谕游戏降临 [AI, 123m], Maiden of the Heirs (继承者的嫡女) [AI, 79m], 五個人聚餐，女友卻只訂了四人套餐 [AI, 84m], 300多斤的胖子覺醒獎勵系統 [AI, 639m], 開校園燃脂路，每瘦一斤強一點 [AI, 639m] (+88 more)
 
+### Movies
+- **Removed:** Suspicion (ynsu4M6lgOo — geo_blocked_US)
+- **Removed:** Kunlun Realm (昆仑境) (iG5xfjshurU — geo_blocked_US)
+- **Removed:** Blade of Fury (捉刀人) (JZXScJUvrvU — geo_blocked_US)
+- **Removed:** Island of War Heroes (NSk7xkfw8nI — geo_blocked_US)
+- **Removed:** Fugitive Rage (LE2NLUd92sQ — geo_blocked_US)
+
 ## 2026-12-12
 
 ### Asian Businesses
