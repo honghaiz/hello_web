@@ -3,6 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
+  <meta http-equiv="Pragma" content="no-cache" />
   <title>Greater Seattle &amp; Puget Sound Local Events</title>
   <style>
     :root {
@@ -322,9 +324,9 @@
     </footer>
   </div>
 
-  <script src="data/seattle_events.js"></script>
   <script>
-    const DATA = window.SEATTLE_EVENTS_DATA;
+    function initApp() {
+    const DATA = window.SEATTLE_EVENTS_DATA || { events: [] };
     const EVENTS = DATA.events || [];
 
     const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (ch) => ({
@@ -518,6 +520,15 @@
         applyFilter(btn.dataset.filter);
       });
     });
+    }
+
+    (function loadDataAndInit() {
+      const s = document.createElement('script');
+      s.src = 'data/seattle_events.js' + (location.protocol === 'file:' ? '' : '?v=' + Date.now());
+      s.onload = initApp;
+      s.onerror = initApp;
+      document.body.appendChild(s);
+    })();
   </script>
 </body>
 </html>

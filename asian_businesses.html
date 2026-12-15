@@ -3,6 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
+  <meta http-equiv="Pragma" content="no-cache" />
   <title>Asian Businesses in Greater Seattle — Directory by Category</title>
   <meta name="description" content="A curated directory of Asian-owned and Asian-focused restaurants, grocers, salons, spas, clinics, shops, services, cultural centers and entertainment across Seattle, Bellevue, Kirkland, Bothell, Kenmore, Redmond, Lynnwood and Renton." />
   <style>
@@ -398,11 +400,11 @@
     <footer>Data: <code>data/asian_businesses.js</code> &bull; Change history: <code>CHANGELOG.md</code> &bull; Part of hello_web</footer>
   </main>
 
-  <script src="data/asian_businesses.js"></script>
   <script>
-    const DATA = window.ASIAN_BUSINESSES_DATA;
-    const CATEGORIES = DATA.categories;
-    const BUSINESSES = DATA.businesses;
+    function initApp() {
+    const DATA = window.ASIAN_BUSINESSES_DATA || { categories: [], businesses: [], excluded: { outsideArea: [], closed: [] } };
+    const CATEGORIES = DATA.categories || [];
+    const BUSINESSES = DATA.businesses || [];
 
     // ---------- Helpers ----------
     const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (ch) => ({
@@ -567,6 +569,15 @@
     }
 
     render();
+    }
+
+    (function loadDataAndInit() {
+      const s = document.createElement('script');
+      s.src = 'data/asian_businesses.js' + (location.protocol === 'file:' ? '' : '?v=' + Date.now());
+      s.onload = initApp;
+      s.onerror = initApp;
+      document.body.appendChild(s);
+    })();
   </script>
 </body>
 </html>

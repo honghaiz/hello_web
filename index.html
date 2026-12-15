@@ -3,6 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
+  <meta http-equiv="Pragma" content="no-cache" />
   <title>AI Agent Web App Hub</title>
   <style>
     :root {
@@ -337,15 +339,26 @@
       'movies': document.getElementById('view-movies'),
     };
     const links = document.querySelectorAll('.sidebar a[data-view]');
+    const loadedAt = {};
+    const STALE_MS = 60_000;
+
+    function loadFrame(el, force = false) {
+      if (!el || el.tagName !== 'IFRAME') return;
+      const now = Date.now();
+      const isStale = !el.getAttribute('src') || force || (now - (loadedAt[el.id] || 0) > STALE_MS);
+      if (isStale) {
+        const suffix = location.protocol === 'file:' ? '' : '?v=' + now;
+        el.src = el.dataset.src + suffix;
+        loadedAt[el.id] = now;
+      }
+    }
 
     function showView() {
       const name = location.hash.slice(1) in views ? location.hash.slice(1) : 'main';
       const target = views[name];
 
-      // Lazy-load iframe pages the first time they are shown.
-      if (target.tagName === 'IFRAME' && !target.getAttribute('src')) {
-        target.src = target.dataset.src;
-      }
+      // Lazy-load iframe pages (or refresh if stale) when shown.
+      loadFrame(target);
 
       for (const [key, el] of Object.entries(views)) {
         el.hidden = key !== name;
@@ -353,6 +366,16 @@
       links.forEach((a) => a.classList.toggle('active', a.dataset.view === name));
       window.scrollTo(0, 0);
     }
+
+    links.forEach((a) => {
+      a.addEventListener('click', () => {
+        const name = a.dataset.view;
+        const active = location.hash.slice(1) in views ? location.hash.slice(1) : 'main';
+        if (name === active && views[name]?.tagName === 'IFRAME') {
+          loadFrame(views[name], true);
+        }
+      });
+    });
 
     window.addEventListener('hashchange', showView);
     showView();
