@@ -21,10 +21,240 @@
  *     }
  */
 window.STOCK_MARKET_DATA = {
-  lastUpdated: '2026-12-14',
+  lastUpdated: '2026-12-15',
   maxReports: 5,
 
   reports: [
+    {
+      "date": "2026-12-15",
+      "asOfSession": "Tuesday, Dec 15, 2026",
+      "generatedAt": "2026-12-15T22:12:50.410Z",
+      "snapshot": [
+        {
+          "name": "S&P 500",
+          "value": "6,893.46",
+          "change": "-1.30% (-91.12 pts)",
+          "direction": "down",
+          "takeaway": "An afternoon selloff dragged all 11 S&P 500 sectors into the red, trimming the benchmark's year-to-date 2026 gain to less than 1%."
+        },
+        {
+          "name": "Nasdaq Composite",
+          "value": "23,106.43",
+          "change": "-0.87% (-202.32 pts)",
+          "direction": "down",
+          "takeaway": "Early earnings-driven gains in Oracle and Cloudflare faded as megacap AI hardware weakness led by Nvidia pushed the index further into negative territory for 2026."
+        },
+        {
+          "name": "Dow Jones Industrial Average",
+          "value": "47,713.51",
+          "change": "-1.62% (-786.04 pts)",
+          "direction": "down",
+          "takeaway": "A steep blue-chip drop wiped out the Dow's entire 2026 gain as hawkish Fed commentary and sticky core wholesale inflation pressured cyclical and financial leaders."
+        },
+        {
+          "name": "Russell 2000",
+          "value": "2,585.55",
+          "change": "-1.34% (-35.03 pts)",
+          "direction": "down",
+          "takeaway": "Rate-sensitive small caps fell broadly as 10-year Treasury yields pushed near 4.86% and NY Fed President Williams flagged likely additional 2027 rate hikes."
+        },
+        {
+          "name": "10-Year U.S. Treasury Yield",
+          "value": "4.86%",
+          "change": "+2 bps",
+          "direction": "up",
+          "takeaway": "Benchmark yields edged higher near 4.86% after November core PPI rose 0.4% month-over-month and Fed commentary pointed to inflation staying above target until 2029."
+        },
+        {
+          "name": "CBOE VIX",
+          "value": "23.89",
+          "change": "-2.93% (-0.72 pts)",
+          "direction": "down",
+          "takeaway": "Implied volatility eased slightly from Monday's 24.61 close despite falling stocks, but remained elevated near 24 ahead of major earnings and Friday's quadruple witching."
+        }
+      ],
+      "topNews": [
+        {
+          "headline": "NY Fed's John Williams Flags More 2027 Rate Hikes as Core Wholesale Inflation Stays Sticky",
+          "summary": "New York Fed President John Williams warned Tuesday that additional rate hikes will likely be needed in 2027, calling the AI investment boom a persistent inflation driver that could keep inflation from returning to 2% until 2029. His remarks followed last week's quarter-point FOMC hike to 4.00%–4.25% and arrived alongside a mixed BLS November Producer Price Index showing headline PPI down 0.1% MoM (+5.7% YoY) on falling energy prices while core PPI (ex-food, energy, and trade services) rose 0.4% MoM (+4.9% YoY).",
+          "marketImpact": "Higher-for-longer monetary policy expectations lifted the 10-year Treasury yield toward 4.86% and triggered an afternoon equity selloff that erased the Dow's 2026 gains and sent every S&P 500 sector lower.",
+          "date": "2026-12-15",
+          "sources": [
+            "bls.gov",
+            "cnn.com",
+            "bnnbloomberg.ca",
+            "federalreserve.gov"
+          ]
+        },
+        {
+          "headline": "Report of Nvidia's 364-Day Payment Terms for Amazon Fuels AI Cash-Flow Scrutiny",
+          "summary": "A Financial Times report revealed that Nvidia granted Amazon up to 364 days to pay for AI GPU deliveries under a contract signed earlier this year, marking a major shift from its historically rapid collection terms. While Nvidia recognizes the orders as 2026 revenue, deferred payments have contributed to accounts receivable surpassing $81 billion and rising days sales outstanding, alongside a separate 90-day payment window disclosed for Meta.",
+          "marketImpact": "Nvidia shares slid 3.59% to $119.18 and dragged broader semiconductor and AI-infrastructure names lower as investors questioned hyperscaler capital-intensity strain and rising buyer leverage.",
+          "date": "2026-12-15",
+          "sources": [
+            "cnn.com",
+            "tradingview.com",
+            "fool.com",
+            "gurufocus.com"
+          ]
+        },
+        {
+          "headline": "Oracle's 146% Cloud Infrastructure Surge and Cloudflare's $8.6B AI Deal Buck Tech Selloff",
+          "summary": "Oracle delivered fiscal Q2 2027 revenue of $22.09 billion (+38% YoY) and non-GAAP EPS of $2.04, fueled by 146% cloud infrastructure (IaaS) growth to $10.0 billion and $42 billion in new cloud deals with partners including Google and Meta that lifted RPO to $638 billion. Separately, Cloudflare announced a 7-year, $8.6 billion+ AI compute and cloud services agreement with a U.S. AI lab, though Oracle's $30.8 billion quarterly capex and -$24.4 billion free cash flow underscored steep upfront AI infrastructure costs.",
+          "marketImpact": "Both stocks rallied sharply against Tuesday's market decline, highlighting growing investor bifurcation between cloud providers with contracted AI backlog and broader tech names facing capex and financing scrutiny.",
+          "date": "2026-12-15",
+          "sources": [
+            "oracle.com",
+            "cloudflare.net",
+            "investing.com",
+            "seekingalpha.com"
+          ]
+        }
+      ],
+      "weekAhead": [
+        {
+          "event": "U.S. November Retail Sales Report",
+          "dateAndTime": "Wednesday, Dec 16, 2026, 8:30 AM ET",
+          "expectation": "Headline retail sales consensus at 0.0% MoM (following +0.2% in October), with control-group sales expected up +0.4% MoM.",
+          "impact": "An upside surprise would reinforce NY Fed President Williams' warning that AI-driven wealth effects are fueling persistent consumer demand and inflation—pushing Treasury yields higher—while a weak print would stoke stagflation fears.",
+          "sources": [
+            "census.gov",
+            "thestreet.com",
+            "newyorkfed.org"
+          ]
+        },
+        {
+          "event": "Micron Technology (MU) Q1 FY2027 & Nike (NKE) Q2 FY2027 Earnings",
+          "dateAndTime": "Thursday, Dec 17, 2026, after market close (~4:00–4:15 PM ET)",
+          "expectation": "Micron consensus calls for ~$38.28–$38.29 adjusted EPS on ~$61.83B–$62.28B revenue (guidance midpoint $61.5B, ~86.25% gross margin); Nike consensus expects ~$0.37 EPS (-32% YoY) on ~$11.1B revenue (-10% YoY).",
+          "impact": "Micron serves as a critical bellwether for HBM/AI memory pricing power and hyperscaler spending durability after Nvidia payment-term jitters, while Nike provides a key read on global consumer health and Greater China demand.",
+          "sources": [
+            "nasdaq.com",
+            "nike.com",
+            "investing.com",
+            "fool.com"
+          ]
+        },
+        {
+          "event": "Q4 Quadruple Witching & Year-End Index Rebalancing",
+          "dateAndTime": "Friday, Dec 18, 2026, 9:30 AM–4:00 PM ET (open and close auctions)",
+          "expectation": "Simultaneous quarterly expiration of stock index futures, index options, single-stock options, and single-stock futures covering trillions in notional exposure, alongside year-end Nasdaq-100 and S&P 500 rebalancing flows.",
+          "impact": "Heavy institutional contract rolls, dealer gamma hedging, and passive rebalancing can amplify intraday price swings, trigger strike pinning, and drive sharp volume surges into the opening and Market-on-Close auctions.",
+          "sources": [
+            "investing.com",
+            "tradestation.com",
+            "stocktitan.net"
+          ]
+        }
+      ],
+      "sentiment": {
+        "rating": "Cautiously Bearish",
+        "confidence": "Medium",
+        "horizon": "Next 7 days",
+        "drivers": [
+          "Hawkish Fed & Elevated Yields: Following last week's FOMC rate hike to 4.00%–4.25% and NY Fed President Williams' warning of likely further 2027 hikes, 10-year Treasury yields near 4.86% and sticky core PPI (+0.4% MoM, +4.9% YoY) are compressing equity valuations.",
+          "Deteriorating Market Breadth: All 11 S&P 500 sectors closed lower on Tuesday, with the Dow erasing its entire 2026 gain and the Russell 2000 sliding 1.34%, demonstrating fragile risk appetite even when marquee cloud earnings beat.",
+          "AI Cash-Flow & Capex Scrutiny: Reports of Nvidia's 364-day payment terms for Amazon and Oracle's -$24.4 billion quarterly free cash flow are prompting investors to scrutinize cash conversion and financing strain across the AI complex.",
+          "Elevated Volatility Into Quadruple Witching: With the VIX remaining elevated at 23.89 ahead of Wednesday's retail sales report, Thursday's Micron and Nike earnings, and Friday's quarterly derivatives expiration, institutional positioning remains defensive."
+        ],
+        "invalidationRisk": "A cooler-than-expected November retail sales report combined with a decisive Micron Q1 earnings beat-and-raise that eases AI monetization and rate fears could ignite a short-covering rally back above the S&P 500's 7,000 level."
+      },
+      "bullishStocks": [
+        {
+          "ticker": "ORCL",
+          "company": "Oracle Corporation",
+          "sector": "Information Technology",
+          "price": "$109.50",
+          "move": "+11.05%",
+          "thesis": "Oracle handily beat fiscal Q2 2027 estimates with $22.09 billion in revenue (+38% YoY), 146% cloud infrastructure (IaaS) growth to $10.0 billion, and $42 billion in new cloud contracts with major partners including Google and Meta that lifted RPO to $638 billion. Ahead-of-schedule completion of its gigawatt-scale Abilene AI data center and strong FY27 backlog visibility support continued post-earnings institutional momentum.",
+          "keyRisk": "Surging capital expenditures ($30.8 billion in Q2; $90B–$95B FY27 guidance) produced -$24.4 billion in quarterly free cash flow, leaving shares vulnerable if borrowing costs rise further or data-center buildout timelines slip.",
+          "sources": [
+            "oracle.com",
+            "investing.com",
+            "qz.com",
+            "stocktitan.net"
+          ]
+        },
+        {
+          "ticker": "NET",
+          "company": "Cloudflare, Inc.",
+          "sector": "Information Technology",
+          "price": "$323.02",
+          "move": "+3.68%",
+          "thesis": "Cloudflare unveiled a landmark 7-year, $8.6 billion+ AI infrastructure contract ($7.9 billion in single-tenant CPU compute for AI agents plus a $750 million+ cloud services expansion) with a major U.S. AI lab, cementing its edge network as a key AI inference platform. Follow-through analyst price-target upgrades and strong relative outperformance during Tuesday's broad tech selloff underpin near-term upside momentum.",
+          "keyRisk": "Premium valuation sensitivity to 10-year yields near 4.86%, alongside customer-concentration and capital-intensity execution risks in scaling dedicated compute infrastructure.",
+          "sources": [
+            "cloudflare.net",
+            "marketbeat.com",
+            "gurufocus.com",
+            "financefeeds.com"
+          ]
+        },
+        {
+          "ticker": "MU",
+          "company": "Micron Technology, Inc.",
+          "sector": "Information Technology",
+          "price": "$761.99",
+          "move": "+3.02%",
+          "thesis": "Micron heads into its Thursday, Dec 17 fiscal Q1 2027 earnings release with powerful AI memory momentum, as consensus calls for ~$61.83B–$62.28B in revenue (~355% YoY) and ~$38.29 in adjusted EPS supported by tight HBM supply and ~86.25% gross margin guidance. Positive read-throughs from Oracle's cloud acceleration and bullish analyst reiterations set up a major upside catalyst if fiscal Q2 guidance exceeds the ~$67.3 billion consensus.",
+          "keyRisk": "Lofty expectations heading into Thursday's report leave minimal margin for error on fiscal Q2 revenue guidance, DRAM pricing trends, or HBM supply-ramp commentary.",
+          "sources": [
+            "nasdaq.com",
+            "fool.com",
+            "marketchameleon.com",
+            "tradingkey.com"
+          ]
+        }
+      ],
+      "bearishStocks": [
+        {
+          "ticker": "NVDA",
+          "company": "NVIDIA Corporation",
+          "sector": "Information Technology",
+          "price": "$119.18",
+          "move": "-3.59%",
+          "thesis": "Reports that Nvidia granted Amazon up to 364 days to pay for AI GPUs—while accounts receivable swelled past $81 billion—triggered heightened scrutiny over cash conversion, vendor financing, and shifting hyperscaler leverage toward custom silicon. Lingering export-control uncertainty and a technical break below $120 keep near-term selling pressure elevated into Friday's quadruple witching.",
+          "keyRisk": "Strong AI memory demand commentary from Micron's Dec 17 earnings or management clarification easing concerns over receivable collections and next-generation GPU demand could trigger a sharp rebound.",
+          "sources": [
+            "fool.com",
+            "stockanalysis.com",
+            "tradingview.com",
+            "gurufocus.com"
+          ]
+        },
+        {
+          "ticker": "LEN",
+          "company": "Lennar Corporation",
+          "sector": "Consumer Discretionary",
+          "price": "$72.88",
+          "move": "-3.99%",
+          "thesis": "Lennar sank to a fresh 52-week intraday low ($71.24) ahead of its Wednesday, Dec 16 fiscal Q4 earnings release, where consensus projects EPS to fall roughly 26% YoY to ~$1.42–$1.44 amid elevated mortgage-rate buydowns and buyer incentives. With 10-year Treasury yields climbing toward 4.86% and NY Fed President Williams explicitly highlighting residential housing weakness, margin compression and cautious FY27 order guidance pose significant downside risk.",
+          "keyRisk": "Better-than-expected Q4 gross margins, resilient new-order volume, or a pullback in Treasury yields following Wednesday's retail sales report could spark a relief rally from oversold levels.",
+          "sources": [
+            "lennar.com",
+            "morningstar.com",
+            "marketbeat.com",
+            "investing.com"
+          ]
+        },
+        {
+          "ticker": "NKE",
+          "company": "NIKE, Inc.",
+          "sector": "Consumer Discretionary",
+          "price": "$33.66",
+          "move": "-2.51%",
+          "thesis": "Nike enters its Thursday, Dec 17 fiscal Q2 2027 earnings release near multi-year lows with Wall Street projecting a ~10% YoY revenue drop to ~$11.1 billion and a ~32% EPS decline to ~$0.37 amid sluggish turnaround execution and steep Greater China pressure. With options pricing a 7%–9.5% post-earnings swing and growing investor scrutiny over full-year guidance and dividend coverage, risk-reward tilts to the downside into the print.",
+          "keyRisk": "Evidence of stabilizing North America wholesale orders, improving Greater China sell-through, or stronger-than-expected margin discipline in Thursday's report could ignite a sharp short-covering bounce.",
+          "sources": [
+            "nike.com",
+            "moomoo.com",
+            "nasdaq.com",
+            "fxleaders.com"
+          ]
+        }
+      ],
+      "disclaimer": "For informational and educational purposes only; not investment, legal, or financial advice—verify real-time quotes and consult a licensed financial advisor before making trading decisions."
+    },
     {
       "date": "2026-12-14",
       "asOfSession": "Monday, Dec 14, 2026",
