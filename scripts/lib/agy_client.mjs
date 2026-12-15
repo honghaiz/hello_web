@@ -218,6 +218,7 @@ export async function callAgy({
     } catch (err) {
       lastErr = err;
       if (!err.noRetry && attempt < retries) {
+        console.warn(`[agy] attempt ${attempt + 1} failed (${err.message}); retrying in 3s...`);
         await new Promise((r) => setTimeout(r, 3000));
         continue;
       }

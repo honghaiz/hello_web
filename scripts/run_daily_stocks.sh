@@ -2,6 +2,7 @@
 set -euo pipefail
 
 export PATH="/Users/honghaiz/.local/bin:/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin"
+export HOME="${HOME:-/Users/honghaiz}"
 
 ROOT="/Users/honghaiz/my_apps/hello_web"
 LOCK_DIR="$ROOT/.daily_stocks.lock"
@@ -80,6 +81,11 @@ cleanup() {
 
 acquire_lock
 trap cleanup EXIT
+
+# Hold sleep-prevention assertion on AC power while this job runs (released on PID exit)
+if [ -x /usr/bin/caffeinate ]; then
+  /usr/bin/caffeinate -i -s -m -w "$$" >/dev/null 2>&1 &
+fi
 
 # Rotate launchd logs to last 500 lines and prune dated logs/backups older than 84 days
 for lf in "$LOG_DIR/launchd-stocks.out.log" "$LOG_DIR/launchd-stocks.err.log"; do
