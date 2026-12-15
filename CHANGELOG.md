@@ -2,6 +2,11 @@
 
 All notable changes to the hello_web data pages. Newest first.
 
+## 2026-12-14
+
+### Stock Market
+- **Daily report (Monday, Dec 14, 2026):** Sentiment **Cautiously Bearish** (Medium confidence) | Bullish: ORCL, TSLA, DDOG | Bearish: BA, NFLX, LCID
+
 ## 2026-12-13
 
 ### Movies
