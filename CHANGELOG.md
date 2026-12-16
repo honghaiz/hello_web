@@ -2,6 +2,11 @@
 
 All notable changes to the hello_web data pages. Newest first.
 
+## 2026-12-16
+
+### Stock Market
+- **Daily report (Wednesday, Dec 16, 2026):** Sentiment **Cautiously Bearish** (Medium confidence) | Bullish: MU, AMD, ALKS | Bearish: NKE, RKLB, STLA
+
 ## 2026-12-15
 
 ### Stock Market
