@@ -59,6 +59,9 @@ All notable changes to the hello_web data pages. Newest first.
 - **Added (seasonal):** Tacoma Light Trail Winter Art Festival (2026-12-31..2027-01-17; sources: tacomalighttrail.org, visitpiercecounty.com)
 - **Added (seasonal):** Ballard Farmers Market: Chilly Champs Winter Series (2026-12-06..2027-03-28; sources: sfmamarkets.com, explorewashingtonstate.com)
 
+### Movies
+- **Added (15):** The Lord of Souls: The Hunt for the One Soul [AI, 95m], 二龙湖疯狂代驾 (Erlong Lake: Designated Drivers) [Human, 86m], Badman's Gold [Human, 56m], Age of Dragons: The Last Sacrifice [AI, 75m], 未来之心 (The Heart of the Future) [Human, 72m], Age of Kingdoms: Rebirth [AI, 94m], 追击 (Pursuit) [Human, 74m], Playboy of Paris [Human, 74m] (+7 more)
+
 ## 2026-12-15
 
 ### Stock Market

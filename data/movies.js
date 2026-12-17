@@ -7,7 +7,7 @@
  * with an explicit AI-origin label (human, ai_generated, or ai_assisted).
  */
 window.MOVIES_DATA = {
-  lastUpdated: '2026-12-13',
+  lastUpdated: '2026-12-16',
   maxMovies: 500,
   minDurationMin: 50,
   collections: [
@@ -43,6 +43,338 @@ window.MOVIES_DATA = {
 
   movies: [
     {
+      "videoId": "Oln8pnw-udY",
+      "title": "The Lord of Souls: The Hunt for the One Soul",
+      "releaseYear": 2026,
+      "durationMin": 95,
+      "lengthSeconds": 5715,
+      "collection": "ai_cinema",
+      "genres": [
+        "Fantasy",
+        "Action"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "",
+      "channel": "Epic AI Films",
+      "channelId": "UC5FCyk1QkTBLgWm-w866PGg",
+      "uploadDate": "2026-12-16",
+      "embeddable": true,
+      "synopsis": "After a thousand years of slumber in ash and shadow, the Lord of Souls begins to stir when a shadowless child is born during a storm in the far north. Set in a dark fantasy realm of orcs, trolls, vampires, wizards, and ghost kings, the film follows the desperate hunt for the one soul that could decide the fate of the world.",
+      "whyRecommended": "A feature-length 4K dark fantasy epic from Epic AI Films blending high-fantasy lore with atmospheric AI-generated worldbuilding.",
+      "aiStatus": "ai_generated",
+      "aiReason": "Uploaded by Epic AI Films with an AI-film keyword signal and explicitly described as a dark fantasy feature from an AI film studio.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-16",
+      "lastChecked": "2026-12-16",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "azTUOsW8vi8",
+      "title": "二龙湖疯狂代驾 (Erlong Lake: Designated Drivers)",
+      "releaseYear": 2018,
+      "durationMin": 86,
+      "lengthSeconds": 5162,
+      "collection": "asian",
+      "genres": [
+        "Comedy",
+        "Action"
+      ],
+      "language": "Mandarin",
+      "subtitles": "English subs",
+      "director": "马驰 (Ma Chi)",
+      "channel": "YOUKU MOVIE-Get APP now",
+      "channelId": "UCE2UHXGOlqotRJgEWl_tiMw",
+      "uploadDate": "2026-12-16",
+      "embeddable": true,
+      "synopsis": "Hao Ge, a humble designated driver hoping to save enough money to get married, accidentally rescues a foreign princess from the Kingdom of Furetaiou. When items belonging to the princess repeatedly lead to unexpected windfalls and chaos, his modest life turns into a wild comedic adventure.",
+      "whyRecommended": "A lighthearted Chinese web comedy from the popular Erlong Lake franchise, streaming officially on Youku with English subtitles.",
+      "aiStatus": "human",
+      "aiReason": "A live-action 2018 Chinese web comedy directed by Ma Chi, starring Zhang Hao, and officially distributed by YOUKU MOVIE.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-16",
+      "lastChecked": "2026-12-16",
+      "sources": [
+        "youtube.com",
+        "baike.com"
+      ]
+    },
+    {
+      "videoId": "BthyLLpy6dE",
+      "title": "Badman's Gold",
+      "releaseYear": 1951,
+      "durationMin": 56,
+      "lengthSeconds": 3386,
+      "collection": "english_classic",
+      "genres": [
+        "Action",
+        "Drama"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "Robert Emmett Tansey",
+      "channel": "Cult Cinema Classics",
+      "channelId": "UCycDFnpMeWzaITQSD1dWsOA",
+      "uploadDate": "2026-12-16",
+      "embeddable": true,
+      "synopsis": "When ruthless stagecoach bandits vanish with bullion shipments near Goldfield, undercover federal agent Johnny Carpenter teams up with sibling deputies Bob and Bess Benson and their clever dog Daisy. Posing as a notorious border gunslinger, Johnny infiltrates an abandoned mine where outlaws are melting stolen gold into quartz to launder their loot.",
+      "whyRecommended": "A brisk, entertaining 1951 B-Western caper featuring an inventive gold-laundering plot and classic Saturday-matinee energy.",
+      "aiStatus": "human",
+      "aiReason": "A verified 1951 live-action American Western feature archived and presented by Cult Cinema Classics.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-16",
+      "lastChecked": "2026-12-16",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "_J6QqB7KOwI",
+      "title": "未来之心 (The Heart of the Future)",
+      "releaseYear": 2026,
+      "durationMin": 72,
+      "lengthSeconds": 4316,
+      "collection": "asian",
+      "genres": [
+        "Sci-Fi",
+        "Thriller",
+        "Action"
+      ],
+      "language": "Mandarin",
+      "subtitles": "English subs",
+      "director": "鞠钰龙, 徐昇",
+      "channel": "YOUKU MOVIE-Get APP now",
+      "channelId": "UCE2UHXGOlqotRJgEWl_tiMw",
+      "uploadDate": "2026-12-16",
+      "embeddable": true,
+      "synopsis": "Scientists Yu Shu and Liang Lan develop a revolutionary AI system meant to reconstruct ancient ecosystems, but financial pressure over their ill son splits them apart and leads to the tech being commercialized into a cyber-mechanical theme park. Years later, sabotage causes the park's giant mechanical beasts to break free and go on a rampage, forcing the estranged couple to reunite and shut down the system.",
+      "whyRecommended": "A fast-paced Chinese sci-fi creature thriller blending mechanical monster mayhem with family drama, complete with English subtitles.",
+      "aiStatus": "human",
+      "aiReason": "A live-action 2026 Chinese sci-fi feature directed by Ju Yulong and Xu Sheng and starring human actors Qiao Xinfeng and Cao Yan; AI is only a plot element, not the production method.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-16",
+      "lastChecked": "2026-12-16",
+      "sources": [
+        "youtube.com",
+        "iqiyi.com"
+      ]
+    },
+    {
+      "videoId": "6u91NjaR2-c",
+      "title": "追击 (Pursuit)",
+      "releaseYear": 2023,
+      "durationMin": 74,
+      "lengthSeconds": 4444,
+      "collection": "asian",
+      "genres": [
+        "Action",
+        "Thriller"
+      ],
+      "language": "Mandarin",
+      "subtitles": "Multi subs",
+      "director": "路云飞, 樊大明",
+      "channel": "爱奇艺大电影 iQIYI MOVIE THEATER - Get the iQIYI APP",
+      "channelId": "UCZ8ZJNzzIiDQFuGxdGTyWcQ",
+      "uploadDate": "2026-12-16",
+      "embeddable": true,
+      "synopsis": "Female SWAT squad leader Yu Shaonan leads an escort mission for a returning overseas Chinese scientist carrying core technology when armed gangsters ambush the convoy and abduct a teammate. After rescuing her officer, the scientist herself is kidnapped, prompting the all-female SWAT team to launch a final high-stakes raid.",
+      "whyRecommended": "An action-packed 2023 Chinese police thriller starring Li Mengmeng and veteran Hong Kong actor Waise Lee, streaming officially with multi-language subtitles.",
+      "aiStatus": "human",
+      "aiReason": "A verified 2023 live-action Chinese web movie directed by Lu Yunfei and Fan Daming, featuring a credited human cast on iQIYI.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-16",
+      "lastChecked": "2026-12-16",
+      "sources": [
+        "youtube.com",
+        "baike.com",
+        "sohu.com"
+      ]
+    },
+    {
+      "videoId": "VmMcCTZiaMc",
+      "title": "Playboy of Paris",
+      "releaseYear": 1930,
+      "durationMin": 74,
+      "lengthSeconds": 4427,
+      "collection": "english_classic",
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "Ludwig Berger",
+      "channel": "PizzaFlix",
+      "channelId": "UCE34fwgW7kWr7tc7YiOWtRw",
+      "uploadDate": "2026-12-16",
+      "embeddable": true,
+      "synopsis": "A charming Parisian cafe waiter inherits a small fortune, but his scheming employer binds him to a punishing work contract so he must serve tables by day while living the high life as a wealthy playboy by night. Starring Maurice Chevalier and Frances Dee, this Paramount Pre-Code musical comedy sparkles with wit and romance.",
+      "whyRecommended": "A breezy, charming 1930 Pre-Code Paramount comedy showcasing Maurice Chevalier's effortless screen charisma in a clean HD presentation.",
+      "aiStatus": "human",
+      "aiReason": "A classic 1930 Paramount Pictures studio film directed by Ludwig Berger and archived by PizzaFlix.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-16",
+      "lastChecked": "2026-12-16",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "vLugR5la9Js",
+      "title": "我们的爱 (Love After Love)",
+      "releaseYear": 2026,
+      "durationMin": 84,
+      "lengthSeconds": 5010,
+      "collection": "asian",
+      "genres": [
+        "Romance",
+        "Drama",
+        "Mystery"
+      ],
+      "language": "Mandarin",
+      "subtitles": "Multi subs",
+      "director": "高三",
+      "channel": "爱奇艺大电影 iQIYI MOVIE THEATER - Get the iQIYI APP",
+      "channelId": "UCZ8ZJNzzIiDQFuGxdGTyWcQ",
+      "uploadDate": "2026-12-16",
+      "embeddable": true,
+      "synopsis": "After a painful breakup, reality-show director Yang Yan copes with heartbreak by filming his daily life as a personal video diary. When he stumbles upon unexpected footage, he decides to assemble a crew and shoot a film in hopes of winning his ex-girlfriend back.",
+      "whyRecommended": "An inventive meta-romantic Chinese drama with a mysterious twist, officially released by iQIYI with multi-language subtitles.",
+      "aiStatus": "human",
+      "aiReason": "A live-action 2026 Chinese feature film directed by Gao San and starring Zou Zhiyuan, officially distributed by iQIYI.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-16",
+      "lastChecked": "2026-12-16",
+      "sources": [
+        "youtube.com",
+        "iqiyi.com",
+        "iq.com",
+        "douban.com"
+      ]
+    },
+    {
+      "videoId": "5_3EDsM-WOQ",
+      "title": "Beast from Haunted Cave",
+      "releaseYear": 1959,
+      "durationMin": 65,
+      "lengthSeconds": 3926,
+      "collection": "english_classic",
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "Monte Hellman",
+      "channel": "Cult Cinema Classics",
+      "channelId": "UCycDFnpMeWzaITQSD1dWsOA",
+      "uploadDate": "2026-12-16",
+      "embeddable": true,
+      "synopsis": "After staging a daring gold heist in the Black Hills, a gang of thieves hires a local ski instructor to guide them to a remote mountain cabin during a snowstorm. Unbeknownst to them, their mine explosion has awakened a monstrous spider-like creature that begins stalking them through the blizzard.",
+      "whyRecommended": "Monte Hellman's atmospheric 1959 cult creature feature deftly mixes noir-style heist tension with snowy monster-movie chills.",
+      "aiStatus": "human",
+      "aiReason": "A verified 1959 live-action Roger Corman-produced indie horror classic presented by Cult Cinema Classics.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-16",
+      "lastChecked": "2026-12-16",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "IC9ae3d5PVc",
+      "title": "Breaking the Ice (Ban Drugs)",
+      "releaseYear": 2023,
+      "durationMin": 98,
+      "lengthSeconds": 5886,
+      "collection": "asian",
+      "genres": [
+        "Action",
+        "Thriller"
+      ],
+      "language": "Mandarin",
+      "subtitles": "Multi subs",
+      "director": "",
+      "channel": "iQIYI Action Movie - Get the iQIYI APP",
+      "channelId": "UCwy7vUQNbyuj8E3_A7VQiEw",
+      "uploadDate": "2026-12-16",
+      "embeddable": true,
+      "synopsis": "When narcotics captain Lu Zhonglei intercepts a drug dealer on a highway, the fatal crash uncovers the return of Earth Dragon, a notorious kingpin missing for 15 years who is orchestrating a synthetic drug deal with Southeast Asian cartels. After the gang retaliates by murdering his loyal partner, Lu wages a relentless showdown while unearthing dark secrets from the past.",
+      "whyRecommended": "A gritty, hard-hitting Chinese anti-narcotics action thriller starring Sammy Hung, officially streaming on iQIYI with multi-language subtitles.",
+      "aiStatus": "human",
+      "aiReason": "A live-action 2023 Chinese crime-action film starring Sammy Hung and distributed officially by iQIYI Action Movie.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-16",
+      "lastChecked": "2026-12-16",
+      "sources": [
+        "youtube.com",
+        "iq.com"
+      ]
+    },
+    {
+      "videoId": "dL0wPw0a4Cs",
+      "title": "The Bloodstained Shadow",
+      "releaseYear": 1978,
+      "durationMin": 109,
+      "lengthSeconds": 6529,
+      "collection": "english_classic",
+      "genres": [
+        "Horror",
+        "Mystery",
+        "Thriller"
+      ],
+      "language": "Italian",
+      "subtitles": "Unverified",
+      "director": "Antonio Bido",
+      "channel": "Cult Cinema Classics",
+      "channelId": "UCycDFnpMeWzaITQSD1dWsOA",
+      "uploadDate": "2026-12-16",
+      "embeddable": true,
+      "synopsis": "Exhausted from university teaching, young professor Stefano returns to his tranquil island hometown near Venice to visit his brother, a local priest. His restful stay soon turns nightmarish as an unsolved cold case resurfaces alongside occult seances, village corruption, and a string of sinister crimes.",
+      "whyRecommended": "A moody, underrated 1978 Italian giallo mystery by Antonio Bido steeped in Venetian atmosphere and classic whodunit suspense.",
+      "aiStatus": "human",
+      "aiReason": "A classic 1978 Italian live-action giallo feature directed by Antonio Bido and archived by Cult Cinema Classics.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-16",
+      "lastChecked": "2026-12-16",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "RaZ80c-JDYQ",
+      "title": "Agent Jade Black",
+      "releaseYear": 2020,
+      "durationMin": 98,
+      "lengthSeconds": 5862,
+      "collection": "english_classic",
+      "genres": [
+        "Action",
+        "Thriller"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "Terry Spears",
+      "channel": "Midnight Pulp",
+      "channelId": "UCkL074VkFaNIJuhRa7TUEEQ",
+      "uploadDate": "2026-12-16",
+      "embeddable": true,
+      "synopsis": "Trained from the criminal underworld into a lethal operative for a top-secret government agency, Jade Black is sent on a high-stakes mission when ruthless former agent Elle goes rogue with a deadly biological weapon. As Elle targets powerful figures in an international trafficking ring, Jade must stop her before disaster strikes.",
+      "whyRecommended": "A sleek indie espionage-action thriller with scrappy fight choreography, streaming free via Midnight Pulp.",
+      "aiStatus": "human",
+      "aiReason": "A live-action 2020 American indie action film written and directed by Terry Spears and distributed by Midnight Pulp.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-16",
+      "lastChecked": "2026-12-16",
+      "sources": [
+        "youtube.com",
+        "rottentomatoes.com",
+        "villainmedia.com"
+      ]
+    },
+    {
       "videoId": "tqysLsCQQos",
       "title": "Burst Rider",
       "releaseYear": 2020,
@@ -67,7 +399,7 @@ window.MOVIES_DATA = {
       "aiReason": "Verified 2020 Chinese live-action web feature directed by Sun Tingyan and officially distributed by Youku Movie.",
       "youtubeSyntheticDisclosure": false,
       "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-13",
+      "lastChecked": "2026-12-16",
       "sources": [
         "youtube.com",
         "youku.com",
@@ -99,7 +431,7 @@ window.MOVIES_DATA = {
       "aiReason": "Verified 2023 Chinese live-action web movie directed by Zhao Jinyi starring Fu Mei and Du Yuchen, officially uploaded by iQIYI Movie Theater.",
       "youtubeSyntheticDisclosure": false,
       "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-13",
+      "lastChecked": "2026-12-16",
       "sources": [
         "youtube.com",
         "iqiyi.com",
@@ -131,7 +463,7 @@ window.MOVIES_DATA = {
       "aiReason": "Verified 2024 Chinese live-action crime-action feature directed by Ke Bolong starring Louis Fan and Shi Yanneng, officially released by iQIYI.",
       "youtubeSyntheticDisclosure": false,
       "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-13",
+      "lastChecked": "2026-12-16",
       "sources": [
         "youtube.com",
         "douban.com",
@@ -161,7 +493,7 @@ window.MOVIES_DATA = {
       "aiReason": "Originally a 1930 black-and-white Paramount film directed by Victor Heerman that entered the public domain in 2026, presented here in an AI-colorized edition by Cult Cinema Classics.",
       "youtubeSyntheticDisclosure": false,
       "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-13",
+      "lastChecked": "2026-12-16",
       "sources": [
         "youtube.com",
         "wikipedia.org",
@@ -192,7 +524,7 @@ window.MOVIES_DATA = {
       "aiReason": "Verified 2008 theatrical live-action drama directed by Paul Schrader and starring Jeff Goldblum, Willem Dafoe, and Derek Jacobi.",
       "youtubeSyntheticDisclosure": false,
       "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-13",
+      "lastChecked": "2026-12-16",
       "sources": [
         "youtube.com",
         "wikipedia.org"
@@ -222,7 +554,7 @@ window.MOVIES_DATA = {
       "aiReason": "Verified 2021 live-action holiday comedy directed by Andrew Lawrence and distributed officially by Shout! Studios.",
       "youtubeSyntheticDisclosure": false,
       "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-13",
+      "lastChecked": "2026-12-16",
       "sources": [
         "youtube.com",
         "swank.com"
@@ -252,7 +584,7 @@ window.MOVIES_DATA = {
       "aiReason": "Verified 2023 live-action indie sci-fi feature directed by Alfonso Quijada starring Natalia Reyes and officially distributed by Shout! Studios.",
       "youtubeSyntheticDisclosure": false,
       "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-13",
+      "lastChecked": "2026-12-16",
       "sources": [
         "youtube.com",
         "apple.com",
@@ -283,7 +615,7 @@ window.MOVIES_DATA = {
       "aiReason": "Verified 2018 live-action television thriller directed by David DeCoteau starring Jessica Morris and Vivica A. Fox, distributed by Movie Central.",
       "youtubeSyntheticDisclosure": false,
       "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-13",
+      "lastChecked": "2026-12-16",
       "sources": [
         "youtube.com",
         "tvguide.com"
@@ -313,7 +645,7 @@ window.MOVIES_DATA = {
       "aiReason": "Verified 2017 live-action ION Television holiday movie directed by David DeCoteau starring Vivica A. Fox and Jessica Morris.",
       "youtubeSyntheticDisclosure": false,
       "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-13",
+      "lastChecked": "2026-12-16",
       "sources": [
         "youtube.com",
         "apple.com"
@@ -343,7 +675,7 @@ window.MOVIES_DATA = {
       "aiReason": "Verified 2025 independent live-action thriller directed by Johnnard Harper and officially distributed by Maverick Entertainment.",
       "youtubeSyntheticDisclosure": false,
       "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-13",
+      "lastChecked": "2026-12-16",
       "sources": [
         "youtube.com",
         "maverickentertainment.cc",
@@ -374,7 +706,7 @@ window.MOVIES_DATA = {
       "aiReason": "Explicitly tagged as an AI short drama (#AI短劇) in the title and uploaded by an AI micro-drama channel.",
       "youtubeSyntheticDisclosure": false,
       "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-13",
+      "lastChecked": "2026-12-16",
       "sources": [
         "youtube.com"
       ]
@@ -402,7 +734,7 @@ window.MOVIES_DATA = {
       "aiReason": "Explicitly tagged with #ai in the title and published by 晚硯爽劇場, a channel specializing in AI-generated Chinese short dramas.",
       "youtubeSyntheticDisclosure": false,
       "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-13",
+      "lastChecked": "2026-12-16",
       "sources": [
         "youtube.com"
       ]
@@ -431,7 +763,7 @@ window.MOVIES_DATA = {
       "aiReason": "Explicitly tagged #ai in the title and uploaded by 拾夢短劇場, a channel producing AI-generated Chinese romance micro-dramas.",
       "youtubeSyntheticDisclosure": false,
       "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-13",
+      "lastChecked": "2026-12-16",
       "sources": [
         "youtube.com"
       ]
@@ -461,7 +793,7 @@ window.MOVIES_DATA = {
       "aiReason": "Explicitly titled as an AI comic/animated drama compilation (【AI漫剧全集】) and tagged #AI短劇.",
       "youtubeSyntheticDisclosure": false,
       "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-13",
+      "lastChecked": "2026-12-16",
       "sources": [
         "youtube.com"
       ]
@@ -489,7 +821,7 @@ window.MOVIES_DATA = {
       "aiReason": "Published by Obsidian Grace, a YouTube AI storytelling channel producing synthetic full-length moral melodramas.",
       "youtubeSyntheticDisclosure": false,
       "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-13",
+      "lastChecked": "2026-12-16",
       "sources": [
         "youtube.com"
       ]
@@ -517,7 +849,7 @@ window.MOVIES_DATA = {
       "aiReason": "Published by Hollow Oak Tales, a YouTube channel dedicated to full-length melodramas created with generative AI tools and synthetic voiceovers.",
       "youtubeSyntheticDisclosure": false,
       "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-13",
+      "lastChecked": "2026-12-16",
       "sources": [
         "youtube.com"
       ]
@@ -547,7 +879,7 @@ window.MOVIES_DATA = {
       "aiReason": "Verified as an AI-generated full-length revisionist Western feature utilizing generative AI visuals and voiceovers on YouTube.",
       "youtubeSyntheticDisclosure": false,
       "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-13",
+      "lastChecked": "2026-12-16",
       "sources": [
         "youtube.com"
       ]
@@ -576,7 +908,7 @@ window.MOVIES_DATA = {
       "aiReason": "Verified 1974 live-action martial arts feature (also known as Four Real Friends) directed by Jimmy Wang Yu, archived on the official Wu Tang Collection channel.",
       "youtubeSyntheticDisclosure": false,
       "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-13",
+      "lastChecked": "2026-12-16",
       "sources": [
         "youtube.com",
         "moviefone.com",
@@ -608,7 +940,7 @@ window.MOVIES_DATA = {
       "aiReason": "Verified 2024 Chinese live-action historical mystery film directed by Hai Tao starring Dylan Kuo, officially distributed by iQIYI.",
       "youtubeSyntheticDisclosure": false,
       "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-13",
+      "lastChecked": "2026-12-16",
       "sources": [
         "youtube.com",
         "douban.com",
@@ -640,7 +972,7 @@ window.MOVIES_DATA = {
       "aiReason": "Verified 2025 Chinese live-action folklore thriller directed by Xie Shaofeng starring Liu Xinyu and Shi Junzhe, officially uploaded by iQIYI.",
       "youtubeSyntheticDisclosure": false,
       "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-13",
+      "lastChecked": "2026-12-16",
       "sources": [
         "youtube.com",
         "baike.com",
@@ -671,7 +1003,7 @@ window.MOVIES_DATA = {
       "aiReason": "Verified 1930 Columbia Pictures pre-Code studio feature directed by Frank Capra with no AI disclosure in the listing metadata.",
       "youtubeSyntheticDisclosure": false,
       "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-13",
+      "lastChecked": "2026-12-16",
       "sources": [
         "youtube.com",
         "wikipedia.org",
@@ -703,7 +1035,7 @@ window.MOVIES_DATA = {
       "aiReason": "Human-made 1930 First National pre-Code studio film explicitly presented in a colorized edition on Cult Cinema Classics, which uses AI colorization on monochrome public domain titles.",
       "youtubeSyntheticDisclosure": false,
       "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-13",
+      "lastChecked": "2026-12-16",
       "sources": [
         "youtube.com",
         "wikipedia.org",
@@ -734,7 +1066,7 @@ window.MOVIES_DATA = {
       "aiReason": "Verified 1959 Soviet sci-fi feature (Nebo Zovyot) re-edited into an English-language release by Francis Ford Coppola for Roger Corman with no AI disclosure.",
       "youtubeSyntheticDisclosure": false,
       "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-13",
+      "lastChecked": "2026-12-16",
       "sources": [
         "youtube.com",
         "wikipedia.org",
@@ -766,7 +1098,7 @@ window.MOVIES_DATA = {
       "aiReason": "Verified 1966 Italian-American live-action holiday fantasy film directed by Rossano Brazzi and distributed by Shout! Studios with no AI signals.",
       "youtubeSyntheticDisclosure": false,
       "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-13",
+      "lastChecked": "2026-12-16",
       "sources": [
         "youtube.com",
         "wikipedia.org",
@@ -797,7 +1129,7 @@ window.MOVIES_DATA = {
       "aiReason": "Verified 1960 American independent B-movie directed by O'Dale Ireland and distributed by Shout! Studios with no AI disclosure.",
       "youtubeSyntheticDisclosure": false,
       "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-13",
+      "lastChecked": "2026-12-16",
       "sources": [
         "youtube.com",
         "wikipedia.org"
@@ -3506,6 +3838,35 @@ window.MOVIES_DATA = {
       ]
     },
     {
+      "videoId": "ndVF-mDnv2c",
+      "title": "Age of Dragons: The Last Sacrifice",
+      "releaseYear": 2026,
+      "durationMin": 75,
+      "lengthSeconds": 4517,
+      "collection": "ai_cinema",
+      "genres": [
+        "Fantasy",
+        "Action"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "",
+      "channel": "Epic AI Films",
+      "channelId": "UC5FCyk1QkTBLgWm-w866PGg",
+      "uploadDate": "2026-12-02",
+      "embeddable": true,
+      "synopsis": "After Malakai captures Freya's five white dragons and chains her family inside his black mountain castle, the Viking heroine rides out with three loyal companions on a final mission to bring them home. Serving as the concluding chapter of the Age of Dragons saga, it stands alone as a dark fantasy tale of sacrifice.",
+      "whyRecommended": "The dramatic 4K finale of Epic AI Films' dragon-fantasy series, delivering sweeping mythical battles in a standalone narrative.",
+      "aiStatus": "ai_generated",
+      "aiReason": "Published by Epic AI Films and explicitly labeled in the description as an AI full movie.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-16",
+      "lastChecked": "2026-12-16",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
       "videoId": "hW86mnmZ2aE",
       "title": "Fight Against Evil",
       "releaseYear": 2021,
@@ -4272,6 +4633,35 @@ window.MOVIES_DATA = {
       ]
     },
     {
+      "videoId": "ZLBhL2DRZnY",
+      "title": "Age of Kingdoms: Rebirth",
+      "releaseYear": 2026,
+      "durationMin": 94,
+      "lengthSeconds": 5656,
+      "collection": "ai_cinema",
+      "genres": [
+        "Fantasy",
+        "Action"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "",
+      "channel": "Epic AI Films",
+      "channelId": "UC5FCyk1QkTBLgWm-w866PGg",
+      "uploadDate": "2026-11-21",
+      "embeddable": true,
+      "synopsis": "After falling in battle defending his capital from Morvaria's golden horde, King Varic is buried by his people in a frozen forest. When he miraculously climbs out of his own grave in the mist, the resurrected monarch sets out amid orcs, dwarves, and war to reclaim his fallen kingdom.",
+      "whyRecommended": "A 94-minute standalone AI dark fantasy epic combining gritty sword-and-sorcery warfare with a compelling royal resurrection premise.",
+      "aiStatus": "ai_generated",
+      "aiReason": "Produced by Epic AI Films with an AI-movie keyword signal as part of its original AI-generated fantasy feature catalog.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-16",
+      "lastChecked": "2026-12-16",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
       "videoId": "XWNPtLdKYhA",
       "title": "Urusei Yatsura: Only You",
       "releaseYear": 1983,
@@ -4607,6 +4997,36 @@ window.MOVIES_DATA = {
       ]
     },
     {
+      "videoId": "2kC5XhSVoug",
+      "title": "Iron Heavens: Rise of Lucifer",
+      "releaseYear": 2026,
+      "durationMin": 80,
+      "lengthSeconds": 4800,
+      "collection": "ai_cinema",
+      "genres": [
+        "Sci-Fi",
+        "Action",
+        "Fantasy"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "",
+      "channel": "Epic AI Films",
+      "channelId": "UC5FCyk1QkTBLgWm-w866PGg",
+      "uploadDate": "2026-11-12",
+      "embeddable": true,
+      "synopsis": "Expecting peace after dying in battle, a fallen soldier instead awakens in Zenith, the last free fortress city of heaven under siege by Lucifer's demonic army. Handed a uniform alongside embattled angels and soldiers, he must fight to hold the iron gates of a losing celestial war.",
+      "whyRecommended": "A high-concept AI sci-fi war epic that reimagines the afterlife as a gritty military siege between armored angels and demons.",
+      "aiStatus": "ai_generated",
+      "aiReason": "Released by Epic AI Films with an AI-film keyword signal as a 2026 AI-generated sci-fi feature.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-16",
+      "lastChecked": "2026-12-16",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
       "videoId": "hZf6pQbm028",
       "title": "Miracle Dogs",
       "releaseYear": 2003,
@@ -4870,6 +5290,35 @@ window.MOVIES_DATA = {
       "youtubeSyntheticDisclosure": false,
       "addedAt": "2026-12-13",
       "lastChecked": "2026-12-13",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "hHe3r3rz1c0",
+      "title": "Age of Kingdoms: Blood Revenge",
+      "releaseYear": 2026,
+      "durationMin": 87,
+      "lengthSeconds": 5213,
+      "collection": "ai_cinema",
+      "genres": [
+        "Fantasy",
+        "Action"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "",
+      "channel": "Epic AI Films",
+      "channelId": "UC5FCyk1QkTBLgWm-w866PGg",
+      "uploadDate": "2026-10-31",
+      "embeddable": true,
+      "synopsis": "On the very night King Varic is crowned in the great cathedral after defending the capital, the golden orc horde strikes back under the command of Morvaria from her obsidian fortress of Nar Morvath. Varic and his allies must rally once more as dragons and war engulf the realm.",
+      "whyRecommended": "A feature-length PixVerse Original AI fantasy chapter from Epic AI Films packed with siege spectacle and dark-fantasy intrigue.",
+      "aiStatus": "ai_generated",
+      "aiReason": "Produced by Epic AI Films and explicitly credited as a PixVerse Original, indicating generative AI video production.",
+      "youtubeSyntheticDisclosure": false,
+      "addedAt": "2026-12-16",
+      "lastChecked": "2026-12-16",
       "sources": [
         "youtube.com"
       ]
