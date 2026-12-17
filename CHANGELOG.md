@@ -2,6 +2,11 @@
 
 All notable changes to the hello_web data pages. Newest first.
 
+## 2026-12-17
+
+### Stock Market
+- **Daily report (Thursday, Dec 17, 2026):** Sentiment **Neutral** (Medium confidence) | Bullish: ANT, MRNA, MU | Bearish: NKE, LEN, DXCM
+
 ## 2026-12-16
 
 ### Stock Market

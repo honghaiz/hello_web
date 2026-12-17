@@ -21,10 +21,237 @@
  *     }
  */
 window.STOCK_MARKET_DATA = {
-  lastUpdated: '2026-12-16',
+  lastUpdated: '2026-12-17',
   maxReports: 5,
 
   reports: [
+    {
+      "date": "2026-12-17",
+      "asOfSession": "Thursday, Dec 17, 2026",
+      "generatedAt": "2026-12-17T22:06:28.057Z",
+      "snapshot": [
+        {
+          "name": "S&P 500",
+          "value": "7,196.60",
+          "change": "+3.19% (+222.52 pts)",
+          "direction": "up",
+          "takeaway": "Broad-based relief rally lifted the benchmark sharply as mega-cap technology and semiconductor leaders reversed recent selling pressure."
+        },
+        {
+          "name": "Nasdaq Composite",
+          "value": "24,420.18",
+          "change": "+4.14% (+971.68 pts)",
+          "direction": "up",
+          "takeaway": "Tech-heavy index strongly outperformed as Nvidia and AI infrastructure shares surged following Senate export-control testimony and upbeat chip demand signals."
+        },
+        {
+          "name": "Dow Jones Industrial Average",
+          "value": "48,973.79",
+          "change": "+2.21% (+1,057.37 pts)",
+          "direction": "up",
+          "takeaway": "Blue-chip stocks posted a four-digit point gain on broad risk-on buying, though trailing the Nasdaq's outsized semiconductor rebound."
+        },
+        {
+          "name": "Russell 2000",
+          "value": "2,667.86",
+          "change": "+2.34% (+61.09 pts)",
+          "direction": "up",
+          "takeaway": "Small-cap equities joined the broad rally despite benchmark Treasury yields edging closer to the 5% threshold."
+        },
+        {
+          "name": "10-Year U.S. Treasury Yield",
+          "value": "4.94%",
+          "change": "+3.6 bps",
+          "direction": "up",
+          "takeaway": "Long-term yields climbed toward 5% amid hawkish global central bank moves and persistent inflation concerns, maintaining pressure on rate-sensitive sectors."
+        },
+        {
+          "name": "CBOE VIX",
+          "value": "20.38",
+          "change": "-14.26%",
+          "direction": "down",
+          "takeaway": "Implied equity volatility cooled sharply during the stock surge, yet held above 20 ahead of Friday's Quadruple Witching and Bank of Japan rate decision."
+        }
+      ],
+      "topNews": [
+        {
+          "headline": "AI and Chip Stocks Power Wall Street Surge After Contentious Senate Export-Control Hearing",
+          "summary": "U.S. stocks rallied sharply on Dec 17, with the S&P 500 jumping 3.19% and the Nasdaq soaring 4.14%, led by a nearly 12% surge in Nvidia. Investors looked past contentious Senate Banking Committee testimony from Commerce Secretary Howard Lutnick regarding delayed enforcement against Singapore-based Megaspeed, focusing instead on resilient AI chip demand and the absence of new blanket export curbs.",
+          "marketImpact": "Eased immediate fears of sweeping new federal restrictions on AI chip supply chains, sparking aggressive short-covering and risk-on inflows across mega-cap technology.",
+          "date": "2026-12-17",
+          "sources": [
+            "apnews.com",
+            "cnn.com",
+            "cbsnews.com",
+            "washingtonpost.com"
+          ]
+        },
+        {
+          "headline": "Micron Smashes Q1 FY27 Estimates With $63.61B Revenue and $36B Buyback; Nike Misses After the Bell",
+          "summary": "After the closing bell, Micron Technology reported record fiscal Q1 2027 revenue of $63.61 billion (+366% YoY), non-GAAP EPS of $39.93, and an 87.0% gross margin while raising its buyback authorization by $36 billion, though shares faded roughly 4.3%–4.5% after-hours following a 7.24% regular-session gain. Separately, Nike missed fiscal Q2 2027 revenue ($11.02 billion, -11% YoY) and EPS ($0.37 vs. $0.39 est.) as Greater China sales dropped 29%, pulling NKE shares down ~2%–2.4% in extended trading.",
+          "marketImpact": "Underscores the sharp divergence in U.S. corporate performance between booming AI memory infrastructure leaders and struggling consumer discretionary brands.",
+          "date": "2026-12-17",
+          "sources": [
+            "micron.com",
+            "seekingalpha.com",
+            "investing.com",
+            "thestreet.com"
+          ]
+        },
+        {
+          "headline": "ECB Hikes Rates 25 bps to 2.75% While Bank of England Surprises With 5–4 Hold at 4.00%",
+          "summary": "Major European central banks diverged in their final policy meetings of 2026 on Dec 17, as the European Central Bank delivered a 25 bps rate hike to a 2.75% deposit rate—its third increase this year—citing Middle East energy-driven inflation pressures. Meanwhile, the Bank of England defied consensus expectations for a hike by holding rates steady at 4.00% in a razor-thin 5–4 vote, though officials warned UK inflation could still approach 4% in mid-2027.",
+          "marketImpact": "Reinforces a hawkish global higher-for-longer interest-rate backdrop that helped lift U.S. 10-year Treasury yields toward 5% and keeps rate-sensitive sectors under pressure.",
+          "date": "2026-12-17",
+          "sources": [
+            "europa.eu",
+            "bankofengland.co.uk",
+            "theguardian.com",
+            "morningstar.com",
+            "tradingeconomics.com"
+          ]
+        }
+      ],
+      "weekAhead": [
+        {
+          "event": "Bank of Japan (BoJ) Monetary Policy Decision",
+          "dateAndTime": "Friday, Dec 18, 2026 (around 12:00 PM JST / late Thursday ~10:00 PM ET; Governor press conference follows)",
+          "expectation": "Widely expected 25 bps rate hike from 1.25% to 1.50%—a 31-year high and third hike of 2026—with heavy market focus on Governor Kazuo Ueda's forward guidance for 2027 tightening.",
+          "impact": "A hawkish tone or faster-than-expected 2027 hike trajectory could strengthen the yen, spark global carry-trade unwinding, and push U.S. 10-year Treasury yields past 5.00%.",
+          "sources": [
+            "fxstreet.com",
+            "tradingeconomics.com",
+            "phemex.com"
+          ]
+        },
+        {
+          "event": "Quadruple Witching Expiration & Annual Nasdaq-100 Reconstitution (Anthropic Fast-Entry Addition)",
+          "dateAndTime": "Friday, Dec 18, 2026 (Market-on-Close 4:00 PM ET; index changes effective prior to open Monday, Dec 21, 2026)",
+          "expectation": "Quarterly expiration of stock/index options and futures coincides with Nasdaq-100 rebalancing, led by Anthropic (ANT) joining with J.P. Morgan estimating $12B–$12.7B in passive ETF/index buying, alongside removals of DXCM, CRWV, ALNY, MCHP, and ODFL.",
+          "impact": "Likely to drive surging market-on-close trading volumes and heightened short-term volatility across mega-cap tech, AI leaders, and index additions and deletions.",
+          "sources": [
+            "nasdaq.com",
+            "morningstar.com",
+            "stocktitan.net"
+          ]
+        },
+        {
+          "event": "November 2026 PCE Inflation Report & Q3 2026 GDP (Third Estimate)",
+          "dateAndTime": "Wednesday, Dec 23, 2026 at 8:30 AM ET (ahead of early 1:00 PM ET U.S. market close on Dec 24)",
+          "expectation": "Cleveland Fed Inflation Nowcasting tracks November headline PCE near 3.70% YoY and Core PCE near 3.36% YoY (~0.25% MoM), while Q3 GDP third estimate follows the 4.3% annualized second estimate (official private-survey consensus unverified).",
+          "impact": "As the Federal Reserve's preferred inflation gauge released into holiday-thinned liquidity, an upside Core PCE surprise could push yields above 5% and stall year-end equity momentum.",
+          "sources": [
+            "bea.gov",
+            "clevelandfed.org",
+            "seekingalpha.com"
+          ]
+        }
+      ],
+      "sentiment": {
+        "rating": "Neutral",
+        "confidence": "Medium",
+        "horizon": "Next 7 days",
+        "drivers": [
+          "Rates and Macro Pressure: The 10-year U.S. Treasury yield climbed to 4.94% following the ECB's 25 bps hike and ahead of an expected Bank of Japan hike to 1.50%, keeping a firm valuation ceiling on equities before Wednesday's November PCE inflation print.",
+          "AI Earnings Strength vs. Valuation Sensitivity: Explosive AI infrastructure demand—evidenced by Micron's $63.61B Q1 revenue beat and Nvidia's nearly 12% rally—anchors mega-cap tech leadership, though Micron's ~4.4% after-hours fade highlights elevated profit-taking sensitivity.",
+          "Bifurcated Sector Breadth: Strong gains in semiconductors and select biotech contrast sharply with deteriorating fundamentals in rate-sensitive housing (Lennar's Q4 miss and 11% margin outlook) and consumer discretionary (Nike's 11% revenue drop and 29% China decline).",
+          "Volatility and Year-End Rebalancing: Despite falling 14.26%, the VIX remains elevated at 20.38 entering Friday's Quadruple Witching expiration and Nasdaq-100 reconstitution, pointing to choppy two-way swings before thinned pre-holiday liquidity next week."
+        ],
+        "invalidationRisk": "A cooler-than-expected November Core PCE print on Dec 23 paired with a dovish Bank of Japan policy outlook could pull the 10-year Treasury yield decisively below 4.75% and ignite a broad year-end breakout, whereas a hot PCE surprise or hawkish BoJ shock pushing the 10-year yield cleanly above 5.05% could spark a sharp equity selloff."
+      },
+      "bullishStocks": [
+        {
+          "ticker": "ANT",
+          "company": "Anthropic, PBC",
+          "sector": "Information Technology",
+          "price": "$139.15",
+          "move": "+5.89%",
+          "thesis": "Anthropic joins the Nasdaq-100 via fast-entry rules prior to the market open on Monday, Dec 21, with J.P. Morgan estimating $12 billion to $12.7 billion in mandatory passive index-fund inflows hitting into Friday's closing auction. Following its landmark November IPO at $83 per share, strong enterprise demand for its Claude AI models reinforces fundamental momentum alongside the mechanical rebalance catalyst.",
+          "keyRisk": "Post-inclusion profit-taking once passive index rebalancing finishes, combined with stretched multi-trillion-dollar valuation sensitivity if the 10-year Treasury yield breaks above 5.00%.",
+          "sources": [
+            "nasdaq.com",
+            "fool.com",
+            "anthropic.com"
+          ]
+        },
+        {
+          "ticker": "MRNA",
+          "company": "Moderna, Inc.",
+          "sector": "Health Care",
+          "price": "$252.74",
+          "move": "+14.45%",
+          "thesis": "Moderna surged after announcing positive interim Phase 2 clinical trial results for its personalized mRNA cancer vaccine (partnered with Merck) in high-risk bladder cancer, validating its oncology pipeline beyond melanoma. The major clinical de-risking event provides strong idiosyncratic upside momentum that is largely insulated from near-term interest-rate and consumer-spending headwinds.",
+          "keyRisk": "Elevated post-surge volatility and near-term profit-taking after a double-digit single-day jump, alongside clinical and regulatory execution risks as the oncology program advances into Phase 3 trials.",
+          "sources": [
+            "nasdaq.com",
+            "fool.com",
+            "tikr.com"
+          ]
+        },
+        {
+          "ticker": "MU",
+          "company": "Micron Technology, Inc.",
+          "sector": "Information Technology",
+          "price": "$859.81",
+          "move": "+7.24% (regular session; ~-4.4% after-hours)",
+          "thesis": "Micron beat fiscal Q1 2027 expectations after the bell with record revenue of $63.61 billion (+366% YoY), non-GAAP EPS of $39.93, and an 87.0% gross margin, while guiding Q2 revenue to a $68.0 billion midpoint and expanding its buyback authorization by $36 billion. Sustained AI High Bandwidth Memory (HBM) pricing power and an expanded $8.5 billion Apple LPDDR5X supply partnership position any initial after-hours consolidation as a constructive fundamental setup.",
+          "keyRisk": "High post-rally valuation expectations and semiconductor cyclicality, underscored by the initial ~4.4% after-hours fade that leaves shares vulnerable to profit-taking if AI capex sentiment cools.",
+          "sources": [
+            "micron.com",
+            "seekingalpha.com",
+            "stockanalysis.com",
+            "investing.com"
+          ]
+        }
+      ],
+      "bearishStocks": [
+        {
+          "ticker": "NKE",
+          "company": "NIKE, Inc.",
+          "sector": "Consumer Discretionary",
+          "price": "$33.82",
+          "move": "+0.68% (regular session; ~-2.2% after-hours)",
+          "thesis": "Nike missed fiscal Q2 2027 estimates after the closing bell on Dec 17 with revenue falling 11% year-over-year to $11.02 billion and EPS sliding to $0.37 (vs. $0.39 consensus), dragged down by a 29% sales plunge in Greater China. Management reaffirmed full-year fiscal 2027 guidance for high-single-digit revenue declines, keeping shares under pressure from soft consumer discretionary spending and prolonged turnaround execution risk.",
+          "keyRisk": "Faster-than-expected brand turnaround, inventory stabilization, or stimulus-driven recovery in Greater China demand could spark a sharp value-driven short-covering rally from multi-year lows.",
+          "sources": [
+            "investing.com",
+            "thestreet.com",
+            "stockanalysis.com",
+            "tradingview.com"
+          ]
+        },
+        {
+          "ticker": "LEN",
+          "company": "Lennar Corporation",
+          "sector": "Consumer Discretionary",
+          "price": "$67.00",
+          "move": "-4.19%",
+          "thesis": "Lennar dropped to multi-year lows after missing fiscal Q4 2026 adjusted EPS ($0.79 vs. ~$1.42 consensus) and revenue ($7.65 billion, down 18% YoY), with new orders falling 20% and gross margins compressing to 12.2% amid aggressive buyer incentives. Management guided Q1 2027 gross margins down further to roughly 11% and projected lower FY27 deliveries of ~70,000 homes as elevated mortgage rates near 7.5% and ~4.94% 10-year Treasury yields pressure housing affordability.",
+          "keyRisk": "A softer-than-expected November PCE inflation release on Dec 23 that pulls Treasury yields and mortgage rates meaningfully lower could quickly revive homebuyer demand and trigger a relief rally.",
+          "sources": [
+            "lennar.com",
+            "investing.com",
+            "nasdaq.com",
+            "247wallst.com"
+          ]
+        },
+        {
+          "ticker": "DXCM",
+          "company": "DexCom, Inc.",
+          "sector": "Health Care",
+          "price": "$78.78",
+          "move": "+1.17%",
+          "thesis": "DexCom is slated for removal from the Nasdaq-100 Index prior to the market open on Monday, Dec 21, exposing shares to forced passive ETF and index-fund selling pressure into Friday's Quadruple Witching closing auction. Alongside this near-term technical overhang, the continuous glucose monitor maker faces ongoing reimbursement and regulatory headwinds stemming from recent Medicare coverage proposals.",
+          "keyRisk": "Passive index-deletion selling is frequently front-run prior to the rebalance date, creating potential for a technical mean-reversion bounce once forced outflows complete at Friday's close.",
+          "sources": [
+            "nasdaq.com",
+            "businessinsider.com",
+            "fool.com"
+          ]
+        }
+      ],
+      "disclaimer": "This market summary is for informational purposes only and does not constitute financial, investment, or trading advice."
+    },
     {
       "date": "2026-12-16",
       "asOfSession": "Wednesday, Dec 16, 2026",
