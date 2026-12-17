@@ -23,6 +23,42 @@ All notable changes to the hello_web data pages. Newest first.
 - **Updated:** Dough Zone Dumpling House — address (Chinatown-ID): "504 5th Ave S #109, Seattle, WA 98104" -> "504 5th Ave S, Ste 109, Seattle, WA 98104"; phone (Chinatown-ID): "unverified" -> "(206) 285-9999"; phone (Downtown Seattle): "unverified" -> "(206) 682-6666"; phone (Downtown Seattle): "unverified" -> "(206) 538-0116"; phone (U District): "unverified" -> "(206) 705-8111"; address (Bellevue): "10360 Main St, Suite E, Bellevue, WA 98004" -> "10300 Main St, Bellevue, WA 98004"; phone (Bellevue): "unverified" -> "(425) 454-3333"; phone (Bellevue): "unverified" -> "(425) 641-5555"; phone (Redmond): "unverified" -> "(425) 702-8888"; phone (Lynnwood): "unverified" -> "(425) 510-2121"; phone (Renton): "unverified" -> "(425) 227-6000"; address (Kirkland): "unverified" -> "520 Uptown Ct, Kirkland, WA 98033"; phone (Kirkland): "unverified" -> "(425) 641-8000" (sources: doughzonedumplinghouse.com, order.online, toast.app, kirklandurban.com, thelandinginrenton.com, lynnwoodtimes.com)
 - **Updated:** Fuji Bakery — website: "unverified" -> "https://www.fujibakeryinc.com"; added branch: 1030 Elliott Ave W, Seattle, WA 98119 (sources: fujibakeryinc.com, everout.com, seattlemet.com, joe.coffee, greelygroup.com)
 
+### Seattle Events
+- **Expired (pruned):** Argosy Christmas Ship — Kirkland Viewing, Green Lake Pathway of Lights
+- **Updated:** Bellevue Downtown Ice Rink — cost/parking updated (sources: bellevueicerink.com, visitbellevue.com, downtownbellevue.com, seattletimes.com)
+- **Updated:** Seattle Art Museum Exhibitions — cost/parking updated (sources: seattleartmuseum.org, mutualart.com, deeparrival.com)
+- **Updated:** Museum of Glass Reopening & Lino Tagliapietra: Maestro — cost/parking updated (sources: museumofglass.org)
+- **Updated:** Redmond Lights — cost/parking updated (sources: redmond.gov, letsconnectredmond.com, experienceredmond.com)
+- **Updated:** Point Defiance Zoo & Aquarium Zoolights — cost/parking updated (sources: pdza.org, parkstacoma.gov, seattleschild.com)
+- **Updated:** Garden d'Lights — cost/parking updated (sources: bellevuebotanical.org)
+- **Updated:** The Lights of Christmas — cost/parking updated (sources: thelightsofchristmas.com)
+- **Updated:** Snowflake Lane — cost/parking updated (sources: downtownbellevue.com, bellevueexplorer.com, visitbellevue.com)
+- **Updated:** Pioneer Square First Thursday Art Walk & Free Museum Day — cost/parking updated (sources: pioneersquare.org, everout.com, seattleschild.com)
+- **Updated:** Washington State Parks First Day Hikes — cost/parking updated (sources: wa.gov, seattleschild.com, visitrainier.com)
+- **Updated:** Alaska Airlines New Year's at the Needle & Seattle Center NYE — cost/parking updated (sources: spaceneedle.com, seattlecenter.com)
+- **Updated:** Next Stop Comedy at Side Hustle Taproom — cost/parking updated (sources: nextstopcomedy.com, eventbrite.com)
+- **Updated:** Argosy Christmas Ship Grand Finale — cost/parking updated (sources: argosycruises.com, seattle.gov, seattleschild.com)
+- **Updated:** Yuletide on Front Street (Make Music Day Winter) — cost/parking updated (sources: issaquahwa.gov, downtownissaquah.com, makemusicday.org, seattleschild.com)
+- **Updated:** Solstice Sunrise Walk — cost/parking updated (sources: evergreenarboretum.com, everettcommunity.org)
+- **Updated:** Storytime at the Garden (K–2) — cost/parking updated (sources: bellevuebotanical.org, seattleschild.com)
+- **Updated:** College Basketball & NHL Action — cost/parking updated (sources: climatepledgearena.com, wsucougars.com, nhl.com, ticketmaster.com)
+- **Updated:** 11th Annual Nepal Festival 2026 — cost/parking updated (sources: eventbrite.com, meetup.com)
+- **Updated:** SkillCon Seattle 2026: Obscure Sports Festival — cost/parking updated (sources: skillcon.org, seattleschild.com, everout.com, eventbrite.com)
+- **Updated:** Sensory Station Pop-Ups — cost/parking updated (sources: fryemuseum.org)
+- **Updated:** WildLanterns Theme Nights — cost/parking updated (sources: zoo.org)
+- **Added (dated):** Holiday Magic at the Washington State Fair (Final Run) (2026-12-18..2026-12-23; sources: thefair.com, visitpiercecounty.com, secretseattle.co)
+- **Added (seasonal):** Village Theatre: Come From Away (Issaquah) (2026-11-10..2026-12-27; sources: villagetheatre.org, visitissaquahwa.com, encoreplus.app)
+- **Added (dated):** NYE Comedy with Sam Miller at New Everett Theater (2026-12-31..2026-12-31; sources: everetttheater.org, everettcommunity.org, eventbrite.com)
+- **Added (dated):** Lake Sammamish State Park Polar Bear Plunge (2027-01-01..2027-01-01; sources: lakesammamishfriends.org, issaquahwa.gov, issaquahalps.org)
+- **Added (seasonal):** Schack Art Center: 2026 Holiday Exhibition + Market (2026-11-19..2027-01-02; sources: schack.org, liveineverett.com)
+- **Added (seasonal):** Disney's Beauty and the Beast at The Paramount Theatre (2026-12-22..2027-01-03; sources: stgpresents.org, broadway.com, seattleschild.com)
+- **Added (seasonal):** Renton Clam Lights at Gene Coulon Memorial Beach Park (2026-12-05..2027-01-03; sources: rentonwa.gov)
+- **Added (dated):** Tacoma Stars vs. Empire Strykers (MASL Indoor Soccer) (2027-01-03..2027-01-03; sources: accessoshowarecenter.com, tacomastars.com, showare.com)
+- **Added (dated):** Lord Huron: 23 Nights at the Broken Bottle (2027-01-07..2027-01-08; sources: stgpresents.org, ticketmaster.com, livenation.com)
+- **Added (dated):** Bainbridge Island First Friday Art Walk & BIMA Winter Exhibits (2027-01-08..2027-01-08; sources: biartmuseum.org, bainbridgecurrents.com, bainbridgeisland.com)
+- **Added (seasonal):** Tacoma Light Trail Winter Art Festival (2026-12-31..2027-01-17; sources: tacomalighttrail.org, visitpiercecounty.com)
+- **Added (seasonal):** Ballard Farmers Market: Chilly Champs Winter Series (2026-12-06..2027-03-28; sources: sfmamarkets.com, explorewashingtonstate.com)
+
 ## 2026-12-15
 
 ### Stock Market
