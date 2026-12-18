@@ -21,10 +21,239 @@
  *     }
  */
 window.STOCK_MARKET_DATA = {
-  lastUpdated: '2026-12-17',
+  lastUpdated: '2026-12-18',
   maxReports: 5,
 
   reports: [
+    {
+      "date": "2026-12-18",
+      "asOfSession": "Friday, Dec 18, 2026",
+      "generatedAt": "2026-12-18T22:10:58.812Z",
+      "snapshot": [
+        {
+          "name": "S&P 500",
+          "value": "7,301.33",
+          "change": "+1.46% (+104.73 pts)",
+          "direction": "up",
+          "takeaway": "Extended a strong multi-day recovery through triple-witching options expiration on broad technology and growth buying."
+        },
+        {
+          "name": "Nasdaq Composite",
+          "value": "24,888.18",
+          "change": "+1.92% (+468.00 pts)",
+          "direction": "up",
+          "takeaway": "Led major U.S. benchmarks higher as software, cybersecurity, and AI platform rallies outweighed post-earnings weakness in memory chips."
+        },
+        {
+          "name": "Dow Jones Industrial Average",
+          "value": "49,574.63",
+          "change": "+1.23% (+600.84 pts)",
+          "direction": "up",
+          "takeaway": "Advanced strongly toward the 50,000 threshold despite a sharp post-earnings drag from component Nike."
+        },
+        {
+          "name": "Russell 2000",
+          "value": "2,687.17",
+          "change": "+0.72% (+19.31 pts)",
+          "direction": "up",
+          "takeaway": "Joined the year-end equity bounce modestly as near-5% long-term Treasury yields capped small-cap upside."
+        },
+        {
+          "name": "10-Year U.S. Treasury Yield",
+          "value": "4.98%",
+          "change": "-1 bp",
+          "direction": "down",
+          "takeaway": "Finished nearly flat just below the 5.0% mark after rising roughly 10 bps earlier in the week ahead of next week's PCE inflation data."
+        },
+        {
+          "name": "CBOE VIX",
+          "value": "18.05",
+          "change": "-11.43% (-2.33 pts)",
+          "direction": "down",
+          "takeaway": "Dropped cleanly below 20 from Thursday's 20.38 close as stocks rallied smoothly past quarterly derivatives expiration and the Bank of Japan rate hike."
+        }
+      ],
+      "topNews": [
+        {
+          "headline": "Bank of Japan Raises Benchmark Rate to 31-Year High of 1.5%",
+          "summary": "The Bank of Japan voted 7-2 to lift its policy rate by 25 basis points to 1.5%, its highest level since 1995 and third hike of 2026, citing above-target inflation and firm wage growth. Because the move was fully priced in and Governor Kazuo Ueda offered measured forward guidance, USD/JPY stayed near 161.5 and U.S. equities extended their year-end rally.",
+          "marketImpact": "Reinforces global monetary divergence and keeps upward pressure on sovereign bond yields, though the absence of an aggressive hawkish surprise prevented a yen carry-trade unwind from derailing U.S. stocks.",
+          "date": "2026-12-18",
+          "sources": [
+            "fxstreet.com",
+            "washingtonpost.com",
+            "tradingnews.com",
+            "mufgresearch.com"
+          ]
+        },
+        {
+          "headline": "Micron Drops Over 6% Despite Record Q1 Beat as Flat Margin Outlook Weighs on Chips",
+          "summary": "Micron Technology (MU) fell 6.21% to $806.37 despite delivering record fiscal Q1 FY2027 revenue of $63.61 billion and non-GAAP EPS of $39.93, both topping estimates. Investors focused on Q2 guidance pointing to flat gross margins (~87%), heavy capital spending, and slower sequential growth alongside consumer-demand caution.",
+          "marketImpact": "Highlights sky-high expectations across AI hardware and memory names, triggering localized chip-sector profit-taking even as investors rotated into software and cybersecurity winners.",
+          "date": "2026-12-18",
+          "sources": [
+            "micron.com",
+            "seekingalpha.com",
+            "investing.com",
+            "fool.com"
+          ]
+        },
+        {
+          "headline": "Nike Tumbles After Fiscal Q2 Revenue Falls 11% Amid Protracted Turnaround",
+          "summary": "Nike (NKE) sank roughly 5.3% to 6.65% after fiscal Q2 revenue dropped 11% year-over-year to $11.02 billion and diluted EPS slid to $0.37, missing revenue expectations. Ongoing weakness in Greater China, North America, and EMEA prompted management to reiterate that its multi-phase turnaround will require more time.",
+          "marketImpact": "Underscores stark divergence within consumer discretionary stocks ahead of year-end, with travel operators like Carnival reporting record demand while legacy athletic apparel faces ongoing top-line contraction.",
+          "date": "2026-12-18",
+          "sources": [
+            "fool.com",
+            "seekingalpha.com",
+            "gurufocus.com",
+            "streetinsider.com"
+          ]
+        }
+      ],
+      "weekAhead": [
+        {
+          "event": "Personal Income and Outlays (November 2026) — PCE Price Index",
+          "dateAndTime": "Wednesday, Dec 23, 2026, 8:30 AM ET",
+          "expectation": "Core PCE expected around +0.2% to +0.25% MoM (~3.3%-3.4% YoY); headline PCE projected roughly flat MoM on lower energy prices",
+          "impact": "As the Federal Reserve's preferred inflation metric with the 10-year yield sitting at 4.98%, a hotter-than-expected reading could push yields past 5.0% and pressure equities, whereas an in-line or cooler print would support holiday momentum.",
+          "sources": [
+            "bea.gov",
+            "tradingeconomics.com",
+            "admiralmarkets.com"
+          ]
+        },
+        {
+          "event": "Q3 2026 GDP (Third/Final Estimate) & November Advance Durable Goods Orders",
+          "dateAndTime": "Wednesday, Dec 23, 2026, 8:30 AM ET",
+          "expectation": "Q3 real GDP expected to hold near the 4.3% annualized second estimate; November Durable Goods Orders forecasted to rebound ~+0.7% MoM (vs. +0.2% prior)",
+          "impact": "Tests whether U.S. growth and business capital expenditure momentum remain resilient heading into 2027, informing both corporate earnings expectations and the Fed's interest-rate trajectory.",
+          "sources": [
+            "bea.gov",
+            "census.gov",
+            "tradingeconomics.com",
+            "investing.com"
+          ]
+        },
+        {
+          "event": "Conference Board Consumer Confidence Index (December) & Christmas Holiday Trading Schedule",
+          "dateAndTime": "Tuesday, Dec 22, 2026, 10:00 AM ET (Early close Thu Dec 24 at 1:00 PM ET; closed Fri Dec 25)",
+          "expectation": "Consensus unverified; measured against November's 103.3 reading",
+          "impact": "Offers a late-season pulse check on household spending intentions and inflation views, while thinning holiday liquidity ahead of Thursday's 1:00 PM ET early close can amplify market swings around economic releases.",
+          "sources": [
+            "conference-board.org",
+            "finviz.com",
+            "tradingeconomics.com"
+          ]
+        }
+      ],
+      "sentiment": {
+        "rating": "Cautiously Bullish",
+        "confidence": "Medium",
+        "horizon": "Next 7 days",
+        "drivers": [
+          "Strong technical and seasonal momentum as the S&P 500 (+1.46%) and Nasdaq (+1.92%) extended a multi-day rally into the late-December holiday trading window.",
+          "Declining near-term volatility with the CBOE VIX falling 11.43% to 18.05 after equities smoothly digested triple-witching options expiration and the Bank of Japan's rate hike to 1.5%.",
+          "Constructive sector rotation out of crowded AI memory hardware into enterprise software, cybersecurity (CRWD, PLTR), and leisure travel (CCL), allowing indices to shrug off earnings drops in MU and NKE.",
+          "Elevated rate overhang keeps conviction tempered: the 10-year Treasury yield sits at 4.98%, making markets highly sensitive to Wednesday's November PCE inflation print amid thinner holiday liquidity."
+        ],
+        "invalidationRisk": "A hotter-than-expected November Core PCE inflation reading on Wednesday, Dec 23 that pushes the 10-year Treasury yield decisively above 5.0% and triggers broad valuation compression across growth stocks."
+      },
+      "bullishStocks": [
+        {
+          "ticker": "CRWD",
+          "company": "CrowdStrike Holdings, Inc.",
+          "sector": "Technology",
+          "price": "$262.30",
+          "move": "+8.5%",
+          "thesis": "CrowdStrike surged after Wells Fargo lifted its price target to $280 (Overweight) and Wedbush reaffirmed top-pick status for 2027, spotlighting accelerating multi-module adoption across its AI-native Falcon platform. Institutional rotation into cybersecurity as a lower-volatility AI beneficiary supports strong near-term upside momentum heading into year-end.",
+          "keyRisk": "High software valuation multiples leave shares vulnerable to near-term profit-taking or rate pressure if Wednesday's PCE report pushes the 10-year Treasury yield above 5.0%.",
+          "sources": [
+            "gurufocus.com",
+            "nasdaq.com",
+            "tradingkey.com"
+          ]
+        },
+        {
+          "ticker": "PLTR",
+          "company": "Palantir Technologies Inc.",
+          "sector": "Technology",
+          "price": "$203.54",
+          "move": "+4.5% to +5.8%",
+          "thesis": "Palantir climbed toward 52-week highs after JPMorgan named it a top security-software pick for 2027 (Overweight, $262 target) and Goldman Sachs reiterated its Buy rating ($235 target). Sustained enterprise demand for its Artificial Intelligence Platform (AIP) and sovereign-AI government contract visibility keep institutional inflows and upward momentum strong.",
+          "keyRisk": "Stretched valuation multiples and year-end institutional portfolio rebalancing could trigger sharp pullbacks if long-term Treasury yields spike or high-beta AI momentum cools.",
+          "sources": [
+            "fool.com",
+            "investing.com",
+            "gurufocus.com",
+            "tradingkey.com"
+          ]
+        },
+        {
+          "ticker": "CCL",
+          "company": "Carnival Corporation",
+          "sector": "Consumer Discretionary",
+          "price": "$31.31-$31.46",
+          "move": "+7.2% to +7.9%",
+          "thesis": "Carnival rallied sharply after posting a fiscal Q4 adjusted EPS beat ($0.24), record Q4 yields, and record full-year 2026 revenue, demonstrating durable consumer demand for cruise travel. Robust 2027 forward booking volumes and strong pricing power support ongoing margin expansion and balance-sheet deleveraging despite conservative initial 2027 EPS guidance ($2.50).",
+          "keyRisk": "Higher fuel costs, geopolitical travel disruptions, or weaker-than-expected household sentiment in Tuesday's Consumer Confidence release could cap post-earnings follow-through.",
+          "sources": [
+            "marketbeat.com",
+            "investing.com",
+            "gurufocus.com",
+            "nasdaq.com"
+          ]
+        }
+      ],
+      "bearishStocks": [
+        {
+          "ticker": "NKE",
+          "company": "NIKE, Inc.",
+          "sector": "Consumer Discretionary",
+          "price": "$31.75-$32.46",
+          "move": "-5.3% to -6.65%",
+          "thesis": "Nike slid after reporting an 11% year-over-year drop in fiscal Q2 revenue to $11.02 billion and diluted EPS of $0.37, weighed down by persistent weakness across Greater China, North America, and EMEA. Management's caution that its multi-phase turnaround will take prolonged patience leaves the stock facing negative earnings revisions and limited near-term catalysts.",
+          "keyRisk": "Depressed valuation after a steep multi-quarter drawdown could spark a sharp short-covering bounce if wholesale orders or Greater China demand stabilize faster than anticipated.",
+          "sources": [
+            "fool.com",
+            "seekingalpha.com",
+            "gurufocus.com",
+            "briefs.co"
+          ]
+        },
+        {
+          "ticker": "LEN",
+          "company": "Lennar Corporation",
+          "sector": "Consumer Discretionary",
+          "price": "$63.38-$65.77",
+          "move": "-3.9%",
+          "thesis": "Lennar extended its post-earnings decline following a steep fiscal Q4 miss ($0.79 adjusted EPS vs. ~$1.42 consensus; $7.65 billion revenue), a 20% YoY plunge in new orders, $163 million in inventory impairments, and weak 11% Q1 gross margin guidance. With the 10-year Treasury yield hovering at 4.98%, elevated mortgage rates and Wall Street price-target cuts continue to pressure near-term delivery growth and margins.",
+          "keyRisk": "A cooler-than-expected November PCE inflation print on Wednesday, Dec 23 that pulls the 10-year Treasury yield and mortgage rates sharply lower could trigger a rapid relief rally across homebuilders.",
+          "sources": [
+            "lennar.com",
+            "investing.com",
+            "gurufocus.com",
+            "marketbeat.com"
+          ]
+        },
+        {
+          "ticker": "MU",
+          "company": "Micron Technology, Inc.",
+          "sector": "Technology",
+          "price": "$806.37",
+          "move": "-6.21%",
+          "thesis": "Despite beating fiscal Q1 expectations with record $63.61 billion revenue and $39.93 non-GAAP EPS, Micron sold off sharply after Q2 guidance signaled flat gross margins (~87%), heavy capital expenditure plans, and moderating sequential growth. Investor concern over a near-term memory margin plateau and consumer-market softness creates valuation overhang and risk of continued year-end profit-taking.",
+          "keyRisk": "Renewed hyperscaler AI spending commitments or tighter-than-expected high-bandwidth memory pricing could draw dip-buyers back into shares given Micron's record revenue and profitability.",
+          "sources": [
+            "micron.com",
+            "seekingalpha.com",
+            "investing.com",
+            "fool.com"
+          ]
+        }
+      ],
+      "disclaimer": "For informational purposes only; this market summary and watchlist do not constitute investment advice, a recommendation, or an offer to buy or sell any securities."
+    },
     {
       "date": "2026-12-17",
       "asOfSession": "Thursday, Dec 17, 2026",
@@ -947,229 +1176,6 @@ window.STOCK_MARKET_DATA = {
         }
       ],
       "disclaimer": "For informational purposes only; this market summary does not constitute financial, investment, tax, or legal advice."
-    },
-    {
-      "date": "2026-12-13",
-      "asOfSession": "Friday, Dec 11, 2026",
-      "generatedAt": "2026-12-13T19:15:00-08:00",
-      "snapshot": [
-        {
-          "name": "S&P 500",
-          "value": "7,066.17",
-          "change": "+0.28%",
-          "direction": "up",
-          "takeaway": "Modest rebound after Thursday's -2.91% post-Fed/CPI sell-off."
-        },
-        {
-          "name": "Nasdaq Composite",
-          "value": "23,587.96",
-          "change": "+1.09%",
-          "direction": "up",
-          "takeaway": "Led gains on Broadcom's earnings rally and a chip bounce."
-        },
-        {
-          "name": "Dow Jones",
-          "value": "48,993.88",
-          "change": "-0.31%",
-          "direction": "down",
-          "takeaway": "Lagged following Thursday's 1,580+ point slide (-3.13%)."
-        },
-        {
-          "name": "Russell 2000",
-          "value": "2,646.16",
-          "change": "-0.26%",
-          "direction": "down",
-          "takeaway": "Small caps stayed pressured by higher-for-longer borrowing costs."
-        },
-        {
-          "name": "10-Year Treasury",
-          "value": "~4.88%",
-          "change": "-4 to -5 bps",
-          "direction": "down",
-          "takeaway": "Eased slightly Friday but remains elevated near cycle highs after the Fed hike."
-        },
-        {
-          "name": "CBOE VIX",
-          "value": "23.25–23.94",
-          "change": "-8% to -11%",
-          "direction": "down",
-          "takeaway": "Cooled from Thursday's spike, yet remains above 20, signaling choppy conditions."
-        }
-      ],
-      "topNews": [
-        {
-          "headline": "Hawkish Federal Reserve Rate Hike & Sticky 3.7% CPI Dent Year-End Rally Hopes",
-          "summary": "The Federal Reserve delivered a unanimous 25 bps rate hike lifting the target range to 4.00%–4.25%, while its updated dot plot pointed to at least 50 bps more in 2027 (median year-end forecast 4.6%). Paired with November CPI at 3.7% YoY, the hawkish shift sparked a steep Thursday sell-off before Friday stabilization.",
-          "marketImpact": "Higher-for-longer rates compress equity multiples, weigh on debt-heavy and small-cap companies, and put a traditional Santa Claus rally at risk.",
-          "date": "2026-12-12",
-          "sources": [
-            "schwab.com",
-            "forex.com",
-            "federalreserve.gov",
-            "moneywise.com"
-          ]
-        },
-        {
-          "headline": "AI Infrastructure Financing Jitters Split Tech Winners from Losers",
-          "summary": "Concerns over leveraged AI data-center builds grew after Nscale paused construction on an Nvidia-backed West Virginia site over financing hurdles, keeping Nvidia and server names under scrutiny. Conversely, Broadcom (AVGO) rallied +8.72% Friday after posting $35.4B fiscal Q4 revenue and strong custom-AI-chip guidance.",
-          "marketImpact": "Investors are rotating away from debt-reliant or policy-exposed hardware and rewarding cash-generative custom silicon leaders.",
-          "date": "2026-12-12",
-          "sources": [
-            "cnn.com",
-            "fool.com",
-            "oninvest.com"
-          ]
-        },
-        {
-          "headline": "Crude Oil Slides Below $85/bbl on 2027 Oversupply & Growth Concerns",
-          "summary": "Brent crude dropped below $85 per barrel in a sharp weekly slide driven by global demand concerns, 2027 oversupply projections, and easing Middle East risk premiums. Energy stocks lagged while airlines and consumer-transport names saw input-cost relief.",
-          "marketImpact": "Cheaper energy could help cool headline inflation over coming months, partially offsetting hawkish Fed pressure on consumer spending.",
-          "date": "2026-12-12",
-          "sources": [
-            "youtube.com"
-          ]
-        }
-      ],
-      "weekAhead": [
-        {
-          "event": "November PPI & Advance Retail Sales",
-          "dateAndTime": "Tue, Dec 15 (PPI) & Wed, Dec 16 (Retail Sales)",
-          "expectation": "Headline PPI expected -0.2% to -0.3% m/m; Retail Sales forecast around +0.6% m/m.",
-          "impact": "Cooler PPI would calm inflation fears from last week’s 3.7% CPI; overly hot Retail Sales could push 10-year yields closer to 5%.",
-          "sources": [
-            "fedratecalc.com",
-            "unusualwhales.com",
-            "talkmarkets.com",
-            "newyorkfed.org"
-          ]
-        },
-        {
-          "event": "Heavyweight Earnings: ORCL, MU, ACN & NKE",
-          "dateAndTime": "ORCL Mon Dec 14 (after close); MU, ACN & NKE Thu Dec 17",
-          "expectation": "Focus on Oracle AI capex & debt execution, Micron HBM demand, Accenture IT budgets, and Nike turnaround progress.",
-          "impact": "Oracle and Micron will act as the week’s primary referendum on whether AI infrastructure demand is accelerating or hitting a financing wall.",
-          "sources": [
-            "stocktitan.net",
-            "tipranks.com",
-            "tickeron.com",
-            "yelza.com"
-          ]
-        },
-        {
-          "event": "ECB & Bank of England Rate Decisions + Triple-Witching Expiration",
-          "dateAndTime": "Thu, Dec 17 (ECB & BoE) & Fri, Dec 18 (Triple-Witching)",
-          "expectation": "Markets watch whether European central banks echo the Fed’s hawkish path amid softer regional growth.",
-          "impact": "Policy divergence can move the U.S. dollar and global yields sharply, while Friday’s triple-witching amplifies volume and intraday swings.",
-          "sources": [
-            "yelza.com",
-            "litefinance.org",
-            "senntric.com"
-          ]
-        }
-      ],
-      "sentiment": {
-        "rating": "Cautiously Bearish",
-        "confidence": "Medium",
-        "horizon": "Next 7 days",
-        "drivers": [
-          "Newly hiked 4.00%–4.25% fed funds rate, hawkish 2027 dot plot (4.6%), and ~4.88% 10-year yield.",
-          "VIX remains elevated above 23 heading into December triple-witching options expiration Friday.",
-          "Narrow market breadth: Nasdaq +1.09% Friday contrasted with red closes in Dow (-0.31%) and Russell 2000 (-0.26%).",
-          "Asymmetric AI capex headline risk ahead of Oracle (Monday) and Micron (Thursday) earnings."
-        ],
-        "invalidationRisk": "A cooler-than-expected PPI print paired with upbeat AI guidance from both Oracle and Micron could pull yields lower and spark a sharp year-end relief rally."
-      },
-      "bullishStocks": [
-        {
-          "ticker": "AVGO",
-          "company": "Broadcom Inc.",
-          "sector": "Technology / Semiconductors",
-          "price": "$350.80",
-          "move": "+8.72%",
-          "thesis": "Fiscal Q4 revenue surged to $35.4B with strong custom AI accelerator guidance backed by Google demand, cementing leadership while rivals face financing doubts. Post-earnings institutional follow-through favors cash-generative custom silicon.",
-          "keyRisk": "Profit-taking after a nearly 9% single-day jump or sympathy pullbacks if Oracle or Micron disappoint on AI spending.",
-          "sources": [
-            "fool.com",
-            "stocktitan.net"
-          ]
-        },
-        {
-          "ticker": "MU",
-          "company": "Micron Technology, Inc.",
-          "sector": "Technology / Memory Chips",
-          "price": "$756.75",
-          "move": "+6.62%",
-          "thesis": "Reports fiscal Q1 results on Thursday, Dec 17, with structural high-bandwidth memory (HBM) demand and pricing power for AI servers remaining a top institutional bull theme. Friday’s +6.62% rally signals buyers stepping back in ahead of the print.",
-          "keyRisk": "Any hint of HBM supply catching up, margin compression, or cautious 2027 capex commentary could trigger a sharp post-earnings reversal.",
-          "sources": [
-            "fool.com",
-            "wallstreetzen.com",
-            "tipranks.com",
-            "tickeron.com"
-          ]
-        },
-        {
-          "ticker": "ACN",
-          "company": "Accenture plc",
-          "sector": "Technology / IT Consulting",
-          "price": "$238.93",
-          "move": "-0.47%",
-          "thesis": "Reports Thursday, Dec 17 and stands out as a lower-leverage enterprise AI implementation play as strategists rotate toward defensive quality. Solid bookings or steady FY27 guidance could attract capital in a choppy tape.",
-          "keyRisk": "Tighter corporate IT consulting budgets under higher interest rates could weigh on bookings growth or forward guidance.",
-          "sources": [
-            "stockanalysis.com",
-            "stocktitan.net",
-            "tickeron.com",
-            "tipranks.com"
-          ]
-        }
-      ],
-      "bearishStocks": [
-        {
-          "ticker": "ORCL",
-          "company": "Oracle Corporation",
-          "sector": "Technology / Cloud Software",
-          "price": "$97.18",
-          "move": "+0.43%",
-          "thesis": "Reports Monday evening (Dec 14) amid acute Wall Street scrutiny over debt-funded AI data-center capex and higher borrowing costs. Quantitative and analyst models flag elevated print risk if capital outlays outpace near-term cloud cash conversion.",
-          "keyRisk": "A clean beat on OCI cloud growth and backlog with disciplined capex guidance could trigger a sharp relief rally.",
-          "sources": [
-            "seekingalpha.com",
-            "tickeron.com",
-            "stocktitan.net",
-            "cnn.com"
-          ]
-        },
-        {
-          "ticker": "NKE",
-          "company": "NIKE, Inc.",
-          "sector": "Consumer Discretionary / Apparel",
-          "price": "$34.16",
-          "move": "+0.21%",
-          "thesis": "Reports Thursday, Dec 17 amid ongoing restructuring pressure and a consumer backdrop strained by 3.7% inflation and newly raised interest rates. Any shortfall in direct-to-consumer demand or gross margins could extend downside.",
-          "keyRisk": "Stronger-than-expected holiday sell-through, inventory discipline, or upbeat turnaround commentary could spark a bounce.",
-          "sources": [
-            "investing.com",
-            "tipranks.com",
-            "stocktitan.net"
-          ]
-        },
-        {
-          "ticker": "KMX",
-          "company": "CarMax, Inc.",
-          "sector": "Consumer Discretionary / Auto Retail",
-          "price": "$51.83",
-          "move": "+3.58%",
-          "thesis": "Heading into upcoming earnings, CarMax faces direct headwinds from the Fed’s fresh rate hike and 2027 tightening outlook, keeping auto-loan rates elevated and pressuring affordability and credit reserves. Quantitative models flag downside risk after Friday’s bounce.",
-          "keyRisk": "Better used-car unit volumes, stabilizing auto-finance credit performance, or strong Wednesday retail sales could squeeze shorts higher.",
-          "sources": [
-            "investing.com",
-            "tickeron.com",
-            "forex.com"
-          ]
-        }
-      ],
-      "disclaimer": "This summary is automated market research and commentary for informational purposes only and is not personalized financial or investment advice."
     }
   ],
 };
