@@ -21,10 +21,237 @@
  *     }
  */
 window.STOCK_MARKET_DATA = {
-  lastUpdated: '2026-12-18',
+  lastUpdated: '2026-12-22',
   maxReports: 5,
 
   reports: [
+    {
+      "date": "2026-12-22",
+      "asOfSession": "Tuesday, Dec 22, 2026",
+      "generatedAt": "2026-12-22T22:04:18.364Z",
+      "snapshot": [
+        {
+          "name": "S&P 500",
+          "value": "7,318.07",
+          "change": "-0.42% (-31.09 pts)",
+          "direction": "down",
+          "takeaway": "Snapped a four-day winning streak as semiconductor declines outweighed defensive gains in healthcare and energy."
+        },
+        {
+          "name": "Nasdaq Composite",
+          "value": "24,745.98",
+          "change": "-1.08% (-271.30 pts)",
+          "direction": "down",
+          "takeaway": "Led index losses after Congress passed strict China AI chip export controls and S&P downgraded Nvidia's credit rating."
+        },
+        {
+          "name": "Dow Jones Industrial Average",
+          "value": "49,781.23",
+          "change": "-0.04% (-18.60 pts)",
+          "direction": "down",
+          "takeaway": "Held nearly flat as strength in energy majors and healthcare offset technology component weakness."
+        },
+        {
+          "name": "Russell 2000",
+          "value": "2,676.87",
+          "change": "-0.70% (-18.79 pts)",
+          "direction": "down",
+          "takeaway": "Small caps retreated amid 5%+ benchmark Treasury yields and cautious positioning ahead of Wednesday's PCE inflation release."
+        },
+        {
+          "name": "10-Year U.S. Treasury Yield",
+          "value": "5.02%",
+          "change": "+1 bp",
+          "direction": "up",
+          "takeaway": "Held above the 5.00% threshold in holiday-thinned bond trading ahead of November PCE inflation and final Q3 GDP data."
+        },
+        {
+          "name": "CBOE VIX",
+          "value": "17.72",
+          "change": "+4.24% (+0.72 pts)",
+          "direction": "up",
+          "takeaway": "Climbed from 17.00 as chip-sector selling and Middle East oil disruptions lifted demand for near-term portfolio hedges."
+        }
+      ],
+      "topNews": [
+        {
+          "headline": "Sweeping China AI Chip Export Bill and S&P Downgrade of Nvidia Trigger Semiconductor Rout",
+          "summary": "Semiconductor stocks sold off sharply Tuesday after the U.S. House passed the Export Controls Modernization Act of 2026 (S. 6088) by a 331-0 vote on Dec 21 following unanimous Senate passage, sending strict AI chip licensing and tracking mandates to President Trump's desk. Adding to the pressure, S&P Global Ratings downgraded Nvidia's long-term credit rating from AA to AA- with a Negative outlook, citing material weaknesses in internal controls and ongoing federal and state compliance investigations.",
+          "marketImpact": "Mega-cap chipmakers dragged the Nasdaq down 1.08% and snapped the S&P 500's four-day rally, introducing fresh revenue, tracking, and compliance overhangs across the AI hardware supply chain.",
+          "date": "2026-12-22",
+          "sources": [
+            "house.gov",
+            "fidelity.com",
+            "nasdaq.com",
+            "stocktitan.net"
+          ]
+        },
+        {
+          "headline": "WTI Crude Surges Over 3% Past $84 on Middle East Tanker Escalations, Lifting Energy Equities",
+          "summary": "West Texas Intermediate crude jumped more than 3% into the mid-$84 per barrel range while Brent crude climbed past $93 following fresh tanker incidents and strikes near the Strait of Hormuz and Gulf of Oman. Energy stocks bucked the broader equity downturn, with Exxon Mobil and Chevron gaining roughly 2% as investors rotated into commodities and inflation hedges.",
+          "marketImpact": "Rising oil prices bolster energy sector earnings while threatening to keep headline inflation sticky, reinforcing upward pressure on 5%+ Treasury yields weeks after the Fed's December rate hike.",
+          "date": "2026-12-22",
+          "sources": [
+            "oilprice.com",
+            "stonex.com",
+            "fidelity.com",
+            "investing.com"
+          ]
+        },
+        {
+          "headline": "Gilead Wins Accelerated FDA Approval for Multiple Myeloma CAR-T Therapy ZENDDMYA",
+          "summary": "Gilead Sciences and its Kite cell-therapy unit received accelerated FDA approval on Tuesday for ZENDDMYA (anito-cel), a single-infusion CAR T-cell treatment for adult patients with relapsed or refractory multiple myeloma. The approval expands Gilead's commercial oncology footprint and drew institutional defensive inflows amid Tuesday's semiconductor volatility.",
+          "marketImpact": "The regulatory milestone drove a nearly 4% rally in Gilead shares and helped anchor defensive healthcare outperformance, cushioning the Dow Jones Industrial Average against steep tech losses.",
+          "date": "2026-12-22",
+          "sources": [
+            "gilead.com",
+            "ajmc.com",
+            "fool.com",
+            "nasdaq.com"
+          ]
+        }
+      ],
+      "weekAhead": [
+        {
+          "event": "U.S. November PCE Inflation, Personal Spending, Q3 Final GDP & Initial Jobless Claims",
+          "dateAndTime": "Wednesday, Dec 23, 2026 at 8:30 AM ET",
+          "expectation": "Core PCE consensus +0.2% MoM (cooling from +0.3%) and 3.3%-3.4% YoY; Headline PCE +0.1% MoM / 3.7% YoY; Q3 Final GDP expected steady at 4.3% annualized.",
+          "impact": "As the Federal Reserve's preferred inflation gauge following its Dec 9 hike to 4.00%-4.25%, an upside surprise could cement 2027 rate-hike expectations and push 10-year yields deeper above 5%, while a cooler reading could spark a year-end relief rally.",
+          "sources": [
+            "investing.com",
+            "newsquawk.com",
+            "fxstreet.com",
+            "federalreserve.gov"
+          ]
+        },
+        {
+          "event": "Christmas Holiday Shortened Trading Schedule & Year-End Thin-Liquidity Window",
+          "dateAndTime": "Thursday, Dec 24, 2026 (Equities close 1:00 PM ET, Bonds 2:00 PM ET) & Friday, Dec 25, 2026 (Closed)",
+          "expectation": "Light institutional participation across the shortened holiday stretch as major corporate earnings pause and the seasonal Santa Claus Rally period opens on Dec 24.",
+          "impact": "Thinned order books can magnify intraday price swings from macro headlines, tax-loss harvesting, and institutional year-end rebalancing, particularly in volatile semiconductor and energy names.",
+          "sources": [
+            "nasdaq.com",
+            "cmegroup.com",
+            "econ-calendar.app"
+          ]
+        },
+        {
+          "event": "U.S. Treasury 2-Year, 5-Year, and 7-Year Note Auctions",
+          "dateAndTime": "Monday, Dec 28, 2026 (2-Year & 5-Year Notes) and Tuesday, Dec 29, 2026 (7-Year Note); offering sizes announced Dec 24",
+          "expectation": "Markets will closely monitor indirect bidding and bid-to-cover demand with benchmark 10-year yields hovering above 5.00% ahead of Dec 31 settlement.",
+          "impact": "Soft auction demand in holiday-thinned markets could push yields higher and extend pressure on rate-sensitive growth stocks and homebuilders, while solid demand could stabilize fixed income heading into 2027.",
+          "sources": [
+            "saferate.com",
+            "tradingeconomics.com",
+            "investing.com"
+          ]
+        }
+      ],
+      "sentiment": {
+        "rating": "Cautiously Bearish",
+        "confidence": "Medium",
+        "horizon": "Next 7 days",
+        "drivers": [
+          "Rates & Fed Policy: The 10-year Treasury yield holding above 5.00% (5.02%) after the FOMC's Dec 9 rate hike to 4.00%-4.25% leaves equity valuations vulnerable ahead of Wednesday's November PCE inflation print.",
+          "Semiconductor Leadership Breakdown: Unanimous House passage of the Export Controls Modernization Act (331-0) and S&P's downgrade of Nvidia to AA- (Negative outlook) create immediate regulatory and governance headwinds for the market's largest growth sector.",
+          "Energy & Inflation Pressure: WTI crude jumping over 3% above $84 amid Strait of Hormuz tanker disruptions threatens to keep headline inflation sticky and complicate the Fed's 2027 tightening path.",
+          "Volatility & Holiday Liquidity: The VIX rose 4.24% to 17.72 as market breadth narrowed into energy and healthcare, while thin Christmas-week trading volumes and Dec 28-29 Treasury note auctions risk amplifying downside swings."
+        ],
+        "invalidationRisk": "A softer-than-expected November Core PCE reading (+0.1% MoM or lower) that pulls the 10-year yield back below 5.00%, combined with benign executive guidance on chip export implementation or de-escalation in Middle East shipping tensions, could trigger a broad Santa Claus relief rally."
+      },
+      "bullishStocks": [
+        {
+          "ticker": "MP",
+          "company": "MP Materials Corp.",
+          "sector": "Materials",
+          "price": "$40.83",
+          "move": "+13.96%",
+          "thesis": "MP Materials surged as investors positioned ahead of the January 1, 2027 Pentagon ban on Chinese-sourced rare-earth magnets for defense contractors amid escalating U.S.-China trade restrictions. Supported by its multi-billion-dollar Department of Defense partnership and a 10-year NdPr price floor to expand domestic Texas magnet manufacturing, MP carries strong near-term policy and momentum tailwinds.",
+          "keyRisk": "Post-rally profit-taking in holiday-thinned liquidity, operational delays scaling its Texas magnet facility, or softer-than-expected enforcement of defense sourcing restrictions.",
+          "sources": [
+            "fool.com",
+            "nasdaq.com",
+            "tradingview.com"
+          ]
+        },
+        {
+          "ticker": "GILD",
+          "company": "Gilead Sciences, Inc.",
+          "sector": "Health Care",
+          "price": "$161.82",
+          "move": "+3.96%",
+          "thesis": "Gilead and its Kite cell-therapy unit received accelerated FDA approval on December 22 for ZENDDMYA (anito-cel), a single-infusion CAR T-cell therapy for adult patients with relapsed or refractory multiple myeloma. The regulatory milestone bolsters Gilead's oncology growth trajectory while making shares a prime beneficiary of defensive institutional rotation out of high-beta tech.",
+          "keyRisk": "Slower-than-projected commercial launch uptake, CAR-T manufacturing capacity bottlenecks, or intensifying competition in relapsed/refractory multiple myeloma.",
+          "sources": [
+            "gilead.com",
+            "ajmc.com",
+            "fool.com"
+          ]
+        },
+        {
+          "ticker": "XOM",
+          "company": "Exxon Mobil Corporation",
+          "sector": "Energy",
+          "price": "$158.73",
+          "move": "+1.82%",
+          "thesis": "Exxon Mobil outperformed a falling broader market as WTI crude jumped over 3% past $84 per barrel and Brent topped $93 following fresh tanker incidents near the Strait of Hormuz. With robust free cash flow generation and high institutional liquidity, XOM offers direct upside exposure to persistent energy risk premiums and cyclical sector rotation into year-end.",
+          "keyRisk": "Rapid diplomatic de-escalation in Middle East shipping lanes or weak global demand data that causes crude oil to quickly give back its geopolitical risk premium.",
+          "sources": [
+            "investing.com",
+            "oilprice.com",
+            "fool.com",
+            "stocktitan.net"
+          ]
+        }
+      ],
+      "bearishStocks": [
+        {
+          "ticker": "NVDA",
+          "company": "NVIDIA Corporation",
+          "sector": "Information Technology",
+          "price": "$135.13",
+          "move": "-4.46%",
+          "thesis": "Nvidia faces a dual regulatory and governance overhang after Congress passed the Export Controls Modernization Act tightening AI chip tracking and China restrictions, and S&P Global Ratings downgraded its credit rating from AA to AA- with a Negative outlook citing internal control weaknesses and compliance investigations. Elevated valuation sensitivity alongside potential year-end institutional de-risking keeps near-term downside pressure elevated.",
+          "keyRisk": "Favorable resolution of federal and state compliance probes without material penalties, resilient non-China hyperscaler demand, or a softer-than-expected Core PCE print sparking a broad semiconductor rebound.",
+          "sources": [
+            "fool.com",
+            "house.gov",
+            "stocktitan.net",
+            "nasdaq.com"
+          ]
+        },
+        {
+          "ticker": "AMD",
+          "company": "Advanced Micro Devices, Inc.",
+          "sector": "Information Technology",
+          "price": "$465.86",
+          "move": "-7.74%",
+          "thesis": "AMD slid sharply on direct regulatory exposure for its China-bound data-center AI accelerators following passage of sweeping U.S. semiconductor export controls. After surging more than 130% year-to-date, shares remain particularly vulnerable to year-end profit-taking and heightened volatility in holiday-thinned trading.",
+          "keyRisk": "Narrower-than-feared executive implementation of the chip export bill or aggressive dip-buying in AI infrastructure leaders if Treasury yields retreat below 5.00%.",
+          "sources": [
+            "gurufocus.com",
+            "jkn.co.kr",
+            "heygotrade.com",
+            "seekingalpha.com"
+          ]
+        },
+        {
+          "ticker": "KBH",
+          "company": "KB Home",
+          "sector": "Consumer Discretionary",
+          "price": "$39.52",
+          "move": "-2.61% (regular close; ~4%-5.5% lower after-hours)",
+          "thesis": "KB Home reported Q4 earnings after Tuesday's close that missed Wall Street expectations on both EPS ($1.07 vs. $1.21 consensus) and revenue ($1.54B vs. $1.56B), sending shares down roughly 4% to 5.5% after-hours. With 10-year yields above 5% pushing up mortgage rates and forcing higher promotional incentives, management warned that fiscal Q1 2027 revenue and profitability will mark the low points of the year.",
+          "keyRisk": "A sharp drop in Treasury yields and mortgage rates following a cooler November PCE inflation report, which could quickly revive homebuyer affordability and spark short covering across homebuilders.",
+          "sources": [
+            "investing.com",
+            "prnewswire.com",
+            "newsquawk.com"
+          ]
+        }
+      ],
+      "disclaimer": "This market summary is for informational purposes only and does not constitute investment, financial, legal, or tax advice."
+    },
     {
       "date": "2026-12-18",
       "asOfSession": "Friday, Dec 18, 2026",
@@ -949,233 +1176,6 @@ window.STOCK_MARKET_DATA = {
         }
       ],
       "disclaimer": "For informational and educational purposes only; not investment, legal, or financial advice—verify real-time quotes and consult a licensed financial advisor before making trading decisions."
-    },
-    {
-      "date": "2026-12-14",
-      "asOfSession": "Monday, Dec 14, 2026",
-      "generatedAt": "2026-12-15T01:54:24.192Z",
-      "snapshot": [
-        {
-          "name": "S&P 500",
-          "value": "6,984.58",
-          "change": "-1.15% (-81.59 pts)",
-          "direction": "down",
-          "takeaway": "Slipped back below the key 7,000 level after early rebound gains faded amid hawkish Federal Reserve repricing and AI infrastructure spending jitters."
-        },
-        {
-          "name": "Nasdaq Composite",
-          "value": "23,308.75",
-          "change": "-1.18% (-279.21 pts)",
-          "direction": "down",
-          "takeaway": "Led major index declines as investors scrutinized debt-heavy AI data center capital expenditures and higher-for-longer interest rate pressures on growth multiples."
-        },
-        {
-          "name": "Dow Jones Industrial Average",
-          "value": "48,499.55",
-          "change": "-1.01% (-494.33 pts)",
-          "direction": "down",
-          "takeaway": "Lost nearly 500 points as broad risk-off selling and Boeing's 777X engine setback weighed on blue-chip industrials and financials."
-        },
-        {
-          "name": "Russell 2000",
-          "value": "2,620.58",
-          "change": "-0.97% (-25.58 pts)",
-          "direction": "down",
-          "takeaway": "Retreated alongside large caps as elevated borrowing costs and a 4.00%–4.25% federal funds rate kept pressure on rate-sensitive small-cap equities."
-        },
-        {
-          "name": "10-Year U.S. Treasury Yield",
-          "value": "4.85%",
-          "change": "-3 bps",
-          "direction": "down",
-          "takeaway": "Eased modestly from Friday's 4.88% close on safe-haven demand during the afternoon equity slide, though yields remained elevated following last week's Fed hike."
-        },
-        {
-          "name": "CBOE VIX",
-          "value": "24.61",
-          "change": "+5.85% (+1.36 pts)",
-          "direction": "up",
-          "takeaway": "Pushed further above 24 as afternoon equity weakness and looming inflation, retail sales, and Micron earnings fueled demand for near-term downside hedges."
-        }
-      ],
-      "topNews": [
-        {
-          "headline": "Oracle Beats Q2 FY27 Estimates as AI Cloud Infrastructure Revenue Surges 146% YoY",
-          "summary": "Oracle (ORCL) reported Q2 FY27 revenue of $22.09 billion (+38% YoY) and adjusted EPS of $2.04 after Monday's close, topping consensus estimates of $21.32 billion and $1.89. Cloud Infrastructure (IaaS) revenue jumped 146% YoY to $10.04 billion and Remaining Performance Obligations rose to $638 billion, though aggressive AI data-center spending pushed quarterly free cash flow to -$24.4 billion. Shares climbed 4%–6% after hours following a +1.46% regular-session close at $98.60 after management projected moderating cash burn in the second half.",
-          "marketImpact": "Oracle's massive backlog and rapid cloud acceleration help counter growing skepticism over AI infrastructure return on investment, offering a potential stabilizer for mega-cap tech ahead of Micron's earnings.",
-          "date": "2026-12-14",
-          "sources": [
-            "oracle.com",
-            "investing.com",
-            "stockanalysis.com",
-            "marketbeat.com"
-          ]
-        },
-        {
-          "headline": "U.S. Stocks Reverse Morning Gains Amid Hawkish Fed Outlook and AI Financing Scrutiny",
-          "summary": "Major U.S. benchmarks erased early advances to close down roughly 1% on Monday, pushing the S&P 500 under 7,000 and lifting the VIX to 24.61. Markets continued digesting the Federal Reserve's unanimous December 9 rate hike to 4.00%–4.25% and a hawkish 2027 dot plot signaling two additional hikes, with Fed Chair Kevin Warsh pushing back against expectations of a \"Fed put.\" Credit-sensitive neocloud and AI data center operators suffered steep declines amid intensifying scrutiny over debt-funded infrastructure buildouts.",
-          "marketImpact": "Higher-for-longer monetary policy and near-5% long-term yields are compressing equity valuations and raising funding costs for capital-intensive AI and growth companies.",
-          "date": "2026-12-14",
-          "sources": [
-            "federalreserve.gov",
-            "nasdaq.com",
-            "investing.com",
-            "fool.com",
-            "cnn.com"
-          ]
-        },
-        {
-          "headline": "Boeing Slides on 777X Engine Setback While Netflix Falls on FIFA World Cup Rights Costs",
-          "summary": "Boeing (BA) fell 4.30% to $153.00 after GE Aerospace announced that a proposed fix for the GE9X engine's mid-seal failed validation testing, raising fresh 777X delay concerns. Meanwhile, Netflix (NFLX) slid 4.01% to $59.41 after Jefferies lowered its price target from $85 to $80 and investors weighed cash-flow pressure from its reported $3.5B–$4.0B deal for 2030 and 2034 Men's FIFA World Cup U.S. broadcast rights. Conversely, Tesla (TSLA) gained 3.84% to $362.57 after adding China to its global support page for monthly FSD Supervised subscriptions.",
-          "marketImpact": "Sharp single-stock moves highlight heightened investor intolerance for execution delays and heavy upfront spending in a rising-rate regime.",
-          "date": "2026-12-14",
-          "sources": [
-            "stockanalysis.com",
-            "nasdaq.com",
-            "tipranks.com",
-            "investing.com",
-            "fool.com"
-          ]
-        }
-      ],
-      "weekAhead": [
-        {
-          "event": "November U.S. Producer Price Index (PPI)",
-          "dateAndTime": "Tuesday, Dec 15, 2026 at 8:30 AM ET",
-          "expectation": "Consensus expects headline PPI at -0.2% m/m (down from +0.3% prior, aided by lower energy costs) and Core PPI at +0.2% m/m.",
-          "impact": "An upside surprise in Core PPI would validate the Fed's hawkish 2027 tightening path and risk pushing 10-year yields toward 5.0%, whereas a benign reading could offer rate-sensitive equities near-term relief.",
-          "sources": [
-            "investing.com",
-            "financecalendar.com",
-            "tradingeconomics.com"
-          ]
-        },
-        {
-          "event": "November U.S. Advance Retail Sales",
-          "dateAndTime": "Wednesday, Dec 16, 2026 at 8:30 AM ET",
-          "expectation": "Headline retail sales are forecast around +0.7% m/m (with some bank desks closer to +0.1% due to softer gasoline prices), while ex-autos estimates span -0.1% to +0.6% m/m.",
-          "impact": "Serves as a key gauge of holiday consumer spending under 4.00%–4.25% policy rates; overly hot demand could stoke Fed tightening fears, while a sharp miss would revive growth concerns.",
-          "sources": [
-            "investing.com",
-            "rbc.com",
-            "tradingeconomics.com"
-          ]
-        },
-        {
-          "event": "Micron Technology (MU) Q1 FY27 Earnings & December Quadruple Witching",
-          "dateAndTime": "Thursday, Dec 17, 2026 (after close, 4:30 PM ET call) & Friday, Dec 18, 2026",
-          "expectation": "Micron consensus calls for non-GAAP EPS of ~$38.28–$38.32 on revenue of ~$61.83B–$61.99B (versus guidance of $38.15 EPS and $61.5B ± $1.5B revenue), followed by quarterly options and futures expiration Friday.",
-          "impact": "As a bellwether for AI high-bandwidth memory (HBM) demand and pricing power, Micron's report will heavily influence semiconductor and AI sentiment directly into high-volume quadruple witching rebalancing.",
-          "sources": [
-            "micron.com",
-            "nasdaq.com",
-            "marketbeat.com",
-            "alphastreet.com"
-          ]
-        }
-      ],
-      "sentiment": {
-        "rating": "Cautiously Bearish",
-        "confidence": "Medium",
-        "horizon": "Next 7 days",
-        "drivers": [
-          "Hawkish Fed & Elevated Yields: Following the Federal Reserve's unanimous 25 bps hike to 4.00%–4.25% on Dec 9 and a dot plot projecting two more hikes in 2027, the 10-year Treasury yield holds near 4.85%, keeping valuation pressure elevated ahead of Tuesday's PPI and Wednesday's retail sales.",
-          "AI Capex & Earnings Bifurcation: While Oracle's Q2 FY27 cloud beat (+146% IaaS YoY) affirms AI demand, its -$24.4B free cash flow and scrutiny over debt-funded data center operators leave tech sensitive heading into Micron's Thursday earnings.",
-          "Weak Market Breadth: Monday's failed morning rebound turned into broad risk-off selling across large caps (S&P 500 back below 7,000, Dow down 494 points) and small caps (Russell 2000 -0.97%), signaling fragile institutional conviction.",
-          "Elevated Volatility & Expiration Flows: With the VIX climbing 5.85% to 24.61 and quarterly quadruple witching arriving Friday, Dec 18, options hedging and year-end portfolio rebalancing are likely to amplify intraday swings."
-        ],
-        "invalidationRisk": "A softer-than-expected Core PPI and cooler retail sales report paired with a decisive beat-and-raise from Micron (MU) could pull 10-year yields below 4.70% and ignite a short-covering rally back above S&P 500 7,050."
-      },
-      "bullishStocks": [
-        {
-          "ticker": "ORCL",
-          "company": "Oracle Corporation",
-          "sector": "Technology",
-          "price": "$98.60",
-          "move": "+1.46% regular session (+4% to +6% after hours)",
-          "thesis": "Oracle delivered a strong Q2 FY27 earnings beat after Monday's close, with revenue rising 38% YoY to $22.09B, Cloud Infrastructure (IaaS) surging 146% YoY to $10.04B, and Remaining Performance Obligations reaching $638B. Management's expectation that free cash flow burn will moderate in the second half of FY27 positions the stock for bullish follow-through and potential analyst estimate revisions this week.",
-          "keyRisk": "Quarterly free cash flow of -$24.4B and heavy AI data-center capital intensity could trigger profit-taking if Treasury yields push higher or credit concerns around AI infrastructure funding intensify.",
-          "sources": [
-            "oracle.com",
-            "investing.com",
-            "fool.com",
-            "stockanalysis.com"
-          ]
-        },
-        {
-          "ticker": "TSLA",
-          "company": "Tesla, Inc.",
-          "sector": "Consumer Discretionary",
-          "price": "$362.57",
-          "move": "+3.84%",
-          "thesis": "Tesla bucked Monday's broad market sell-off after updating its global support page to add China to regions eligible for monthly Full Self-Driving (FSD) Supervised subscriptions, building on early-December software rollouts to HW4 vehicles in mainland China. Unlocking recurring, high-margin autonomous software revenue in one of its largest markets serves as a powerful near-term catalyst for margins and investor sentiment.",
-          "keyRisk": "Delays in full mainland China regulatory approval for unsupervised FSD features, intensifying EV price competition, or broader high-beta tech de-risking could swiftly unwind recent gains.",
-          "sources": [
-            "investing.com",
-            "tradingview.com",
-            "fool.com"
-          ]
-        },
-        {
-          "ticker": "DDOG",
-          "company": "Datadog, Inc.",
-          "sector": "Technology",
-          "price": "$178.02",
-          "move": "+7.66%",
-          "thesis": "Datadog staged a sharp reversal Monday as investors rotated back into high-growth cloud observability software names following an early-December pullback, supported by recent Gartner Magic Quadrant leadership recognition and expanding AI observability adoption. Strong relative strength against a down Nasdaq and ongoing momentum around Bits AI products position DDOG for continued upside if Oracle's cloud beat lifts enterprise software sentiment.",
-          "keyRisk": "Renewed multiple compression from 10-year Treasury yields near 4.85%, softer enterprise IT spending commentary, or routine insider Rule 10b5-1 selling could cap near-term upside.",
-          "sources": [
-            "investing.com",
-            "seekingalpha.com",
-            "gurufocus.com"
-          ]
-        }
-      ],
-      "bearishStocks": [
-        {
-          "ticker": "BA",
-          "company": "The Boeing Company",
-          "sector": "Industrials",
-          "price": "$153.00",
-          "move": "-4.30%",
-          "thesis": "Boeing dropped sharply Monday after GE Aerospace disclosed that a proposed durability fix for the GE9X engine's mid-seal failed validation testing, forcing an alternative redesign for the 777X program. Renewed wide-body certification delays threaten delivery schedules and cash-flow recovery while higher interest rates keep pressure on Boeing's leveraged balance sheet.",
-          "keyRisk": "A faster-than-anticipated alternative GE9X engine fix from GE Aerospace, major commercial jet orders, or accelerating 737 MAX production could spark a sharp relief rally.",
-          "sources": [
-            "stockanalysis.com",
-            "247wallst.com",
-            "fool.com"
-          ]
-        },
-        {
-          "ticker": "NFLX",
-          "company": "Netflix, Inc.",
-          "sector": "Communication Services",
-          "price": "$59.41",
-          "move": "-4.01%",
-          "thesis": "Netflix declined Monday after Jefferies cut its 12-month price target from $85 to $80 and investors weighed the margin impact of a reported $3.5B–$4.0B deal for U.S. broadcast rights to the 2030 and 2034 Men's FIFA World Cups. Rising long-term sports rights commitments and broader internet-sector caution create near-term free cash flow and valuation overhang in a tighter rate environment.",
-          "keyRisk": "Stronger-than-expected ad-tier monetization, live-event subscriber growth, or Street analysts defending roughly 29%–34% implied upside to average targets could drive a quick rebound.",
-          "sources": [
-            "nasdaq.com",
-            "tipranks.com",
-            "gurufocus.com"
-          ]
-        },
-        {
-          "ticker": "LCID",
-          "company": "Lucid Group, Inc.",
-          "sector": "Consumer Discretionary",
-          "price": "$2.76",
-          "move": "-7.38%",
-          "thesis": "Lucid tumbled after announcing an NHTSA recall of 27,826 Lucid Air sedans (2022–2026 models) over front passenger airbag module defects alongside reports that Chief Manufacturing Officer Adrian Price and Middle East President Faisal Sultan have departed. Losing two senior executives overseeing the Saudi Arabian plant's transition for its upcoming midsize vehicle heightens execution, warranty-cost, and equity dilution risks.",
-          "keyRisk": "Additional capital backing from Saudi Arabia's Public Investment Fund (PIF), faster-than-expected recall remediation, or short-covering in heavily shorted EV stocks could trigger abrupt upside spikes.",
-          "sources": [
-            "fool.com",
-            "autoblog.com",
-            "kbb.com"
-          ]
-        }
-      ],
-      "disclaimer": "For informational purposes only; this market summary does not constitute financial, investment, tax, or legal advice."
     }
   ],
 };
