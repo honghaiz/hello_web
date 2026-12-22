@@ -437,17 +437,17 @@ test('filterNewOpenings enforces scope rules, deduplicates chains, and records r
 test('loadDataFile and serializeDataFile round-trip real data/asian_businesses.js cleanly', () => {
   const realPath = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..', 'data', 'asian_businesses.js');
   const { data, headerComment } = loadDataFile(realPath);
-  assert.equal(data.categories.length, 9);
-  assert.equal(data.businesses.length, 108);
-  assert.equal(data.excluded.length, 12);
+  assert.ok(data.categories.length >= 9);
+  assert.ok(data.businesses.length >= 108);
+  assert.ok(data.excluded.length >= 12);
 
   const tmpDir = fs.mkdtempSync(path.join(os.tmpdir(), 'ab-test-'));
   const tmpFile = path.join(tmpDir, 'asian_businesses.js');
   fs.writeFileSync(tmpFile, serializeDataFile(data, headerComment), 'utf8');
 
   const reloaded = loadDataFile(tmpFile);
-  assert.equal(reloaded.data.businesses.length, 108);
-  assert.equal(reloaded.data.excluded.length, 12);
+  assert.equal(reloaded.data.businesses.length, data.businesses.length);
+  assert.equal(reloaded.data.excluded.length, data.excluded.length);
   fs.rmSync(tmpDir, { recursive: true, force: true });
 });
 

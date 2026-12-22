@@ -69,6 +69,10 @@ const DEFAULT_ROOT = path.resolve(__dirname, '..');
 export function parseArgs(argv) {
   const opts = {
     seed: false,
+    rebalance: true,
+    targetPerBucket: 100,
+    refreshPerBucket: 8,
+    maxClassify: 320,
     pruneUnavailable: false,
     addAiMovies: 0,
     minAsianAi: 55,
@@ -90,6 +94,17 @@ export function parseArgs(argv) {
     const arg = argv[i];
     if (arg === '--seed') opts.seed = true;
     else if (arg === '--prune-unavailable') opts.pruneUnavailable = true;
+    else if (arg === '--no-rebalance') opts.rebalance = false;
+    else if (arg === '--target-per-bucket' && argv[i + 1]) {
+      const n = Number.parseInt(argv[++i], 10);
+      if (Number.isFinite(n) && n >= 5 && n <= 500) opts.targetPerBucket = n;
+    } else if (arg === '--refresh-per-bucket' && argv[i + 1]) {
+      const n = Number.parseInt(argv[++i], 10);
+      if (Number.isFinite(n) && n >= 0 && n <= 100) opts.refreshPerBucket = n;
+    } else if (arg === '--max-classify' && argv[i + 1]) {
+      const n = Number.parseInt(argv[++i], 10);
+      if (Number.isFinite(n) && n >= 0 && n <= 1000) opts.maxClassify = n;
+    }
     else if (arg === '--verify-limit' && argv[i + 1]) {
       const n = Number.parseInt(argv[++i], 10);
       if (Number.isFinite(n) && n >= 1 && n <= 1000) opts.verifyLimit = n;
@@ -194,6 +209,10 @@ export function serializeMoviesFile(data, headerComment = DEFAULT_MOVIES_HEADER)
   movies: ${indentArray(data.movies || [])},
 
   removed: ${indentArray(data.removed || [])},
+
+  targets: ${JSON.stringify(data.targets || {})},
+
+  rejected: ${indentArray(data.rejected || [])},
 };
 `;
 }
@@ -477,6 +496,8 @@ export function applyLinkRotChecks({ data, checkResults, todayIso }) {
     nextMovies.push({
       ...movie,
       embeddable: res.embeddable !== null && res.embeddable !== undefined ? Boolean(res.embeddable) : movie.embeddable,
+      viewCount: Number.isFinite(res.viewCount) ? res.viewCount : (movie.viewCount ?? null),
+      likeCount: Number.isFinite(res.likeCount) ? res.likeCount : (movie.likeCount ?? null),
       lastChecked: todayIso,
     });
   }
@@ -593,6 +614,8 @@ export function applyClassifiedMovies({
       aiStatus,
       aiReason,
       youtubeSyntheticDisclosure: Boolean(verified.youtubeSyntheticDisclosure),
+      viewCount: Number.isFinite(verified.viewCount) ? verified.viewCount : null,
+      likeCount: Number.isFinite(verified.likeCount) ? verified.likeCount : null,
       addedAt: todayIso,
       lastChecked: todayIso,
       sources: domains,
@@ -653,6 +676,15 @@ export function selectTopMovies(movies, targetCount = DEFAULT_MAX_MOVIES, desire
 
 export function prependMoviesChangelog(existingMd, dateIso, summary) {
   const lines = ['### Movies'];
+  if (summary.bucketCounts) {
+    const bc = summary.bucketCounts;
+    lines.push(
+      `- **Mix:** AI Asian ${bc['ai:asian'] || 0}, AI other ${bc['ai:other'] || 0}, Human Asian ${bc['human:asian'] || 0}, Human other ${bc['human:other'] || 0} (total ${summary.totalCount}).`
+    );
+  }
+  if (summary.trimmed && summary.trimmed.length) {
+    lines.push(`- **Trimmed (lowest likes/views over quota):** ${summary.trimmed.length}`);
+  }
   if (summary.added.length) {
     const preview = summary.added
       .slice(0, 8)
@@ -692,6 +724,113 @@ export function prependMoviesChangelog(existingMd, dateIso, summary) {
 
   return `${existingMd.replace(/\s*$/, '')}\n\n${todayHeading}\n\n${sectionBlock}`;
 }
+
+// -------------------- Popularity & Bucket Quotas --------------------
+
+export const BUCKET_KEYS = ['ai:asian', 'ai:other', 'human:asian', 'human:other'];
+export const RECENCY_WEIGHT = 0.4;
+export const RECENCY_WINDOW_DAYS = 730;
+
+export function bucketOf(m) {
+  const ai = m.aiStatus === 'ai_generated' ? 'ai' : 'human';
+  const region = m.collection === 'asian' ? 'asian' : 'other';
+  return `${ai}:${region}`;
+}
+
+// Higher likes/views dominate; uploads within ~2 years get a small linear recency boost.
+export function popularityScore(m, todayIso) {
+  const likes = Number(m.likeCount) || 0;
+  const views = Number(m.viewCount) || 0;
+  const base = 0.6 * Math.log10(likes + 1) + 0.4 * Math.log10(views + 1);
+  const age = daysBetween(m.uploadDate, todayIso);
+  const recency = Number.isFinite(age) && age >= 0
+    ? Math.max(0, 1 - age / RECENCY_WINDOW_DAYS) * RECENCY_WEIGHT
+    : 0;
+  return base + recency;
+}
+
+export function normalizeTargets(existing, perBucket) {
+  const out = {};
+  for (const k of BUCKET_KEYS) {
+    const n = Number(existing?.[k]);
+    out[k] = Number.isFinite(n) && n > 0 && perBucket === undefined ? n : perBucket ?? 100;
+  }
+  return out;
+}
+
+export function countBuckets(movies) {
+  const counts = Object.fromEntries(BUCKET_KEYS.map((k) => [k, 0]));
+  for (const m of movies || []) counts[bucketOf(m)] += 1;
+  return counts;
+}
+
+export function trimBucketsToTargets(movies, targets, todayIso) {
+  const byBucket = Object.fromEntries(BUCKET_KEYS.map((k) => [k, []]));
+  for (const m of movies || []) byBucket[bucketOf(m)].push(m);
+  const kept = [];
+  const trimmed = [];
+  for (const k of BUCKET_KEYS) {
+    const sorted = byBucket[k].sort(
+      (a, b) => popularityScore(b, todayIso) - popularityScore(a, todayIso)
+    );
+    const cap = targets[k] ?? Infinity;
+    kept.push(...sorted.slice(0, cap));
+    trimmed.push(...sorted.slice(cap));
+  }
+  kept.sort((a, b) => (b.uploadDate || '').localeCompare(a.uploadDate || ''));
+  return { kept, trimmed };
+}
+
+export function guessCandidateBucket(v) {
+  const ai =
+    v.youtubeSyntheticDisclosure ||
+    v.keywordAiSignal?.signal === 'ai_generated' ||
+    v.defaultAiHint === 'ai_generated';
+  return `${ai ? 'ai' : 'human'}:${v.defaultCollection === 'asian' ? 'asian' : 'other'}`;
+}
+
+export const REBALANCE_QUERIES = [
+  // AI-generated, Asian
+  { query: 'AI漫剧 全集 完整版', defaultCollection: 'asian', defaultAiHint: 'ai_generated', defaultLanguage: 'Mandarin' },
+  { query: 'AI短剧 全集 合集', defaultCollection: 'asian', defaultAiHint: 'ai_generated', defaultLanguage: 'Mandarin' },
+  { query: 'AI电影 完整版', defaultCollection: 'asian', defaultAiHint: 'ai_generated', defaultLanguage: 'Mandarin' },
+  { query: 'AI修仙 全集', defaultCollection: 'asian', defaultAiHint: 'ai_generated', defaultLanguage: 'Mandarin' },
+  { query: 'AI古装 全集', defaultCollection: 'asian', defaultAiHint: 'ai_generated', defaultLanguage: 'Mandarin' },
+  { query: 'AI科幻 电影 完整版', defaultCollection: 'asian', defaultAiHint: 'ai_generated', defaultLanguage: 'Mandarin' },
+  { query: 'AI动画电影 完整版', defaultCollection: 'asian', defaultAiHint: 'ai_generated', defaultLanguage: 'Mandarin' },
+  { query: 'AI真人剧 全集', defaultCollection: 'asian', defaultAiHint: 'ai_generated', defaultLanguage: 'Mandarin' },
+  { query: 'AI 영화 풀버전', defaultCollection: 'asian', defaultAiHint: 'ai_generated', defaultLanguage: 'Korean' },
+  { query: 'AI 드라마 통합본', defaultCollection: 'asian', defaultAiHint: 'ai_generated', defaultLanguage: 'Korean' },
+  { query: 'AI映画 長編', defaultCollection: 'asian', defaultAiHint: 'ai_generated', defaultLanguage: 'Japanese' },
+  // AI-generated, global
+  { query: 'Full AI Movie 2026', defaultCollection: 'ai_cinema', defaultAiHint: 'ai_generated', defaultLanguage: 'English' },
+  { query: 'Full AI Sci-Fi Movie', defaultCollection: 'ai_cinema', defaultAiHint: 'ai_generated', defaultLanguage: 'English' },
+  { query: 'Full AI Fantasy Movie', defaultCollection: 'ai_cinema', defaultAiHint: 'ai_generated', defaultLanguage: 'English' },
+  { query: 'AI Generated Movie Full', defaultCollection: 'ai_cinema', defaultAiHint: 'ai_generated', defaultLanguage: 'English' },
+  { query: 'Full AI Action Movie', defaultCollection: 'ai_cinema', defaultAiHint: 'ai_generated', defaultLanguage: 'English' },
+  { query: 'Full AI Horror Movie', defaultCollection: 'ai_cinema', defaultAiHint: 'ai_generated', defaultLanguage: 'English' },
+  { query: 'Full AI Drama Movie', defaultCollection: 'ai_cinema', defaultAiHint: 'ai_generated', defaultLanguage: 'English' },
+  { query: 'Full AI Adventure Movie 4K', defaultCollection: 'ai_cinema', defaultAiHint: 'ai_generated', defaultLanguage: 'English' },
+  // Human-made, Asian
+  { query: 'Chinese full movie English subtitles', defaultCollection: 'asian', defaultAiHint: 'human', defaultLanguage: 'Mandarin' },
+  { query: 'Kung Fu full movie English', defaultCollection: 'asian', defaultAiHint: 'human', defaultLanguage: 'Mandarin' },
+  { query: 'Hong Kong action full movie', defaultCollection: 'asian', defaultAiHint: 'human', defaultLanguage: 'Cantonese' },
+  { query: 'Korean movie full English sub', defaultCollection: 'asian', defaultAiHint: 'human', defaultLanguage: 'Korean' },
+  { query: 'Japanese full movie English subtitles', defaultCollection: 'asian', defaultAiHint: 'human', defaultLanguage: 'Japanese' },
+  { query: 'Taiwanese movie full', defaultCollection: 'asian', defaultAiHint: 'human', defaultLanguage: 'Mandarin' },
+  { query: 'iQIYI Movie Theater full movie', defaultCollection: 'asian', defaultAiHint: 'human', defaultLanguage: 'Mandarin' },
+  { query: 'Wu Tang Collection full movie', defaultCollection: 'asian', defaultAiHint: 'human', defaultLanguage: 'Mandarin' },
+  { query: '华语电影 完整版 Multi Sub', defaultCollection: 'asian', defaultAiHint: 'human', defaultLanguage: 'Mandarin' },
+  { query: '한국영화 풀버전', defaultCollection: 'asian', defaultAiHint: 'human', defaultLanguage: 'Korean' },
+  // Human-made, English classics
+  { query: 'classic full movie public domain', defaultCollection: 'english_classic', defaultAiHint: 'human', defaultLanguage: 'English' },
+  { query: 'film noir full movie', defaultCollection: 'english_classic', defaultAiHint: 'human', defaultLanguage: 'English' },
+  { query: 'classic western full movie', defaultCollection: 'english_classic', defaultAiHint: 'human', defaultLanguage: 'English' },
+  { query: 'classic sci-fi full movie 1950s', defaultCollection: 'english_classic', defaultAiHint: 'human', defaultLanguage: 'English' },
+  { query: 'Hitchcock full movie', defaultCollection: 'english_classic', defaultAiHint: 'human', defaultLanguage: 'English' },
+  { query: 'classic comedy full movie', defaultCollection: 'english_classic', defaultAiHint: 'human', defaultLanguage: 'English' },
+  { query: 'FilmRise full movie', defaultCollection: 'english_classic', defaultAiHint: 'human', defaultLanguage: 'English' },
+];
 
 // -------------------- Candidate Pipeline & Main --------------------
 
@@ -782,7 +921,8 @@ export async function main(argv = process.argv.slice(2), overrides = {}) {
 
   // Step 1: Link-rot & availability verification on existing movies
   if (!opts.skipVerify && workingData.movies.length > 0) {
-    const limit = opts.pruneUnavailable ? workingData.movies.length : opts.verifyLimit;
+    const fullScan = opts.pruneUnavailable || (opts.rebalance && !opts.seed && !(opts.addAiMovies > 0));
+    const limit = fullScan ? workingData.movies.length : opts.verifyLimit;
     const batch = selectLinkRotBatch(workingData.movies, limit);
     const checkResults = await mapWithConcurrency(
       batch,
@@ -821,6 +961,8 @@ export async function main(argv = process.argv.slice(2), overrides = {}) {
           videoId: movie.videoId,
           exists: true,
           embeddable: res.embeddable,
+          viewCount: player.viewCount,
+          likeCount: player.likeCount,
           transientError: false,
           reason: '',
         };
@@ -861,6 +1003,125 @@ export async function main(argv = process.argv.slice(2), overrides = {}) {
     console.log(
       `Prune-unavailable scan complete: checked=${aggregate.checked.length}, removed=${aggregate.removed.length}, transientSkipped=${aggregate.transientSkipped.length}`
     );
+  } else if (opts.rebalance && !opts.seed && !(opts.addAiMovies > 0)) {
+    // ---------- Quota rebalance: ~targetPerBucket in each of AI/Human x Asian/Other ----------
+    const targets = normalizeTargets(workingData.targets, opts.targetPerBucket);
+    workingData.targets = targets;
+    const rejectedIds = new Set((workingData.rejected || []).map((r) => r.videoId));
+    const counts = countBuckets(workingData.movies);
+    const deficits = Object.fromEntries(
+      BUCKET_KEYS.map((k) => [k, Math.max(0, targets[k] - counts[k])])
+    );
+    const minScore = {};
+    for (const k of BUCKET_KEYS) {
+      const scores = workingData.movies
+        .filter((m) => bucketOf(m) === k)
+        .map((m) => popularityScore(m, todayIso));
+      minScore[k] = deficits[k] > 0 || scores.length === 0 ? -Infinity : Math.min(...scores);
+    }
+    console.log(`Rebalance counts=${JSON.stringify(counts)} deficits=${JSON.stringify(deficits)}`);
+
+    const seen = new Set([...existingIds, ...removedIds, ...rejectedIds]);
+    const pool = [];
+    if (fs.existsSync(channelsPath)) {
+      const registry = JSON.parse(fs.readFileSync(channelsPath, 'utf8'));
+      const feeds = await mapWithConcurrency(registry.channels || [], 5, (ch) => fetchChannelFeed(ch), 100);
+      for (const feed of feeds) {
+        for (const e of feed.entries) {
+          if (!seen.has(e.videoId)) {
+            seen.add(e.videoId);
+            pool.push(e);
+          }
+        }
+      }
+    }
+    const searchResults = await mapWithConcurrency(
+      REBALANCE_QUERIES,
+      1,
+      (q) => searchYouTubeLongVideos(q.query, q),
+      250
+    );
+    const chCounts = new Map();
+    for (const sr of searchResults) {
+      if (!sr.ok) {
+        aggregate.warnings.push(`Search failed for "${sr.query}" (status ${sr.status})`);
+        continue;
+      }
+      for (const e of sr.entries) {
+        if (seen.has(e.videoId)) continue;
+        const chKey = e.channelId || e.channel || e.videoId;
+        const c = chCounts.get(chKey) || 0;
+        if (c >= opts.maxPerChannel) continue;
+        chCounts.set(chKey, c + 1);
+        seen.add(e.videoId);
+        pool.push(e);
+      }
+    }
+    console.log(`Rebalance candidate pool: ${pool.length} unseen (RSS + ${REBALANCE_QUERIES.length} searches)`);
+
+    const verified = (
+      await mapWithConcurrency(pool, 4, (c) => verifyYouTubeVideo(c.videoId, c), 100)
+    ).filter((v) => v.passesDurationGate);
+
+    const perBucket = Object.fromEntries(BUCKET_KEYS.map((k) => [k, []]));
+    for (const v of verified) {
+      v.prelimScore = popularityScore(v, todayIso);
+      const k = guessCandidateBucket(v);
+      if (v.prelimScore > minScore[k]) perBucket[k].push(v);
+    }
+    const selectedByBucket = {};
+    for (const k of BUCKET_KEYS) {
+      perBucket[k].sort((a, b) => b.prelimScore - a.prelimScore);
+      const budget = deficits[k] > 0 ? Math.ceil(deficits[k] * 1.6) + 5 : opts.refreshPerBucket;
+      selectedByBucket[k] = perBucket[k].slice(0, budget);
+    }
+    const toClassify = [];
+    for (let i = 0; toClassify.length < opts.maxClassify; i += 1) {
+      let any = false;
+      for (const k of BUCKET_KEYS) {
+        if (i < selectedByBucket[k].length && toClassify.length < opts.maxClassify) {
+          toClassify.push(selectedByBucket[k][i]);
+          any = true;
+        }
+      }
+      if (!any) break;
+    }
+    console.log(
+      `Verified >= 50m: ${verified.length}; selected for classification: ${toClassify.length} ` +
+        JSON.stringify(Object.fromEntries(BUCKET_KEYS.map((k) => [k, selectedByBucket[k].length])))
+    );
+
+    if (toClassify.length > 0) {
+      try {
+        const clsRes = await classifyBatches({
+          verifiedCandidates: toClassify,
+          batchSize: opts.batchSize,
+          todayIso,
+          agyBin,
+          model: opts.model,
+          printTimeout: opts.printTimeout,
+          data: workingData,
+          maxAdd: Infinity,
+          warnings: aggregate.warnings,
+        });
+        aggregate.added.push(...clsRes.added);
+        aggregate.rejected.push(...clsRes.rejected);
+        workingData.rejected = [...(workingData.rejected || [])];
+        for (const r of clsRes.rejected) {
+          if (/^(not_a_movie|duplicate_title_year|empty_title)/.test(r.reason || '')) {
+            workingData.rejected.push({ videoId: r.videoId, reason: r.reason, at: todayIso });
+          }
+        }
+      } catch (err) {
+        if (err.isAuthError) {
+          console.error(`ERROR: ${err.message}`);
+          console.log('AUTH_REQUIRED=1');
+          process.exitCode = 3;
+          return aggregate;
+        }
+        aggregate.warnings.push(`Rebalance classification failed: ${err.message}`);
+      }
+    }
   } else if (opts.addAiMovies > 0) {
     const ASIAN_AI_QUERIES = [
       'AI漫剧 全集 完整版',
@@ -1202,9 +1463,24 @@ export async function main(argv = process.argv.slice(2), overrides = {}) {
   }
   } // end regular RSS + discovery else branch
 
-  // Step 5: Keep movies sorted by recency & balance up to effectiveCap
-  const cap = effectiveCap;
-  workingData.movies = selectTopMovies(workingData.movies, cap);
+  // Step 5: Keep movies sorted by recency & balance up to effectiveCap (or quota trim)
+  if (opts.rebalance && !opts.seed && !(opts.addAiMovies > 0) && !opts.pruneUnavailable) {
+    const targets = normalizeTargets(workingData.targets, opts.targetPerBucket);
+    const { kept, trimmed } = trimBucketsToTargets(workingData.movies, targets, todayIso);
+    workingData.movies = kept;
+    const trimmedIds = new Set(trimmed.map((m) => m.videoId));
+    aggregate.added = aggregate.added.filter((m) => !trimmedIds.has(m.videoId));
+    aggregate.trimmed = trimmed.map((m) => ({ videoId: m.videoId, title: m.title }));
+    workingData.rejected = [...(workingData.rejected || [])];
+    for (const m of trimmed) {
+      workingData.rejected.push({ videoId: m.videoId, reason: 'trimmed_low_score', at: todayIso });
+    }
+    workingData.rejected = workingData.rejected.slice(-3000);
+    aggregate.bucketCounts = countBuckets(workingData.movies);
+    console.log(`Final bucket counts: ${JSON.stringify(aggregate.bucketCounts)} (trimmed ${trimmed.length})`);
+  } else {
+    workingData.movies = selectTopMovies(workingData.movies, effectiveCap);
+  }
   workingData.lastUpdated = todayIso;
   workingData.maxMovies = opts.maxMovies;
   workingData.minDurationMin = MIN_DURATION_MIN;

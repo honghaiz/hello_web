@@ -458,6 +458,8 @@ export function parsePlayerApiJson(json, videoId = '', { region = DEFAULT_REGION
     /howThisContentWasMade/i.test(rawText);
 
   const keywordAiSignal = detectKeywordAiSignal(title, shortDescription);
+  const viewCountRaw = Number.parseInt(details.viewCount || micro.viewCount || '', 10);
+  const likeCountRaw = Number.parseInt(micro.likeCount || '', 10);
 
   return {
     videoId: details.videoId || videoId,
@@ -466,6 +468,8 @@ export function parsePlayerApiJson(json, videoId = '', { region = DEFAULT_REGION
     title,
     author,
     shortDescription,
+    viewCount: Number.isFinite(viewCountRaw) ? viewCountRaw : null,
+    likeCount: Number.isFinite(likeCountRaw) ? likeCountRaw : null,
     isLiveContent,
     playableInEmbed,
     youtubeSyntheticDisclosure,
@@ -636,6 +640,8 @@ export async function verifyYouTubeVideo(videoId, seedMeta = {}, fetchImpl = fet
     channelId: seedMeta.channelId || '',
     description,
     views: seedMeta.views ?? null,
+    viewCount: Number.isFinite(watch.viewCount) ? watch.viewCount : (seedMeta.viewCount ?? null),
+    likeCount: Number.isFinite(watch.likeCount) ? watch.likeCount : null,
     isLiveContent: Boolean(watch.isLiveContent),
     youtubeSyntheticDisclosure: Boolean(watch.youtubeSyntheticDisclosure),
     keywordAiSignal,
@@ -697,6 +703,8 @@ export function parseSearchResponseJson(json) {
         const channelId =
           v.ownerText?.runs?.[0]?.navigationEndpoint?.browseEndpoint?.browseId || '';
         const publishedTimeText = v.publishedTimeText?.simpleText || '';
+        const viewText = v.viewCountText?.simpleText || '';
+        const viewDigits = viewText.replace(/[^0-9]/g, '');
         out.push({
           videoId: vid,
           title: title.trim(),
@@ -705,6 +713,7 @@ export function parseSearchResponseJson(json) {
           channel: channel.trim(),
           channelId: String(channelId).trim(),
           publishedTimeText,
+          viewCount: viewDigits ? Number.parseInt(viewDigits, 10) : null,
         });
       }
     }
@@ -719,7 +728,13 @@ export function parseSearchResponseJson(json) {
 
 export async function searchYouTubeLongVideos(
   query,
-  { fetchImpl = fetch, defaultCollection = '', defaultLanguage = '', minSeconds = MIN_MOVIE_SECONDS } = {}
+  {
+    fetchImpl = fetch,
+    defaultCollection = '',
+    defaultLanguage = '',
+    defaultAiHint = 'ai_generated',
+    minSeconds = MIN_MOVIE_SECONDS,
+  } = {}
 ) {
   const url = 'https://www.youtube.com/youtubei/v1/search';
   const controller = new AbortController();
@@ -759,11 +774,12 @@ export async function searchYouTubeLongVideos(
         channelId: it.channelId,
         publishedAt: '',
         description: '',
-        views: null,
+        views: it.viewCount ?? null,
+        viewCount: it.viewCount ?? null,
         lengthSeconds: it.lengthSeconds,
         defaultCollection,
         defaultLanguage,
-        defaultAiHint: 'ai_generated',
+        defaultAiHint,
       }));
     return { ok: true, status: res.status, entries, totalRaw: raw.length, query };
   } catch (err) {

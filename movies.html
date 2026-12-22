@@ -663,6 +663,7 @@
 
           <select id="sort-select" class="ctrl-select" aria-label="Sort movies">
             <option value="upload_desc">Sort: Newest on YouTube</option>
+            <option value="popular_desc">Sort: Most Liked</option>
             <option value="year_desc">Sort: Release Year (Newest)</option>
             <option value="year_asc">Sort: Classic Year (Oldest)</option>
             <option value="duration_desc">Sort: Longest First</option>
@@ -777,6 +778,14 @@
 
       function safeId(id) {
         return /^[A-Za-z0-9_-]{11}$/.test(String(id || '')) ? id : '';
+      }
+
+      function compactNum(n) {
+        const v = Number(n);
+        if (!Number.isFinite(v)) return '—';
+        if (v >= 1e6) return (v / 1e6).toFixed(v >= 1e7 ? 0 : 1) + 'M';
+        if (v >= 1e3) return (v / 1e3).toFixed(v >= 1e4 ? 0 : 1) + 'K';
+        return String(v);
       }
 
       function formatRuntime(min) {
@@ -904,6 +913,9 @@
           if (state.sort === 'duration_desc') {
             return (b.lengthSeconds || 0) - (a.lengthSeconds || 0);
           }
+          if (state.sort === 'popular_desc') {
+            return (b.likeCount || 0) - (a.likeCount || 0) || (b.viewCount || 0) - (a.viewCount || 0);
+          }
           if (state.sort === 'duration_asc') {
             return (a.lengthSeconds || 0) - (b.lengthSeconds || 0);
           }
@@ -986,6 +998,7 @@
                   <div class="card-submeta">
                     <span>${escapeHtml(m.channel || 'YouTube')}</span>
                     <span>&bull; Uploaded ${escapeHtml(m.uploadDate || '')}</span>
+                    ${Number.isFinite(m.likeCount) || Number.isFinite(m.viewCount) ? `<span>&bull; &#128077; ${escapeHtml(compactNum(m.likeCount))} &middot; ${escapeHtml(compactNum(m.viewCount))} views</span>` : ''}
                     <span>&bull; ${escapeHtml(m.language || '')}${m.subtitles && m.subtitles !== 'Native English' && m.subtitles !== 'Unverified' ? ` (${escapeHtml(m.subtitles)})` : ''}</span>
                   </div>
                   <div class="tag-row">

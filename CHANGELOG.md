@@ -7,6 +7,21 @@ All notable changes to the hello_web data pages. Newest first.
 ### Stock Market
 - **Daily report (Tuesday, Dec 22, 2026):** Sentiment **Cautiously Bearish** (Medium confidence) | Bullish: MP, GILD, XOM | Bearish: NVDA, AMD, KBH
 
+### Movies
+- **Mix:** AI Asian 100, AI other 88, Human Asian 100, Human other 100 (total 388).
+- **Trimmed (lowest likes/views over quota):** 86
+- **Added (223):** 异兽蜂拥降临摧毁都市，重甲战士血战死守最后幸存者 [Human, 84m], The Invincible Armour [Human, 101m], Death Hunt [Human, 97m], 女孩意外穿越古代戰場，一秒救下重傷將軍 [Human, 103m], Age of Kingdoms: The Return of the Last King [AI, 65m], Lost in Apocalypse (末世人间道) [Human, 89m], Things to Come [Human, 93m], 구원의 소년 (Boy of Salvation) [AI, 83m] (+215 more)
+- **Removed:** 300多斤的胖子覺醒獎勵系統 (605gAzH7PAo — oembed_http_404)
+- **Removed:** 開校園燃脂路，每瘦一斤強一點 (E52zvjH5urw — oembed_http_404)
+- **Removed:** 偽裝富二代十年一場空，重生創業誓做硬核創一代 (wZjjam_DydE — oembed_http_404)
+- **Removed:** The Hot Heiress (o-GDbxHdPJQ — oembed_http_404)
+- **Removed:** 世人笑我瘋癲，廢柴逆天修行 (QCTf7OmnIx0 — oembed_http_404)
+- **Removed:** Thor vs Hrungnir: The Wound of Victory (4SiayRQoDAk — oembed_http_404)
+- **Removed:** Aethon: The Dying World (abq90G0VpXg — oembed_http_404)
+- **Removed:** Crestwalker (D4GFGOAQWAg — oembed_http_404)
+- **Removed:** Avaela: The Outcast (rSshSYCRSSA — oembed_http_404)
+- **Removed:** The Last Eden: Exile Planet EX-7 (KqmyxpdEumk — oembed_http_404)
+
 ## 2026-12-18
 
 ### Stock Market

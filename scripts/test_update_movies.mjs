@@ -19,6 +19,12 @@ import {
 } from './lib/youtube_verifier.mjs';
 import {
   createEmptyMoviesData,
+  bucketOf,
+  popularityScore,
+  countBuckets,
+  trimBucketsToTargets,
+  guessCandidateBucket,
+  parseArgs,
   applyLinkRotChecks,
   applyClassifiedMovies,
   selectTopMovies,
@@ -559,4 +565,57 @@ test('serializeMoviesFile round-trips and seeded data/movies.js (if present) mee
       assert.ok(typeof m.aiReason === 'string' && m.aiReason.length > 0);
     }
   }
+});
+
+test('bucket quotas: bucketOf, popularityScore recency bias, and trimBucketsToTargets', () => {
+  assert.equal(bucketOf({ aiStatus: 'ai_generated', collection: 'asian' }), 'ai:asian');
+  assert.equal(bucketOf({ aiStatus: 'ai_generated', collection: 'ai_cinema' }), 'ai:other');
+  assert.equal(bucketOf({ aiStatus: 'ai_assisted', collection: 'english_classic' }), 'human:other');
+  assert.equal(bucketOf({ aiStatus: 'human', collection: 'asian' }), 'human:asian');
+
+  const today = '2026-12-22';
+  const popularOld = { likeCount: 50000, viewCount: 5000000, uploadDate: '2018-01-01' };
+  const sameButNew = { likeCount: 50000, viewCount: 5000000, uploadDate: '2026-12-01' };
+  const unpopularNew = { likeCount: 50, viewCount: 2000, uploadDate: '2026-12-20' };
+  assert.ok(popularityScore(sameButNew, today) > popularityScore(popularOld, today));
+  assert.ok(popularityScore(popularOld, today) > popularityScore(unpopularNew, today));
+
+  const movies = [];
+  for (let i = 0; i < 6; i += 1) {
+    movies.push({ videoId: `h${i}`, aiStatus: 'human', collection: 'asian', likeCount: i * 100, viewCount: i * 1000, uploadDate: '2025-01-01' });
+  }
+  movies.push({ videoId: 'a1', aiStatus: 'ai_generated', collection: 'ai_cinema', likeCount: 1, viewCount: 1, uploadDate: '2026-01-01' });
+  const targets = { 'ai:asian': 2, 'ai:other': 2, 'human:asian': 4, 'human:other': 2 };
+  const { kept, trimmed } = trimBucketsToTargets(movies, targets, today);
+  assert.equal(kept.length, 5);
+  assert.deepEqual(trimmed.map((m) => m.videoId).sort(), ['h0', 'h1']);
+  assert.deepEqual(countBuckets(kept), { 'ai:asian': 0, 'ai:other': 1, 'human:asian': 4, 'human:other': 0 });
+
+  assert.equal(guessCandidateBucket({ defaultAiHint: 'human', defaultCollection: 'asian', keywordAiSignal: { signal: 'ai_generated' } }), 'ai:asian');
+  assert.equal(guessCandidateBucket({ defaultAiHint: 'human', defaultCollection: 'english_classic' }), 'human:other');
+
+  const opts = parseArgs([]);
+  assert.equal(opts.rebalance, true);
+  assert.equal(opts.targetPerBucket, 100);
+  assert.equal(parseArgs(['--no-rebalance']).rebalance, false);
+});
+
+test('parsePlayerApiJson and parseSearchResponseJson expose view/like counts', () => {
+  const api = parsePlayerApiJson({
+    videoDetails: { videoId: 'tqysLsCQQos', lengthSeconds: '4560', viewCount: '1675025' },
+    microformat: { playerMicroformatRenderer: { likeCount: '13459', availableCountries: ['US'] } },
+    playabilityStatus: { status: 'OK' },
+  });
+  assert.equal(api.viewCount, 1675025);
+  assert.equal(api.likeCount, 13459);
+
+  const s = parseSearchResponseJson({
+    videoRenderer: {
+      videoId: 'm4RKxKEFnNA',
+      title: { simpleText: 'x' },
+      lengthText: { simpleText: '1:00:00' },
+      viewCountText: { simpleText: '1,234,567 views' },
+    },
+  });
+  assert.equal(s[0].viewCount, 1234567);
 });
