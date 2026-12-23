@@ -210,6 +210,13 @@ elif [ "$HAS_REVIEW" -ne 0 ]; then
   exit 2
 else
   if [ "$IS_DRY_RUN" -eq 0 ]; then
+    if git -C "$ROOT" remote get-url origin >/dev/null 2>&1; then
+      if GIT_TERMINAL_PROMPT=0 GIT_SSH_COMMAND="ssh -o BatchMode=yes" git -C "$ROOT" push origin main >> "$LOG_FILE" 2>&1; then
+        log_line "Pushed latest commits to origin/main."
+      else
+        log_line "WARN: git push origin main failed (local commit is safe; will retry next run)."
+      fi
+    fi
     notify "hello_web weekly update" "${COMBINED_SUMMARY:-Update complete}"
   fi
   log_line "=== Completed (exit 0) ==="
