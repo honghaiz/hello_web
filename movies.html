@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
   <meta http-equiv="Pragma" content="no-cache" />
-  <title>Curated YouTube Movies — Chinese Movies, English Classics &amp; AI Cinema</title>
-  <meta name="description" content="A HackerTube-inspired curated catalog of verified full-length YouTube movies (>= 50 minutes), focused on Chinese movies, English classics, and AI-generated cinema." />
+  <title>Curated YouTube Movies — Asian Cinema, English Classics &amp; AI Cinema</title>
+  <meta name="description" content="A HackerTube-inspired curated catalog of verified full-length YouTube movies (>= 50 minutes), focused on Asian cinema, English classics, and AI-generated cinema." />
   <style>
     :root {
       --bg: #0f172a;
@@ -437,7 +437,7 @@
       padding: 0.1rem 0.45rem;
     }
 
-    .tag.col-chinese { color: #7dd3fc; border-color: rgba(56, 189, 248, 0.3); }
+    .tag.col-asian { color: #7dd3fc; border-color: rgba(56, 189, 248, 0.3); }
     .tag.col-english_classic { color: #fde68a; border-color: rgba(251, 191, 36, 0.3); }
     .tag.col-ai_cinema { color: #e9d5ff; border-color: rgba(192, 132, 252, 0.38); }
 
@@ -631,7 +631,7 @@
       <h1>Curated YouTube Movies</h1>
       <p>
         HackerTube-style algorithm-free film catalog — every film is verified live on YouTube,
-        strictly &ge; 50 minutes long, and explicitly labeled Human-Made, AI-Generated, or AI-Remastered.
+        strictly &ge; 50 minutes long, and explicitly labeled Human-Made or AI-Generated.
       </p>
       <div class="stats-bar" id="stats-bar"></div>
     </header>
@@ -675,7 +675,7 @@
         <div class="toolbar-row" id="collection-pills">
           <span class="group-label">Collection</span>
           <button type="button" class="pill-btn active" data-collection="all">All</button>
-          <button type="button" class="pill-btn" data-collection="chinese">Chinese Movies</button>
+          <button type="button" class="pill-btn" data-collection="asian">Asian Cinema</button>
           <button type="button" class="pill-btn" data-collection="english_classic">English Classics</button>
           <button type="button" class="pill-btn" data-collection="ai_cinema">AI Cinema</button>
 
@@ -684,7 +684,6 @@
           <button type="button" class="pill-btn active" data-ai="all">All</button>
           <button type="button" class="pill-btn" data-ai="human">Human-Made</button>
           <button type="button" class="pill-btn" data-ai="ai_generated">AI-Generated</button>
-          <button type="button" class="pill-btn" data-ai="ai_assisted">AI-Remastered</button>
         </div>
 
         <div class="toolbar-row">
@@ -795,15 +794,20 @@
         return h > 0 ? `${h}h ${String(rem).padStart(2, '0')}m` : `${m}m`;
       }
 
+      function normalizeAiStatus(status) {
+        if (status === 'ai_assisted') return 'human';
+        return status || 'unknown';
+      }
+
       function aiLabel(status) {
-        if (status === 'ai_generated') return 'AI-Generated';
-        if (status === 'ai_assisted') return 'AI-Remastered';
-        if (status === 'human') return 'Human-Made';
+        const s = normalizeAiStatus(status);
+        if (s === 'ai_generated') return 'AI-Generated';
+        if (s === 'human') return 'Human-Made';
         return 'Unverified';
       }
 
       function collectionLabel(col) {
-        if (col === 'chinese') return 'Chinese Movies';
+        if (col === 'asian' || col === 'chinese') return 'Asian Cinema';
         if (col === 'english_classic') return 'English Classics';
         if (col === 'ai_cinema') return 'AI Cinema';
         return col;
@@ -838,10 +842,11 @@
 
       // Populate stats bar and genre dropdown
       function renderStatsAndGenres() {
-        const counts = { human: 0, ai_generated: 0, ai_assisted: 0, unknown: 0 };
+        const counts = { human: 0, ai_generated: 0, unknown: 0 };
         const genreSet = new Set();
         for (const m of ALL_MOVIES) {
-          counts[m.aiStatus] = (counts[m.aiStatus] || 0) + 1;
+          const st = normalizeAiStatus(m.aiStatus);
+          counts[st] = (counts[st] || 0) + 1;
           for (const g of m.genres || []) genreSet.add(g);
         }
 
@@ -849,7 +854,6 @@
           `<span class="stat-pill"><strong>${ALL_MOVIES.length}</strong> Verified Movies (&ge; 50m)</span>`,
           `<span class="stat-pill human"><strong>${counts.human}</strong> Human-Made</span>`,
           `<span class="stat-pill ai"><strong>${counts.ai_generated}</strong> AI-Generated</span>`,
-          `<span class="stat-pill assisted"><strong>${counts.ai_assisted}</strong> AI-Remastered</span>`,
           `<span class="stat-pill updated">Updated <strong>${escapeHtml(DATA.lastUpdated || 'N/A')}</strong></span>`,
         ].join('');
 
@@ -871,7 +875,7 @@
           } else if (state.collection !== 'all' && m.collection !== state.collection) {
             return false;
           }
-          if (state.aiOrigin !== 'all' && m.aiStatus !== state.aiOrigin) return false;
+          if (state.aiOrigin !== 'all' && normalizeAiStatus(m.aiStatus) !== state.aiOrigin) return false;
           if (state.genre !== 'all' && !(m.genres || []).includes(state.genre)) return false;
 
           const dur = Number(m.durationMin) || 0;
@@ -969,7 +973,7 @@
             const isFav = favSet.has(vid);
             const focusCls = idx === state.focusedIdx ? ' kbd-focus' : '';
             const watchedCls = isWatched ? ' is-watched' : '';
-            const badgeCls = escapeHtml(m.aiStatus || 'unknown');
+            const badgeCls = escapeHtml(normalizeAiStatus(m.aiStatus));
             const genresHtml = (m.genres || [])
               .map((g) => `<span class="tag">${escapeHtml(g)}</span>`)
               .join('');

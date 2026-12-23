@@ -46,7 +46,7 @@ test('isValidVideoId and extractVideoId handle watch, short, embed URLs and reje
   assert.equal(extractVideoId('https://example.com/not-youtube'), '');
 });
 
-test('parseIsoDurationSeconds and detectKeywordAiSignal classify AI-generated vs AI-remastered', () => {
+test('parseIsoDurationSeconds and detectKeywordAiSignal classify AI-generated vs remastered human classics', () => {
   assert.equal(parseIsoDurationSeconds('PT1H25M10S'), 5110);
   assert.equal(parseIsoDurationSeconds('PT49M59S'), 2999);
 
@@ -57,7 +57,7 @@ test('parseIsoDurationSeconds and detectKeywordAiSignal classify AI-generated vs
   assert.equal(
     detectKeywordAiSignal('Samurai Classic (1962) 4K AI Remastered Full Movie', 'Upscaled with Topaz Video AI')
       .signal,
-    'ai_assisted'
+    'human'
   );
   assert.equal(
     detectKeywordAiSignal('Deaf Samryongi (1964) Full Film', 'Restored 35mm print from archive').signal,
@@ -138,7 +138,7 @@ test('parseRssFeedXml parses YouTube Atom feed entries and decodes XML entities'
   </feed>`;
 
   const entries = parseRssFeedXml(xml, {
-    collection: 'chinese',
+    collection: 'asian',
     defaultLanguage: 'Korean',
     defaultAiHint: 'human',
   });
@@ -148,7 +148,7 @@ test('parseRssFeedXml parses YouTube Atom feed entries and decodes XML entities'
   assert.equal(entries[0].title, 'Deaf Samryongi & Friends (1964)');
   assert.equal(entries[0].publishedAt, '2026-12-03');
   assert.equal(entries[0].views, 12345);
-  assert.equal(entries[0].defaultCollection, 'chinese');
+  assert.equal(entries[0].defaultCollection, 'asian');
 });
 
 test('parseWatchPageHtml extracts duration, upload date, disclosure, and livestream flags', () => {
@@ -349,23 +349,22 @@ test('applyClassifiedMovies enforces isMovie, >=50m, synthetic disclosure guardr
       },
     ],
     [
-      'podcast1234',
+      'remast12345',
       {
-        videoId: 'asianAi1234',
-        isMovie: true,
-        title: 'False Love Turns True',
-        releaseYear: 2026,
-        collection: 'chinese',
-        genres: ['Romance', 'Drama'],
-        language: 'Mandarin',
-        subtitles: 'Chinese subs',
-        director: '',
-        synopsis: 'An AI-generated animated series omnibus.',
-        whyRecommended: 'Full-length Mandarin AI cinema compilation.',
-        aiStatus: 'ai_generated',
-        aiReason: 'Explicitly labeled AI漫剧全集.',
-        sources: ['youtube.com'],
+        videoId: 'remast12345',
+        passesDurationGate: true,
+        durationMin: 95,
+        lengthSeconds: 5700,
+        uploadDate: '2026-12-02',
+        channel: 'Classic Cinema',
+        channelId: 'UC789',
+        embeddable: true,
+        youtubeSyntheticDisclosure: false,
+        keywordAiSignal: { signal: 'human', matchedTerm: 'ai remastered' },
       },
+    ],
+    [
+      'podcast1234',
       {
         videoId: 'podcast1234',
         passesDurationGate: true,
@@ -414,7 +413,7 @@ test('applyClassifiedMovies enforces isMovie, >=50m, synthetic disclosure guardr
         isMovie: true,
         title: 'False Love Turns True',
         releaseYear: 2026,
-        collection: 'chinese',
+        collection: 'asian',
         genres: ['Romance', 'Drama'],
         language: 'Mandarin',
         subtitles: 'Chinese subs',
@@ -423,6 +422,22 @@ test('applyClassifiedMovies enforces isMovie, >=50m, synthetic disclosure guardr
         whyRecommended: 'Full-length Mandarin AI cinema compilation.',
         aiStatus: 'ai_generated',
         aiReason: 'Explicitly labeled AI漫剧全集.',
+        sources: ['youtube.com'],
+      },
+      {
+        videoId: 'remast12345',
+        isMovie: true,
+        title: 'Samurai Classic 4K',
+        releaseYear: 1962,
+        collection: 'asian',
+        genres: ['Action', 'Drama'],
+        language: 'Japanese',
+        subtitles: 'English subs',
+        director: '',
+        synopsis: 'A remastered Japanese classic.',
+        whyRecommended: 'Restored classic film.',
+        aiStatus: 'ai_assisted',
+        aiReason: 'Legacy remastered label should collapse to human.',
         sources: ['youtube.com'],
       },
       {
@@ -446,7 +461,7 @@ test('applyClassifiedMovies enforces isMovie, >=50m, synthetic disclosure guardr
         isMovie: true,
         title: 'Short Film',
         releaseYear: 2026,
-        collection: 'chinese',
+        collection: 'asian',
         genres: ['Drama'],
         language: 'Korean',
         subtitles: 'English subs',
@@ -462,7 +477,7 @@ test('applyClassifiedMovies enforces isMovie, >=50m, synthetic disclosure guardr
         isMovie: true,
         title: 'Old Deleted',
         releaseYear: 1990,
-        collection: 'chinese',
+        collection: 'asian',
         genres: ['Action'],
         language: 'Cantonese',
         subtitles: 'English subs',
@@ -476,11 +491,13 @@ test('applyClassifiedMovies enforces isMovie, >=50m, synthetic disclosure guardr
     ],
   });
 
-  assert.equal(applied.added.length, 2);
+  assert.equal(applied.added.length, 3);
   assert.equal(applied.added[0].aiStatus, 'ai_generated');
   assert.equal(applied.added[0].collection, 'ai_cinema');
   assert.equal(applied.added[1].aiStatus, 'ai_generated');
-  assert.equal(applied.added[1].collection, 'chinese');
+  assert.equal(applied.added[1].collection, 'asian');
+  assert.equal(applied.added[2].aiStatus, 'human');
+  assert.equal(applied.added[2].collection, 'asian');
   assert.equal(applied.rejected.length, 3);
 });
 
@@ -489,7 +506,7 @@ test('selectTopMovies prioritizes recent uploads and balances collections', () =
   for (let i = 0; i < 60; i += 1) {
     pool.push({
       videoId: `asian_${String(i).padStart(5, '0')}`,
-      collection: 'chinese',
+      collection: 'asian',
       uploadDate: `2026-${String((i % 12) + 1).padStart(2, '0')}-01`,
     });
     pool.push({
@@ -509,7 +526,7 @@ test('selectTopMovies prioritizes recent uploads and balances collections', () =
   const top100 = selectTopMovies(pool, 100);
   assert.equal(top100.length, 100);
   assert.equal(top100.filter((m) => m.collection === 'ai_cinema').length, 12);
-  assert.ok(top100.filter((m) => m.collection === 'chinese').length >= 45);
+  assert.ok(top100.filter((m) => m.collection === 'asian').length >= 45);
 });
 
 test('serializeMoviesFile round-trips and seeded data/movies.js (if present) meets invariants', () => {
@@ -520,7 +537,7 @@ test('serializeMoviesFile round-trips and seeded data/movies.js (if present) mee
     releaseYear: 1964,
     durationMin: 85,
     lengthSeconds: 5091,
-    collection: 'chinese',
+    collection: 'asian',
     genres: ['Drama'],
     language: 'Korean',
     subtitles: 'English subs',
@@ -561,17 +578,18 @@ test('serializeMoviesFile round-trips and seeded data/movies.js (if present) mee
       seen.add(m.videoId);
       assert.ok(m.durationMin >= 50, `Expected >= 50m for ${m.title}, got ${m.durationMin}`);
       assert.ok(m.lengthSeconds >= MIN_MOVIE_SECONDS);
-      assert.ok(['human', 'ai_generated', 'ai_assisted', 'unknown'].includes(m.aiStatus));
+      assert.ok(['asian', 'english_classic', 'ai_cinema'].includes(m.collection), `Unexpected collection ${m.collection}`);
+      assert.ok(['human', 'ai_generated', 'unknown'].includes(m.aiStatus), `Unexpected aiStatus ${m.aiStatus}`);
       assert.ok(typeof m.aiReason === 'string' && m.aiReason.length > 0);
     }
   }
 });
 
 test('bucket quotas: bucketOf, popularityScore recency bias, and trimBucketsToTargets', () => {
-  assert.equal(bucketOf({ aiStatus: 'ai_generated', collection: 'chinese' }), 'ai:chinese');
+  assert.equal(bucketOf({ aiStatus: 'ai_generated', collection: 'asian' }), 'ai:asian');
   assert.equal(bucketOf({ aiStatus: 'ai_generated', collection: 'ai_cinema' }), 'ai:other');
   assert.equal(bucketOf({ aiStatus: 'ai_assisted', collection: 'english_classic' }), 'human:other');
-  assert.equal(bucketOf({ aiStatus: 'human', collection: 'chinese' }), 'human:chinese');
+  assert.equal(bucketOf({ aiStatus: 'human', collection: 'asian' }), 'human:asian');
 
   const today = '2026-12-22';
   const popularOld = { likeCount: 50000, viewCount: 5000000, uploadDate: '2018-01-01' };
@@ -582,16 +600,16 @@ test('bucket quotas: bucketOf, popularityScore recency bias, and trimBucketsToTa
 
   const movies = [];
   for (let i = 0; i < 6; i += 1) {
-    movies.push({ videoId: `h${i}`, aiStatus: 'human', collection: 'chinese', likeCount: i * 100, viewCount: i * 1000, uploadDate: '2025-01-01' });
+    movies.push({ videoId: `h${i}`, aiStatus: 'human', collection: 'asian', likeCount: i * 100, viewCount: i * 1000, uploadDate: '2025-01-01' });
   }
   movies.push({ videoId: 'a1', aiStatus: 'ai_generated', collection: 'ai_cinema', likeCount: 1, viewCount: 1, uploadDate: '2026-01-01' });
-  const targets = { 'ai:chinese': 2, 'ai:other': 2, 'human:chinese': 4, 'human:other': 2 };
+  const targets = { 'ai:asian': 2, 'ai:other': 2, 'human:asian': 4, 'human:other': 2 };
   const { kept, trimmed } = trimBucketsToTargets(movies, targets, today);
   assert.equal(kept.length, 5);
   assert.deepEqual(trimmed.map((m) => m.videoId).sort(), ['h0', 'h1']);
-  assert.deepEqual(countBuckets(kept), { 'ai:chinese': 0, 'ai:other': 1, 'human:chinese': 4, 'human:other': 0 });
+  assert.deepEqual(countBuckets(kept), { 'ai:asian': 0, 'ai:other': 1, 'human:asian': 4, 'human:other': 0 });
 
-  assert.equal(guessCandidateBucket({ defaultAiHint: 'human', defaultCollection: 'chinese', keywordAiSignal: { signal: 'ai_generated' } }), 'ai:chinese');
+  assert.equal(guessCandidateBucket({ defaultAiHint: 'human', defaultCollection: 'asian', keywordAiSignal: { signal: 'ai_generated' } }), 'ai:asian');
   assert.equal(guessCandidateBucket({ defaultAiHint: 'human', defaultCollection: 'english_classic' }), 'human:other');
 
   const opts = parseArgs([]);

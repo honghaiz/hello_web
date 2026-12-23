@@ -12,8 +12,8 @@ window.MOVIES_DATA = {
   minDurationMin: 50,
   collections: [
     {
-      "id": "chinese",
-      "label": "Chinese Movies"
+      "id": "asian",
+      "label": "Asian Cinema"
     },
     {
       "id": "english_classic",
@@ -48,7 +48,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2026,
       "durationMin": 546,
       "lengthSeconds": 32774,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Romance",
         "Drama",
@@ -80,7 +80,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2026,
       "durationMin": 285,
       "lengthSeconds": 17110,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Animation",
         "Fantasy",
@@ -112,7 +112,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2026,
       "durationMin": 152,
       "lengthSeconds": 9129,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Animation",
         "Comedy",
@@ -207,7 +207,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2026,
       "durationMin": 490,
       "lengthSeconds": 29418,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Animation",
         "Fantasy",
@@ -239,7 +239,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2026,
       "durationMin": 93,
       "lengthSeconds": 5598,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Romance",
         "Drama"
@@ -270,7 +270,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2026,
       "durationMin": 325,
       "lengthSeconds": 19488,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Romance",
         "Drama"
@@ -301,7 +301,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 121,
       "lengthSeconds": 7232,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Drama",
         "Romance"
@@ -332,7 +332,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 62,
       "lengthSeconds": 3715,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Drama",
         "Romance"
@@ -363,7 +363,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 132,
       "lengthSeconds": 7938,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Comedy",
         "Romance",
@@ -395,7 +395,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2026,
       "durationMin": 190,
       "lengthSeconds": 11428,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Romance",
         "Comedy",
@@ -524,7 +524,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2026,
       "durationMin": 132,
       "lengthSeconds": 7938,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Drama",
         "Romance",
@@ -556,7 +556,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 94,
       "lengthSeconds": 5625,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Romance",
         "Comedy",
@@ -588,7 +588,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 137,
       "lengthSeconds": 8196,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Drama",
         "Fantasy"
@@ -619,7 +619,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 155,
       "lengthSeconds": 9303,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Romance",
         "Comedy",
@@ -651,7 +651,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2026,
       "durationMin": 106,
       "lengthSeconds": 6338,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Drama",
         "Romance"
@@ -682,7 +682,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 63,
       "lengthSeconds": 3771,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Drama",
         "Fantasy",
@@ -714,7 +714,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2026,
       "durationMin": 116,
       "lengthSeconds": 6985,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Drama",
         "Romance"
@@ -838,7 +838,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 132,
       "lengthSeconds": 7938,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Romance",
         "Comedy",
@@ -870,7 +870,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 176,
       "lengthSeconds": 10565,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Romance",
         "Drama"
@@ -901,7 +901,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 142,
       "lengthSeconds": 8520,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Drama",
         "Romance"
@@ -932,7 +932,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 141,
       "lengthSeconds": 8431,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Drama",
         "Romance"
@@ -963,7 +963,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2026,
       "durationMin": 147,
       "lengthSeconds": 8806,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Drama",
         "Romance"
@@ -1088,7 +1088,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 82,
       "lengthSeconds": 4914,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Action",
         "Martial Arts"
@@ -1119,7 +1119,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 94,
       "lengthSeconds": 5666,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Martial Arts",
         "Action",
@@ -1251,7 +1251,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 97,
       "lengthSeconds": 5804,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Animation",
         "Action",
@@ -1283,7 +1283,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 102,
       "lengthSeconds": 6095,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Action",
         "Martial Arts"
@@ -1380,7 +1380,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2026,
       "durationMin": 95,
       "lengthSeconds": 5699,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Animation",
         "Drama"
@@ -1411,7 +1411,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2026,
       "durationMin": 209,
       "lengthSeconds": 12514,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Romance",
         "Drama",
@@ -1696,7 +1696,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2026,
       "durationMin": 147,
       "lengthSeconds": 8827,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Historical",
         "Romance",
@@ -1762,7 +1762,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2026,
       "durationMin": 194,
       "lengthSeconds": 11659,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Romance",
         "Drama"
@@ -1793,7 +1793,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2026,
       "durationMin": 83,
       "lengthSeconds": 4967,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Drama",
         "Animation"
@@ -1948,7 +1948,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2023,
       "durationMin": 87,
       "lengthSeconds": 5191,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Horror",
         "Thriller",
@@ -2093,7 +2093,7 @@ window.MOVIES_DATA = {
       "embeddable": true,
       "synopsis": "Eccentric explorer Captain Jeffrey T. Spaulding arrives at wealthy hostess Mrs. Rittenhouse's lavish estate party, where a priceless painting is soon stolen. Chaos erupts as the Marx Brothers turn the high-society gala into a whirlwind of rapid-fire puns, slapstick, and musical antics.",
       "whyRecommended": "A colorized presentation of the Marx Brothers' iconic pre-Code Paramount comedy classic, brimming with Groucho's sharpest one-liners.",
-      "aiStatus": "ai_assisted",
+      "aiStatus": "human",
       "aiReason": "Originally a 1930 black-and-white Paramount film directed by Victor Heerman that entered the public domain in 2026, presented here in an AI-colorized edition by Cult Cinema Classics.",
       "youtubeSyntheticDisclosure": false,
       "addedAt": "2026-12-13",
@@ -2207,7 +2207,7 @@ window.MOVIES_DATA = {
       "releaseYear": 1974,
       "durationMin": 81,
       "lengthSeconds": 4843,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Martial Arts",
         "Action"
@@ -2240,7 +2240,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2025,
       "durationMin": 82,
       "lengthSeconds": 4890,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Mystery",
         "Thriller",
@@ -2405,7 +2405,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 84,
       "lengthSeconds": 5064,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Drama",
         "Animation"
@@ -2436,7 +2436,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 148,
       "lengthSeconds": 8895,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Romance",
         "Drama"
@@ -2633,7 +2633,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2026,
       "durationMin": 97,
       "lengthSeconds": 5826,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Romance",
         "Drama"
@@ -2664,7 +2664,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2026,
       "durationMin": 69,
       "lengthSeconds": 4130,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Romance",
         "Drama"
@@ -2727,7 +2727,7 @@ window.MOVIES_DATA = {
       "releaseYear": 1991,
       "durationMin": 93,
       "lengthSeconds": 5599,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Martial Arts",
         "Action",
@@ -2761,7 +2761,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 85,
       "lengthSeconds": 5089,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Action",
         "Thriller"
@@ -2792,7 +2792,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2024,
       "durationMin": 95,
       "lengthSeconds": 5692,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Mystery",
         "Horror",
@@ -2926,7 +2926,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 92,
       "lengthSeconds": 5549,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Drama",
         "Romance"
@@ -2988,7 +2988,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2021,
       "durationMin": 88,
       "lengthSeconds": 5298,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Action",
         "Martial Arts",
@@ -3022,7 +3022,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2024,
       "durationMin": 70,
       "lengthSeconds": 4179,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Horror",
         "Mystery",
@@ -3121,7 +3121,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 80,
       "lengthSeconds": 4813,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Martial Arts",
         "Action"
@@ -3152,7 +3152,7 @@ window.MOVIES_DATA = {
       "releaseYear": 1993,
       "durationMin": 98,
       "lengthSeconds": 5852,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Martial Arts",
         "Action",
@@ -3187,7 +3187,7 @@ window.MOVIES_DATA = {
       "releaseYear": 1981,
       "durationMin": 91,
       "lengthSeconds": 5473,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Drama",
         "Thriller",
@@ -3254,7 +3254,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2026,
       "durationMin": 104,
       "lengthSeconds": 6239,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Animation",
         "Romance",
@@ -3286,7 +3286,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 123,
       "lengthSeconds": 7390,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Fantasy",
         "Action",
@@ -3349,7 +3349,7 @@ window.MOVIES_DATA = {
       "releaseYear": 1979,
       "durationMin": 171,
       "lengthSeconds": 10283,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Martial Arts",
         "Action"
@@ -3415,7 +3415,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 219,
       "lengthSeconds": 13134,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Martial Arts",
         "Action",
@@ -3447,7 +3447,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 136,
       "lengthSeconds": 8139,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Romance",
         "Drama",
@@ -3542,7 +3542,7 @@ window.MOVIES_DATA = {
       "releaseYear": 1974,
       "durationMin": 70,
       "lengthSeconds": 4172,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Action",
         "Martial Arts",
@@ -3576,7 +3576,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2024,
       "durationMin": 80,
       "lengthSeconds": 4816,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Fantasy",
         "Horror",
@@ -3642,7 +3642,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 116,
       "lengthSeconds": 6963,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Animation",
         "Historical",
@@ -3863,7 +3863,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 94,
       "lengthSeconds": 5631,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Fantasy",
         "Action",
@@ -3895,7 +3895,7 @@ window.MOVIES_DATA = {
       "releaseYear": 1978,
       "durationMin": 90,
       "lengthSeconds": 5409,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Action",
         "Martial Arts"
@@ -4024,7 +4024,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2021,
       "durationMin": 85,
       "lengthSeconds": 5117,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Action",
         "Martial Arts",
@@ -4091,7 +4091,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2026,
       "durationMin": 87,
       "lengthSeconds": 5233,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Comedy",
         "Drama",
@@ -4154,7 +4154,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 77,
       "lengthSeconds": 4622,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Action",
         "Thriller"
@@ -4185,7 +4185,7 @@ window.MOVIES_DATA = {
       "releaseYear": 1980,
       "durationMin": 94,
       "lengthSeconds": 5622,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Action",
         "Martial Arts",
@@ -4219,7 +4219,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 83,
       "lengthSeconds": 4956,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Action",
         "Thriller",
@@ -4252,7 +4252,7 @@ window.MOVIES_DATA = {
       "releaseYear": 1973,
       "durationMin": 188,
       "lengthSeconds": 11281,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Action",
         "Martial Arts",
@@ -4382,7 +4382,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 67,
       "lengthSeconds": 4005,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Action",
         "Martial Arts",
@@ -4479,7 +4479,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 103,
       "lengthSeconds": 6154,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Action",
         "Martial Arts",
@@ -4611,7 +4611,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2026,
       "durationMin": 101,
       "lengthSeconds": 6050,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Fantasy",
         "Action",
@@ -4675,7 +4675,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2026,
       "durationMin": 146,
       "lengthSeconds": 8781,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Fantasy",
         "Action",
@@ -4707,7 +4707,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2026,
       "durationMin": 127,
       "lengthSeconds": 7598,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Animation",
         "Fantasy",
@@ -4770,7 +4770,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 84,
       "lengthSeconds": 5045,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Sci-Fi",
         "Action"
@@ -4801,7 +4801,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 66,
       "lengthSeconds": 3975,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Action",
         "Martial Arts",
@@ -4833,7 +4833,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2026,
       "durationMin": 74,
       "lengthSeconds": 4438,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Martial Arts",
         "Comedy",
@@ -4898,7 +4898,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2026,
       "durationMin": 101,
       "lengthSeconds": 6052,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Drama",
         "Mystery"
@@ -4929,7 +4929,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 104,
       "lengthSeconds": 6248,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Fantasy",
         "Horror",
@@ -4992,7 +4992,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 53,
       "lengthSeconds": 3168,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Drama",
         "Mystery"
@@ -5120,7 +5120,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2026,
       "durationMin": 82,
       "lengthSeconds": 4900,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Fantasy",
         "Mystery",
@@ -5152,7 +5152,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2021,
       "durationMin": 75,
       "lengthSeconds": 4511,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Sci-Fi",
         "Action"
@@ -5251,7 +5251,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 93,
       "lengthSeconds": 5581,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Drama",
         "Animation"
@@ -5537,7 +5537,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2026,
       "durationMin": 348,
       "lengthSeconds": 20875,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Fantasy",
         "Action",
@@ -5569,7 +5569,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 90,
       "lengthSeconds": 5400,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Sci-Fi",
         "Action"
@@ -5600,7 +5600,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2026,
       "durationMin": 87,
       "lengthSeconds": 5245,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Drama",
         "Romance"
@@ -5632,7 +5632,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 138,
       "lengthSeconds": 8273,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Romance",
         "Drama"
@@ -5663,7 +5663,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 132,
       "lengthSeconds": 7934,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Romance",
         "Drama"
@@ -5694,7 +5694,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2026,
       "durationMin": 60,
       "lengthSeconds": 3600,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Drama",
         "Fantasy"
@@ -6009,7 +6009,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 304,
       "lengthSeconds": 18240,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Romance",
         "Drama",
@@ -6076,7 +6076,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 52,
       "lengthSeconds": 3143,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Drama",
         "Romance"
@@ -6107,7 +6107,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 121,
       "lengthSeconds": 7248,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Fantasy",
         "Romance",
@@ -6139,7 +6139,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 83,
       "lengthSeconds": 4997,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Drama",
         "Comedy",
@@ -6265,7 +6265,7 @@ window.MOVIES_DATA = {
       "releaseYear": 1992,
       "durationMin": 98,
       "lengthSeconds": 5898,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Martial Arts",
         "Action",
@@ -6455,7 +6455,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 122,
       "lengthSeconds": 7308,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Historical",
         "Comedy",
@@ -6518,7 +6518,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2026,
       "durationMin": 162,
       "lengthSeconds": 9732,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Animation",
         "Comedy",
@@ -6644,7 +6644,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2026,
       "durationMin": 84,
       "lengthSeconds": 5016,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Fantasy",
         "Sci-Fi",
@@ -6707,7 +6707,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2026,
       "durationMin": 74,
       "lengthSeconds": 4411,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Drama"
       ],
@@ -6864,7 +6864,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 78,
       "lengthSeconds": 4671,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Drama",
         "Romance"
@@ -6896,7 +6896,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 77,
       "lengthSeconds": 4616,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Drama",
         "Comedy"
@@ -6927,7 +6927,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 131,
       "lengthSeconds": 7848,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Historical",
         "Romance",
@@ -7021,7 +7021,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 57,
       "lengthSeconds": 3437,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Romance",
         "Drama"
@@ -7052,7 +7052,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 131,
       "lengthSeconds": 7848,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Drama",
         "Animation"
@@ -7148,7 +7148,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 108,
       "lengthSeconds": 6460,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Fantasy",
         "Drama",
@@ -7181,7 +7181,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 72,
       "lengthSeconds": 4302,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Drama",
         "Animation"
@@ -7213,7 +7213,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2021,
       "durationMin": 72,
       "lengthSeconds": 4340,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Sci-Fi",
         "Action"
@@ -7276,7 +7276,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 677,
       "lengthSeconds": 40641,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Romance",
         "Drama",
@@ -7309,7 +7309,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 174,
       "lengthSeconds": 10424,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Fantasy",
         "Romance",
@@ -7341,7 +7341,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 103,
       "lengthSeconds": 6166,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Romance",
         "Fantasy",
@@ -7373,7 +7373,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 87,
       "lengthSeconds": 5191,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Action",
         "Martial Arts"
@@ -7418,7 +7418,7 @@ window.MOVIES_DATA = {
       "embeddable": true,
       "synopsis": "After a powerful cosmic artifact called the Core chooses an unlikely human protector named Quinten, transforming him into the Red Guardian, Earth becomes a battleground for alien hunters and galactic forces. The 111-minute first part builds toward a climactic confrontation with the warlord Lord Vaelor.",
       "whyRecommended": "An ambitious indie sci-fi superhero feature that expands its cosmic action scale with hybrid AI-assisted visual effects.",
-      "aiStatus": "ai_assisted",
+      "aiStatus": "human",
       "aiReason": "Independent sci-fi production by Black Frame Films (directed by Adam \"Ace\" Silvia and starring Keith Van Nelson) combining live-action indie filmmaking with AI-assisted generative visuals and VFX.",
       "youtubeSyntheticDisclosure": false,
       "viewCount": 526220,
@@ -7468,7 +7468,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 433,
       "lengthSeconds": 25976,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Animation",
         "Fantasy",
@@ -7596,7 +7596,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2026,
       "durationMin": 85,
       "lengthSeconds": 5114,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Drama",
         "Romance"
@@ -7627,7 +7627,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 157,
       "lengthSeconds": 9417,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Romance",
         "Comedy",
@@ -7660,7 +7660,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 93,
       "lengthSeconds": 5581,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Historical",
         "Romance",
@@ -7757,7 +7757,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 196,
       "lengthSeconds": 11750,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Historical",
         "Romance",
@@ -7854,7 +7854,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 88,
       "lengthSeconds": 5284,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Action",
         "Martial Arts"
@@ -7885,7 +7885,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 87,
       "lengthSeconds": 5200,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Fantasy",
         "Comedy",
@@ -7982,7 +7982,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 84,
       "lengthSeconds": 5052,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Drama",
         "Comedy"
@@ -8078,7 +8078,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2026,
       "durationMin": 125,
       "lengthSeconds": 7511,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Drama",
         "Romance"
@@ -8203,7 +8203,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 115,
       "lengthSeconds": 6884,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Drama",
         "Romance"
@@ -8234,7 +8234,7 @@ window.MOVIES_DATA = {
       "releaseYear": 1978,
       "durationMin": 91,
       "lengthSeconds": 5445,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Martial Arts",
         "Action",
@@ -8299,7 +8299,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 75,
       "lengthSeconds": 4500,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Fantasy",
         "Mystery",
@@ -8363,7 +8363,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 96,
       "lengthSeconds": 5757,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Romance",
         "Drama"
@@ -8523,7 +8523,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 102,
       "lengthSeconds": 6144,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Romance",
         "Drama"
@@ -8554,7 +8554,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 77,
       "lengthSeconds": 4623,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Romance",
         "Drama"
@@ -8617,7 +8617,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 116,
       "lengthSeconds": 6952,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Drama",
         "Romance"
@@ -8648,7 +8648,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2026,
       "durationMin": 90,
       "lengthSeconds": 5413,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Martial Arts",
         "Action",
@@ -8680,7 +8680,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2026,
       "durationMin": 129,
       "lengthSeconds": 7723,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Romance",
         "Historical",
@@ -8712,7 +8712,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2024,
       "durationMin": 74,
       "lengthSeconds": 4423,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Martial Arts",
         "Action",
@@ -8812,7 +8812,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2025,
       "durationMin": 108,
       "lengthSeconds": 6480,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Action",
         "Historical",
@@ -8845,7 +8845,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 64,
       "lengthSeconds": 3849,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Animation",
         "Fantasy",
@@ -8877,7 +8877,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2026,
       "durationMin": 150,
       "lengthSeconds": 9008,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Fantasy",
         "Drama",
@@ -8941,7 +8941,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 158,
       "lengthSeconds": 9456,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Drama"
       ],
@@ -8971,7 +8971,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 120,
       "lengthSeconds": 7194,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Fantasy",
         "Drama",
@@ -9003,7 +9003,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 148,
       "lengthSeconds": 8898,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Fantasy",
         "Comedy",
@@ -9035,7 +9035,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2026,
       "durationMin": 195,
       "lengthSeconds": 11670,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Fantasy",
         "Action",
@@ -9067,7 +9067,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 126,
       "lengthSeconds": 7537,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Animation",
         "Fantasy",
@@ -9131,7 +9131,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 69,
       "lengthSeconds": 4153,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Fantasy",
         "Action",
@@ -9163,7 +9163,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 126,
       "lengthSeconds": 7547,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Fantasy",
         "Action",
@@ -9195,7 +9195,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2017,
       "durationMin": 107,
       "lengthSeconds": 6436,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Horror",
         "Mystery",
@@ -9228,7 +9228,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 75,
       "lengthSeconds": 4472,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Action",
         "Thriller"
@@ -9259,7 +9259,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2026,
       "durationMin": 69,
       "lengthSeconds": 4144,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Animation",
         "Fantasy",
@@ -9291,7 +9291,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 120,
       "lengthSeconds": 7213,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Animation",
         "Fantasy",
@@ -9323,7 +9323,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2026,
       "durationMin": 126,
       "lengthSeconds": 7535,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Animation",
         "Fantasy",
@@ -9355,7 +9355,7 @@ window.MOVIES_DATA = {
       "releaseYear": 1989,
       "durationMin": 84,
       "lengthSeconds": 5048,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Action",
         "Martial Arts"
@@ -9418,7 +9418,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2007,
       "durationMin": 101,
       "lengthSeconds": 6086,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Action",
         "Drama",
@@ -9483,7 +9483,7 @@ window.MOVIES_DATA = {
       "releaseYear": 1976,
       "durationMin": 76,
       "lengthSeconds": 4550,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Martial Arts",
         "Action",
@@ -9581,7 +9581,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2026,
       "durationMin": 50,
       "lengthSeconds": 3024,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Animation",
         "Fantasy",
@@ -9613,7 +9613,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 192,
       "lengthSeconds": 11507,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Historical",
         "Drama",
@@ -9742,7 +9742,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 89,
       "lengthSeconds": 5350,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Action",
         "Martial Arts"
@@ -9773,7 +9773,7 @@ window.MOVIES_DATA = {
       "releaseYear": 1978,
       "durationMin": 89,
       "lengthSeconds": 5326,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Martial Arts",
         "Action"
@@ -9806,7 +9806,7 @@ window.MOVIES_DATA = {
       "releaseYear": 1985,
       "durationMin": 87,
       "lengthSeconds": 5190,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Action",
         "Martial Arts",
@@ -9872,7 +9872,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2023,
       "durationMin": 97,
       "lengthSeconds": 5826,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Action",
         "Thriller"
@@ -9904,7 +9904,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2001,
       "durationMin": 101,
       "lengthSeconds": 6059,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Action",
         "Thriller",
@@ -9969,7 +9969,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2012,
       "durationMin": 84,
       "lengthSeconds": 5019,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Drama"
       ],
@@ -10000,7 +10000,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2024,
       "durationMin": 100,
       "lengthSeconds": 5980,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Action",
         "Thriller"
@@ -10032,7 +10032,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2022,
       "durationMin": 77,
       "lengthSeconds": 4647,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Sci-Fi",
         "Action"
@@ -10064,7 +10064,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2015,
       "durationMin": 136,
       "lengthSeconds": 8156,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Action",
         "Comedy",
@@ -10096,7 +10096,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2024,
       "durationMin": 110,
       "lengthSeconds": 6618,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Drama",
         "Romance"
@@ -10193,7 +10193,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2024,
       "durationMin": 159,
       "lengthSeconds": 9565,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Romance",
         "Drama"
@@ -10224,7 +10224,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2016,
       "durationMin": 102,
       "lengthSeconds": 6116,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Action",
         "Comedy"
@@ -10289,7 +10289,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2020,
       "durationMin": 82,
       "lengthSeconds": 4909,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Action",
         "Comedy",
@@ -10323,7 +10323,7 @@ window.MOVIES_DATA = {
       "releaseYear": 1977,
       "durationMin": 91,
       "lengthSeconds": 5476,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Martial Arts",
         "Action",
@@ -10753,7 +10753,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2024,
       "durationMin": 130,
       "lengthSeconds": 7772,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Comedy",
         "Drama"
@@ -10853,7 +10853,7 @@ window.MOVIES_DATA = {
       "releaseYear": 1979,
       "durationMin": 88,
       "lengthSeconds": 5293,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Martial Arts",
         "Action",
@@ -10886,7 +10886,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2023,
       "durationMin": 98,
       "lengthSeconds": 5902,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Thriller",
         "Drama"
@@ -10920,7 +10920,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2021,
       "durationMin": 86,
       "lengthSeconds": 5134,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Fantasy",
         "Action",
@@ -10954,7 +10954,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2018,
       "durationMin": 89,
       "lengthSeconds": 5326,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Horror",
         "Action",
@@ -10988,7 +10988,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 101,
       "lengthSeconds": 6031,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Action",
         "Comedy",
@@ -11113,7 +11113,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2002,
       "durationMin": 93,
       "lengthSeconds": 5570,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Action",
         "Thriller",
@@ -11279,7 +11279,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2019,
       "durationMin": 91,
       "lengthSeconds": 5444,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Romance",
         "Comedy"
@@ -11311,7 +11311,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2020,
       "durationMin": 88,
       "lengthSeconds": 5305,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Animation",
         "Sci-Fi",
@@ -11345,7 +11345,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2016,
       "durationMin": 94,
       "lengthSeconds": 5654,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Romance",
         "Drama"
@@ -11441,7 +11441,7 @@ window.MOVIES_DATA = {
       "releaseYear": 1977,
       "durationMin": 101,
       "lengthSeconds": 6062,
-      "collection": "chinese",
+      "collection": "asian",
       "genres": [
         "Martial Arts",
         "Action"
@@ -11608,7 +11608,7 @@ window.MOVIES_DATA = {
     }
   ],
 
-  targets: {"ai:chinese":100,"ai:other":100,"human:chinese":100,"human:other":100},
+  targets: {"ai:asian":100,"ai:other":100,"human:asian":100,"human:other":100},
 
   rejected: [
     {
@@ -12174,221 +12174,6 @@ window.MOVIES_DATA = {
     {
       "videoId": "aLfxu9I-918",
       "reason": "trimmed_low_score",
-      "at": "2026-12-22"
-    },
-    {
-      "videoId": "r49P6X9LKtI",
-      "reason": "non_chinese_migration",
-      "at": "2026-12-22"
-    },
-    {
-      "videoId": "PIjr2MhLt3M",
-      "reason": "non_chinese_migration",
-      "at": "2026-12-22"
-    },
-    {
-      "videoId": "mmAi-lsK7Xo",
-      "reason": "non_chinese_migration",
-      "at": "2026-12-22"
-    },
-    {
-      "videoId": "ZaRI8MZpyIY",
-      "reason": "non_chinese_migration",
-      "at": "2026-12-22"
-    },
-    {
-      "videoId": "h0MPOIIo7cc",
-      "reason": "non_chinese_migration",
-      "at": "2026-12-22"
-    },
-    {
-      "videoId": "lBF2T1qcM9Q",
-      "reason": "non_chinese_migration",
-      "at": "2026-12-22"
-    },
-    {
-      "videoId": "Y8sHHlFEDhY",
-      "reason": "non_chinese_migration",
-      "at": "2026-12-22"
-    },
-    {
-      "videoId": "i6cpX17Pi6M",
-      "reason": "non_chinese_migration",
-      "at": "2026-12-22"
-    },
-    {
-      "videoId": "MWUYujNlCpA",
-      "reason": "non_chinese_migration",
-      "at": "2026-12-22"
-    },
-    {
-      "videoId": "A73HsD--968",
-      "reason": "non_chinese_migration",
-      "at": "2026-12-22"
-    },
-    {
-      "videoId": "CZKQAGqhZsM",
-      "reason": "non_chinese_migration",
-      "at": "2026-12-22"
-    },
-    {
-      "videoId": "HT2ygV5_zzo",
-      "reason": "non_chinese_migration",
-      "at": "2026-12-22"
-    },
-    {
-      "videoId": "eMU3MdLc6yc",
-      "reason": "non_chinese_migration",
-      "at": "2026-12-22"
-    },
-    {
-      "videoId": "XWNPtLdKYhA",
-      "reason": "non_chinese_migration",
-      "at": "2026-12-22"
-    },
-    {
-      "videoId": "vnlp4FO__no",
-      "reason": "non_chinese_migration",
-      "at": "2026-12-22"
-    },
-    {
-      "videoId": "oOCyZrnlkoo",
-      "reason": "non_chinese_migration",
-      "at": "2026-12-22"
-    },
-    {
-      "videoId": "2H9nilHwmLQ",
-      "reason": "non_chinese_migration",
-      "at": "2026-12-22"
-    },
-    {
-      "videoId": "Q1oRbiamoas",
-      "reason": "non_chinese_migration",
-      "at": "2026-12-22"
-    },
-    {
-      "videoId": "hx5YrmPbcCA",
-      "reason": "non_chinese_migration",
-      "at": "2026-12-22"
-    },
-    {
-      "videoId": "5dJ3j1_mk-Q",
-      "reason": "non_chinese_migration",
-      "at": "2026-12-22"
-    },
-    {
-      "videoId": "v0yjUluwhAY",
-      "reason": "non_chinese_migration",
-      "at": "2026-12-22"
-    },
-    {
-      "videoId": "RAKurHIdWD4",
-      "reason": "non_chinese_migration",
-      "at": "2026-12-22"
-    },
-    {
-      "videoId": "sFw17ZPE42A",
-      "reason": "non_chinese_migration",
-      "at": "2026-12-22"
-    },
-    {
-      "videoId": "oftIJ_o1qeE",
-      "reason": "non_chinese_migration",
-      "at": "2026-12-22"
-    },
-    {
-      "videoId": "A9_lbI79KkI",
-      "reason": "non_chinese_migration",
-      "at": "2026-12-22"
-    },
-    {
-      "videoId": "_1qpiMzEvrA",
-      "reason": "non_chinese_migration",
-      "at": "2026-12-22"
-    },
-    {
-      "videoId": "aRwug4G8JjI",
-      "reason": "non_chinese_migration",
-      "at": "2026-12-22"
-    },
-    {
-      "videoId": "1hvYZXU5GGI",
-      "reason": "non_chinese_migration",
-      "at": "2026-12-22"
-    },
-    {
-      "videoId": "05sUNRYPfXY",
-      "reason": "non_chinese_migration",
-      "at": "2026-12-22"
-    },
-    {
-      "videoId": "_AZ8Td3vx_8",
-      "reason": "non_chinese_migration",
-      "at": "2026-12-22"
-    },
-    {
-      "videoId": "CxFXuJJI4R0",
-      "reason": "non_chinese_migration",
-      "at": "2026-12-22"
-    },
-    {
-      "videoId": "e5fFWS15coY",
-      "reason": "non_chinese_migration",
-      "at": "2026-12-22"
-    },
-    {
-      "videoId": "fq4a1czzKlg",
-      "reason": "non_chinese_migration",
-      "at": "2026-12-22"
-    },
-    {
-      "videoId": "duHQV09YXO4",
-      "reason": "non_chinese_migration",
-      "at": "2026-12-22"
-    },
-    {
-      "videoId": "Gk3WcQpumLs",
-      "reason": "non_chinese_migration",
-      "at": "2026-12-22"
-    },
-    {
-      "videoId": "StY2cHQ5Nt0",
-      "reason": "non_chinese_migration",
-      "at": "2026-12-22"
-    },
-    {
-      "videoId": "cYC0Qzp1fKg",
-      "reason": "non_chinese_migration",
-      "at": "2026-12-22"
-    },
-    {
-      "videoId": "M17vU6hgNu4",
-      "reason": "non_chinese_migration",
-      "at": "2026-12-22"
-    },
-    {
-      "videoId": "2aF7LHzM1G8",
-      "reason": "non_chinese_migration",
-      "at": "2026-12-22"
-    },
-    {
-      "videoId": "A0qlgTDffrs",
-      "reason": "non_chinese_migration",
-      "at": "2026-12-22"
-    },
-    {
-      "videoId": "pb9sTWQgqvk",
-      "reason": "non_chinese_migration",
-      "at": "2026-12-22"
-    },
-    {
-      "videoId": "emlST12qxI4",
-      "reason": "non_chinese_migration",
-      "at": "2026-12-22"
-    },
-    {
-      "videoId": "SzZi55NNFoU",
-      "reason": "non_chinese_migration",
       "at": "2026-12-22"
     },
     {

@@ -98,17 +98,17 @@ export function detectKeywordAiSignal(title, description, channel = '') {
   const text = `${title || ''}\n${description || ''}\n${channel || ''}`;
   const lower = text.toLowerCase();
 
-  // Check AI-remaster/upscale first so a 1965 classic upscaled in 4K isn't mislabeled AI-generated.
-  const assistedPatterns = [
+  // Remastered/upscaled/colorized human classics are treated as human-made (not ai_generated).
+  const remasterPatterns = [
     /\bai[- ]?(upscal\w*|remaster\w*|restor\w*|enhanc\w*|coloriz\w*)\b/i,
     /\b4k\s+ai\b/i,
     /\bupscaled\s+with\s+ai\b/i,
     /\btopaz\s+video\s+ai\b/i,
   ];
-  for (const re of assistedPatterns) {
+  for (const re of remasterPatterns) {
     const match = text.match(re);
     if (match) {
-      return { signal: 'ai_assisted', matchedTerm: match[0] };
+      return { signal: 'human', matchedTerm: match[0] };
     }
   }
 
