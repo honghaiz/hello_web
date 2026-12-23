@@ -4,3 +4,5 @@ data/backups/
 .daily_stocks.lock/
 data/*.tmp
 .DS_Store
+nohup.out
+*.swp
