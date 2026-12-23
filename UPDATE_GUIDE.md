@@ -145,10 +145,10 @@ The Wednesday 5:00 PM `launchd` runner [`scripts/run_weekly.sh`](scripts/run_wee
 
 ### Scope & Option A Verification Rules
 - **Minimum duration:** Every video is deterministically verified in [`scripts/lib/youtube_verifier.mjs`](scripts/lib/youtube_verifier.mjs) (`lengthSeconds >= 3000`, strictly **>= 50 minutes**) via `youtube.com/oembed` + watch-page metadata — **no YouTube API key required**.
-- **Focus & recency:** Curated full-length films across **Asian Cinema** (Chinese, Taiwanese, Hong Kong, Korean, Japanese), **English Classics**, and **AI Cinema**, strongly prioritizing more recent uploads/restorations.
+- **Focus & recency:** Curated full-length films across **Chinese Movies** (Mainland Chinese, Hong Kong, and Taiwanese in Mandarin/Cantonese), **English Classics**, and **AI Cinema**, ranked by likes/views with a recency boost.
 - **Explicit AI-origin labels:** Every entry carries `aiStatus` (`human` | `ai_generated` | `ai_assisted` | `unknown`) plus `aiReason`. YouTube's *"Altered or synthetic content"* disclosure cannot be downgraded to `human`.
 - **Link-rot & safety guard:** Each Wednesday re-checks every movie via `oEmbed` + the YouTube player endpoint (also refreshing view/like counts), moves confirmed unavailable/geo-blocked videos to `removed` (preserving transient network failures). If > 25% fail or < 10 survive, writes `logs/movies-proposal-*.json` (`exit 2`).
-- **Quota mix (weekly rebalance, default):** ~**100 per bucket** across AI-Generated × Asian, AI-Generated × Other, Human × Asian, and Human × Other (~400 total; `targets` in `data/movies.js`, override with `--target-per-bucket N`). Buckets below quota are filled first; full buckets only accept up to `--refresh-per-bucket 8` new candidates that outscore the bucket's weakest film, then each bucket is trimmed back to quota.
+- **Quota mix (weekly rebalance, default):** ~**100 per bucket** across AI-Generated × Chinese, AI-Generated × Other, Human × Chinese, and Human × Other (~400 total; `targets` in `data/movies.js`, override with `--target-per-bucket N`). Buckets below quota are filled first; full buckets only accept up to `--refresh-per-bucket 8` new candidates that outscore the bucket's weakest film, then each bucket is trimmed back to quota.
 - **Ranking:** `0.6·log10(likes) + 0.4·log10(views)` plus a small recency boost (up to +0.4 for uploads in the last 2 years). Trimmed or non-movie candidates are remembered in `rejected` so they are not re-classified every week. Use `--no-rebalance` for the legacy add-15-per-week behavior.
 
 ### Commands

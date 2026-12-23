@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
   <meta http-equiv="Pragma" content="no-cache" />
-  <title>Curated YouTube Movies — Asian Cinema, English Classics &amp; AI Cinema</title>
-  <meta name="description" content="A HackerTube-inspired curated catalog of verified full-length YouTube movies (>= 50 minutes), focused on Asian cinema, English classics, and AI-generated cinema." />
+  <title>Curated YouTube Movies — Chinese Movies, English Classics &amp; AI Cinema</title>
+  <meta name="description" content="A HackerTube-inspired curated catalog of verified full-length YouTube movies (>= 50 minutes), focused on Chinese movies, English classics, and AI-generated cinema." />
   <style>
     :root {
       --bg: #0f172a;
@@ -437,7 +437,7 @@
       padding: 0.1rem 0.45rem;
     }
 
-    .tag.col-asian { color: #7dd3fc; border-color: rgba(56, 189, 248, 0.3); }
+    .tag.col-chinese { color: #7dd3fc; border-color: rgba(56, 189, 248, 0.3); }
     .tag.col-english_classic { color: #fde68a; border-color: rgba(251, 191, 36, 0.3); }
     .tag.col-ai_cinema { color: #e9d5ff; border-color: rgba(192, 132, 252, 0.38); }
 
@@ -675,7 +675,7 @@
         <div class="toolbar-row" id="collection-pills">
           <span class="group-label">Collection</span>
           <button type="button" class="pill-btn active" data-collection="all">All</button>
-          <button type="button" class="pill-btn" data-collection="asian">Asian Cinema</button>
+          <button type="button" class="pill-btn" data-collection="chinese">Chinese Movies</button>
           <button type="button" class="pill-btn" data-collection="english_classic">English Classics</button>
           <button type="button" class="pill-btn" data-collection="ai_cinema">AI Cinema</button>
 
@@ -803,7 +803,7 @@
       }
 
       function collectionLabel(col) {
-        if (col === 'asian') return 'Asian Cinema';
+        if (col === 'chinese') return 'Chinese Movies';
         if (col === 'english_classic') return 'English Classics';
         if (col === 'ai_cinema') return 'AI Cinema';
         return col;

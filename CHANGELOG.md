@@ -22,6 +22,20 @@ All notable changes to the hello_web data pages. Newest first.
 - **Removed:** Avaela: The Outcast (rSshSYCRSSA — oembed_http_404)
 - **Removed:** The Last Eden: Exile Planet EX-7 (KqmyxpdEumk — oembed_http_404)
 
+### Movies
+- **Mix:** AI Chinese 82, AI other 88, Human Chinese 75, Human other 100 (total 345).
+- **Routine weekly check:** verified 0 movies; 0 removed, 0 added (total 345).
+
+### Movies
+- **Mix:** AI Chinese 89, AI other 89, Human Chinese 77, Human other 100 (total 355).
+- **Trimmed (lowest likes/views over quota):** 3
+- **Added (13):** Deserted [Human, 96m], YOLO (熱辣滾燙) [Human, 130m], Chino [Human, 93m], 結婚周年夜提出離婚：認回宗家逆襲 [AI, 147m], Kepler: The Reclamation [AI, 83m], When Comedy Was King [Human, 82m], 隱瞞豪門千金身份創業後回歸家族逆襲 [AI, 116m], Fury of King Boxer [Human, 94m] (+5 more)
+
+### Movies
+- **Mix:** AI Chinese 89, AI other 89, Human Chinese 79, Human other 100 (total 357).
+- **Trimmed (lowest likes/views over quota):** 2
+- **Added (4):** 24 Hours to Live [Human, 92m], Keeping Mum [Human, 101m], New Dragon Gate Inn (新龙门客栈) [Human, 98m], 新警察故事 (The Policeman) [Human, 75m]
+
 ## 2026-12-18
 
 ### Stock Market

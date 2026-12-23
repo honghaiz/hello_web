@@ -37,11 +37,11 @@ export const MIN_DURATION_MIN = 50;
 export const DEFAULT_MAX_MOVIES = 500;
 export const DEFAULT_SEED_TARGET = 200;
 export const DEFAULT_VERIFY_BATCH = 25;
-export const DEFAULT_CLASSIFY_BATCH = 25;
+export const DEFAULT_CLASSIFY_BATCH = 15;
 export const MAX_NEW_PER_WEEKLY_RUN = 15;
 export const MAX_REMOVAL_RATIO = 0.25;
 
-export const VALID_COLLECTIONS = ['asian', 'english_classic', 'ai_cinema'];
+export const VALID_COLLECTIONS = ['chinese', 'english_classic', 'ai_cinema'];
 export const VALID_AI_STATUS = ['human', 'ai_generated', 'ai_assisted', 'unknown'];
 export const VALID_GENRES = [
   'Drama',
@@ -152,7 +152,7 @@ export function createEmptyMoviesData(todayIso = getTodayIso()) {
     maxMovies: DEFAULT_MAX_MOVIES,
     minDurationMin: MIN_DURATION_MIN,
     collections: [
-      { id: 'asian', label: 'Asian Cinema' },
+      { id: 'chinese', label: 'Chinese Movies' },
       { id: 'english_classic', label: 'English Classics' },
       { id: 'ai_cinema', label: 'AI Cinema' },
     ],
@@ -222,10 +222,17 @@ export function serializeMoviesFile(data, headerComment = DEFAULT_MOVIES_HEADER)
 export function normalizeCollection(col, fallback = 'english_classic') {
   const s = String(col || '').trim().toLowerCase();
   if (VALID_COLLECTIONS.includes(s)) return s;
-  if (/asian|korean|chinese|taiwan|hong kong|japanese|martial|wuxia/.test(s)) return 'asian';
+  if (/chinese|mandarin|cantonese|taiwan|hong kong|wuxia|xianxia|hokkien/.test(s)) return 'chinese';
   if (/ai/.test(s)) return 'ai_cinema';
   if (/english|classic/.test(s)) return 'english_classic';
   return VALID_COLLECTIONS.includes(fallback) ? fallback : 'english_classic';
+}
+
+export function isNonChineseAsianLanguage(lang) {
+  const s = String(lang || '').trim().toLowerCase();
+  if (!s) return false;
+  if (/mandarin|cantonese|chinese|hokkien|taiwanese/.test(s)) return false;
+  return /\b(korean|japanese|thai|vietnamese|indonesian|malay|filipino|tagalog|hindi)\b/.test(s);
 }
 
 export function normalizeGenres(genres) {
@@ -387,9 +394,9 @@ export function buildDiscoveryPrompt({
   const focusBlock =
     focus === 'ai_cinema'
       ? `Focus exclusively on FULL-LENGTH AI-GENERATED MOVIES on YouTube (each MUST be at least 50 minutes long, uploaded recently in 2024–2026, openly made with Sora, Veo, Kling, Runway, Hailuo, Pika, Seedance, Luma, LongStories.ai, etc.). Find up to ${targetCount} verified videoIds.`
-      : focus === 'asian'
-        ? `Focus on FULL-LENGTH ASIAN CINEMA movies on YouTube (Chinese, Taiwanese, Hong Kong, Korean, Japanese — each MUST be at least 50 minutes long, strongly preferring 2024–2026 uploads/restorations from official studio/archive channels like KOFA, iQIYI, YOUKU, Tencent, MGTV, Wu Tang Collection, AsianCrush, etc.). Find up to ${targetCount} verified videoIds.`
-        : `Aim for a balanced mix across Asian Cinema (~45%), English Classics (~40%), and full-length AI-Generated Movies (~15%), returning up to ${targetCount} verified videoIds.`;
+      : focus === 'chinese'
+        ? `Focus on FULL-LENGTH CHINESE MOVIES on YouTube (Mainland Chinese, Hong Kong, and Taiwanese films in Mandarin or Cantonese — each MUST be at least 50 minutes long, strongly preferring 2024–2026 uploads/restorations from official studio/archive channels like iQIYI, YOUKU, Tencent, MGTV, Wu Tang Collection, etc.). Exclude Korean, Japanese, and Thai films. Find up to ${targetCount} verified videoIds.`
+        : `Aim for a balanced mix across Chinese Movies (~50%), English Classics (~25%), and full-length AI-Generated Movies (~25%), returning up to ${targetCount} verified videoIds.`;
 
   return `Find real, currently available FULL-LENGTH movies on YouTube (each MUST be at least 50 minutes long) for a curated movie catalog updated on ${todayIso}.
 
@@ -429,17 +436,17 @@ export function buildClassificationPrompt({ todayIso, candidates }) {
     descriptionSnippet: String(c.description || '').slice(0, 500),
   }));
 
-  return `Review the following batch of ${payload.length} verified YouTube videos for ${todayIso}. Every video has ALREADY been confirmed live and strictly >= 50 minutes long by YouTube metadata. Use the provided verified title, channel, and descriptionSnippet as primary evidence; use search_web only when a video's movie status, release year, or AI-vs-human origin is ambiguous (for example, to distinguish an actual AI-generated film from a human-made sci-fi movie whose plot is about AI). Do NOT edit files or run shell commands.
+  return `Review the following batch of ${payload.length} verified YouTube videos for ${todayIso}. Every video has ALREADY been confirmed live and strictly >= 50 minutes long by YouTube metadata. Do NOT call any tools (no search_web, browser, file, or shell tools) — classify directly from the provided verified YouTube metadata (title, channel, descriptionSnippet, disclosure/keyword signals) and your film knowledge, and return JSON matching the schema immediately.
 
 For every videoId in the input, decide:
 1. isMovie (boolean):
    - true ONLY if it is an actual full-length movie, feature documentary, or feature-length AI-generated film/compilation/anthology.
    - false for podcasts, livestreams, interviews, commentary-only talks, video essays, movie recaps, reaction videos, lectures, gameplay walkthroughs, music/ambient streams, or non-fiction tutorials.
 2. Clean metadata:
-   - Strip clickbait noise and hashtag spam from title (e.g. remove "FULL MOVIE | FREE | 4K | ENG SUB | #AI短剧"). For Chinese/Korean/Japanese titles, keep a clean concise title (with English title if provided or brief clean original title).
-   - collection: for Asian-language or Asian-setting films (Chinese/Mandarin/Cantonese, Taiwanese, HK, Korean, Japanese), ALWAYS set collection: "asian" (even when aiStatus is "ai_generated"). Set "english_classic" for English-language classic/indie/vault cinema, or "ai_cinema" for non-Asian AI-generated films.
+   - Strip clickbait noise and hashtag spam from title (e.g. remove "FULL MOVIE | FREE | 4K | ENG SUB | #AI短剧"). For Chinese titles, keep a clean concise title (with English title if provided or brief clean Chinese title).
+   - collection: for Chinese-language or Chinese/Hong Kong/Taiwanese films (Mandarin, Cantonese, Hokkien, or English-dubbed Chinese productions), ALWAYS set collection: "chinese" (even when aiStatus is "ai_generated"). Do NOT put Korean, Japanese, or Thai films in "chinese". Set "english_classic" for English-language classic/indie/vault cinema, or "ai_cinema" for non-Chinese AI-generated films.
    - genres: 1–3 from ${JSON.stringify(VALID_GENRES)}.
-   - language & subtitles (e.g., "Mandarin", "Korean", "Japanese", "English"; subtitles like "Chinese subs", "English subs", "Native English", or "Unverified"), releaseYear (integer or null), director (string or "" if unknown), synopsis (1–2 sentences), whyRecommended (1 sentence), sources (real domains).
+   - language & subtitles (e.g., "Mandarin", "Cantonese", "English"; subtitles like "Chinese subs", "English subs", "Native English", or "Unverified"), releaseYear (integer or null), director (string or "" if unknown), synopsis (1–2 sentences), whyRecommended (1 sentence), sources (real domains).
 3. AI-origin classification (strictly required):
    - Check youtubeSyntheticDisclosure, keywordAiSignal, descriptionSnippet, channel, and real-world film credits.
    - Label "ai_generated" if visuals/story are generated primarily with AI video/animation tools (including AI电影, AI漫剧, AI短剧, AI真人剧, Sora/Veo/Kling/Runway/Hailuo/Seedance/LongStories films). Do NOT label human-made sci-fi films just *about* AI as "ai_generated".
@@ -589,6 +596,11 @@ export function applyClassifiedMovies({
     if (aiStatus === 'ai_generated' && collection === 'english_classic') {
       collection = 'ai_cinema';
     }
+    const language = String(item.language || verified.defaultLanguage || 'English').trim() || 'English';
+    if (collection === 'chinese' && isNonChineseAsianLanguage(language)) {
+      rejected.push({ videoId: vid, reason: `non_chinese_language:${language}` });
+      continue;
+    }
 
     const domains = uniqueValidDomains([...(item.sources || []), 'youtube.com']);
 
@@ -600,7 +612,7 @@ export function applyClassifiedMovies({
       lengthSeconds: verified.lengthSeconds,
       collection,
       genres: normalizeGenres(item.genres),
-      language: String(item.language || verified.defaultLanguage || 'English').trim() || 'English',
+      language,
       subtitles: String(item.subtitles || 'Unverified').trim() || 'Unverified',
       director: String(item.director || '').trim(),
       channel: verified.channel || '',
@@ -641,7 +653,7 @@ export function selectTopMovies(movies, targetCount = DEFAULT_MAX_MOVIES, desire
 
   const mix = desiredMix || {
     ai_cinema: Math.round(targetCount * 0.15),
-    asian: Math.round(targetCount * 0.45),
+    chinese: Math.round(targetCount * 0.45),
     english_classic: Math.round(targetCount * 0.40),
   };
 
@@ -649,7 +661,7 @@ export function selectTopMovies(movies, targetCount = DEFAULT_MAX_MOVIES, desire
   const selectedIds = new Set();
 
   // First ensure every AI-generated film up to its generous quota gets included
-  for (const col of ['ai_cinema', 'asian', 'english_classic']) {
+  for (const col of ['ai_cinema', 'chinese', 'english_classic']) {
     const quota = mix[col] || 0;
     let count = 0;
     for (const m of sorted) {
@@ -679,7 +691,7 @@ export function prependMoviesChangelog(existingMd, dateIso, summary) {
   if (summary.bucketCounts) {
     const bc = summary.bucketCounts;
     lines.push(
-      `- **Mix:** AI Asian ${bc['ai:asian'] || 0}, AI other ${bc['ai:other'] || 0}, Human Asian ${bc['human:asian'] || 0}, Human other ${bc['human:other'] || 0} (total ${summary.totalCount}).`
+      `- **Mix:** AI Chinese ${bc['ai:chinese'] || 0}, AI other ${bc['ai:other'] || 0}, Human Chinese ${bc['human:chinese'] || 0}, Human other ${bc['human:other'] || 0} (total ${summary.totalCount}).`
     );
   }
   if (summary.trimmed && summary.trimmed.length) {
@@ -727,13 +739,13 @@ export function prependMoviesChangelog(existingMd, dateIso, summary) {
 
 // -------------------- Popularity & Bucket Quotas --------------------
 
-export const BUCKET_KEYS = ['ai:asian', 'ai:other', 'human:asian', 'human:other'];
+export const BUCKET_KEYS = ['ai:chinese', 'ai:other', 'human:chinese', 'human:other'];
 export const RECENCY_WEIGHT = 0.4;
 export const RECENCY_WINDOW_DAYS = 730;
 
 export function bucketOf(m) {
   const ai = m.aiStatus === 'ai_generated' ? 'ai' : 'human';
-  const region = m.collection === 'asian' ? 'asian' : 'other';
+  const region = m.collection === 'chinese' ? 'chinese' : 'other';
   return `${ai}:${region}`;
 }
 
@@ -786,22 +798,22 @@ export function guessCandidateBucket(v) {
     v.youtubeSyntheticDisclosure ||
     v.keywordAiSignal?.signal === 'ai_generated' ||
     v.defaultAiHint === 'ai_generated';
-  return `${ai ? 'ai' : 'human'}:${v.defaultCollection === 'asian' ? 'asian' : 'other'}`;
+  return `${ai ? 'ai' : 'human'}:${v.defaultCollection === 'chinese' ? 'chinese' : 'other'}`;
 }
 
 export const REBALANCE_QUERIES = [
-  // AI-generated, Asian
-  { query: 'AI漫剧 全集 完整版', defaultCollection: 'asian', defaultAiHint: 'ai_generated', defaultLanguage: 'Mandarin' },
-  { query: 'AI短剧 全集 合集', defaultCollection: 'asian', defaultAiHint: 'ai_generated', defaultLanguage: 'Mandarin' },
-  { query: 'AI电影 完整版', defaultCollection: 'asian', defaultAiHint: 'ai_generated', defaultLanguage: 'Mandarin' },
-  { query: 'AI修仙 全集', defaultCollection: 'asian', defaultAiHint: 'ai_generated', defaultLanguage: 'Mandarin' },
-  { query: 'AI古装 全集', defaultCollection: 'asian', defaultAiHint: 'ai_generated', defaultLanguage: 'Mandarin' },
-  { query: 'AI科幻 电影 完整版', defaultCollection: 'asian', defaultAiHint: 'ai_generated', defaultLanguage: 'Mandarin' },
-  { query: 'AI动画电影 完整版', defaultCollection: 'asian', defaultAiHint: 'ai_generated', defaultLanguage: 'Mandarin' },
-  { query: 'AI真人剧 全集', defaultCollection: 'asian', defaultAiHint: 'ai_generated', defaultLanguage: 'Mandarin' },
-  { query: 'AI 영화 풀버전', defaultCollection: 'asian', defaultAiHint: 'ai_generated', defaultLanguage: 'Korean' },
-  { query: 'AI 드라마 통합본', defaultCollection: 'asian', defaultAiHint: 'ai_generated', defaultLanguage: 'Korean' },
-  { query: 'AI映画 長編', defaultCollection: 'asian', defaultAiHint: 'ai_generated', defaultLanguage: 'Japanese' },
+  // AI-generated, Chinese
+  { query: 'AI漫剧 全集 完整版', defaultCollection: 'chinese', defaultAiHint: 'ai_generated', defaultLanguage: 'Mandarin' },
+  { query: 'AI短剧 全集 合集', defaultCollection: 'chinese', defaultAiHint: 'ai_generated', defaultLanguage: 'Mandarin' },
+  { query: 'AI电影 完整版', defaultCollection: 'chinese', defaultAiHint: 'ai_generated', defaultLanguage: 'Mandarin' },
+  { query: 'AI修仙 全集', defaultCollection: 'chinese', defaultAiHint: 'ai_generated', defaultLanguage: 'Mandarin' },
+  { query: 'AI古装 全集', defaultCollection: 'chinese', defaultAiHint: 'ai_generated', defaultLanguage: 'Mandarin' },
+  { query: 'AI科幻 电影 完整版', defaultCollection: 'chinese', defaultAiHint: 'ai_generated', defaultLanguage: 'Mandarin' },
+  { query: 'AI动画电影 完整版', defaultCollection: 'chinese', defaultAiHint: 'ai_generated', defaultLanguage: 'Mandarin' },
+  { query: 'AI真人剧 全集', defaultCollection: 'chinese', defaultAiHint: 'ai_generated', defaultLanguage: 'Mandarin' },
+  { query: 'AI武侠 电影 OR 漫剧 全集', defaultCollection: 'chinese', defaultAiHint: 'ai_generated', defaultLanguage: 'Mandarin' },
+  { query: 'AI玄幻 完整版 全集', defaultCollection: 'chinese', defaultAiHint: 'ai_generated', defaultLanguage: 'Mandarin' },
+  { query: 'AI末世 漫剧 全集', defaultCollection: 'chinese', defaultAiHint: 'ai_generated', defaultLanguage: 'Mandarin' },
   // AI-generated, global
   { query: 'Full AI Movie 2026', defaultCollection: 'ai_cinema', defaultAiHint: 'ai_generated', defaultLanguage: 'English' },
   { query: 'Full AI Sci-Fi Movie', defaultCollection: 'ai_cinema', defaultAiHint: 'ai_generated', defaultLanguage: 'English' },
@@ -811,17 +823,22 @@ export const REBALANCE_QUERIES = [
   { query: 'Full AI Horror Movie', defaultCollection: 'ai_cinema', defaultAiHint: 'ai_generated', defaultLanguage: 'English' },
   { query: 'Full AI Drama Movie', defaultCollection: 'ai_cinema', defaultAiHint: 'ai_generated', defaultLanguage: 'English' },
   { query: 'Full AI Adventure Movie 4K', defaultCollection: 'ai_cinema', defaultAiHint: 'ai_generated', defaultLanguage: 'English' },
-  // Human-made, Asian
-  { query: 'Chinese full movie English subtitles', defaultCollection: 'asian', defaultAiHint: 'human', defaultLanguage: 'Mandarin' },
-  { query: 'Kung Fu full movie English', defaultCollection: 'asian', defaultAiHint: 'human', defaultLanguage: 'Mandarin' },
-  { query: 'Hong Kong action full movie', defaultCollection: 'asian', defaultAiHint: 'human', defaultLanguage: 'Cantonese' },
-  { query: 'Korean movie full English sub', defaultCollection: 'asian', defaultAiHint: 'human', defaultLanguage: 'Korean' },
-  { query: 'Japanese full movie English subtitles', defaultCollection: 'asian', defaultAiHint: 'human', defaultLanguage: 'Japanese' },
-  { query: 'Taiwanese movie full', defaultCollection: 'asian', defaultAiHint: 'human', defaultLanguage: 'Mandarin' },
-  { query: 'iQIYI Movie Theater full movie', defaultCollection: 'asian', defaultAiHint: 'human', defaultLanguage: 'Mandarin' },
-  { query: 'Wu Tang Collection full movie', defaultCollection: 'asian', defaultAiHint: 'human', defaultLanguage: 'Mandarin' },
-  { query: '华语电影 完整版 Multi Sub', defaultCollection: 'asian', defaultAiHint: 'human', defaultLanguage: 'Mandarin' },
-  { query: '한국영화 풀버전', defaultCollection: 'asian', defaultAiHint: 'human', defaultLanguage: 'Korean' },
+  { query: 'Full AI Thriller Movie', defaultCollection: 'ai_cinema', defaultAiHint: 'ai_generated', defaultLanguage: 'English' },
+  { query: 'Full AI Cyberpunk OR Space Movie', defaultCollection: 'ai_cinema', defaultAiHint: 'ai_generated', defaultLanguage: 'English' },
+  { query: 'AI Feature Film Full Movie', defaultCollection: 'ai_cinema', defaultAiHint: 'ai_generated', defaultLanguage: 'English' },
+  // Human-made, Chinese
+  { query: 'Chinese full movie English subtitles', defaultCollection: 'chinese', defaultAiHint: 'human', defaultLanguage: 'Mandarin' },
+  { query: 'Kung Fu full movie English', defaultCollection: 'chinese', defaultAiHint: 'human', defaultLanguage: 'Mandarin' },
+  { query: 'Hong Kong action full movie', defaultCollection: 'chinese', defaultAiHint: 'human', defaultLanguage: 'Cantonese' },
+  { query: 'Taiwanese movie full', defaultCollection: 'chinese', defaultAiHint: 'human', defaultLanguage: 'Mandarin' },
+  { query: 'iQIYI Movie Theater full movie', defaultCollection: 'chinese', defaultAiHint: 'human', defaultLanguage: 'Mandarin' },
+  { query: 'Wu Tang Collection full movie', defaultCollection: 'chinese', defaultAiHint: 'human', defaultLanguage: 'Mandarin' },
+  { query: '华语电影 完整版 Multi Sub', defaultCollection: 'chinese', defaultAiHint: 'human', defaultLanguage: 'Mandarin' },
+  { query: '中国电影 完整版 2025 OR 2026', defaultCollection: 'chinese', defaultAiHint: 'human', defaultLanguage: 'Mandarin' },
+  { query: '香港经典电影 完整版', defaultCollection: 'chinese', defaultAiHint: 'human', defaultLanguage: 'Cantonese' },
+  { query: '武侠电影 完整版 中字', defaultCollection: 'chinese', defaultAiHint: 'human', defaultLanguage: 'Mandarin' },
+  { query: 'YOUKU MOVIE full movie', defaultCollection: 'chinese', defaultAiHint: 'human', defaultLanguage: 'Mandarin' },
+  { query: 'Tencent Video full movie English sub', defaultCollection: 'chinese', defaultAiHint: 'human', defaultLanguage: 'Mandarin' },
   // Human-made, English classics
   { query: 'classic full movie public domain', defaultCollection: 'english_classic', defaultAiHint: 'human', defaultLanguage: 'English' },
   { query: 'film noir full movie', defaultCollection: 'english_classic', defaultAiHint: 'human', defaultLanguage: 'English' },
@@ -857,13 +874,22 @@ async function classifyBatches({
     const batchNum = Math.floor(i / batchSize) + 1;
     console.log(`Classifying batch ${batchNum}/${totalBatches} (${batch.length} videos)...`);
     const prompt = buildClassificationPrompt({ todayIso, candidates: batch });
-    const res = await callAgy({
-      agyBin,
-      model,
-      prompt,
-      jsonSchema: CLASSIFY_MOVIES_SCHEMA,
-      printTimeout,
-    });
+    let res;
+    try {
+      res = await callAgy({
+        agyBin,
+        model,
+        prompt,
+        jsonSchema: CLASSIFY_MOVIES_SCHEMA,
+        printTimeout,
+      });
+    } catch (err) {
+      if (err.isAuthError) throw err;
+      const msg = `Batch ${batchNum}/${totalBatches} failed (${err.message}); continuing.`;
+      console.warn(`WARN: ${msg}`);
+      if (warnings) warnings.push(msg);
+      continue;
+    }
     const applied = applyClassifiedMovies({
       data,
       verifiedById,
@@ -1057,10 +1083,25 @@ export async function main(argv = process.argv.slice(2), overrides = {}) {
         pool.push(e);
       }
     }
-    console.log(`Rebalance candidate pool: ${pool.length} unseen (RSS + ${REBALANCE_QUERIES.length} searches)`);
+    // Pre-rank and cap per bucket using search/RSS view counts before verifying,
+    // avoiding unnecessary player API hits on hundreds of lower-view candidates.
+    const rawByBucket = Object.fromEntries(BUCKET_KEYS.map((k) => [k, []]));
+    for (const c of pool) {
+      rawByBucket[guessCandidateBucket(c)].push(c);
+    }
+    const toVerify = [];
+    for (const k of BUCKET_KEYS) {
+      rawByBucket[k].sort((a, b) => (b.viewCount || b.views || 0) - (a.viewCount || a.views || 0));
+      const budget = deficits[k] > 0 ? Math.ceil(deficits[k] * 1.6) + 5 : opts.refreshPerBucket;
+      const cap = Math.max(budget * 2, 16);
+      toVerify.push(...rawByBucket[k].slice(0, cap));
+    }
+    console.log(
+      `Rebalance candidate pool: ${pool.length} unseen -> verifying top ${toVerify.length} by views`
+    );
 
     const verified = (
-      await mapWithConcurrency(pool, 4, (c) => verifyYouTubeVideo(c.videoId, c), 100)
+      await mapWithConcurrency(toVerify, 3, (c) => verifyYouTubeVideo(c.videoId, c), 180)
     ).filter((v) => v.passesDurationGate);
 
     const perBucket = Object.fromEntries(BUCKET_KEYS.map((k) => [k, []]));
@@ -1134,9 +1175,8 @@ export async function main(argv = process.argv.slice(2), overrides = {}) {
       'AI动画电影 完整版',
       'AI真人剧 全集 合集',
       'AI悬疑 OR 末世 漫剧 全集',
-      'AI 영화 풀버전 OR 통합본',
-      'AI 드라마 통합본 몰아보기',
-      'AI映画 フル OR 長編',
+      'AI武侠 电影 OR 漫剧 全集',
+      'AI玄幻 完整版 全集',
     ];
     const GLOBAL_AI_QUERIES = [
       'Full AI Movie 2026',
@@ -1152,7 +1192,7 @@ export async function main(argv = process.argv.slice(2), overrides = {}) {
     ];
 
     const queryDefs = [
-      ...ASIAN_AI_QUERIES.map((q) => ({ query: q, defaultCollection: 'asian' })),
+      ...ASIAN_AI_QUERIES.map((q) => ({ query: q, defaultCollection: 'chinese' })),
       ...GLOBAL_AI_QUERIES.map((q) => ({ query: q, defaultCollection: 'ai_cinema' })),
     ];
 
@@ -1165,8 +1205,8 @@ export async function main(argv = process.argv.slice(2), overrides = {}) {
     );
 
     const seenSearchIds = new Set();
-    const bucketChannelCounts = { asian: new Map(), ai_cinema: new Map() };
-    const asianPool = [];
+    const bucketChannelCounts = { chinese: new Map(), ai_cinema: new Map() };
+    const chinesePool = [];
     const globalPool = [];
 
     for (const sr of searchResults) {
@@ -1179,23 +1219,23 @@ export async function main(argv = process.argv.slice(2), overrides = {}) {
           continue;
         }
         seenSearchIds.add(entry.videoId);
-        const col = entry.defaultCollection === 'asian' ? 'asian' : 'ai_cinema';
+        const col = entry.defaultCollection === 'chinese' ? 'chinese' : 'ai_cinema';
         const chKey = entry.channelId || entry.channel || entry.videoId;
         const chCounts = bucketChannelCounts[col];
         const prevCount = chCounts.get(chKey) || 0;
         if (prevCount >= opts.maxPerChannel) continue;
         chCounts.set(chKey, prevCount + 1);
-        if (col === 'asian') asianPool.push(entry);
+        if (col === 'chinese') chinesePool.push(entry);
         else globalPool.push(entry);
       }
     }
 
     const combinedSearch = [
-      ...asianPool.slice(0, Math.max(95, opts.minAsianAi + 35)),
+      ...chinesePool.slice(0, Math.max(95, opts.minAsianAi + 35)),
       ...globalPool.slice(0, Math.max(85, opts.addAiMovies - opts.minAsianAi + 35)),
     ];
     console.log(
-      `Search pool (>= 50m by lengthText): Asian=${asianPool.length}, Global=${globalPool.length} -> verifying ${combinedSearch.length} candidates`
+      `Search pool (>= 50m by lengthText): Chinese=${chinesePool.length}, Global=${globalPool.length} -> verifying ${combinedSearch.length} candidates`
     );
 
     const verifiedAiAll = await mapWithConcurrency(
@@ -1214,23 +1254,23 @@ export async function main(argv = process.argv.slice(2), overrides = {}) {
       );
     });
 
-    const vAsian = verifiedAiPassed
-      .filter((v) => v.defaultCollection === 'asian')
+    const vChinese = verifiedAiPassed
+      .filter((v) => v.defaultCollection === 'chinese')
       .sort((a, b) => (b.uploadDate || '').localeCompare(a.uploadDate || ''));
     const vGlobal = verifiedAiPassed
-      .filter((v) => v.defaultCollection !== 'asian')
+      .filter((v) => v.defaultCollection !== 'chinese')
       .sort((a, b) => (b.uploadDate || '').localeCompare(a.uploadDate || ''));
 
     const interleaved = [];
     let aiIdx = 0;
-    while (aiIdx < vAsian.length || aiIdx < vGlobal.length) {
-      if (aiIdx < vAsian.length) interleaved.push(vAsian[aiIdx]);
+    while (aiIdx < vChinese.length || aiIdx < vGlobal.length) {
+      if (aiIdx < vChinese.length) interleaved.push(vChinese[aiIdx]);
       if (aiIdx < vGlobal.length) interleaved.push(vGlobal[aiIdx]);
       aiIdx += 1;
     }
 
     console.log(
-      `Verified >= 50m AI candidates: Asian=${vAsian.length}, Global=${vGlobal.length}, Total=${interleaved.length}`
+      `Verified >= 50m AI candidates: Chinese=${vChinese.length}, Global=${vGlobal.length}, Total=${interleaved.length}`
     );
 
     if (interleaved.length > 0) {
@@ -1251,32 +1291,32 @@ export async function main(argv = process.argv.slice(2), overrides = {}) {
         aggregate.rejected.push(...clsRes.rejected);
 
         const sortNewest = (a, b) => (b.uploadDate || '').localeCompare(a.uploadDate || '');
-        const addedAsian = clsRes.added.filter((m) => m.collection === 'asian').sort(sortNewest);
-        const addedGlobal = clsRes.added.filter((m) => m.collection !== 'asian').sort(sortNewest);
+        const addedChinese = clsRes.added.filter((m) => m.collection === 'chinese').sort(sortNewest);
+        const addedGlobal = clsRes.added.filter((m) => m.collection !== 'chinese').sort(sortNewest);
 
-        // Keep up to opts.addAiMovies while guaranteeing at least minAsianAi and >= 50% Asian
-        const targetAsian = Math.min(
-          addedAsian.length,
+        // Keep up to opts.addAiMovies while guaranteeing at least minAsianAi and >= 50% Chinese
+        const targetChinese = Math.min(
+          addedChinese.length,
           Math.max(opts.minAsianAi, opts.addAiMovies - addedGlobal.length)
         );
-        const keptAsian = addedAsian.slice(0, targetAsian);
+        const keptChinese = addedChinese.slice(0, targetChinese);
         const maxGlobalAllowed = Math.min(
           addedGlobal.length,
-          Math.max(0, opts.addAiMovies - keptAsian.length),
-          keptAsian.length
+          Math.max(0, opts.addAiMovies - keptChinese.length),
+          keptChinese.length
         );
         const keptGlobal = addedGlobal.slice(0, maxGlobalAllowed);
-        const extraAsianNeeded = Math.max(0, opts.addAiMovies - (keptAsian.length + keptGlobal.length));
+        const extraChineseNeeded = Math.max(0, opts.addAiMovies - (keptChinese.length + keptGlobal.length));
         const keptNew = [
-          ...keptAsian,
-          ...addedAsian.slice(keptAsian.length, keptAsian.length + extraAsianNeeded),
+          ...keptChinese,
+          ...addedChinese.slice(keptChinese.length, keptChinese.length + extraChineseNeeded),
           ...keptGlobal,
         ];
 
         workingData.movies = [...priorMovies, ...keptNew];
         aggregate.added.push(...keptNew);
         console.log(
-          `Selected ${keptNew.length} new AI-generated movies (Asian=${keptNew.filter((m) => m.collection === 'asian').length}, Global=${keptNew.filter((m) => m.collection !== 'asian').length})`
+          `Selected ${keptNew.length} new AI-generated movies (Chinese=${keptNew.filter((m) => m.collection === 'chinese').length}, Global=${keptNew.filter((m) => m.collection !== 'chinese').length})`
         );
       } catch (err) {
         workingData.movies = priorMovies;
@@ -1328,7 +1368,7 @@ export async function main(argv = process.argv.slice(2), overrides = {}) {
   const passedRssRaw = verifiedRssAll.filter((v) => v.passesDurationGate);
   // Balance RSS pool by collection (prioritizing newest uploads in each collection)
   // so classification sees all collections instead of stalling if one channel publishes daily.
-  const byCol = { ai_cinema: [], asian: [], english_classic: [] };
+  const byCol = { ai_cinema: [], chinese: [], english_classic: [] };
   for (const v of passedRssRaw) {
     const col = normalizeCollection(v.defaultCollection);
     byCol[col].push(v);
@@ -1337,13 +1377,13 @@ export async function main(argv = process.argv.slice(2), overrides = {}) {
     arr.sort((a, b) => (b.uploadDate || '').localeCompare(a.uploadDate || ''));
   }
   const perColCap = opts.seed
-    ? { ai_cinema: 100, asian: 200, english_classic: 200 }
-    : { ai_cinema: 20, asian: 25, english_classic: 25 };
+    ? { ai_cinema: 100, chinese: 200, english_classic: 200 }
+    : { ai_cinema: 20, chinese: 25, english_classic: 25 };
   const passedRss = [];
   let idx = 0;
   while (true) {
     let addedAny = false;
-    for (const col of ['ai_cinema', 'asian', 'english_classic']) {
+    for (const col of ['ai_cinema', 'chinese', 'english_classic']) {
       if (idx < Math.min(byCol[col].length, perColCap[col])) {
         passedRss.push(byCol[col][idx]);
         addedAny = true;
@@ -1391,12 +1431,12 @@ export async function main(argv = process.argv.slice(2), overrides = {}) {
   // Step 4: Targeted agy discovery for AI-generated features & gap-filling
   if (!opts.skipDiscovery) {
     const aiCount = workingData.movies.filter((m) => m.collection === 'ai_cinema').length;
-    const asianCount = workingData.movies.filter((m) => m.collection === 'asian').length;
+    const chineseCount = workingData.movies.filter((m) => m.collection === 'chinese').length;
     const passesNeeded = opts.seed
       ? [
           ...(aiCount < 12 ? [{ focus: 'ai_cinema', targetCount: 10 }] : []),
           ...(workingData.movies.length < opts.targetCount
-            ? [{ focus: asianCount < 45 ? 'asian' : 'all', targetCount: Math.min(20, opts.targetCount - workingData.movies.length + 10) }]
+            ? [{ focus: chineseCount < 45 ? 'chinese' : 'all', targetCount: Math.min(20, opts.targetCount - workingData.movies.length + 10) }]
             : []),
         ]
       : [{ focus: aiCount < 12 ? 'ai_cinema' : 'all', targetCount: 8 }];

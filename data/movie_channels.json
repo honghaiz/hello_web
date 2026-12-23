@@ -1,17 +1,9 @@
 {
   "channels": [
     {
-      "channelId": "UCvH6u_Qzn5RQdz9W198umDw",
-      "name": "Korean Classic Film (KOFA)",
-      "collection": "asian",
-      "defaultLanguage": "Korean",
-      "defaultAiHint": "human",
-      "notes": "Official Korean Film Archive channel hosting restored Korean classics with multi-language subtitles."
-    },
-    {
       "channelId": "UCE2UHXGOlqotRJgEWl_tiMw",
       "name": "YOUKU Movie",
-      "collection": "asian",
+      "collection": "chinese",
       "defaultLanguage": "Mandarin",
       "defaultAiHint": "human",
       "notes": "Official YOUKU Movie channel with full Chinese feature films and action/romance releases."
@@ -19,7 +11,7 @@
     {
       "channelId": "UCURj-jQd2vi6_BmY6vUrdpg",
       "name": "Tencent Video Movie (WeTV)",
-      "collection": "asian",
+      "collection": "chinese",
       "defaultLanguage": "Mandarin",
       "defaultAiHint": "human",
       "notes": "Official Tencent Video / WeTV movie channel featuring full-length Chinese web and theatrical films."
@@ -27,7 +19,7 @@
     {
       "channelId": "UC8qWVOUymYRt0GhRNmA_d8A",
       "name": "MGTV Movie",
-      "collection": "asian",
+      "collection": "chinese",
       "defaultLanguage": "Mandarin",
       "defaultAiHint": "human",
       "notes": "Official Mango TV movie channel publishing Chinese full-length films."
@@ -35,7 +27,7 @@
     {
       "channelId": "UCZ8ZJNzzIiDQFuGxdGTyWcQ",
       "name": "iQIYI Movie Theater",
-      "collection": "asian",
+      "collection": "chinese",
       "defaultLanguage": "Mandarin",
       "defaultAiHint": "human",
       "notes": "Official iQIYI Movie Theater channel with full-length Chinese movies and subtitles."
@@ -43,7 +35,7 @@
     {
       "channelId": "UCwy7vUQNbyuj8E3_A7VQiEw",
       "name": "iQIYI Action Movie",
-      "collection": "asian",
+      "collection": "chinese",
       "defaultLanguage": "Mandarin",
       "defaultAiHint": "human",
       "notes": "Official iQIYI Action & Martial Arts movie channel."
@@ -51,34 +43,10 @@
     {
       "channelId": "UCUpbgPbDccjoB9PxI-nI7oA",
       "name": "Wu Tang Collection",
-      "collection": "asian",
+      "collection": "chinese",
       "defaultLanguage": "Cantonese / Mandarin",
       "defaultAiHint": "human",
       "notes": "Curated Hong Kong, Taiwanese, and Chinese martial arts and kung fu feature films."
-    },
-    {
-      "channelId": "UC8n-7kb2RGV7TidMWzHl7EQ",
-      "name": "AsianCrush",
-      "collection": "asian",
-      "defaultLanguage": "Japanese / Korean / Mandarin",
-      "defaultAiHint": "human",
-      "notes": "Official Asian cinema distributor featuring Korean, Japanese, Hong Kong, and Taiwanese films."
-    },
-    {
-      "channelId": "UCkL074VkFaNIJuhRa7TUEEQ",
-      "name": "Midnight Pulp",
-      "collection": "asian",
-      "defaultLanguage": "Japanese / Korean / English",
-      "defaultAiHint": "human",
-      "notes": "Official cult, genre, and Asian action cinema channel."
-    },
-    {
-      "channelId": "UCvE8nyjdQG0_rgx9u3oqadw",
-      "name": "Well Go USA Entertainment",
-      "collection": "asian",
-      "defaultLanguage": "Mandarin / Cantonese / Korean / Japanese",
-      "defaultAiHint": "human",
-      "notes": "Official Asian action and drama distributor (includes trailers and full-length free releases)."
     },
     {
       "channelId": "UCE34fwgW7kWr7tc7YiOWtRw",
@@ -179,7 +147,7 @@
     {
       "channelId": "UCm1J44tfhvKBZeYaTqmqPKQ",
       "name": "拾夢短劇場",
-      "collection": "asian",
+      "collection": "chinese",
       "defaultLanguage": "Mandarin",
       "defaultAiHint": "ai_generated",
       "notes": "Chinese AI-generated animated drama & fantasy omnibus full-length compilations."
@@ -187,7 +155,7 @@
     {
       "channelId": "UCnMOQyEij0VpIApyjuJ0EaA",
       "name": "09爽劇俱樂部",
-      "collection": "asian",
+      "collection": "chinese",
       "defaultLanguage": "Mandarin",
       "defaultAiHint": "ai_generated",
       "notes": "Chinese AI-generated manhua/short-drama full-length compilations."
@@ -195,7 +163,7 @@
     {
       "channelId": "UCF-LuMmsMsKiXo2REMRITLA",
       "name": "万花筒剧场",
-      "collection": "asian",
+      "collection": "chinese",
       "defaultLanguage": "Mandarin",
       "defaultAiHint": "ai_generated",
       "notes": "Chinese AI-generated full-length drama & animation omnibus releases."
@@ -203,7 +171,7 @@
     {
       "channelId": "UCYKZaytTyTh5dsH6Q2Hasxw",
       "name": "GoMaxTV",
-      "collection": "asian",
+      "collection": "chinese",
       "defaultLanguage": "Mandarin",
       "defaultAiHint": "ai_generated",
       "notes": "Mandarin AI-generated urban and fantasy cinema/series compilations."

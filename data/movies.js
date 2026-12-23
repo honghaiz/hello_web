@@ -12,8 +12,8 @@ window.MOVIES_DATA = {
   minDurationMin: 50,
   collections: [
     {
-      "id": "asian",
-      "label": "Asian Cinema"
+      "id": "chinese",
+      "label": "Chinese Movies"
     },
     {
       "id": "english_classic",
@@ -42,6 +42,102 @@ window.MOVIES_DATA = {
   ],
 
   movies: [
+    {
+      "videoId": "Stirew5dmGI",
+      "title": "偽裝家庭小透明，系統降臨，與故人再續都市愛戀",
+      "releaseYear": 2026,
+      "durationMin": 546,
+      "lengthSeconds": 32774,
+      "collection": "chinese",
+      "genres": [
+        "Romance",
+        "Drama",
+        "Fantasy"
+      ],
+      "language": "Mandarin",
+      "subtitles": "English subs",
+      "director": "",
+      "channel": "欣欣看剧",
+      "channelId": "UCe6jYNDddvi1rcPUTSortbQ",
+      "uploadDate": "2026-12-22",
+      "embeddable": true,
+      "synopsis": "After keeping a low profile as an overlooked member of her family, a protagonist awakens a supernatural system that transforms her fortunes. As she turns the tables on rivals, she rekindles an urban romance with an old acquaintance.",
+      "whyRecommended": "An extensive AI-generated Chinese system-romance drama compilation offering English subtitles and fast-moving comeback tropes.",
+      "aiStatus": "ai_generated",
+      "aiReason": "Tagged with '#AI剧', '#AI漫剧', and '#AI真人剧' in the description, confirming AI-generated drama compilation content.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 4879,
+      "likeCount": null,
+      "addedAt": "2026-12-22",
+      "lastChecked": "2026-12-22",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "jfVEG1GftKs",
+      "title": "家中藏著通往異界的入口，帶回稀世寶物翻身發跡",
+      "releaseYear": 2026,
+      "durationMin": 285,
+      "lengthSeconds": 17110,
+      "collection": "chinese",
+      "genres": [
+        "Animation",
+        "Fantasy",
+        "Action"
+      ],
+      "language": "Mandarin",
+      "subtitles": "Unverified",
+      "director": "",
+      "channel": "09爽劇俱樂部",
+      "channelId": "UCnMOQyEij0VpIApyjuJ0EaA",
+      "uploadDate": "2026-12-22",
+      "embeddable": true,
+      "synopsis": "After discovering a hidden portal to another realm inside his home, an ordinary man casually brings back curiosities that turn out to be priceless treasures. Leveraging his otherworldly finds, he swiftly rises from obscurity to fortune.",
+      "whyRecommended": "A full-length AI motion-comic fantasy compilation offering brisk portal-world treasure hunting and rags-to-riches escalation.",
+      "aiStatus": "ai_generated",
+      "aiReason": "Explicitly tagged with '#AI', '#AI漫剧', '#MotionComic', and '#AIAnime' in the description on an AI drama compilation channel.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 19,
+      "likeCount": 1,
+      "addedAt": "2026-12-22",
+      "lastChecked": "2026-12-22",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "xyvy6jJ8A8A",
+      "title": "畢業返鄉綁定廚神系統",
+      "releaseYear": 2026,
+      "durationMin": 152,
+      "lengthSeconds": 9129,
+      "collection": "chinese",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Fantasy"
+      ],
+      "language": "Mandarin",
+      "subtitles": "Unverified",
+      "director": "",
+      "channel": "09爽劇俱樂部",
+      "channelId": "UCnMOQyEij0VpIApyjuJ0EaA",
+      "uploadDate": "2026-12-22",
+      "embeddable": true,
+      "synopsis": "Returning to his hometown after graduation, a young man binds to a Master Chef System that rewards culinary talent. By serving mouthwatering dishes to collect one hundred rave reviews, he unlocks a million-yuan prize and builds a thriving new life.",
+      "whyRecommended": "A breezy 152-minute AI-animated culinary-system comedy compilation with upbeat slice-of-life progression.",
+      "aiStatus": "ai_generated",
+      "aiReason": "Explicitly tagged with '#AI', '#AI漫剧', '#MotionComic', and '#AIAnime' in the description on an AI drama compilation channel.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": null,
+      "likeCount": null,
+      "addedAt": "2026-12-22",
+      "lastChecked": "2026-12-22",
+      "sources": [
+        "youtube.com"
+      ]
+    },
     {
       "videoId": "DtMCptOMMzc",
       "title": "Zanjeerein",
@@ -111,7 +207,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2026,
       "durationMin": 490,
       "lengthSeconds": 29418,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Animation",
         "Fantasy",
@@ -143,7 +239,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2026,
       "durationMin": 93,
       "lengthSeconds": 5598,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Romance",
         "Drama"
@@ -174,7 +270,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2026,
       "durationMin": 325,
       "lengthSeconds": 19488,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Romance",
         "Drama"
@@ -205,7 +301,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 121,
       "lengthSeconds": 7232,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Drama",
         "Romance"
@@ -236,7 +332,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 62,
       "lengthSeconds": 3715,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Drama",
         "Romance"
@@ -267,7 +363,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 132,
       "lengthSeconds": 7938,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Comedy",
         "Romance",
@@ -294,30 +390,31 @@ window.MOVIES_DATA = {
       ]
     },
     {
-      "videoId": "r49P6X9LKtI",
-      "title": "A Dog of Flanders (플란다스의 개)",
+      "videoId": "xW2aygZ8HB0",
+      "title": "降级热恋",
       "releaseYear": 2026,
-      "durationMin": 89,
-      "lengthSeconds": 5359,
-      "collection": "asian",
+      "durationMin": 190,
+      "lengthSeconds": 11428,
+      "collection": "chinese",
       "genres": [
-        "Drama",
-        "Historical"
+        "Romance",
+        "Comedy",
+        "Animation"
       ],
-      "language": "English",
-      "subtitles": "Korean & English subs",
+      "language": "Mandarin",
+      "subtitles": "Unverified",
       "director": "",
-      "channel": "갓까치 Gat Kkachi",
-      "channelId": "",
+      "channel": "KK爱看",
+      "channelId": "UCbM7SQSOEpla-sDOkpdNouQ",
       "uploadDate": "2026-12-21",
       "embeddable": true,
-      "synopsis": "Adapted from Ouida's classic novel, this Korean-produced AI feature follows Nello, a poor boy dreaming of becoming a painter, and his fiercely loyal dog Patrasche from their daily milk-cart rounds to a fateful Christmas Eve at Antwerp Cathedral.",
-      "whyRecommended": "A heartfelt, carefully chaptered 4K AI adaptation of a beloved literary classic with bilingual Korean and English subtitles.",
+      "synopsis": "On her first day at a new company, a young employee mistakes the CEO for a delivery courier and bosses him around. Amused, the executive hides his identity, stays late to work overtime beside her, and quietly has her back.",
+      "whyRecommended": "A lighthearted 190-minute complete AI-animated workplace rom-com compilation built around a classic undercover-boss setup.",
       "aiStatus": "ai_generated",
-      "aiReason": "Explicitly described by Korean creator Gat Kkachi as an original AI feature film (AI 장편영화) adapted from Ouida's novel A Dog of Flanders rather than an upscaled classic.",
+      "aiReason": "Explicitly titled '【AI漫剧全集】' and tagged '#AI短剧', identifying it as a complete AI-generated animated micro-drama compilation.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 23840,
-      "likeCount": 248,
+      "viewCount": 2640,
+      "likeCount": 7,
       "addedAt": "2026-12-22",
       "lastChecked": "2026-12-22",
       "sources": [
@@ -390,38 +487,6 @@ window.MOVIES_DATA = {
       ]
     },
     {
-      "videoId": "PIjr2MhLt3M",
-      "title": "First Love (รักครั้งแรก)",
-      "releaseYear": 2026,
-      "durationMin": 253,
-      "lengthSeconds": 15164,
-      "collection": "asian",
-      "genres": [
-        "Romance",
-        "Drama"
-      ],
-      "language": "Thai",
-      "subtitles": "English subs",
-      "director": "",
-      "channel": "KissZeries",
-      "channelId": "UCIThd19R0XLU2XypQ6gZqNQ",
-      "uploadDate": "2026-12-21",
-      "embeddable": true,
-      "synopsis": "After a family accident forces troubled teen Linlada to move in with her estranged older sister, she meets the cheerful and optimistic Torfhan. Their growing friendship blossoms into first love, even as hidden feelings within their circle complicate their path to happiness.",
-      "whyRecommended": "A heartfelt complete-season compilation of the 2026 Thai coming-of-age romance drama with genuine live-action performances.",
-      "aiStatus": "human",
-      "aiReason": "Verified 2026 live-action Thai miniseries starring human actors Chanidapa Pornkamonpop and Natthanicha Butsrichat, and explicitly labeled 'Real People No AI'.",
-      "youtubeSyntheticDisclosure": false,
-      "viewCount": 93532,
-      "likeCount": 342,
-      "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-22",
-      "sources": [
-        "youtube.com",
-        "mydramalist.com"
-      ]
-    },
-    {
       "videoId": "1PyUozameJ8",
       "title": "A High School Nightmare",
       "releaseYear": null,
@@ -454,43 +519,12 @@ window.MOVIES_DATA = {
       ]
     },
     {
-      "videoId": "mmAi-lsK7Xo",
-      "title": "사표 던진 뒤 8,000억 회사가 무너졌다 (AI Revenge Drama)",
-      "releaseYear": 2026,
-      "durationMin": 77,
-      "lengthSeconds": 4625,
-      "collection": "asian",
-      "genres": [
-        "Drama",
-        "Thriller"
-      ],
-      "language": "Korean",
-      "subtitles": "English subs",
-      "director": "",
-      "channel": "Dreamina_사이다 역전극장",
-      "channelId": "UC-9r7OG5jxWuNW0Uw7HzzrQ",
-      "uploadDate": "2026-12-20",
-      "embeddable": true,
-      "synopsis": "After eight years of driving massive corporate growth only to be mocked with a paltry bonus while a corrupt executive steals his credit, ace manager Kim Do-won resigns. Within days, triggered loan recalls, forged signatures, and hidden slush funds topple the 800-billion-won firm as he teams up with a sharp litigator to exact total justice.",
-      "whyRecommended": "A cathartic Korean corporate revenge thriller compiled from episodes 1 to 46 with full English subtitles.",
-      "aiStatus": "ai_generated",
-      "aiReason": "Explicitly titled 'AI드라마' and published by a channel named after the Dreamina AI video generation platform.",
-      "youtubeSyntheticDisclosure": false,
-      "viewCount": 283888,
-      "likeCount": 731,
-      "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-22",
-      "sources": [
-        "youtube.com"
-      ]
-    },
-    {
       "videoId": "wZ745JvfsiY",
       "title": "離婚當天全家突然聽見我的心聲",
       "releaseYear": 2026,
       "durationMin": 132,
       "lengthSeconds": 7938,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Drama",
         "Romance",
@@ -522,7 +556,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 94,
       "lengthSeconds": 5625,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Romance",
         "Comedy",
@@ -554,7 +588,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 137,
       "lengthSeconds": 8196,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Drama",
         "Fantasy"
@@ -585,7 +619,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 155,
       "lengthSeconds": 9303,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Romance",
         "Comedy",
@@ -617,7 +651,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2026,
       "durationMin": 106,
       "lengthSeconds": 6338,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Drama",
         "Romance"
@@ -648,7 +682,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 63,
       "lengthSeconds": 3771,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Drama",
         "Fantasy",
@@ -668,6 +702,37 @@ window.MOVIES_DATA = {
       "youtubeSyntheticDisclosure": false,
       "viewCount": 22442,
       "likeCount": 118,
+      "addedAt": "2026-12-22",
+      "lastChecked": "2026-12-22",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "yJwMpmrUTOM",
+      "title": "隱瞞豪門千金身份創業後回歸家族逆襲",
+      "releaseYear": 2026,
+      "durationMin": 116,
+      "lengthSeconds": 6985,
+      "collection": "chinese",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "language": "Mandarin",
+      "subtitles": "Unverified",
+      "director": "",
+      "channel": "万花筒剧场",
+      "channelId": "UCF-LuMmsMsKiXo2REMRITLA",
+      "uploadDate": "2026-12-20",
+      "embeddable": true,
+      "synopsis": "A wealthy heiress conceals her identity to help her partner build his business from scratch, only to be abandoned once he achieves success. Returning to take charge of her family conglomerate, she watches his company spiral downward without her support.",
+      "whyRecommended": "A complete 116-minute AI-generated Chinese romance drama centered on a brisk hidden-heiress comeback plot.",
+      "aiStatus": "ai_generated",
+      "aiReason": "Explicitly tagged as '#aidrama' and '#ai短剧' in the description and uploaded as a full AI short-drama compilation.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 8941,
+      "likeCount": 103,
       "addedAt": "2026-12-22",
       "lastChecked": "2026-12-22",
       "sources": [
@@ -773,7 +838,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 132,
       "lengthSeconds": 7938,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Romance",
         "Comedy",
@@ -800,107 +865,12 @@ window.MOVIES_DATA = {
       ]
     },
     {
-      "videoId": "ZaRI8MZpyIY",
-      "title": "오수의 개 (The Dog of Osu)",
-      "releaseYear": 2026,
-      "durationMin": 89,
-      "lengthSeconds": 5333,
-      "collection": "asian",
-      "genres": [
-        "Drama",
-        "Historical"
-      ],
-      "language": "Korean",
-      "subtitles": "English subs",
-      "director": "",
-      "channel": "갓까치 Gat Kkachi",
-      "channelId": "",
-      "uploadDate": "2026-12-19",
-      "embeddable": true,
-      "synopsis": "Inspired by the traditional Korean folktale from Imsil, this feature chronicles the year a devoted white dog named Bau spends with his master in their hometown. When a spreading wildfire threatens his sleeping owner, Bau repeatedly drenches his fur in a stream to wet the grass around him and save his life.",
-      "whyRecommended": "A moving 4K Korean AI feature film adapting a beloved folk legend of canine devotion with Korean and English subtitles.",
-      "aiStatus": "ai_generated",
-      "aiReason": "Explicitly presented as an original 'AI 장편영화' (AI feature film) produced by 갓까치 × AI단편극장 × 설화시네마 rather than an AI-upscaled restoration.",
-      "youtubeSyntheticDisclosure": false,
-      "viewCount": 151406,
-      "likeCount": 991,
-      "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-22",
-      "sources": [
-        "youtube.com"
-      ]
-    },
-    {
-      "videoId": "h0MPOIIo7cc",
-      "title": "His Korean Family Rejected His African Wife on Christmas Eve",
-      "releaseYear": 2026,
-      "durationMin": 63,
-      "lengthSeconds": 3783,
-      "collection": "asian",
-      "genres": [
-        "Animation",
-        "Drama",
-        "Romance"
-      ],
-      "language": "English",
-      "subtitles": "Native English",
-      "director": "",
-      "channel": "Queen’s Animation Stories",
-      "channelId": "UCDkpY2cNnxgwX50j5GIjdEg",
-      "uploadDate": "2026-12-19",
-      "embeddable": true,
-      "synopsis": "Amara, a successful Nigerian woman, endures harsh humiliation from her wealthy Korean mother-in-law during a Christmas Eve family gathering. Unaware of the extraordinary secret sacrifice Amara made to protect them, her husband Min-jun must decide whether to stand by his wife or bow to his family's demands.",
-      "whyRecommended": "A feature-length AI-animated cross-cultural melodrama combining K-drama family tensions with a holiday redemption arc.",
-      "aiStatus": "ai_generated",
-      "aiReason": "Produced by Queen's Animation Stories, a channel creating AI-generated 3D animated storytelling features in English.",
-      "youtubeSyntheticDisclosure": false,
-      "viewCount": 57847,
-      "likeCount": 1089,
-      "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-22",
-      "sources": [
-        "youtube.com"
-      ]
-    },
-    {
-      "videoId": "lBF2T1qcM9Q",
-      "title": "Isabel's Autumn (이사벨의 가을)",
-      "releaseYear": null,
-      "durationMin": 144,
-      "lengthSeconds": 8619,
-      "collection": "asian",
-      "genres": [
-        "Romance",
-        "Drama",
-        "Historical"
-      ],
-      "language": "Korean",
-      "subtitles": "Unverified",
-      "director": "",
-      "channel": "로즈판타지_Rose Fantasy",
-      "channelId": "UCz_Wx6alLE1kM7HY8QPB37Q",
-      "uploadDate": "2026-12-19",
-      "embeddable": true,
-      "synopsis": "Trapped in a loveless aristocratic marriage, Isabel has long forgotten what happiness feels like until war hero Rafael arrives one autumn day. Amid ambition, trust, and betrayal in high society, the two are drawn toward a forbidden romance.",
-      "whyRecommended": "A lushly atmospheric Korean AI-generated period romance series compiled into a single complete viewing.",
-      "aiStatus": "ai_generated",
-      "aiReason": "Explicitly labeled 'ai 드라마' (AI drama) in the title and credited as an original creation by Rose Fantasy.",
-      "youtubeSyntheticDisclosure": false,
-      "viewCount": 29362,
-      "likeCount": 378,
-      "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-22",
-      "sources": [
-        "youtube.com"
-      ]
-    },
-    {
       "videoId": "yp7jLWS9AP0",
       "title": "八零暖婚先生请多指教 第三季",
       "releaseYear": null,
       "durationMin": 176,
       "lengthSeconds": 10565,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Romance",
         "Drama"
@@ -931,7 +901,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 142,
       "lengthSeconds": 8520,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Drama",
         "Romance"
@@ -957,44 +927,12 @@ window.MOVIES_DATA = {
       ]
     },
     {
-      "videoId": "Y8sHHlFEDhY",
-      "title": "대표님 경호는 안합니다",
-      "releaseYear": 2026,
-      "durationMin": 115,
-      "lengthSeconds": 6898,
-      "collection": "asian",
-      "genres": [
-        "Action",
-        "Romance",
-        "Comedy"
-      ],
-      "language": "Korean",
-      "subtitles": "Unverified",
-      "director": "",
-      "channel": "Cinorva",
-      "channelId": "UCNBWV9UNIPHopSSQTLCtTJQ",
-      "uploadDate": "2026-12-19",
-      "embeddable": true,
-      "synopsis": "Strict professional Kang Han-su refuses to take bodyguard jobs until Seon Retail CEO Kim Hae-won insists on hiring him, launching an action-packed, globe-trotting adventure from Dubai to Busan and underground fighting rings.",
-      "whyRecommended": "A complete seven-episode Korean AI action-rom-com omnibus with brisk pacing and full season closure.",
-      "aiStatus": "ai_generated",
-      "aiReason": "Explicitly presented by OFF SOCIAL STUDIOS and Cinorva as an AI action drama (AI 액션드라마) created with AI technology.",
-      "youtubeSyntheticDisclosure": false,
-      "viewCount": 27977,
-      "likeCount": 175,
-      "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-22",
-      "sources": [
-        "youtube.com"
-      ]
-    },
-    {
       "videoId": "al8SXnh618E",
       "title": "新生自我介紹時，我只說自己愛好比較多",
       "releaseYear": null,
       "durationMin": 141,
       "lengthSeconds": 8431,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Drama",
         "Romance"
@@ -1013,6 +951,37 @@ window.MOVIES_DATA = {
       "youtubeSyntheticDisclosure": false,
       "viewCount": 30898,
       "likeCount": 137,
+      "addedAt": "2026-12-22",
+      "lastChecked": "2026-12-22",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "jeGt96Zmx5I",
+      "title": "結婚周年夜提出離婚：認回宗家逆襲",
+      "releaseYear": 2026,
+      "durationMin": 147,
+      "lengthSeconds": 8806,
+      "collection": "chinese",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "language": "Mandarin",
+      "subtitles": "Unverified",
+      "director": "",
+      "channel": "万花筒剧场",
+      "channelId": "UCF-LuMmsMsKiXo2REMRITLA",
+      "uploadDate": "2026-12-19",
+      "embeddable": true,
+      "synopsis": "On her wedding anniversary, a woman takes off her ring and demands a divorce after her husband defends a scheming rival. Returning to her prominent family clan, she climbs back from the ground up while her ex-husband is left to regret his betrayal.",
+      "whyRecommended": "A feature-length AI-generated Chinese urban melodrama delivering a complete divorce-and-comeback revenge arc.",
+      "aiStatus": "ai_generated",
+      "aiReason": "Explicitly tagged as '#aidrama' and '#ai短剧' in the description and presented as a complete AI short-drama compilation.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 16642,
+      "likeCount": 96,
       "addedAt": "2026-12-22",
       "lastChecked": "2026-12-22",
       "sources": [
@@ -1119,7 +1088,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 82,
       "lengthSeconds": 4914,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Action",
         "Martial Arts"
@@ -1142,6 +1111,39 @@ window.MOVIES_DATA = {
       "lastChecked": "2026-12-22",
       "sources": [
         "youtube.com"
+      ]
+    },
+    {
+      "videoId": "aCCkL6cn41g",
+      "title": "Fury of King Boxer",
+      "releaseYear": null,
+      "durationMin": 94,
+      "lengthSeconds": 5666,
+      "collection": "chinese",
+      "genres": [
+        "Martial Arts",
+        "Action",
+        "Historical"
+      ],
+      "language": "Cantonese / Mandarin",
+      "subtitles": "Unverified",
+      "director": "Ting Shan Xi",
+      "channel": "Wu Tang Collection",
+      "channelId": "UCUpbgPbDccjoB9PxI-nI7oA",
+      "uploadDate": "2026-12-19",
+      "embeddable": true,
+      "synopsis": "Set around 1907 in the waning years of the Qing dynasty, anti-Manchu revolutionaries organize to overthrow imperial rule and establish a republic. Martial arts star Jimmy Wang Yu leads this period kung fu action feature.",
+      "whyRecommended": "A classic period martial arts action film from the Wu Tang Collection pairing veteran director Ting Shan Xi with star Jimmy Wang Yu.",
+      "aiStatus": "human",
+      "aiReason": "Classic live-action Hong Kong/Taiwanese martial arts film directed by Ting Shan Xi and starring Jimmy Wang Yu, distributed by Wu Tang Collection with no AI signals.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": null,
+      "likeCount": null,
+      "addedAt": "2026-12-22",
+      "lastChecked": "2026-12-22",
+      "sources": [
+        "youtube.com",
+        "thewutangcollection.com"
       ]
     },
     {
@@ -1213,70 +1215,6 @@ window.MOVIES_DATA = {
       ]
     },
     {
-      "videoId": "i6cpX17Pi6M",
-      "title": "착호: 산신의 경계 (Chakho: Boundary of the Mountain God)",
-      "releaseYear": 2026,
-      "durationMin": 81,
-      "lengthSeconds": 4848,
-      "collection": "asian",
-      "genres": [
-        "Fantasy",
-        "Action",
-        "Historical"
-      ],
-      "language": "Korean",
-      "subtitles": "Unverified",
-      "director": "",
-      "channel": "설화시네마",
-      "channelId": "",
-      "uploadDate": "2026-12-18",
-      "embeddable": true,
-      "synopsis": "In 1592 Joseon, haunted tiger-hunter captain Kang Cheol-woo reluctantly leads twelve elite Chakho soldiers and a guide past a severed sacred rope into a cursed mountain realm where a black tiger stalks and one day equals ten in the outside world.",
-      "whyRecommended": "A moody 4K Joseon-era dark fantasy feature weaving traditional Korean tiger-hunter folklore into an atmospheric AI-generated supernatural epic.",
-      "aiStatus": "ai_generated",
-      "aiReason": "Produced by Seolhwa Cinema (설화시네마), a Korean YouTube studio confirmed to generate feature-length live-action-style folklore films primarily using AI video tools.",
-      "youtubeSyntheticDisclosure": false,
-      "viewCount": 1363383,
-      "likeCount": 3669,
-      "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-22",
-      "sources": [
-        "youtube.com"
-      ]
-    },
-    {
-      "videoId": "MWUYujNlCpA",
-      "title": "이상한 동호회 시즌1 (The Strange Club: Season 1)",
-      "releaseYear": 2026,
-      "durationMin": 98,
-      "lengthSeconds": 5883,
-      "collection": "asian",
-      "genres": [
-        "Sci-Fi",
-        "Fantasy",
-        "Action"
-      ],
-      "language": "Korean",
-      "subtitles": "Unverified",
-      "director": "",
-      "channel": "저멀리TV",
-      "channelId": "UClBMXV_Ld_Ot6uowDuxi9dw",
-      "uploadDate": "2026-12-18",
-      "embeddable": true,
-      "synopsis": "After a mysterious phenomenon over 1609 Joseon-era Gangwon Province leaves behind an otherworldly visitor, his descendants inherit superhuman powers and live secretly among humans for 400 years. When they finally step into the open, they risk violating a deadly taboo enforced by mysterious Watchers.",
-      "whyRecommended": "Combines Korean historical folklore with a modern superpowered mystery across a complete 98-minute AI drama season.",
-      "aiStatus": "ai_generated",
-      "aiReason": "Video metadata explicitly matches the Korean AI drama tag (\"ai드라마\") for this complete Season 1 binge compilation on 저멀리TV.",
-      "youtubeSyntheticDisclosure": false,
-      "viewCount": 364036,
-      "likeCount": 1792,
-      "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-22",
-      "sources": [
-        "youtube.com"
-      ]
-    },
-    {
       "videoId": "W9ikZKJJRZo",
       "title": "Krampus Eve",
       "releaseYear": 2026,
@@ -1313,7 +1251,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 97,
       "lengthSeconds": 5804,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Animation",
         "Action",
@@ -1345,7 +1283,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 102,
       "lengthSeconds": 6095,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Action",
         "Martial Arts"
@@ -1442,7 +1380,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2026,
       "durationMin": 95,
       "lengthSeconds": 5699,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Animation",
         "Drama"
@@ -1473,7 +1411,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2026,
       "durationMin": 209,
       "lengthSeconds": 12514,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Romance",
         "Drama",
@@ -1587,38 +1525,6 @@ window.MOVIES_DATA = {
       "youtubeSyntheticDisclosure": false,
       "viewCount": 86661,
       "likeCount": 467,
-      "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-22",
-      "sources": [
-        "youtube.com"
-      ]
-    },
-    {
-      "videoId": "A73HsD--968",
-      "title": "겨울은 봄이 오는 걸 알고 있었다 (Winter Knew Spring Was Coming)",
-      "releaseYear": 2026,
-      "durationMin": 167,
-      "lengthSeconds": 9998,
-      "collection": "asian",
-      "genres": [
-        "Romance",
-        "Fantasy",
-        "Drama"
-      ],
-      "language": "Korean",
-      "subtitles": "English subs",
-      "director": "",
-      "channel": "루미엘 필름 (LUMIEL FILM)",
-      "channelId": "UCweXgaKBlmQ_2baBbk9Bpvw",
-      "uploadDate": "2026-12-16",
-      "embeddable": true,
-      "synopsis": "An original Korean romantic fantasy drama set among fictional noble houses where tangled loyalties and quiet longing unfold across wintry courts. Presented as a complete omnibus feature, the saga blends courtly melodrama with lush AI-crafted visuals and score.",
-      "whyRecommended": "An expansive nearly three-hour Korean AI romance-fantasy feature complete with English subtitles.",
-      "aiStatus": "ai_generated",
-      "aiReason": "Labeled 'AI 로판 드라마' in the title and explicitly disclosed in the English description as an original work whose visuals and music were produced with AI tools by LUMIEL FILM.",
-      "youtubeSyntheticDisclosure": false,
-      "viewCount": 89710,
-      "likeCount": 1833,
       "addedAt": "2026-12-22",
       "lastChecked": "2026-12-22",
       "sources": [
@@ -1790,7 +1696,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2026,
       "durationMin": 147,
       "lengthSeconds": 8827,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Historical",
         "Romance",
@@ -1856,7 +1762,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2026,
       "durationMin": 194,
       "lengthSeconds": 11659,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Romance",
         "Drama"
@@ -1887,7 +1793,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2026,
       "durationMin": 83,
       "lengthSeconds": 4967,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Drama",
         "Animation"
@@ -2042,7 +1948,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2023,
       "durationMin": 87,
       "lengthSeconds": 5191,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Horror",
         "Thriller",
@@ -2301,7 +2207,7 @@ window.MOVIES_DATA = {
       "releaseYear": 1974,
       "durationMin": 81,
       "lengthSeconds": 4843,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Martial Arts",
         "Action"
@@ -2334,7 +2240,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2025,
       "durationMin": 82,
       "lengthSeconds": 4890,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Mystery",
         "Thriller",
@@ -2499,7 +2405,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 84,
       "lengthSeconds": 5064,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Drama",
         "Animation"
@@ -2530,7 +2436,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 148,
       "lengthSeconds": 8895,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Romance",
         "Drama"
@@ -2722,45 +2628,12 @@ window.MOVIES_DATA = {
       "likeCount": 304
     },
     {
-      "videoId": "z32HFAAoH48",
-      "title": "La intrusa",
-      "releaseYear": 1954,
-      "durationMin": 97,
-      "lengthSeconds": 5848,
-      "collection": "english_classic",
-      "genres": [
-        "Drama",
-        "Romance"
-      ],
-      "language": "Spanish",
-      "subtitles": "Unverified",
-      "director": "Miguel Morayta",
-      "channel": "Cult Cinema Classics",
-      "channelId": "UCycDFnpMeWzaITQSD1dWsOA",
-      "uploadDate": "2026-12-11",
-      "embeddable": true,
-      "synopsis": "A noble-hearted young woman named Gabriela arrives at a wealthy estate where she wins the affection of co-owner Raúl. Her presence sparks fierce jealousy and vengeful family intrigue as rivals try to drive her out and uncover secrets from the past.",
-      "whyRecommended": "An atmospheric Golden Age of Mexican Cinema melodrama directed by Miguel Morayta and adapted from a story by Caridad Bravo Adams.",
-      "aiStatus": "human",
-      "aiReason": "Verified 1954 live-action Mexican studio melodrama directed by Miguel Morayta with no synthetic disclosure or AI-restoration markers.",
-      "youtubeSyntheticDisclosure": false,
-      "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-22",
-      "sources": [
-        "wikipedia.org",
-        "dianainternacionalfilms.com",
-        "youtube.com"
-      ],
-      "viewCount": 50542,
-      "likeCount": 160
-    },
-    {
       "videoId": "qi1RSM5Dfws",
       "title": "他偷偷藏起的那些爱，我不要了",
       "releaseYear": 2026,
       "durationMin": 97,
       "lengthSeconds": 5826,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Romance",
         "Drama"
@@ -2791,7 +2664,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2026,
       "durationMin": 69,
       "lengthSeconds": 4130,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Romance",
         "Drama"
@@ -2854,7 +2727,7 @@ window.MOVIES_DATA = {
       "releaseYear": 1991,
       "durationMin": 93,
       "lengthSeconds": 5599,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Martial Arts",
         "Action",
@@ -2888,7 +2761,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 85,
       "lengthSeconds": 5089,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Action",
         "Thriller"
@@ -2919,7 +2792,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2024,
       "durationMin": 95,
       "lengthSeconds": 5692,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Mystery",
         "Horror",
@@ -3053,7 +2926,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 92,
       "lengthSeconds": 5549,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Drama",
         "Romance"
@@ -3115,7 +2988,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2021,
       "durationMin": 88,
       "lengthSeconds": 5298,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Action",
         "Martial Arts",
@@ -3149,7 +3022,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2024,
       "durationMin": 70,
       "lengthSeconds": 4179,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Horror",
         "Mystery",
@@ -3248,7 +3121,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 80,
       "lengthSeconds": 4813,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Martial Arts",
         "Action"
@@ -3279,7 +3152,7 @@ window.MOVIES_DATA = {
       "releaseYear": 1993,
       "durationMin": 98,
       "lengthSeconds": 5852,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Martial Arts",
         "Action",
@@ -3314,7 +3187,7 @@ window.MOVIES_DATA = {
       "releaseYear": 1981,
       "durationMin": 91,
       "lengthSeconds": 5473,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Drama",
         "Thriller",
@@ -3376,44 +3249,12 @@ window.MOVIES_DATA = {
       "likeCount": 657
     },
     {
-      "videoId": "qZNGoyT8PoM",
-      "title": "Felix and the Hidden Treasure",
-      "releaseYear": 2021,
-      "durationMin": 85,
-      "lengthSeconds": 5077,
-      "collection": "english_classic",
-      "genres": [
-        "Animation",
-        "Fantasy"
-      ],
-      "language": "English",
-      "subtitles": "Native English",
-      "director": "Nicola Lemay",
-      "channel": "Shout! Studios",
-      "channelId": "UCpHaAKu74UHvcYCi2g_PvBQ",
-      "uploadDate": "2026-12-08",
-      "embeddable": true,
-      "synopsis": "Convinced his missing fisherman father is still alive, 12-year-old Félix sneaks away while his mother is on vacation to search for him. Joined by a retired sailor and quirky animal companions, he journeys to a mysterious island holding hidden treasure and ancient secrets.",
-      "whyRecommended": "A colorful, imaginative Canadian animated adventure brimming with maritime mystery and heartfelt family spirit.",
-      "aiStatus": "human",
-      "aiReason": "Verified 2021 Canadian animated feature (Félix et le trésor de Morgäa) directed by Nicola Lemay and distributed by Shout! Studios with no AI signals.",
-      "youtubeSyntheticDisclosure": false,
-      "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-22",
-      "sources": [
-        "wikipedia.org",
-        "youtube.com"
-      ],
-      "viewCount": 25044,
-      "likeCount": 214
-    },
-    {
       "videoId": "bGkEYbuMIPo",
       "title": "入府幫世子吵架，宅斗權謀一路開爽",
       "releaseYear": 2026,
       "durationMin": 104,
       "lengthSeconds": 6239,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Animation",
         "Romance",
@@ -3445,7 +3286,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 123,
       "lengthSeconds": 7390,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Fantasy",
         "Action",
@@ -3508,7 +3349,7 @@ window.MOVIES_DATA = {
       "releaseYear": 1979,
       "durationMin": 171,
       "lengthSeconds": 10283,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Martial Arts",
         "Action"
@@ -3574,7 +3415,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 219,
       "lengthSeconds": 13134,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Martial Arts",
         "Action",
@@ -3606,7 +3447,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 136,
       "lengthSeconds": 8139,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Romance",
         "Drama",
@@ -3701,7 +3542,7 @@ window.MOVIES_DATA = {
       "releaseYear": 1974,
       "durationMin": 70,
       "lengthSeconds": 4172,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Action",
         "Martial Arts",
@@ -3735,7 +3576,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2024,
       "durationMin": 80,
       "lengthSeconds": 4816,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Fantasy",
         "Horror",
@@ -3801,7 +3642,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 116,
       "lengthSeconds": 6963,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Animation",
         "Historical",
@@ -4022,7 +3863,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 94,
       "lengthSeconds": 5631,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Fantasy",
         "Action",
@@ -4049,45 +3890,12 @@ window.MOVIES_DATA = {
       "likeCount": 5928
     },
     {
-      "videoId": "FtKpzPDCn80",
-      "title": "The Wild Ride",
-      "releaseYear": 1960,
-      "durationMin": 61,
-      "lengthSeconds": 3652,
-      "collection": "english_classic",
-      "genres": [
-        "Drama",
-        "Thriller"
-      ],
-      "language": "English",
-      "subtitles": "Native English",
-      "director": "Harvey Berman",
-      "channel": "PizzaFlix",
-      "channelId": "UCE34fwgW7kWr7tc7YiOWtRw",
-      "uploadDate": "2026-12-04",
-      "embeddable": true,
-      "synopsis": "A young Jack Nicholson stars as Johnny Varron, a reckless beatnik hot-rodder whose nihilistic thrills escalate into violence and a desperate run from the law. When he abducts his best friend's girlfriend, his rebellious spree speeds toward disaster.",
-      "whyRecommended": "An essential cult curiosity showcasing a fierce, early starring performance by Jack Nicholson in a Roger Corman-backed juvenile delinquent drama.",
-      "aiStatus": "human",
-      "aiReason": "Verified 1960 American independent film directed by Harvey Berman, presented as a classic HD restoration by PizzaFlix with no AI disclosure or upscaling claim.",
-      "youtubeSyntheticDisclosure": false,
-      "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-22",
-      "sources": [
-        "wikipedia.org",
-        "archive.org",
-        "youtube.com"
-      ],
-      "viewCount": 27911,
-      "likeCount": 273
-    },
-    {
       "videoId": "63xU6GZvICo",
       "title": "The Descendant of Wing Chun",
       "releaseYear": 1978,
       "durationMin": 90,
       "lengthSeconds": 5409,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Action",
         "Martial Arts"
@@ -4216,7 +4024,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2021,
       "durationMin": 85,
       "lengthSeconds": 5117,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Action",
         "Martial Arts",
@@ -4283,7 +4091,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2026,
       "durationMin": 87,
       "lengthSeconds": 5233,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Comedy",
         "Drama",
@@ -4346,7 +4154,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 77,
       "lengthSeconds": 4622,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Action",
         "Thriller"
@@ -4377,7 +4185,7 @@ window.MOVIES_DATA = {
       "releaseYear": 1980,
       "durationMin": 94,
       "lengthSeconds": 5622,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Action",
         "Martial Arts",
@@ -4411,7 +4219,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 83,
       "lengthSeconds": 4956,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Action",
         "Thriller",
@@ -4444,7 +4252,7 @@ window.MOVIES_DATA = {
       "releaseYear": 1973,
       "durationMin": 188,
       "lengthSeconds": 11281,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Action",
         "Martial Arts",
@@ -4473,69 +4281,37 @@ window.MOVIES_DATA = {
       "likeCount": 188
     },
     {
-      "videoId": "CZKQAGqhZsM",
-      "title": "Women Placed Above Men",
-      "releaseYear": 1969,
-      "durationMin": 88,
-      "lengthSeconds": 5269,
-      "collection": "asian",
-      "genres": [
-        "Comedy",
-        "Drama"
-      ],
-      "language": "Korean",
-      "subtitles": "Unverified",
-      "director": "Shin Sang-ok",
-      "channel": "한국고전영화 Korean Classic Film",
-      "channelId": "UCvH6u_Qzn5RQdz9W198umDw",
-      "uploadDate": "2026-11-30",
-      "embeddable": true,
-      "synopsis": "A progressive researcher who believes in marital equality encourages his wife to break free from domestic expectations and launch a career as a fashion model. Their modern ideals quickly collide with his conservative, meddling extended family.",
-      "whyRecommended": "A sharp, witty 1969 Korean social comedy by Shin Sang-ok that playfully skewers traditional gender roles and in-law dynamics.",
-      "aiStatus": "human",
-      "aiReason": "Verified 1969 South Korean classic feature film cataloged by KMDB and published by the official Korean Film Archive with no AI signals.",
-      "youtubeSyntheticDisclosure": false,
-      "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-22",
-      "sources": [
-        "kmdb.or.kr",
-        "cine21.com",
-        "youtube.com"
-      ],
-      "viewCount": 25364,
-      "likeCount": 140
-    },
-    {
-      "videoId": "Mm4l2WKocts",
-      "title": "Sunny",
-      "releaseYear": 1930,
-      "durationMin": 79,
-      "lengthSeconds": 4766,
+      "videoId": "Wudh5GG57VY",
+      "title": "24 Hours to Live",
+      "releaseYear": 2017,
+      "durationMin": 92,
+      "lengthSeconds": 5530,
       "collection": "english_classic",
       "genres": [
-        "Comedy",
-        "Romance"
+        "Action",
+        "Thriller",
+        "Sci-Fi"
       ],
       "language": "English",
       "subtitles": "Native English",
-      "director": "William A. Seiter",
-      "channel": "PizzaFlix",
-      "channelId": "UCE34fwgW7kWr7tc7YiOWtRw",
-      "uploadDate": "2026-11-30",
+      "director": "Brian Smrz",
+      "channel": "Boxoffice | ACTION | Full Movies",
+      "channelId": "UCS0kYJ9Q9s-kPYpjm9itw4A",
+      "uploadDate": "2026-11-29",
       "embeddable": true,
-      "synopsis": "Bareback circus rider Sunny Peters stows away on a transatlantic ocean liner to follow the wealthy young man she loves, triggering a string of romantic misunderstandings and marital mix-ups. Adapted from the hit 1925 Broadway show, it preserves stage legend Marilyn Miller's signature musical charm.",
-      "whyRecommended": "A rare early-talkie screen showcase for Broadway sensation Marilyn Miller featuring classic Jerome Kern and Oscar Hammerstein II songs.",
+      "synopsis": "A career assassin (Ethan Hawke) is temporarily resurrected by his former employers after being killed on a mission, leaving him with a 24-hour countdown to uncover a conspiracy and seek redemption.",
+      "whyRecommended": "A brisk, high-concept sci-fi action thriller anchored by Ethan Hawke's committed lead performance and kinetic gun-fu set pieces.",
       "aiStatus": "human",
-      "aiReason": "Verified 1930 First National Pictures studio musical comedy directed by William A. Seiter with no AI signals.",
+      "aiReason": "Confirmed 2017 human-made live-action feature (24 Hours to Live) starring Ethan Hawke and directed by Brian Smrz, uploaded by the Boxoffice licensed movie channel under an alternate title with no AI generation signals.",
       "youtubeSyntheticDisclosure": false,
-      "addedAt": "2026-12-13",
+      "viewCount": 866707,
+      "likeCount": 2919,
+      "addedAt": "2026-12-22",
       "lastChecked": "2026-12-22",
       "sources": [
-        "wikipedia.org",
-        "youtube.com"
-      ],
-      "viewCount": 19729,
-      "likeCount": 296
+        "youtube.com",
+        "imdb.com"
+      ]
     },
     {
       "videoId": "i0C0uYHD0Ek",
@@ -4606,7 +4382,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 67,
       "lengthSeconds": 4005,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Action",
         "Martial Arts",
@@ -4632,38 +4408,6 @@ window.MOVIES_DATA = {
       ],
       "viewCount": 70082,
       "likeCount": 210
-    },
-    {
-      "videoId": "HT2ygV5_zzo",
-      "title": "Codename J: Season 2",
-      "releaseYear": 2026,
-      "durationMin": 65,
-      "lengthSeconds": 3894,
-      "collection": "asian",
-      "genres": [
-        "Action",
-        "Thriller",
-        "Drama"
-      ],
-      "language": "Korean",
-      "subtitles": "English subs",
-      "director": "",
-      "channel": "MoistenAI",
-      "channelId": "UCSudvLWMmjwcxCjkyEACTcA",
-      "uploadDate": "2026-11-27",
-      "embeddable": true,
-      "synopsis": "The complete second-season feature compilation of MOISTEN.FILM's original Korean AI drama series Codename J, following a high-stakes espionage and thriller narrative.",
-      "whyRecommended": "A sleek, feature-length Korean AI-generated thriller drama compilation with multi-language captions.",
-      "aiStatus": "ai_generated",
-      "aiReason": "Explicitly disclosed in both Korean and English in the description ('This video was created using AI') and tagged #AI드라마 on the MoistenAI channel.",
-      "youtubeSyntheticDisclosure": false,
-      "viewCount": 174134,
-      "likeCount": 795,
-      "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-22",
-      "sources": [
-        "youtube.com"
-      ]
     },
     {
       "videoId": "r0HRn1bJ2hA",
@@ -4735,7 +4479,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 103,
       "lengthSeconds": 6154,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Action",
         "Martial Arts",
@@ -4862,44 +4606,12 @@ window.MOVIES_DATA = {
       ]
     },
     {
-      "videoId": "eMU3MdLc6yc",
-      "title": "Kiss and Steal (키스 앤 스틸)",
-      "releaseYear": 2026,
-      "durationMin": 64,
-      "lengthSeconds": 3862,
-      "collection": "asian",
-      "genres": [
-        "Action",
-        "Fantasy",
-        "Thriller"
-      ],
-      "language": "Korean",
-      "subtitles": "Unverified",
-      "director": "",
-      "channel": "도파민픽처스",
-      "channelId": "UCzqUNwHSP0ncc-lTcv-Kv6g",
-      "uploadDate": "2026-11-24",
-      "embeddable": true,
-      "synopsis": "Ha-rin, a thief who can steal anyone's superpowers for a day with a kiss, steals the mysterious Box 13 and collides with Do-yoon, the only enforcement agent immune to her ability.",
-      "whyRecommended": "A cohesive 64-minute Korean AI-generated superpower action anthology with a clever high-concept premise and complete season arc.",
-      "aiStatus": "ai_generated",
-      "aiReason": "Explicitly tagged as #AI드라마, #aivideo, and #aidrama by channel 도파민픽처스 as an AI-generated Korean drama compilation.",
-      "youtubeSyntheticDisclosure": false,
-      "viewCount": 518612,
-      "likeCount": 2908,
-      "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-22",
-      "sources": [
-        "youtube.com"
-      ]
-    },
-    {
       "videoId": "t26rAtiCAG0",
       "title": "昔日俊俏少年變糟老頭，恢復真身驚艷全場",
       "releaseYear": 2026,
       "durationMin": 101,
       "lengthSeconds": 6050,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Fantasy",
         "Action",
@@ -4963,7 +4675,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2026,
       "durationMin": 146,
       "lengthSeconds": 8781,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Fantasy",
         "Action",
@@ -4995,7 +4707,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2026,
       "durationMin": 127,
       "lengthSeconds": 7598,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Animation",
         "Fantasy",
@@ -5058,7 +4770,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 84,
       "lengthSeconds": 5045,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Sci-Fi",
         "Action"
@@ -5089,7 +4801,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 66,
       "lengthSeconds": 3975,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Action",
         "Martial Arts",
@@ -5116,46 +4828,12 @@ window.MOVIES_DATA = {
       ]
     },
     {
-      "videoId": "XWNPtLdKYhA",
-      "title": "Urusei Yatsura: Only You",
-      "releaseYear": 1983,
-      "durationMin": 104,
-      "lengthSeconds": 6229,
-      "collection": "asian",
-      "genres": [
-        "Animation",
-        "Sci-Fi",
-        "Comedy"
-      ],
-      "language": "English (dubbed from Japanese)",
-      "subtitles": "English dub",
-      "director": "Mamoru Oshii",
-      "channel": "Midnight Pulp",
-      "channelId": "UCkL074VkFaNIJuhRa7TUEEQ",
-      "uploadDate": "2026-11-21",
-      "embeddable": true,
-      "synopsis": "Chaos erupts in Tomobiki Town when alien Princess Elle arrives to claim perennial lecher Ataru Moroboshi as her groom due to a childhood game of shadow-tag. Furious alien sweetheart Lum and the eccentric locals launch a wild intergalactic chase to crash the royal wedding.",
-      "whyRecommended": "Mamoru Oshii's theatrical feature debut is a joyful, kinetic 1980s sci-fi anime comedy bursting with surreal visual gags.",
-      "aiStatus": "human",
-      "aiReason": "Verified 1983 hand-drawn Japanese theatrical anime film directed by Mamoru Oshii with no synthetic or AI indicators.",
-      "youtubeSyntheticDisclosure": false,
-      "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-22",
-      "sources": [
-        "wikipedia.org",
-        "animenewsnetwork.com",
-        "youtube.com"
-      ],
-      "viewCount": 62135,
-      "likeCount": 1080
-    },
-    {
       "videoId": "_Nb054uueag",
       "title": "穿越武俠，系統逼我相親",
       "releaseYear": 2026,
       "durationMin": 74,
       "lengthSeconds": 4438,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Martial Arts",
         "Comedy",
@@ -5220,7 +4898,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2026,
       "durationMin": 101,
       "lengthSeconds": 6052,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Drama",
         "Mystery"
@@ -5251,7 +4929,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 104,
       "lengthSeconds": 6248,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Fantasy",
         "Horror",
@@ -5309,46 +4987,12 @@ window.MOVIES_DATA = {
       ]
     },
     {
-      "videoId": "vnlp4FO__no",
-      "title": "The Last Witness",
-      "releaseYear": 1980,
-      "durationMin": 155,
-      "lengthSeconds": 9290,
-      "collection": "asian",
-      "genres": [
-        "Mystery",
-        "Noir",
-        "Drama"
-      ],
-      "language": "Korean",
-      "subtitles": "English subs",
-      "director": "Lee Doo-yong",
-      "channel": "한국고전영화 Korean Classic Film",
-      "channelId": "UCvH6u_Qzn5RQdz9W198umDw",
-      "uploadDate": "2026-11-18",
-      "embeddable": true,
-      "synopsis": "Investigating the murder of a brewery owner, determined detective Oh Byung-ho uncovers a sprawling web of betrayal, trauma, and buried secrets stretching back to the Korean War. As he tracks down the elusive witnesses, the inquiry exposes the deep historical scars left by ideological violence.",
-      "whyRecommended": "Widely acclaimed as Lee Doo-yong's masterwork, this 155-minute restored version restores a landmark Korean neo-noir mystery to its full glory.",
-      "aiStatus": "human",
-      "aiReason": "Verified 1980 South Korean classic directed by Lee Doo-yong and presented via the Korean Film Archive's 4K archival restoration with no AI signals.",
-      "youtubeSyntheticDisclosure": false,
-      "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-22",
-      "sources": [
-        "kmdb.or.kr",
-        "koreanfilm.org",
-        "youtube.com"
-      ],
-      "viewCount": 52000,
-      "likeCount": 227
-    },
-    {
       "videoId": "Kq9uGQjqnoU",
       "title": "一紙親子鑑定揭開全家秘密",
       "releaseYear": null,
       "durationMin": 53,
       "lengthSeconds": 3168,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Drama",
         "Mystery"
@@ -5476,7 +5120,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2026,
       "durationMin": 82,
       "lengthSeconds": 4900,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Fantasy",
         "Mystery",
@@ -5508,7 +5152,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2021,
       "durationMin": 75,
       "lengthSeconds": 4511,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Sci-Fi",
         "Action"
@@ -5607,7 +5251,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 93,
       "lengthSeconds": 5581,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Drama",
         "Animation"
@@ -5761,37 +5405,6 @@ window.MOVIES_DATA = {
       "likeCount": 535
     },
     {
-      "videoId": "oOCyZrnlkoo",
-      "title": "구원의 소년 (Boy of Salvation)",
-      "releaseYear": 2026,
-      "durationMin": 83,
-      "lengthSeconds": 4986,
-      "collection": "asian",
-      "genres": [
-        "Romance",
-        "Drama"
-      ],
-      "language": "Korean",
-      "subtitles": "Unverified",
-      "director": "",
-      "channel": "lobeCAT studio",
-      "channelId": "UCDCHAkkqniwNX_pFLcARyzw",
-      "uploadDate": "2026-11-10",
-      "embeddable": true,
-      "synopsis": "Woo Jae-ha transfers from Seoul hoping to study quietly until graduation, but a run-in with the school's top troublemaker draws the two opposite boys into a tender coming-of-age romance.",
-      "whyRecommended": "A feature-length Korean AI-generated youth BL romance compilation demonstrating serialized character-driven AI drama storytelling.",
-      "aiStatus": "ai_generated",
-      "aiReason": "Both the title and description explicitly state that this 83-minute compilation is a 100% AI-generated Korean BL web drama ('100% AI 드라마').",
-      "youtubeSyntheticDisclosure": false,
-      "viewCount": 898666,
-      "likeCount": 11810,
-      "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-22",
-      "sources": [
-        "youtube.com"
-      ]
-    },
-    {
       "videoId": "RajTXbes_LE",
       "title": "The Gloom",
       "releaseYear": 2026,
@@ -5924,7 +5537,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2026,
       "durationMin": 348,
       "lengthSeconds": 20875,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Fantasy",
         "Action",
@@ -5956,7 +5569,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 90,
       "lengthSeconds": 5400,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Sci-Fi",
         "Action"
@@ -5987,7 +5600,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2026,
       "durationMin": 87,
       "lengthSeconds": 5245,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Drama",
         "Romance"
@@ -6019,7 +5632,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 138,
       "lengthSeconds": 8273,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Romance",
         "Drama"
@@ -6050,7 +5663,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 132,
       "lengthSeconds": 7934,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Romance",
         "Drama"
@@ -6081,7 +5694,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2026,
       "durationMin": 60,
       "lengthSeconds": 3600,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Drama",
         "Fantasy"
@@ -6396,7 +6009,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 304,
       "lengthSeconds": 18240,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Romance",
         "Drama",
@@ -6463,7 +6076,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 52,
       "lengthSeconds": 3143,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Drama",
         "Romance"
@@ -6494,7 +6107,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 121,
       "lengthSeconds": 7248,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Fantasy",
         "Romance",
@@ -6526,7 +6139,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 83,
       "lengthSeconds": 4997,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Drama",
         "Comedy",
@@ -6647,37 +6260,37 @@ window.MOVIES_DATA = {
       ]
     },
     {
-      "videoId": "2H9nilHwmLQ",
-      "title": "The Three Hen-pecked Generations",
-      "releaseYear": 1967,
-      "durationMin": 104,
-      "lengthSeconds": 6255,
-      "collection": "asian",
+      "videoId": "evYbogbs7JY",
+      "title": "New Dragon Gate Inn (新龙门客栈)",
+      "releaseYear": 1992,
+      "durationMin": 98,
+      "lengthSeconds": 5898,
+      "collection": "chinese",
       "genres": [
-        "Comedy",
-        "Drama"
+        "Martial Arts",
+        "Action",
+        "Historical"
       ],
-      "language": "Korean",
+      "language": "Mandarin",
       "subtitles": "English subs",
-      "director": "Yu Hyun-mok",
-      "channel": "한국고전영화 Korean Classic Film",
-      "channelId": "UCvH6u_Qzn5RQdz9W198umDw",
+      "director": "Raymond Lee",
+      "channel": "电影大剧院 Movie Theater",
+      "channelId": "UCnXAVNOIqCMqgN9yHwSfXdQ",
       "uploadDate": "2026-10-26",
       "embeddable": true,
-      "synopsis": "In a household where three generations of husbands are thoroughly dominated by their strong-willed wives, the matriarch trains her new granddaughter-in-law in the family tradition. Frustrated by the domestic pecking order, the men stumble into romantic misadventures and comic rebellions.",
-      "whyRecommended": "A lively social satire from Korean cinema master Yu Hyun-mok, starring golden-age icon Shin Seong-il in a crisp 4K archival transfer.",
+      "synopsis": "During the Ming Dynasty, a righteous swordsman (Tony Leung Ka-fai) and a rebel heroine (Brigitte Lin) shelter loyalist orphans at a remote desert inn run by a cunning proprietress (Maggie Cheung) while ruthless imperial eunuch forces led by Donnie Yen close in.",
+      "whyRecommended": "Produced by Tsui Hark, this landmark wuxia masterpiece blends sweeping desert cinematography, taut inn-bound intrigue, and unforgettable performances from an all-star Hong Kong cast.",
       "aiStatus": "human",
-      "aiReason": "Verified 1967 South Korean classic directed by Yu Hyun-mok and preserved in 4K by the Korean Film Archive with no AI signals.",
+      "aiReason": "Confirmed 1992 human-made Hong Kong wuxia classic directed by Raymond Lee and officially uploaded by CCTV6 Movie Theater with no AI disclosure or generation signals.",
       "youtubeSyntheticDisclosure": false,
-      "addedAt": "2026-12-13",
+      "viewCount": 338571,
+      "likeCount": 1033,
+      "addedAt": "2026-12-22",
       "lastChecked": "2026-12-22",
       "sources": [
-        "kmdb.or.kr",
-        "koreafilm.or.kr",
-        "youtube.com"
-      ],
-      "viewCount": 18232,
-      "likeCount": 147
+        "youtube.com",
+        "imdb.com"
+      ]
     },
     {
       "videoId": "mzHsEll-Fxo",
@@ -6805,38 +6418,6 @@ window.MOVIES_DATA = {
       "likeCount": 7591
     },
     {
-      "videoId": "Q1oRbiamoas",
-      "title": "비인경: 한국 요괴 배틀 (Korean Monster Chronicles)",
-      "releaseYear": 2026,
-      "durationMin": 60,
-      "lengthSeconds": 3609,
-      "collection": "asian",
-      "genres": [
-        "Fantasy",
-        "Action",
-        "Horror"
-      ],
-      "language": "Korean",
-      "subtitles": "Unverified",
-      "director": "",
-      "channel": "MONSTERDOG 몬스터독 [cinema]",
-      "channelId": "UCsuuAl_6NmtY38I3H_kNjzw",
-      "uploadDate": "2026-10-23",
-      "embeddable": true,
-      "synopsis": "This nine-episode compilation pits legendary monsters from Joseon folklore and historical texts—including the gumiho, jangsanbeom, dokkaebi, imugi, and yeongno—against one another in dark, live-action-style cinematic showdowns.",
-      "whyRecommended": "A visually striking AI-generated dark fantasy anthology that brings rarely depicted Korean mythological monsters to life in escalating battles.",
-      "aiStatus": "ai_generated",
-      "aiReason": "Produced by MONSTERDOG [cinema], which uses generative AI tools to create the live-action-style cinematic visuals and sound for its Korean folklore monster-battle anthology series.",
-      "youtubeSyntheticDisclosure": false,
-      "viewCount": 1110784,
-      "likeCount": 4672,
-      "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-22",
-      "sources": [
-        "youtube.com"
-      ]
-    },
-    {
       "videoId": "3sSi66SA1Ko",
       "title": "Force of Evil",
       "releaseYear": 1948,
@@ -6874,7 +6455,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 122,
       "lengthSeconds": 7308,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Historical",
         "Comedy",
@@ -6932,44 +6513,12 @@ window.MOVIES_DATA = {
       "likeCount": 14950
     },
     {
-      "videoId": "hx5YrmPbcCA",
-      "title": "킥의 여신 (Goddess of the Kick)",
-      "releaseYear": 2026,
-      "durationMin": 53,
-      "lengthSeconds": 3198,
-      "collection": "asian",
-      "genres": [
-        "Action",
-        "Drama",
-        "Martial Arts"
-      ],
-      "language": "Korean",
-      "subtitles": "English & Korean subs",
-      "director": "",
-      "channel": "AI영화극장",
-      "channelId": "UCV1o4bEeVZSTusf8CLBMUlg",
-      "uploadDate": "2026-10-20",
-      "embeddable": true,
-      "synopsis": "Working quietly at a small Gangnam gas station, a former Korean national kickboxing champion teams up with her boxer and judoka allies to dismantle a menacing crime syndicate and uncover a sweeping redevelopment conspiracy.",
-      "whyRecommended": "A brisk Korean AI action-drama compilation delivering crowd-pleasing 'hidden martial arts master' street justice with English and Korean subtitles.",
-      "aiStatus": "ai_generated",
-      "aiReason": "Explicitly labeled as an AI drama ('AI 드라마') and published by the dedicated Korean AI cinema channel AI영화극장.",
-      "youtubeSyntheticDisclosure": false,
-      "viewCount": 711159,
-      "likeCount": 5348,
-      "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-22",
-      "sources": [
-        "youtube.com"
-      ]
-    },
-    {
       "videoId": "ITV2Oz6VzoA",
       "title": "I'm 18, My Daughter Is 19 (我今年18，女儿19)",
       "releaseYear": 2026,
       "durationMin": 162,
       "lengthSeconds": 9732,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Animation",
         "Comedy",
@@ -7059,38 +6608,6 @@ window.MOVIES_DATA = {
       "likeCount": 862
     },
     {
-      "videoId": "5dJ3j1_mk-Q",
-      "title": "오늘 결혼한 남편의 비밀 (Secret of the Husband I Married Today)",
-      "releaseYear": 2026,
-      "durationMin": 99,
-      "lengthSeconds": 5927,
-      "collection": "asian",
-      "genres": [
-        "Romance",
-        "Mystery",
-        "Drama"
-      ],
-      "language": "Korean",
-      "subtitles": "Unverified",
-      "director": "",
-      "channel": "에이아이드라마",
-      "channelId": "UCsLNgBA1QPWgjhaQZ0PKkfw",
-      "uploadDate": "2026-10-16",
-      "embeddable": false,
-      "synopsis": "After impulsively marrying a man she met on a blind date, Yoon Seo-a begins uncovering suspicious family secrets and hidden truths about her seemingly ordinary husband's real identity.",
-      "whyRecommended": "A bingeable 50-episode Korean AI romance-mystery compilation blending newlywed intrigue with domestic twists.",
-      "aiStatus": "ai_generated",
-      "aiReason": "Published by channel 에이아이드라마 (AI Drama) with an explicit description disclosure stating the drama was created using AI.",
-      "youtubeSyntheticDisclosure": false,
-      "viewCount": 2015620,
-      "likeCount": 6956,
-      "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-22",
-      "sources": [
-        "youtube.com"
-      ]
-    },
-    {
       "videoId": "_VqQezjbLes",
       "title": "Age of Dragons",
       "releaseYear": 2026,
@@ -7127,7 +6644,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2026,
       "durationMin": 84,
       "lengthSeconds": 5016,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Fantasy",
         "Sci-Fi",
@@ -7152,38 +6669,6 @@ window.MOVIES_DATA = {
       ],
       "viewCount": 623099,
       "likeCount": 6287
-    },
-    {
-      "videoId": "v0yjUluwhAY",
-      "title": "Good Teacher (굿티처)",
-      "releaseYear": 2026,
-      "durationMin": 56,
-      "lengthSeconds": 3384,
-      "collection": "asian",
-      "genres": [
-        "Action",
-        "Drama",
-        "Mystery"
-      ],
-      "language": "Korean",
-      "subtitles": "Unverified",
-      "director": "",
-      "channel": "굿씬 스튜디오 | GOODSCENE STUDIO",
-      "channelId": "UC_xkGUhNamZ2yKXZgow4D7w",
-      "uploadDate": "2026-10-15",
-      "embeddable": true,
-      "synopsis": "When a violent high school abandons its students, former national-team Taekwondo athlete Seo I-su steps in as a new teacher determined to protect them. As she confronts bullies with martial arts, she uncovers erased CCTV footage and a dark conspiracy inside the school.",
-      "whyRecommended": "A punchy complete-season Korean AI action drama blending Taekwondo school battles with an investigative mystery.",
-      "aiStatus": "ai_generated",
-      "aiReason": "Explicitly labeled '[AI 숏폼드라마]' in the title and 'AI 학원 액션 숏폼 드라마' in the description by GOODSCENE STUDIO.",
-      "youtubeSyntheticDisclosure": false,
-      "viewCount": 212482,
-      "likeCount": 533,
-      "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-22",
-      "sources": [
-        "youtube.com"
-      ]
     },
     {
       "videoId": "_IVr26gU22s",
@@ -7222,7 +6707,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2026,
       "durationMin": 74,
       "lengthSeconds": 4411,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Drama"
       ],
@@ -7245,38 +6730,6 @@ window.MOVIES_DATA = {
       "sources": [
         "youtube.com"
       ]
-    },
-    {
-      "videoId": "RAKurHIdWD4",
-      "title": "Downfall",
-      "releaseYear": 1997,
-      "durationMin": 107,
-      "lengthSeconds": 6422,
-      "collection": "asian",
-      "genres": [
-        "Drama"
-      ],
-      "language": "Korean",
-      "subtitles": "English subs",
-      "director": "Im Kwon-taek",
-      "channel": "한국고전영화 Korean Classic Film",
-      "channelId": "UCvH6u_Qzn5RQdz9W198umDw",
-      "uploadDate": "2026-10-13",
-      "embeddable": true,
-      "synopsis": "Set against South Korea's rapidly changing red-light districts from the 1970s onward, 17-year-old Young-eun is trapped in the violent, exploitative world of sex work. Across decades of hardship and fleeting tenderness, the film traces her endurance and the grim social history surrounding her.",
-      "whyRecommended": "An unflinching work of Korean social realism from legendary director Im Kwon-taek, anchored by Shin Eun-kyung's award-winning performance.",
-      "aiStatus": "human",
-      "aiReason": "Verified 1997 South Korean feature directed by Im Kwon-taek and officially preserved by the Korean Film Archive with no AI signals.",
-      "youtubeSyntheticDisclosure": false,
-      "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-22",
-      "sources": [
-        "kmdb.or.kr",
-        "wikipedia.org",
-        "youtube.com"
-      ],
-      "viewCount": 5990822,
-      "likeCount": 28620
     },
     {
       "videoId": "AgoBRA84LWY",
@@ -7411,7 +6864,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 78,
       "lengthSeconds": 4671,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Drama",
         "Romance"
@@ -7443,7 +6896,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 77,
       "lengthSeconds": 4616,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Drama",
         "Comedy"
@@ -7474,7 +6927,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 131,
       "lengthSeconds": 7848,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Historical",
         "Romance",
@@ -7568,7 +7021,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 57,
       "lengthSeconds": 3437,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Romance",
         "Drama"
@@ -7594,44 +7047,12 @@ window.MOVIES_DATA = {
       ]
     },
     {
-      "videoId": "sFw17ZPE42A",
-      "title": "낙하 707: 리부트 시즌 2 (FALL 707: REBOOT Season 2)",
-      "releaseYear": 2026,
-      "durationMin": 66,
-      "lengthSeconds": 3977,
-      "collection": "asian",
-      "genres": [
-        "Action",
-        "Fantasy",
-        "Historical"
-      ],
-      "language": "Korean",
-      "subtitles": "Unverified",
-      "director": "",
-      "channel": "DRA9ON CINEMA(드래곤시네마)",
-      "channelId": "UCEZSQzQw7lIy2DBbojztyqg",
-      "uploadDate": "2026-10-06",
-      "embeddable": true,
-      "synopsis": "Searching for her missing 707 special forces squadmates amidst dark supernatural forces in Joseon, Captain Min Seo-a is forced to fight back when her returned comrades turn against her.",
-      "whyRecommended": "A distinctive Korean AI military-fantasy mashup pairing modern special-ops action with dark historical folklore.",
-      "aiStatus": "ai_generated",
-      "aiReason": "Description explicitly identifies the release as an original AI military fantasy drama ('오리지널 AI 밀리터리 판타지 드라마') compiled into a single feature.",
-      "youtubeSyntheticDisclosure": false,
-      "viewCount": 2132254,
-      "likeCount": 6655,
-      "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-22",
-      "sources": [
-        "youtube.com"
-      ]
-    },
-    {
       "videoId": "5YRVB6oZs64",
       "title": "《外婆》 (Grandma)",
       "releaseYear": null,
       "durationMin": 131,
       "lengthSeconds": 7848,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Drama",
         "Animation"
@@ -7727,7 +7148,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 108,
       "lengthSeconds": 6460,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Fantasy",
         "Drama",
@@ -7760,7 +7181,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 72,
       "lengthSeconds": 4302,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Drama",
         "Animation"
@@ -7792,7 +7213,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2021,
       "durationMin": 72,
       "lengthSeconds": 4340,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Sci-Fi",
         "Action"
@@ -7819,37 +7240,35 @@ window.MOVIES_DATA = {
       ]
     },
     {
-      "videoId": "oftIJ_o1qeE",
-      "title": "Obuja",
-      "releaseYear": 1958,
-      "durationMin": 108,
-      "lengthSeconds": 6504,
-      "collection": "asian",
+      "videoId": "aozJmnAFG_0",
+      "title": "Kepler: The Reclamation",
+      "releaseYear": 2026,
+      "durationMin": 83,
+      "lengthSeconds": 4951,
+      "collection": "ai_cinema",
       "genres": [
-        "Comedy",
-        "Romance",
-        "Drama"
+        "Sci-Fi",
+        "Action"
       ],
-      "language": "Korean",
-      "subtitles": "English subs",
-      "director": "Gwon Yeong-sun",
-      "channel": "한국고전영화 Korean Classic Film",
-      "channelId": "UCvH6u_Qzn5RQdz9W198umDw",
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "",
+      "channel": "Stellar Cinema",
+      "channelId": "UCdgZlLka1o3c2bkdHDDdZpQ",
       "uploadDate": "2026-09-28",
       "embeddable": true,
-      "synopsis": "A cheerful widower father and his four sons—named Yeong, Ung, Ho, and Geol—live harmoniously together until each brother falls in love one by one. Their parallel courtships and comic misunderstandings build toward a celebratory joint wedding.",
-      "whyRecommended": "A charming 1950s Korean family comedy showcasing classic comic ensemble legends Kim Hee-kap and Koo Bong-seo in an official 4K archive transfer.",
-      "aiStatus": "human",
-      "aiReason": "Verified 1958 South Korean classic directed by Gwon Yeong-sun and scanned in 4K by the Korean Film Archive with original print wear intact and no AI signals.",
+      "synopsis": "As Earth's fleet launches an annihilation assault on Kepler, a solitary Orbital Titan stands in defense while survivors Ellie and Saevra battle to protect the last cryo-sleepers. Amid the invasion, fleet defector Vance uncovers a 50,000-year-old secret tied to Earth's own fate.",
+      "whyRecommended": "A full-length AI-generated space-war sci-fi sequel combining large-scale orbital combat with deep-space conspiracy lore.",
+      "aiStatus": "ai_generated",
+      "aiReason": "Explicitly labeled as an 'AI Sci-Fi' full movie in the title and matched to AI-film metadata on Stellar Cinema.",
       "youtubeSyntheticDisclosure": false,
-      "addedAt": "2026-12-13",
+      "viewCount": 8983,
+      "likeCount": 44,
+      "addedAt": "2026-12-22",
       "lastChecked": "2026-12-22",
       "sources": [
-        "kmdb.or.kr",
         "youtube.com"
-      ],
-      "viewCount": 62451,
-      "likeCount": 196
+      ]
     },
     {
       "videoId": "49lSvhULtHM",
@@ -7857,7 +7276,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 677,
       "lengthSeconds": 40641,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Romance",
         "Drama",
@@ -7885,43 +7304,12 @@ window.MOVIES_DATA = {
       "likeCount": 1468
     },
     {
-      "videoId": "A9_lbI79KkI",
-      "title": "The School Bully Thinks She's an Easy Target, Unaware She's a Wealthy Heiress",
-      "releaseYear": null,
-      "durationMin": 97,
-      "lengthSeconds": 5806,
-      "collection": "asian",
-      "genres": [
-        "Drama",
-        "Romance"
-      ],
-      "language": "English",
-      "subtitles": "English subs",
-      "director": "",
-      "channel": "Lyra Drama",
-      "channelId": "UC1ipMaWHpCCkwr_IRL-IURQ",
-      "uploadDate": "2026-09-26",
-      "embeddable": true,
-      "synopsis": "Targeted and underestimated by cruel school bullies who believe she is powerless, a low-profile young woman conceals her status as a wealthy heiress until the moment she turns the tables on her tormentors.",
-      "whyRecommended": "A bingeable feature-length vertical short-drama compilation delivering classic hidden-heiress payback and melodramatic twists.",
-      "aiStatus": "unknown",
-      "aiReason": "Uploaded as a 97-minute compiled vertical short drama on Lyra Drama with a licensed-content disclaimer and #EngSub/#Engdub tags, but without verifiable cast or production credits to confirm whether it is live-action or AI-assisted/AI-generated.",
-      "youtubeSyntheticDisclosure": false,
-      "viewCount": 3241669,
-      "likeCount": 22548,
-      "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-22",
-      "sources": [
-        "youtube.com"
-      ]
-    },
-    {
       "videoId": "DsFKvHuo-5Q",
       "title": "《月亮知我心》 (The Moon Knows My Heart)",
       "releaseYear": null,
       "durationMin": 174,
       "lengthSeconds": 10424,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Fantasy",
         "Romance",
@@ -7953,7 +7341,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 103,
       "lengthSeconds": 6166,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Romance",
         "Fantasy",
@@ -7985,7 +7373,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 87,
       "lengthSeconds": 5191,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Action",
         "Martial Arts"
@@ -8080,7 +7468,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 433,
       "lengthSeconds": 25976,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Animation",
         "Fantasy",
@@ -8138,6 +7526,38 @@ window.MOVIES_DATA = {
       "likeCount": 8129
     },
     {
+      "videoId": "60uELu2HoQY",
+      "title": "Deserted",
+      "releaseYear": 2016,
+      "durationMin": 96,
+      "lengthSeconds": 5767,
+      "collection": "english_classic",
+      "genres": [
+        "Thriller",
+        "Drama"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "Ashley Avis",
+      "channel": "Femme Fatales",
+      "channelId": "UCNR3zG7qFaoenEzCovQYMoA",
+      "uploadDate": "2026-09-18",
+      "embeddable": true,
+      "synopsis": "After her release from prison, a young woman joins her brother and friends on a road trip to Death Valley instead of returning home. When the group becomes hopelessly stranded in the unforgiving desert, they must fight the elements and rising paranoia to survive.",
+      "whyRecommended": "A taut indie survival thriller led by Mischa Barton with stark Death Valley cinematography and escalating psychological tension.",
+      "aiStatus": "human",
+      "aiReason": "Verified 2016 live-action American indie thriller directed by Ashley Avis and starring Mischa Barton, with no AI-generation signals.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 720218,
+      "likeCount": 3000,
+      "addedAt": "2026-12-22",
+      "lastChecked": "2026-12-22",
+      "sources": [
+        "youtube.com",
+        "imdb.com"
+      ]
+    },
+    {
       "videoId": "MDCgd1iMx1Q",
       "title": "Django the Bastard",
       "releaseYear": 1969,
@@ -8176,7 +7596,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2026,
       "durationMin": 85,
       "lengthSeconds": 5114,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Drama",
         "Romance"
@@ -8207,7 +7627,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 157,
       "lengthSeconds": 9417,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Romance",
         "Comedy",
@@ -8240,7 +7660,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 93,
       "lengthSeconds": 5581,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Historical",
         "Romance",
@@ -8299,41 +7719,6 @@ window.MOVIES_DATA = {
       ]
     },
     {
-      "videoId": "_1qpiMzEvrA",
-      "title": "The Gingko Bed",
-      "releaseYear": 1996,
-      "durationMin": 88,
-      "lengthSeconds": 5272,
-      "collection": "asian",
-      "genres": [
-        "Fantasy",
-        "Romance",
-        "Horror"
-      ],
-      "language": "Korean",
-      "subtitles": "English subs",
-      "director": "Kang Je-gyu",
-      "channel": "한국고전영화 Korean Classic Film",
-      "channelId": "UCvH6u_Qzn5RQdz9W198umDw",
-      "uploadDate": "2026-09-15",
-      "embeddable": true,
-      "synopsis": "A college art instructor acquires an antique wooden bed carved from an ancient gingko tree, awakening a thousand-year-old love triangle involving a princess's trapped spirit and a vengeful general.",
-      "whyRecommended": "Kang Je-gyu's landmark 1996 fantasy-romance blockbuster blends supernatural folklore with pioneering Korean visual effects in a crisp 4K archive restoration.",
-      "aiStatus": "human",
-      "aiReason": "Verified 1996 South Korean studio feature directed by Kang Je-gyu, presented via the Korean Film Archive's traditional 4K archival restoration with no AI disclosure.",
-      "youtubeSyntheticDisclosure": false,
-      "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-22",
-      "sources": [
-        "kmdb.or.kr",
-        "wikipedia.org",
-        "koreanfilm.or.kr",
-        "youtube.com"
-      ],
-      "viewCount": 96438,
-      "likeCount": 552
-    },
-    {
       "videoId": "lmN8EQ4GqoA",
       "title": "The Goatman",
       "releaseYear": 2023,
@@ -8372,7 +7757,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 196,
       "lengthSeconds": 11750,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Historical",
         "Romance",
@@ -8469,7 +7854,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 88,
       "lengthSeconds": 5284,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Action",
         "Martial Arts"
@@ -8500,7 +7885,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 87,
       "lengthSeconds": 5200,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Fantasy",
         "Comedy",
@@ -8520,36 +7905,6 @@ window.MOVIES_DATA = {
       "youtubeSyntheticDisclosure": false,
       "viewCount": 46230,
       "likeCount": 138,
-      "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-22",
-      "sources": [
-        "youtube.com"
-      ]
-    },
-    {
-      "videoId": "aRwug4G8JjI",
-      "title": "Perfect Days",
-      "releaseYear": 2023,
-      "durationMin": 125,
-      "lengthSeconds": 7472,
-      "collection": "asian",
-      "genres": [
-        "Drama"
-      ],
-      "language": "Japanese",
-      "subtitles": "Unverified",
-      "director": "Wim Wenders",
-      "channel": "Nakli",
-      "channelId": "UChrzvOUt8EbpUVzSvwCO21Q",
-      "uploadDate": "2026-09-08",
-      "embeddable": true,
-      "synopsis": "Hirayama, a quiet Tokyo public toilet cleaner, finds deep contentment in his simple daily routine of work, cassette tapes, paperback books, and photographing trees. A series of unexpected encounters gradually reveals glimpses of his past and the quiet beauty of ordinary life.",
-      "whyRecommended": "Wim Wenders's critically acclaimed, meditative Japanese drama anchored by Koji Yakusho's unforgettable performance.",
-      "aiStatus": "human",
-      "aiReason": "Verified 2023 acclaimed human-made feature film directed by Wim Wenders and starring Koji Yakusho.",
-      "youtubeSyntheticDisclosure": false,
-      "viewCount": 211304,
-      "likeCount": 4281,
       "addedAt": "2026-12-22",
       "lastChecked": "2026-12-22",
       "sources": [
@@ -8627,7 +7982,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 84,
       "lengthSeconds": 5052,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Drama",
         "Comedy"
@@ -8718,37 +8073,35 @@ window.MOVIES_DATA = {
       "likeCount": 7609
     },
     {
-      "videoId": "1hvYZXU5GGI",
-      "title": "Ah! Baekbeom Kim Ku",
-      "releaseYear": 1960,
-      "durationMin": 144,
-      "lengthSeconds": 8618,
-      "collection": "asian",
+      "videoId": "KYe8cFtkqFw",
+      "title": "唯有夕顏入夢來",
+      "releaseYear": 2026,
+      "durationMin": 125,
+      "lengthSeconds": 7511,
+      "collection": "chinese",
       "genres": [
-        "Historical",
-        "Drama"
+        "Drama",
+        "Romance"
       ],
-      "language": "Korean",
-      "subtitles": "English subs",
-      "director": "Jeon Chang-keun",
-      "channel": "한국고전영화 Korean Classic Film",
-      "channelId": "UCvH6u_Qzn5RQdz9W198umDw",
-      "uploadDate": "2026-08-31",
+      "language": "Mandarin",
+      "subtitles": "Unverified",
+      "director": "",
+      "channel": "星漫劇場",
+      "channelId": "UCv9er7jRiHnDO7mNcTsfQmQ",
+      "uploadDate": "2026-08-29",
       "embeddable": true,
-      "synopsis": "Based on his autobiography, this biographical epic chronicles independence leader Kim Ku's struggle against Japanese colonial rule from the Donghak Peasant Revolution through the Korean Provisional Government in China.",
-      "whyRecommended": "A sweeping 1960 Korean historical biopic starring and directed by Jeon Chang-keun, preserved by the Korean Film Archive.",
-      "aiStatus": "human",
-      "aiReason": "Verified 1960 South Korean historical biopic archived by the Korean Film Archive (KMDb K/00622) with full human production credits and no AI signals.",
+      "synopsis": "Separated from her true love Pei Yucheng by a family misunderstanding, Lu Xiyan raises their daughter alone while battling a severe heart illness. When crisis reunites father and daughter, the pair expose the true culprit behind an old murder and achieve mutual redemption.",
+      "whyRecommended": "A cohesive 125-minute AI live-action-style Chinese melodrama blending family mystery, second-chance romance, and emotional healing.",
+      "aiStatus": "ai_generated",
+      "aiReason": "Explicitly titled '【AI真人劇】' and tagged '#AI漫劇' and '#ai真人短劇', confirming AI-generated live-action-style production.",
       "youtubeSyntheticDisclosure": false,
-      "addedAt": "2026-12-13",
+      "viewCount": 300,
+      "likeCount": 2,
+      "addedAt": "2026-12-22",
       "lastChecked": "2026-12-22",
       "sources": [
-        "kmdb.or.kr",
-        "wikipedia.org",
         "youtube.com"
-      ],
-      "viewCount": 58728,
-      "likeCount": 243
+      ]
     },
     {
       "videoId": "3eYnXsVlSt0",
@@ -8813,12 +8166,44 @@ window.MOVIES_DATA = {
       "likeCount": 14129
     },
     {
+      "videoId": "2r_IeSo-eNI",
+      "title": "Chino",
+      "releaseYear": 1973,
+      "durationMin": 93,
+      "lengthSeconds": 5605,
+      "collection": "english_classic",
+      "genres": [
+        "Action",
+        "Drama"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "John Sturges, Duilio Coletti",
+      "channel": "Classic Western",
+      "channelId": "UCJNEujvNT_Nbr6F8IxT9fmQ",
+      "uploadDate": "2026-08-29",
+      "embeddable": false,
+      "synopsis": "A solitary mixed-race horse breeder named Chino forms an unexpected friendship with a teenage runaway in the American West. Their quiet existence is shattered when Chino's bond with a powerful rancher's sister provokes violent retaliation.",
+      "whyRecommended": "A lean, atmospheric 1973 Western starring Charles Bronson and Jill Ireland and co-directed by classic action veteran John Sturges.",
+      "aiStatus": "human",
+      "aiReason": "Verified 1973 live-action Western directed by John Sturges and Duilio Coletti starring Charles Bronson, with no AI-generation or explicit AI-upscaling disclosure.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 255669,
+      "likeCount": 1110,
+      "addedAt": "2026-12-22",
+      "lastChecked": "2026-12-22",
+      "sources": [
+        "youtube.com",
+        "imdb.com"
+      ]
+    },
+    {
       "videoId": "6tbGfoVqrN4",
       "title": "Poor Girl Kicked Out, Finds Her Real Billionaire Grandfather",
       "releaseYear": null,
       "durationMin": 115,
       "lengthSeconds": 6884,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Drama",
         "Romance"
@@ -8849,7 +8234,7 @@ window.MOVIES_DATA = {
       "releaseYear": 1978,
       "durationMin": 91,
       "lengthSeconds": 5445,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Martial Arts",
         "Action",
@@ -8914,7 +8299,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 75,
       "lengthSeconds": 4500,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Fantasy",
         "Mystery",
@@ -8939,41 +8324,6 @@ window.MOVIES_DATA = {
       ],
       "viewCount": 886926,
       "likeCount": 1930
-    },
-    {
-      "videoId": "05sUNRYPfXY",
-      "title": "A Neckless Beauty",
-      "releaseYear": 1966,
-      "durationMin": 93,
-      "lengthSeconds": 5596,
-      "collection": "asian",
-      "genres": [
-        "Horror",
-        "Mystery",
-        "Thriller"
-      ],
-      "language": "Korean",
-      "subtitles": "English subs",
-      "director": "Lee Yong-min",
-      "channel": "한국고전영화 Korean Classic Film",
-      "channelId": "UCvH6u_Qzn5RQdz9W198umDw",
-      "uploadDate": "2026-08-17",
-      "embeddable": true,
-      "synopsis": "After a greedy man murders his comrade to steal a hidden cache of Japanese wartime gold, a terrifying bandaged figure returns years later to exact vengeance on the culprits.",
-      "whyRecommended": "An atmospheric 1966 Korean gothic horror-mystery from genre pioneer Lee Yong-min, newly available in 4K via the Korean Film Archive.",
-      "aiStatus": "human",
-      "aiReason": "Verified 1966 South Korean genre film directed by Lee Yong-min and cataloged by the Korean Film Archive (KMDb K/01321) as a traditional 4K archival restoration.",
-      "youtubeSyntheticDisclosure": false,
-      "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-22",
-      "sources": [
-        "kmdb.or.kr",
-        "wikipedia.org",
-        "koreafilm.or.kr",
-        "youtube.com"
-      ],
-      "viewCount": 47778,
-      "likeCount": 224
     },
     {
       "videoId": "UH-xxHm-I9o",
@@ -9013,7 +8363,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 96,
       "lengthSeconds": 5757,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Romance",
         "Drama"
@@ -9173,7 +8523,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 102,
       "lengthSeconds": 6144,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Romance",
         "Drama"
@@ -9204,7 +8554,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 77,
       "lengthSeconds": 4623,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Romance",
         "Drama"
@@ -9228,40 +8578,6 @@ window.MOVIES_DATA = {
       "sources": [
         "youtube.com"
       ]
-    },
-    {
-      "videoId": "_AZ8Td3vx_8",
-      "title": "Night Blues",
-      "releaseYear": 1966,
-      "durationMin": 108,
-      "lengthSeconds": 6505,
-      "collection": "asian",
-      "genres": [
-        "Drama",
-        "Romance"
-      ],
-      "language": "Korean",
-      "subtitles": "English subs",
-      "director": "No Pil",
-      "channel": "한국고전영화 Korean Classic Film",
-      "channelId": "UCvH6u_Qzn5RQdz9W198umDw",
-      "uploadDate": "2026-07-27",
-      "embeddable": true,
-      "synopsis": "When a popular male singer marries a club pianist instead of his devoted duet partner, heartbreak, professional decline, and a record executive's sabotage test everyone involved.",
-      "whyRecommended": "A poignant 1966 Korean musical melodrama featuring Golden Age star Choi Moo-ryong, restored in 4K by the Korean Film Archive.",
-      "aiStatus": "human",
-      "aiReason": "Verified 1966 South Korean melodrama directed by No Pil and archived by the Korean Film Archive (KMDb K/01303) with standard 4K archival restoration.",
-      "youtubeSyntheticDisclosure": false,
-      "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-22",
-      "sources": [
-        "kmdb.or.kr",
-        "wikipedia.org",
-        "cine21.com",
-        "youtube.com"
-      ],
-      "viewCount": 48835,
-      "likeCount": 232
     },
     {
       "videoId": "gc6nfjiklRQ",
@@ -9301,7 +8617,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 116,
       "lengthSeconds": 6952,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Drama",
         "Romance"
@@ -9332,7 +8648,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2026,
       "durationMin": 90,
       "lengthSeconds": 5413,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Martial Arts",
         "Action",
@@ -9364,7 +8680,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2026,
       "durationMin": 129,
       "lengthSeconds": 7723,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Romance",
         "Historical",
@@ -9396,7 +8712,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2024,
       "durationMin": 74,
       "lengthSeconds": 4423,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Martial Arts",
         "Action",
@@ -9496,7 +8812,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2025,
       "durationMin": 108,
       "lengthSeconds": 6480,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Action",
         "Historical",
@@ -9524,43 +8840,12 @@ window.MOVIES_DATA = {
       ]
     },
     {
-      "videoId": "CxFXuJJI4R0",
-      "title": "She Applied as a Maid, Passed Wife Test by Mistake",
-      "releaseYear": null,
-      "durationMin": 102,
-      "lengthSeconds": 6096,
-      "collection": "asian",
-      "genres": [
-        "Romance",
-        "Drama"
-      ],
-      "language": "English",
-      "subtitles": "Unverified",
-      "director": "",
-      "channel": "Spark ShortDrama",
-      "channelId": "UC8ivmRrKtXQR3VViPuid6kQ",
-      "uploadDate": "2026-07-15",
-      "embeddable": true,
-      "synopsis": "A woman who applies for a humble maid position inadvertently passes a demanding wife-selection test, prompting a cold corporate CEO to choose her on the spot. As their unexpected arrangement unfolds, hidden feelings and workplace rivalries test their bond.",
-      "whyRecommended": "A complete English-dubbed Chinese vertical romance compilation tailored for fans of contract-marriage CEO melodrama.",
-      "aiStatus": "human",
-      "aiReason": "The video description explicitly states that all scenes are filmed by professional actors, confirming live-action human production despite English dubbing.",
-      "youtubeSyntheticDisclosure": false,
-      "viewCount": 765822,
-      "likeCount": 7325,
-      "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-22",
-      "sources": [
-        "youtube.com"
-      ]
-    },
-    {
       "videoId": "Rdm2hx2FO_Q",
       "title": "《我靠无限合成废丹修仙》",
       "releaseYear": null,
       "durationMin": 64,
       "lengthSeconds": 3849,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Animation",
         "Fantasy",
@@ -9592,7 +8877,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2026,
       "durationMin": 150,
       "lengthSeconds": 9008,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Fantasy",
         "Drama",
@@ -9612,38 +8897,6 @@ window.MOVIES_DATA = {
       "youtubeSyntheticDisclosure": false,
       "viewCount": 73171,
       "likeCount": 936,
-      "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-22",
-      "sources": [
-        "youtube.com"
-      ]
-    },
-    {
-      "videoId": "e5fFWS15coY",
-      "title": "천군: 병자호란 (Heaven's Soldiers: The Manchu Invasion)",
-      "releaseYear": 2026,
-      "durationMin": 87,
-      "lengthSeconds": 5228,
-      "collection": "asian",
-      "genres": [
-        "Sci-Fi",
-        "Historical",
-        "Action"
-      ],
-      "language": "Korean",
-      "subtitles": "Unverified",
-      "director": "",
-      "channel": "AI박스",
-      "channelId": "UCdWtLruuvSpNtEOUPoZWScA",
-      "uploadDate": "2026-07-12",
-      "embeddable": false,
-      "synopsis": "As Qing armies besiege King Injo at Namhansanseong in the freezing winter of 1636, a freak mountain anomaly transports a modern South Korean Army unit—armed with K2 tanks and armored vehicles—into the midst of the Manchu invasion.",
-      "whyRecommended": "An ambitious Korean AI alternate-history sci-fi war feature pitting modern armored firepower against 17th-century historical forces.",
-      "aiStatus": "ai_generated",
-      "aiReason": "Published by Korean AI cinema channel AI박스 and flagged with the 'ai영화' keyword signal as an original 2026 AI-generated feature compilation.",
-      "youtubeSyntheticDisclosure": false,
-      "viewCount": 715239,
-      "likeCount": 5798,
       "addedAt": "2026-12-22",
       "lastChecked": "2026-12-22",
       "sources": [
@@ -9688,7 +8941,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 158,
       "lengthSeconds": 9456,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Drama"
       ],
@@ -9718,7 +8971,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 120,
       "lengthSeconds": 7194,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Fantasy",
         "Drama",
@@ -9750,7 +9003,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 148,
       "lengthSeconds": 8898,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Fantasy",
         "Comedy",
@@ -9782,7 +9035,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2026,
       "durationMin": 195,
       "lengthSeconds": 11670,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Fantasy",
         "Action",
@@ -9814,7 +9067,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 126,
       "lengthSeconds": 7537,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Animation",
         "Fantasy",
@@ -9878,7 +9131,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 69,
       "lengthSeconds": 4153,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Fantasy",
         "Action",
@@ -9910,7 +9163,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 126,
       "lengthSeconds": 7547,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Fantasy",
         "Action",
@@ -9942,7 +9195,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2017,
       "durationMin": 107,
       "lengthSeconds": 6436,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Horror",
         "Mystery",
@@ -9970,12 +9223,43 @@ window.MOVIES_DATA = {
       ]
     },
     {
+      "videoId": "bOsZSBNZeto",
+      "title": "新警察故事 (The Policeman)",
+      "releaseYear": null,
+      "durationMin": 75,
+      "lengthSeconds": 4472,
+      "collection": "chinese",
+      "genres": [
+        "Action",
+        "Thriller"
+      ],
+      "language": "Mandarin",
+      "subtitles": "Unverified",
+      "director": "",
+      "channel": "观影吧-HI MOVIE",
+      "channelId": "UCflYSAAoVTkuELUSBzi33YQ",
+      "uploadDate": "2026-06-13",
+      "embeddable": true,
+      "synopsis": "An elite tactical squad ventures deep into the Southeast Asian jungle to capture the twin leaders of a transnational crime syndicate, only for an intelligence failure to turn their raid into a desperate fight for survival.",
+      "whyRecommended": "A tight, hard-hitting Chinese action web feature led by martial arts performers Xie Miao and Andy On.",
+      "aiStatus": "human",
+      "aiReason": "Live-action Chinese action web movie starring real performers (Xie Miao, Xu Dongdong, and Andy On) with no YouTube synthetic disclosure or AI generation signals.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 234028,
+      "likeCount": 1311,
+      "addedAt": "2026-12-22",
+      "lastChecked": "2026-12-22",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
       "videoId": "jpoWd0UVu84",
       "title": "全家送我进怪谈，我成规则亲女儿",
       "releaseYear": 2026,
       "durationMin": 69,
       "lengthSeconds": 4144,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Animation",
         "Fantasy",
@@ -10007,7 +9291,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 120,
       "lengthSeconds": 7213,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Animation",
         "Fantasy",
@@ -10034,45 +9318,12 @@ window.MOVIES_DATA = {
       ]
     },
     {
-      "videoId": "fq4a1czzKlg",
-      "title": "Exorcism Chronicles: The Beginning",
-      "releaseYear": 2025,
-      "durationMin": 85,
-      "lengthSeconds": 5095,
-      "collection": "asian",
-      "genres": [
-        "Animation",
-        "Horror",
-        "Fantasy"
-      ],
-      "language": "English",
-      "subtitles": "Native English",
-      "director": "Kim Dong-chul",
-      "channel": "Viva Pictures Co",
-      "channelId": "UCdu58S9eML_uxZtgseGOS6w",
-      "uploadDate": "2026-05-29",
-      "embeddable": true,
-      "synopsis": "An excommunicated doctor-turned-exorcist joins forces with a martial arts monk and a gifted child to stop a corrupted cult leader from awakening an ancient demonic evil.",
-      "whyRecommended": "A sleek, atmospheric Korean theatrical horror-fantasy anime adapted from the beloved Toemarok novels, officially streamed by Viva Pictures.",
-      "aiStatus": "human",
-      "aiReason": "Verified 2025 South Korean studio-animated feature film directed by Kim Dong-chul and distributed by Viva Pictures, not AI-generated.",
-      "youtubeSyntheticDisclosure": false,
-      "viewCount": 535793,
-      "likeCount": 11070,
-      "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-22",
-      "sources": [
-        "youtube.com",
-        "wikipedia.org"
-      ]
-    },
-    {
       "videoId": "tYyB9w2biNQ",
       "title": "谁让你真修仙了",
       "releaseYear": 2026,
       "durationMin": 126,
       "lengthSeconds": 7535,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Animation",
         "Fantasy",
@@ -10104,7 +9355,7 @@ window.MOVIES_DATA = {
       "releaseYear": 1989,
       "durationMin": 84,
       "lengthSeconds": 5048,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Action",
         "Martial Arts"
@@ -10167,7 +9418,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2007,
       "durationMin": 101,
       "lengthSeconds": 6086,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Action",
         "Drama",
@@ -10195,70 +9446,35 @@ window.MOVIES_DATA = {
       ]
     },
     {
-      "videoId": "duHQV09YXO4",
-      "title": "SEEK (Japan Hitman)",
-      "releaseYear": 2025,
-      "durationMin": 90,
-      "lengthSeconds": 5381,
-      "collection": "asian",
+      "videoId": "tMrvVYrJKBM",
+      "title": "Keeping Mum",
+      "releaseYear": 2005,
+      "durationMin": 101,
+      "lengthSeconds": 6087,
+      "collection": "english_classic",
       "genres": [
-        "Action",
-        "Thriller",
-        "Martial Arts"
+        "Comedy",
+        "Drama"
       ],
-      "language": "Japanese",
-      "subtitles": "English subs",
-      "director": "Shane Kosugi",
-      "channel": "Rising Nova English",
-      "channelId": "UCIFBl0O-qp85O7sKOl-_BZQ",
-      "uploadDate": "2026-04-02",
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "Niall Johnson",
+      "channel": "MovieSphere Full Movies",
+      "channelId": "UCXSbCZCU50ijqaYTYe1AAtQ",
+      "uploadDate": "2026-04-11",
       "embeddable": true,
-      "synopsis": "A Japanese covert operative working for a shadowy assassination syndicate continues his lethal missions while haunted by the tragic death of his girlfriend in a plane crash.",
-      "whyRecommended": "A sleek Japanese martial-arts assassin thriller directed by Shane Kosugi and featuring Kane Kosugi alongside Tomohisa Yuge.",
+      "synopsis": "A distracted English country vicar (Rowan Atkinson) fails to notice his wife's affair and his children's troubles until a seemingly sweet new housekeeper (Maggie Smith) arrives and begins solving the family's problems by lethal means.",
+      "whyRecommended": "A wickedly charming British black comedy elevated by sharp comedic performances from Maggie Smith, Rowan Atkinson, and Kristin Scott Thomas.",
       "aiStatus": "human",
-      "aiReason": "Verified live-action Japanese action-thriller (SEEK) directed by Shane Kosugi with a real human cast including Kane Kosugi and Tomohisa Yuge.",
+      "aiReason": "Confirmed 2005 human-made British dark comedy directed by Niall Johnson and distributed on MovieSphere Full Movies with no AI disclosure or generation signals.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 2295299,
-      "likeCount": 7161,
+      "viewCount": 5732906,
+      "likeCount": 72008,
       "addedAt": "2026-12-22",
       "lastChecked": "2026-12-22",
       "sources": [
         "youtube.com",
-        "rottentomatoes.com",
-        "filmcombatsyndicate.com"
-      ]
-    },
-    {
-      "videoId": "Gk3WcQpumLs",
-      "title": "The Huntresses",
-      "releaseYear": 2014,
-      "durationMin": 107,
-      "lengthSeconds": 6405,
-      "collection": "asian",
-      "genres": [
-        "Action",
-        "Martial Arts",
-        "Comedy"
-      ],
-      "language": "Korean",
-      "subtitles": "English subs",
-      "director": "Park Jae-hyun",
-      "channel": "Free Movies By CONtv",
-      "channelId": "UCIbCd95HIkwZx6DqlWSeDcA",
-      "uploadDate": "2026-03-28",
-      "embeddable": true,
-      "synopsis": "In the Joseon Dynasty, a trio of eccentric, fiercely skilled female bounty hunters led by Jin-ok rely on martial arts and improvised explosive gadgets to capture outlaws. Their latest assignment draws them into a wider political conspiracy threatening the realm.",
-      "whyRecommended": "A lively Joseon-era martial arts action-comedy led by Ha Ji-won with English subtitles.",
-      "aiStatus": "human",
-      "aiReason": "Verified 2014 South Korean theatrical live-action feature film directed by Park Jae-hyun and starring Ha Ji-won, distributed officially by CONtv.",
-      "youtubeSyntheticDisclosure": false,
-      "viewCount": 994903,
-      "likeCount": 4701,
-      "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-22",
-      "sources": [
-        "youtube.com",
-        "wikipedia.org"
+        "imdb.com"
       ]
     },
     {
@@ -10267,7 +9483,7 @@ window.MOVIES_DATA = {
       "releaseYear": 1976,
       "durationMin": 76,
       "lengthSeconds": 4550,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Martial Arts",
         "Action",
@@ -10365,7 +9581,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2026,
       "durationMin": 50,
       "lengthSeconds": 3024,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Animation",
         "Fantasy",
@@ -10397,7 +9613,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 192,
       "lengthSeconds": 11507,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Historical",
         "Drama",
@@ -10454,38 +9670,6 @@ window.MOVIES_DATA = {
       "sources": [
         "youtube.com",
         "wikipedia.org"
-      ]
-    },
-    {
-      "videoId": "StY2cHQ5Nt0",
-      "title": "The Discloser (1급기밀)",
-      "releaseYear": 2018,
-      "durationMin": 101,
-      "lengthSeconds": 6054,
-      "collection": "asian",
-      "genres": [
-        "Thriller",
-        "Drama",
-        "Action"
-      ],
-      "language": "Korean",
-      "subtitles": "English subs",
-      "director": "Hong Ki-seon",
-      "channel": "Smings World",
-      "channelId": "UC6aP_I3jm56MBqY_2oZeoJQ",
-      "uploadDate": "2026-01-12",
-      "embeddable": true,
-      "synopsis": "A lieutenant colonel transferred to South Korea's Ministry of National Defense uncovers massive corruption behind defective fighter jet parts that cost pilots' lives. Partnering with an investigative journalist, he risks his career and safety to expose a top-secret military cover-up.",
-      "whyRecommended": "A gripping, fact-inspired Korean whistleblower thriller led by Kim Sang-kyung and presented free with English subtitles.",
-      "aiStatus": "human",
-      "aiReason": "Verified 2018 South Korean live-action theatrical feature directed by Hong Ki-seon and starring Kim Sang-kyung.",
-      "youtubeSyntheticDisclosure": false,
-      "viewCount": 762606,
-      "likeCount": 4397,
-      "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-22",
-      "sources": [
-        "youtube.com"
       ]
     },
     {
@@ -10558,7 +9742,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 89,
       "lengthSeconds": 5350,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Action",
         "Martial Arts"
@@ -10589,7 +9773,7 @@ window.MOVIES_DATA = {
       "releaseYear": 1978,
       "durationMin": 89,
       "lengthSeconds": 5326,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Martial Arts",
         "Action"
@@ -10622,7 +9806,7 @@ window.MOVIES_DATA = {
       "releaseYear": 1985,
       "durationMin": 87,
       "lengthSeconds": 5190,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Action",
         "Martial Arts",
@@ -10688,7 +9872,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2023,
       "durationMin": 97,
       "lengthSeconds": 5826,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Action",
         "Thriller"
@@ -10720,7 +9904,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2001,
       "durationMin": 101,
       "lengthSeconds": 6059,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Action",
         "Thriller",
@@ -10785,7 +9969,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2012,
       "durationMin": 84,
       "lengthSeconds": 5019,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Drama"
       ],
@@ -10816,7 +10000,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2024,
       "durationMin": 100,
       "lengthSeconds": 5980,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Action",
         "Thriller"
@@ -10848,7 +10032,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2022,
       "durationMin": 77,
       "lengthSeconds": 4647,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Sci-Fi",
         "Action"
@@ -10875,44 +10059,12 @@ window.MOVIES_DATA = {
       ]
     },
     {
-      "videoId": "cYC0Qzp1fKg",
-      "title": "The Goblin (피는 물보다 진하다)",
-      "releaseYear": 2022,
-      "durationMin": 90,
-      "lengthSeconds": 5415,
-      "collection": "asian",
-      "genres": [
-        "Action",
-        "Drama",
-        "Thriller"
-      ],
-      "language": "Korean",
-      "subtitles": "English subs",
-      "director": "Kim Hee-seong",
-      "channel": "Smings World",
-      "channelId": "UC6aP_I3jm56MBqY_2oZeoJQ",
-      "uploadDate": "2025-04-20",
-      "embeddable": true,
-      "synopsis": "Former gangster Doo-hyun, once feared as 'Goblin', serves prison time for his boss's murder to protect his friend Young-min. After his release, Young-min betrays him and kidnaps his daughter, driving Doo-hyun to reclaim his ruthless persona for vengeance.",
-      "whyRecommended": "A gritty 2022 Korean crime-action revenge thriller starring Cho Dong-hyuk and Lee Wan with English subtitles.",
-      "aiStatus": "human",
-      "aiReason": "Verified 2022 South Korean live-action theatrical film directed by Kim Hee-seong and starring Cho Dong-hyuk, Yoon Song-a, and Lee Wan.",
-      "youtubeSyntheticDisclosure": false,
-      "viewCount": 1074227,
-      "likeCount": 7845,
-      "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-22",
-      "sources": [
-        "youtube.com"
-      ]
-    },
-    {
       "videoId": "IOQqcChG83E",
       "title": "Detective Chinatown",
       "releaseYear": 2015,
       "durationMin": 136,
       "lengthSeconds": 8156,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Action",
         "Comedy",
@@ -10944,7 +10096,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2024,
       "durationMin": 110,
       "lengthSeconds": 6618,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Drama",
         "Romance"
@@ -10969,38 +10121,6 @@ window.MOVIES_DATA = {
         "youtube.com",
         "douban.com",
         "baidu.com"
-      ]
-    },
-    {
-      "videoId": "M17vU6hgNu4",
-      "title": "26 Years (26년)",
-      "releaseYear": 2012,
-      "durationMin": 136,
-      "lengthSeconds": 8134,
-      "collection": "asian",
-      "genres": [
-        "Thriller",
-        "Action",
-        "Drama"
-      ],
-      "language": "Korean",
-      "subtitles": "English subs",
-      "director": "Cho Geun-hyun",
-      "channel": "Smings World",
-      "channelId": "UC6aP_I3jm56MBqY_2oZeoJQ",
-      "uploadDate": "2024-12-29",
-      "embeddable": true,
-      "synopsis": "Twenty-six years after the 1980 Gwangju Uprising, a group of bereaved survivors—including a gangster, a national shooting athlete, a policeman, and a businessman—join forces in a high-stakes plot to assassinate the former dictator responsible.",
-      "whyRecommended": "A powerful, emotionally charged 2012 Korean revenge thriller based on Kang Full's acclaimed webtoon, available free with English subtitles.",
-      "aiStatus": "human",
-      "aiReason": "Verified 2012 South Korean live-action theatrical feature directed by Cho Geun-hyun and starring Jin Goo, Han Hye-jin, and Bae Soo-bin.",
-      "youtubeSyntheticDisclosure": false,
-      "viewCount": 1121579,
-      "likeCount": 5568,
-      "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-22",
-      "sources": [
-        "youtube.com"
       ]
     },
     {
@@ -11073,7 +10193,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2024,
       "durationMin": 159,
       "lengthSeconds": 9565,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Romance",
         "Drama"
@@ -11104,7 +10224,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2016,
       "durationMin": 102,
       "lengthSeconds": 6116,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Action",
         "Comedy"
@@ -11169,7 +10289,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2020,
       "durationMin": 82,
       "lengthSeconds": 4909,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Action",
         "Comedy",
@@ -11203,7 +10323,7 @@ window.MOVIES_DATA = {
       "releaseYear": 1977,
       "durationMin": 91,
       "lengthSeconds": 5476,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Martial Arts",
         "Action",
@@ -11230,36 +10350,36 @@ window.MOVIES_DATA = {
       ]
     },
     {
-      "videoId": "bopJV_Xk_Ls",
-      "title": "A Birder's Guide to Everything",
-      "releaseYear": 2013,
-      "durationMin": 86,
-      "lengthSeconds": 5183,
+      "videoId": "WVoEhCk4Ew8",
+      "title": "When Comedy Was King",
+      "releaseYear": 1960,
+      "durationMin": 82,
+      "lengthSeconds": 4902,
       "collection": "english_classic",
       "genres": [
-        "Comedy",
-        "Drama"
+        "Documentary",
+        "Comedy"
       ],
       "language": "English",
       "subtitles": "Native English",
-      "director": "Rob Meyer",
-      "channel": "Popcornflix",
-      "channelId": "UCVFYikepF-avelvuIaQ_lHA",
-      "uploadDate": "2024-06-25",
+      "director": "Robert Youngson",
+      "channel": "The Sprocket Vault",
+      "channelId": "UCLHjjG-o5Ny5BDykgVBzdrQ",
+      "uploadDate": "2024-07-12",
       "embeddable": true,
-      "synopsis": "On the eve of his father's remarriage, a 15-year-old birding obsessive leads his best friends on a chaotic road trip across Connecticut to prove he spotted an extinct duck.",
-      "whyRecommended": "A charming, sweet-natured coming-of-age road comedy lifted by Kodi Smit-McPhee, Alex Wolff, and Ben Kingsley.",
+      "synopsis": "Academy Award-winning documentarian Robert Youngson assembles a feature-length celebration of silent-era slapstick cinema. The film showcases timeless routines from Charlie Chaplin, Buster Keaton, Laurel and Hardy, Harry Langdon, and Mack Sennett's studios.",
+      "whyRecommended": "An exuberant 1960 theatrical documentary preserving golden-age silent comedy highlights with crisp archival curation.",
       "aiStatus": "human",
-      "aiReason": "Verified 2013 Tribeca-premiering indie comedy-drama directed by Rob Meyer starring Kodi Smit-McPhee, Alex Wolff, and Ben Kingsley, officially streamed on Popcornflix.",
+      "aiReason": "Verified 1960 theatrical archival documentary compiled by Robert Youngson from silent-era comedy films, with no AI involvement.",
       "youtubeSyntheticDisclosure": false,
-      "addedAt": "2026-12-13",
+      "viewCount": 116674,
+      "likeCount": 1418,
+      "addedAt": "2026-12-22",
       "lastChecked": "2026-12-22",
       "sources": [
-        "wikipedia.org",
-        "youtube.com"
-      ],
-      "viewCount": 65545,
-      "likeCount": 591
+        "youtube.com",
+        "imdb.com"
+      ]
     },
     {
       "videoId": "NG4UEfI2qes",
@@ -11628,6 +10748,38 @@ window.MOVIES_DATA = {
       "likeCount": 1845
     },
     {
+      "videoId": "aUDk0Psd5-s",
+      "title": "YOLO (熱辣滾燙)",
+      "releaseYear": 2024,
+      "durationMin": 130,
+      "lengthSeconds": 7772,
+      "collection": "chinese",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "language": "Mandarin",
+      "subtitles": "Unverified",
+      "director": "Jia Ling",
+      "channel": "Life",
+      "channelId": "UCtwY6HrtMerx_fVYIsYPVRQ",
+      "uploadDate": "2024-04-18",
+      "embeddable": true,
+      "synopsis": "After isolating herself at home for ten years, Du Leying moves out to rebuild her life and stumbles into the world of boxing. Through setbacks and betrayal, she commits to rigorous training and discovers newfound self-respect.",
+      "whyRecommended": "Jia Ling's blockbuster Lunar New Year hit balances warm humor with an inspiring, physically committed story of personal reinvention.",
+      "aiStatus": "human",
+      "aiReason": "Verified 2024 theatrical Chinese live-action comedy-drama directed by and starring Jia Ling, with no AI indicators.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 330890,
+      "likeCount": 3759,
+      "addedAt": "2026-12-22",
+      "lastChecked": "2026-12-22",
+      "sources": [
+        "youtube.com",
+        "imdb.com"
+      ]
+    },
+    {
       "videoId": "oWMJSl_ARSA",
       "title": "The Canterville Ghost",
       "releaseYear": 1996,
@@ -11701,7 +10853,7 @@ window.MOVIES_DATA = {
       "releaseYear": 1979,
       "durationMin": 88,
       "lengthSeconds": 5293,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Martial Arts",
         "Action",
@@ -11734,7 +10886,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2023,
       "durationMin": 98,
       "lengthSeconds": 5902,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Thriller",
         "Drama"
@@ -11768,7 +10920,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2021,
       "durationMin": 86,
       "lengthSeconds": 5134,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Fantasy",
         "Action",
@@ -11802,7 +10954,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2018,
       "durationMin": 89,
       "lengthSeconds": 5326,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Horror",
         "Action",
@@ -11836,7 +10988,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 101,
       "lengthSeconds": 6031,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Action",
         "Comedy",
@@ -11956,43 +11108,12 @@ window.MOVIES_DATA = {
       ]
     },
     {
-      "videoId": "2aF7LHzM1G8",
-      "title": "Bu Su",
-      "releaseYear": 1987,
-      "durationMin": 95,
-      "lengthSeconds": 5710,
-      "collection": "asian",
-      "genres": [
-        "Drama"
-      ],
-      "language": "Japanese",
-      "subtitles": "English subs",
-      "director": "Jun Ichikawa",
-      "channel": "bugswriter",
-      "channelId": "UCngn7SVujlvskHRvRKc1cTw",
-      "uploadDate": "2022-12-08",
-      "embeddable": true,
-      "synopsis": "Eighteen-year-old Mugiko leaves her rural island home to train at her aunt's traditional geisha house in Tokyo while secretly attending high school. Isolated in both worlds, she begins to find self-expression when classmates dare her to perform a traditional dance at the school festival.",
-      "whyRecommended": "A rare 1987 Japanese coming-of-age gem marking the sensitive feature directorial debut of Jun Ichikawa.",
-      "aiStatus": "human",
-      "aiReason": "Verified 1987 Japanese theatrical drama directed by Jun Ichikawa in his feature debut, starring Yasuko Tomita.",
-      "youtubeSyntheticDisclosure": false,
-      "viewCount": 3562461,
-      "likeCount": 10223,
-      "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-22",
-      "sources": [
-        "youtube.com",
-        "wikipedia.org"
-      ]
-    },
-    {
       "videoId": "bgeG4PWB2uE",
       "title": "The Hidden Enforcers (殺手狂龍)",
       "releaseYear": 2002,
       "durationMin": 93,
       "lengthSeconds": 5570,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Action",
         "Thriller",
@@ -12153,77 +11274,12 @@ window.MOVIES_DATA = {
       ]
     },
     {
-      "videoId": "A0qlgTDffrs",
-      "title": "On the Way to School",
-      "releaseYear": 2015,
-      "durationMin": 81,
-      "lengthSeconds": 4836,
-      "collection": "asian",
-      "genres": [
-        "Romance",
-        "Drama"
-      ],
-      "language": "Japanese",
-      "subtitles": "English subs",
-      "director": "Koji Kawano",
-      "channel": "LOVE JAPAN",
-      "channelId": "UCr304wYoKN0inNbr3U1QrVQ",
-      "uploadDate": "2021-01-07",
-      "embeddable": true,
-      "synopsis": "Shy high school student Yuki pines quietly for an unattainable crush who already has a girlfriend. Meanwhile, her art-club classmate Kou harbors genuine feelings for her, slowly drawing her out of her shell.",
-      "whyRecommended": "A tender, nostalgic 2015 Japanese teen romance starring Aoi Morikawa and Taishi Nakagawa with English subtitles.",
-      "aiStatus": "human",
-      "aiReason": "Verified 2015 Japanese live-action theatrical romance film directed by Koji Kawano and adapted from Miyu's novel.",
-      "youtubeSyntheticDisclosure": false,
-      "viewCount": 568417,
-      "likeCount": 7281,
-      "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-22",
-      "sources": [
-        "youtube.com"
-      ]
-    },
-    {
-      "videoId": "pb9sTWQgqvk",
-      "title": "We Love (ういらぶ。)",
-      "releaseYear": 2018,
-      "durationMin": 99,
-      "lengthSeconds": 5953,
-      "collection": "asian",
-      "genres": [
-        "Romance",
-        "Comedy",
-        "Drama"
-      ],
-      "language": "Japanese",
-      "subtitles": "English subs",
-      "director": "Yuichi Sato",
-      "channel": "Bun Bun Dramas",
-      "channelId": "UCoCv7RHkTA85OJNRSDY2_fw",
-      "uploadDate": "2021-01-06",
-      "embeddable": true,
-      "synopsis": "High school student Rin secretly adores his childhood friend and next-door neighbor Yu, but hides his feelings behind constant teasing out of overwhelming shyness. When a confident rival openly pursues Yu, Rin must overcome his awkwardness before losing his chance at love.",
-      "whyRecommended": "A charming live-action Japanese teen romantic comedy adapted from Yukimo Hoshimori's popular manga, complete with English subtitles.",
-      "aiStatus": "human",
-      "aiReason": "Verified as the 2018 live-action Japanese theatrical feature film We Love (Uirabu), directed by Yuichi Sato and starring Sho Hirano and Hinako Sakurai.",
-      "youtubeSyntheticDisclosure": false,
-      "viewCount": 1540510,
-      "likeCount": 18681,
-      "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-22",
-      "sources": [
-        "youtube.com",
-        "rottentomatoes.com",
-        "mydramalist.com"
-      ]
-    },
-    {
       "videoId": "n2LnX9FR2Wo",
       "title": "Love the Way You Are (我的青春都是你)",
       "releaseYear": 2019,
       "durationMin": 91,
       "lengthSeconds": 5444,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Romance",
         "Comedy"
@@ -12255,7 +11311,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2020,
       "durationMin": 88,
       "lengthSeconds": 5305,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Animation",
         "Sci-Fi",
@@ -12289,7 +11345,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2016,
       "durationMin": 94,
       "lengthSeconds": 5654,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Romance",
         "Drama"
@@ -12314,39 +11370,6 @@ window.MOVIES_DATA = {
         "youtube.com",
         "wikipedia.org",
         "rottentomatoes.com"
-      ]
-    },
-    {
-      "videoId": "emlST12qxI4",
-      "title": "Tori Girl",
-      "releaseYear": 2017,
-      "durationMin": 98,
-      "lengthSeconds": 5866,
-      "collection": "asian",
-      "genres": [
-        "Comedy",
-        "Romance"
-      ],
-      "language": "Japanese",
-      "subtitles": "Unverified",
-      "director": "Tsutomu Hanabusa",
-      "channel": "amv 2020",
-      "channelId": "UCqoIQP1BO4Ywpkd3xl6JamA",
-      "uploadDate": "2020-05-24",
-      "embeddable": true,
-      "synopsis": "After entering a science university, spirited freshman Yukina Toriyama joins the human-powered flight club to get closer to her handsome senior Kei. Training for the annual Birdman Rally, she clashes with eccentric clubmates while chasing both romance and flight.",
-      "whyRecommended": "An upbeat Japanese campus rom-com lifted by Tao Tsuchiya's comedic timing and a charming underdog sports premise.",
-      "aiStatus": "human",
-      "aiReason": "Verified 2017 live-action Japanese theatrical romantic comedy directed by Tsutomu Hanabusa and starring Tao Tsuchiya and Mahiro Takasugi.",
-      "youtubeSyntheticDisclosure": false,
-      "viewCount": 2040156,
-      "likeCount": 15354,
-      "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-22",
-      "sources": [
-        "youtube.com",
-        "wikipedia.org",
-        "asianwiki.com"
       ]
     },
     {
@@ -12413,45 +11436,12 @@ window.MOVIES_DATA = {
       ]
     },
     {
-      "videoId": "SzZi55NNFoU",
-      "title": "Part-Time Spy (비정규직 특수요원)",
-      "releaseYear": 2017,
-      "durationMin": 117,
-      "lengthSeconds": 7035,
-      "collection": "asian",
-      "genres": [
-        "Action",
-        "Comedy"
-      ],
-      "language": "Korean",
-      "subtitles": "English subs",
-      "director": "Kim Deok-soo",
-      "channel": "Njabulo Ndlovu",
-      "channelId": "UC8Pi5PQJkhkNTVRQD5I2XzA",
-      "uploadDate": "2018-03-18",
-      "embeddable": true,
-      "synopsis": "A timid temporary worker at South Korea's National Security Agency goes undercover at a voice-phishing call center to recover stolen agency funds. She is forced into an unlikely partnership with a fiery police detective to bring down the syndicate.",
-      "whyRecommended": "A lively South Korean buddy action-comedy powered by sharp comedic chemistry and English subtitles.",
-      "aiStatus": "human",
-      "aiReason": "Verified as the 2017 live-action South Korean theatrical feature Part-Time Spy (비정규직 특수요원), directed by Kim Deok-soo.",
-      "youtubeSyntheticDisclosure": false,
-      "viewCount": 2254648,
-      "likeCount": 16554,
-      "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-22",
-      "sources": [
-        "youtube.com",
-        "wikipedia.org",
-        "asianwiki.com"
-      ]
-    },
-    {
       "videoId": "sHM7zIX5Lzo",
       "title": "The Invincible Armour",
       "releaseYear": 1977,
       "durationMin": 101,
       "lengthSeconds": 6062,
-      "collection": "asian",
+      "collection": "chinese",
       "genres": [
         "Martial Arts",
         "Action"
@@ -12618,7 +11608,7 @@ window.MOVIES_DATA = {
     }
   ],
 
-  targets: {"ai:asian":100,"ai:other":100,"human:asian":100,"human:other":100},
+  targets: {"ai:chinese":100,"ai:other":100,"human:chinese":100,"human:other":100},
 
   rejected: [
     {
@@ -13183,6 +12173,261 @@ window.MOVIES_DATA = {
     },
     {
       "videoId": "aLfxu9I-918",
+      "reason": "trimmed_low_score",
+      "at": "2026-12-22"
+    },
+    {
+      "videoId": "r49P6X9LKtI",
+      "reason": "non_chinese_migration",
+      "at": "2026-12-22"
+    },
+    {
+      "videoId": "PIjr2MhLt3M",
+      "reason": "non_chinese_migration",
+      "at": "2026-12-22"
+    },
+    {
+      "videoId": "mmAi-lsK7Xo",
+      "reason": "non_chinese_migration",
+      "at": "2026-12-22"
+    },
+    {
+      "videoId": "ZaRI8MZpyIY",
+      "reason": "non_chinese_migration",
+      "at": "2026-12-22"
+    },
+    {
+      "videoId": "h0MPOIIo7cc",
+      "reason": "non_chinese_migration",
+      "at": "2026-12-22"
+    },
+    {
+      "videoId": "lBF2T1qcM9Q",
+      "reason": "non_chinese_migration",
+      "at": "2026-12-22"
+    },
+    {
+      "videoId": "Y8sHHlFEDhY",
+      "reason": "non_chinese_migration",
+      "at": "2026-12-22"
+    },
+    {
+      "videoId": "i6cpX17Pi6M",
+      "reason": "non_chinese_migration",
+      "at": "2026-12-22"
+    },
+    {
+      "videoId": "MWUYujNlCpA",
+      "reason": "non_chinese_migration",
+      "at": "2026-12-22"
+    },
+    {
+      "videoId": "A73HsD--968",
+      "reason": "non_chinese_migration",
+      "at": "2026-12-22"
+    },
+    {
+      "videoId": "CZKQAGqhZsM",
+      "reason": "non_chinese_migration",
+      "at": "2026-12-22"
+    },
+    {
+      "videoId": "HT2ygV5_zzo",
+      "reason": "non_chinese_migration",
+      "at": "2026-12-22"
+    },
+    {
+      "videoId": "eMU3MdLc6yc",
+      "reason": "non_chinese_migration",
+      "at": "2026-12-22"
+    },
+    {
+      "videoId": "XWNPtLdKYhA",
+      "reason": "non_chinese_migration",
+      "at": "2026-12-22"
+    },
+    {
+      "videoId": "vnlp4FO__no",
+      "reason": "non_chinese_migration",
+      "at": "2026-12-22"
+    },
+    {
+      "videoId": "oOCyZrnlkoo",
+      "reason": "non_chinese_migration",
+      "at": "2026-12-22"
+    },
+    {
+      "videoId": "2H9nilHwmLQ",
+      "reason": "non_chinese_migration",
+      "at": "2026-12-22"
+    },
+    {
+      "videoId": "Q1oRbiamoas",
+      "reason": "non_chinese_migration",
+      "at": "2026-12-22"
+    },
+    {
+      "videoId": "hx5YrmPbcCA",
+      "reason": "non_chinese_migration",
+      "at": "2026-12-22"
+    },
+    {
+      "videoId": "5dJ3j1_mk-Q",
+      "reason": "non_chinese_migration",
+      "at": "2026-12-22"
+    },
+    {
+      "videoId": "v0yjUluwhAY",
+      "reason": "non_chinese_migration",
+      "at": "2026-12-22"
+    },
+    {
+      "videoId": "RAKurHIdWD4",
+      "reason": "non_chinese_migration",
+      "at": "2026-12-22"
+    },
+    {
+      "videoId": "sFw17ZPE42A",
+      "reason": "non_chinese_migration",
+      "at": "2026-12-22"
+    },
+    {
+      "videoId": "oftIJ_o1qeE",
+      "reason": "non_chinese_migration",
+      "at": "2026-12-22"
+    },
+    {
+      "videoId": "A9_lbI79KkI",
+      "reason": "non_chinese_migration",
+      "at": "2026-12-22"
+    },
+    {
+      "videoId": "_1qpiMzEvrA",
+      "reason": "non_chinese_migration",
+      "at": "2026-12-22"
+    },
+    {
+      "videoId": "aRwug4G8JjI",
+      "reason": "non_chinese_migration",
+      "at": "2026-12-22"
+    },
+    {
+      "videoId": "1hvYZXU5GGI",
+      "reason": "non_chinese_migration",
+      "at": "2026-12-22"
+    },
+    {
+      "videoId": "05sUNRYPfXY",
+      "reason": "non_chinese_migration",
+      "at": "2026-12-22"
+    },
+    {
+      "videoId": "_AZ8Td3vx_8",
+      "reason": "non_chinese_migration",
+      "at": "2026-12-22"
+    },
+    {
+      "videoId": "CxFXuJJI4R0",
+      "reason": "non_chinese_migration",
+      "at": "2026-12-22"
+    },
+    {
+      "videoId": "e5fFWS15coY",
+      "reason": "non_chinese_migration",
+      "at": "2026-12-22"
+    },
+    {
+      "videoId": "fq4a1czzKlg",
+      "reason": "non_chinese_migration",
+      "at": "2026-12-22"
+    },
+    {
+      "videoId": "duHQV09YXO4",
+      "reason": "non_chinese_migration",
+      "at": "2026-12-22"
+    },
+    {
+      "videoId": "Gk3WcQpumLs",
+      "reason": "non_chinese_migration",
+      "at": "2026-12-22"
+    },
+    {
+      "videoId": "StY2cHQ5Nt0",
+      "reason": "non_chinese_migration",
+      "at": "2026-12-22"
+    },
+    {
+      "videoId": "cYC0Qzp1fKg",
+      "reason": "non_chinese_migration",
+      "at": "2026-12-22"
+    },
+    {
+      "videoId": "M17vU6hgNu4",
+      "reason": "non_chinese_migration",
+      "at": "2026-12-22"
+    },
+    {
+      "videoId": "2aF7LHzM1G8",
+      "reason": "non_chinese_migration",
+      "at": "2026-12-22"
+    },
+    {
+      "videoId": "A0qlgTDffrs",
+      "reason": "non_chinese_migration",
+      "at": "2026-12-22"
+    },
+    {
+      "videoId": "pb9sTWQgqvk",
+      "reason": "non_chinese_migration",
+      "at": "2026-12-22"
+    },
+    {
+      "videoId": "emlST12qxI4",
+      "reason": "non_chinese_migration",
+      "at": "2026-12-22"
+    },
+    {
+      "videoId": "SzZi55NNFoU",
+      "reason": "non_chinese_migration",
+      "at": "2026-12-22"
+    },
+    {
+      "videoId": "Bnj6_7Phhmo",
+      "reason": "not_a_movie",
+      "at": "2026-12-22"
+    },
+    {
+      "videoId": "hu3X6G50PHc",
+      "reason": "not_a_movie",
+      "at": "2026-12-22"
+    },
+    {
+      "videoId": "bopJV_Xk_Ls",
+      "reason": "trimmed_low_score",
+      "at": "2026-12-22"
+    },
+    {
+      "videoId": "Mm4l2WKocts",
+      "reason": "trimmed_low_score",
+      "at": "2026-12-22"
+    },
+    {
+      "videoId": "qZNGoyT8PoM",
+      "reason": "trimmed_low_score",
+      "at": "2026-12-22"
+    },
+    {
+      "videoId": "eL12cHgcyb4",
+      "reason": "not_a_movie",
+      "at": "2026-12-22"
+    },
+    {
+      "videoId": "FtKpzPDCn80",
+      "reason": "trimmed_low_score",
+      "at": "2026-12-22"
+    },
+    {
+      "videoId": "z32HFAAoH48",
       "reason": "trimmed_low_score",
       "at": "2026-12-22"
     }
