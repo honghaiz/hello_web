@@ -493,7 +493,7 @@ test('applyClassifiedMovies enforces isMovie, >=50m, synthetic disclosure guardr
 
   assert.equal(applied.added.length, 3);
   assert.equal(applied.added[0].aiStatus, 'ai_generated');
-  assert.equal(applied.added[0].collection, 'ai_cinema');
+  assert.equal(applied.added[0].collection, 'english_classic');
   assert.equal(applied.added[1].aiStatus, 'ai_generated');
   assert.equal(applied.added[1].collection, 'asian');
   assert.equal(applied.added[2].aiStatus, 'human');
@@ -517,15 +517,15 @@ test('selectTopMovies prioritizes recent uploads and balances collections', () =
   }
   for (let i = 0; i < 12; i += 1) {
     pool.push({
-      videoId: `ai_${String(i).padStart(8, '0')}`,
-      collection: 'ai_cinema',
+      videoId: `oth_${String(i).padStart(7, '0')}`,
+      collection: 'other',
       uploadDate: '2026-12-01',
     });
   }
 
   const top100 = selectTopMovies(pool, 100);
   assert.equal(top100.length, 100);
-  assert.equal(top100.filter((m) => m.collection === 'ai_cinema').length, 12);
+  assert.equal(top100.filter((m) => m.collection === 'other').length, 12);
   assert.ok(top100.filter((m) => m.collection === 'asian').length >= 45);
 });
 
@@ -578,7 +578,7 @@ test('serializeMoviesFile round-trips and seeded data/movies.js (if present) mee
       seen.add(m.videoId);
       assert.ok(m.durationMin >= 50, `Expected >= 50m for ${m.title}, got ${m.durationMin}`);
       assert.ok(m.lengthSeconds >= MIN_MOVIE_SECONDS);
-      assert.ok(['asian', 'english_classic', 'ai_cinema'].includes(m.collection), `Unexpected collection ${m.collection}`);
+      assert.ok(['asian', 'english_classic', 'other'].includes(m.collection), `Unexpected collection ${m.collection}`);
       assert.ok(['human', 'ai_generated', 'unknown'].includes(m.aiStatus), `Unexpected aiStatus ${m.aiStatus}`);
       assert.ok(typeof m.aiReason === 'string' && m.aiReason.length > 0);
     }
@@ -587,7 +587,8 @@ test('serializeMoviesFile round-trips and seeded data/movies.js (if present) mee
 
 test('bucket quotas: bucketOf, popularityScore recency bias, and trimBucketsToTargets', () => {
   assert.equal(bucketOf({ aiStatus: 'ai_generated', collection: 'asian' }), 'ai:asian');
-  assert.equal(bucketOf({ aiStatus: 'ai_generated', collection: 'ai_cinema' }), 'ai:other');
+  assert.equal(bucketOf({ aiStatus: 'ai_generated', collection: 'english_classic' }), 'ai:other');
+  assert.equal(bucketOf({ aiStatus: 'ai_generated', collection: 'other' }), 'ai:other');
   assert.equal(bucketOf({ aiStatus: 'ai_assisted', collection: 'english_classic' }), 'human:other');
   assert.equal(bucketOf({ aiStatus: 'human', collection: 'asian' }), 'human:asian');
 
@@ -602,7 +603,7 @@ test('bucket quotas: bucketOf, popularityScore recency bias, and trimBucketsToTa
   for (let i = 0; i < 6; i += 1) {
     movies.push({ videoId: `h${i}`, aiStatus: 'human', collection: 'asian', likeCount: i * 100, viewCount: i * 1000, uploadDate: '2025-01-01' });
   }
-  movies.push({ videoId: 'a1', aiStatus: 'ai_generated', collection: 'ai_cinema', likeCount: 1, viewCount: 1, uploadDate: '2026-01-01' });
+  movies.push({ videoId: 'a1', aiStatus: 'ai_generated', collection: 'other', likeCount: 1, viewCount: 1, uploadDate: '2026-01-01' });
   const targets = { 'ai:asian': 2, 'ai:other': 2, 'human:asian': 4, 'human:other': 2 };
   const { kept, trimmed } = trimBucketsToTargets(movies, targets, today);
   assert.equal(kept.length, 5);

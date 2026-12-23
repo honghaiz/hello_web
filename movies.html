@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
   <meta http-equiv="Pragma" content="no-cache" />
-  <title>Curated YouTube Movies — Asian Cinema, English Classics &amp; AI Cinema</title>
-  <meta name="description" content="A HackerTube-inspired curated catalog of verified full-length YouTube movies (>= 50 minutes), focused on Asian cinema, English classics, and AI-generated cinema." />
+  <title>Curated YouTube Movies — Asian Cinema, English Classics &amp; Other</title>
+  <meta name="description" content="A HackerTube-inspired curated catalog of verified full-length YouTube movies (>= 50 minutes), across Asian cinema, English classics, and other international films (Human-Made and AI-Generated)." />
   <style>
     :root {
       --bg: #0f172a;
@@ -439,7 +439,7 @@
 
     .tag.col-asian { color: #7dd3fc; border-color: rgba(56, 189, 248, 0.3); }
     .tag.col-english_classic { color: #fde68a; border-color: rgba(251, 191, 36, 0.3); }
-    .tag.col-ai_cinema { color: #e9d5ff; border-color: rgba(192, 132, 252, 0.38); }
+    .tag.col-other { color: #e9d5ff; border-color: rgba(192, 132, 252, 0.38); }
 
     .synopsis {
       font-size: 0.87rem;
@@ -677,7 +677,7 @@
           <button type="button" class="pill-btn active" data-collection="all">All</button>
           <button type="button" class="pill-btn" data-collection="asian">Asian Cinema</button>
           <button type="button" class="pill-btn" data-collection="english_classic">English Classics</button>
-          <button type="button" class="pill-btn" data-collection="ai_cinema">AI Cinema</button>
+          <button type="button" class="pill-btn" data-collection="other">Other</button>
 
           <span class="divider"></span>
           <span class="group-label">AI Origin</span>
@@ -809,7 +809,7 @@
       function collectionLabel(col) {
         if (col === 'asian' || col === 'chinese') return 'Asian Cinema';
         if (col === 'english_classic') return 'English Classics';
-        if (col === 'ai_cinema') return 'AI Cinema';
+        if (col === 'other') return 'Other';
         return col;
       }
 
@@ -870,9 +870,7 @@
         const watchedSet = new Set(local.watched);
 
         const list = ALL_MOVIES.filter((m) => {
-          if (state.collection === 'ai_cinema') {
-            if (m.collection !== 'ai_cinema' && m.aiStatus !== 'ai_generated') return false;
-          } else if (state.collection !== 'all' && m.collection !== state.collection) {
+          if (state.collection !== 'all' && m.collection !== state.collection) {
             return false;
           }
           if (state.aiOrigin !== 'all' && normalizeAiStatus(m.aiStatus) !== state.aiOrigin) return false;

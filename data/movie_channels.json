@@ -163,7 +163,7 @@
     {
       "channelId": "UCIFmc9vba0lq8yv_bDBftbw",
       "name": "SpaceAICinema",
-      "collection": "ai_cinema",
+      "collection": "english_classic",
       "defaultLanguage": "English",
       "defaultAiHint": "ai_generated",
       "notes": "Feature-length AI-generated sci-fi and space adventure films."
@@ -171,7 +171,7 @@
     {
       "channelId": "UCkhyoJiqwsMhAceefN3jDLA",
       "name": "Zyvora Films",
-      "collection": "ai_cinema",
+      "collection": "english_classic",
       "defaultLanguage": "English",
       "defaultAiHint": "ai_generated",
       "notes": "Feature-length AI-generated narrative drama and sci-fi films."
@@ -211,7 +211,7 @@
     {
       "channelId": "UC5FCyk1QkTBLgWm-w866PGg",
       "name": "Epic AI Films",
-      "collection": "ai_cinema",
+      "collection": "english_classic",
       "defaultLanguage": "English",
       "defaultAiHint": "ai_generated",
       "notes": "Feature-length AI-generated dark fantasy and action epics."
@@ -219,7 +219,7 @@
     {
       "channelId": "UCyDpUoFK6jvDXvOyfR5KnWQ",
       "name": "AJI MOVIES",
-      "collection": "ai_cinema",
+      "collection": "english_classic",
       "defaultLanguage": "English",
       "defaultAiHint": "ai_generated",
       "notes": "Full-length AI-generated fantasy and sci-fi feature films."
@@ -227,7 +227,7 @@
     {
       "channelId": "UCictVgDWma8LVBJzebPDb_A",
       "name": "OVIS AI",
-      "collection": "ai_cinema",
+      "collection": "english_classic",
       "defaultLanguage": "English",
       "defaultAiHint": "ai_generated",
       "notes": "4K feature-length AI-generated sci-fi and adventure movies."

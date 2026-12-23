@@ -20,8 +20,8 @@ window.MOVIES_DATA = {
       "label": "English Classics"
     },
     {
-      "id": "ai_cinema",
-      "label": "AI Cinema"
+      "id": "other",
+      "label": "Other"
     }
   ],
   genres: [
@@ -144,7 +144,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2026,
       "durationMin": 77,
       "lengthSeconds": 4643,
-      "collection": "ai_cinema",
+      "collection": "other",
       "genres": [
         "Drama",
         "Romance",
@@ -176,7 +176,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2026,
       "durationMin": 64,
       "lengthSeconds": 3841,
-      "collection": "ai_cinema",
+      "collection": "english_classic",
       "genres": [
         "Sci-Fi",
         "Action"
@@ -427,7 +427,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2026,
       "durationMin": 64,
       "lengthSeconds": 3816,
-      "collection": "ai_cinema",
+      "collection": "english_classic",
       "genres": [
         "Sci-Fi",
         "Mystery",
@@ -459,7 +459,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2026,
       "durationMin": 123,
       "lengthSeconds": 7380,
-      "collection": "ai_cinema",
+      "collection": "english_classic",
       "genres": [
         "Fantasy",
         "Action",
@@ -745,7 +745,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2026,
       "durationMin": 175,
       "lengthSeconds": 10492,
-      "collection": "ai_cinema",
+      "collection": "english_classic",
       "genres": [
         "Fantasy",
         "Sci-Fi",
@@ -777,7 +777,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 91,
       "lengthSeconds": 5450,
-      "collection": "ai_cinema",
+      "collection": "english_classic",
       "genres": [
         "Fantasy"
       ],
@@ -807,7 +807,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 61,
       "lengthSeconds": 3677,
-      "collection": "ai_cinema",
+      "collection": "english_classic",
       "genres": [
         "Fantasy",
         "Sci-Fi"
@@ -994,7 +994,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2026,
       "durationMin": 88,
       "lengthSeconds": 5252,
-      "collection": "ai_cinema",
+      "collection": "english_classic",
       "genres": [
         "Romance",
         "Drama"
@@ -1025,7 +1025,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2026,
       "durationMin": 53,
       "lengthSeconds": 3206,
-      "collection": "ai_cinema",
+      "collection": "english_classic",
       "genres": [
         "Fantasy",
         "Action",
@@ -1057,7 +1057,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2026,
       "durationMin": 82,
       "lengthSeconds": 4948,
-      "collection": "ai_cinema",
+      "collection": "english_classic",
       "genres": [
         "Fantasy",
         "Action"
@@ -1220,7 +1220,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2026,
       "durationMin": 65,
       "lengthSeconds": 3891,
-      "collection": "ai_cinema",
+      "collection": "english_classic",
       "genres": [
         "Horror",
         "Thriller"
@@ -1443,7 +1443,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2026,
       "durationMin": 55,
       "lengthSeconds": 3313,
-      "collection": "ai_cinema",
+      "collection": "english_classic",
       "genres": [
         "Drama",
         "Romance"
@@ -1474,7 +1474,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2026,
       "durationMin": 230,
       "lengthSeconds": 13817,
-      "collection": "ai_cinema",
+      "collection": "english_classic",
       "genres": [
         "Drama",
         "Comedy"
@@ -1537,7 +1537,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2026,
       "durationMin": 95,
       "lengthSeconds": 5715,
-      "collection": "ai_cinema",
+      "collection": "english_classic",
       "genres": [
         "Fantasy",
         "Action"
@@ -1568,7 +1568,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2026,
       "durationMin": 78,
       "lengthSeconds": 4691,
-      "collection": "ai_cinema",
+      "collection": "english_classic",
       "genres": [
         "Action",
         "Fantasy"
@@ -1664,7 +1664,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2026,
       "durationMin": 254,
       "lengthSeconds": 15225,
-      "collection": "ai_cinema",
+      "collection": "english_classic",
       "genres": [
         "Sci-Fi",
         "Action",
@@ -1824,7 +1824,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2026,
       "durationMin": 75,
       "lengthSeconds": 4520,
-      "collection": "ai_cinema",
+      "collection": "english_classic",
       "genres": [
         "Historical",
         "Drama",
@@ -1856,7 +1856,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2026,
       "durationMin": 79,
       "lengthSeconds": 4726,
-      "collection": "ai_cinema",
+      "collection": "english_classic",
       "genres": [
         "Drama"
       ],
@@ -1886,7 +1886,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2026,
       "durationMin": 72,
       "lengthSeconds": 4311,
-      "collection": "ai_cinema",
+      "collection": "english_classic",
       "genres": [
         "Drama",
         "Action",
@@ -1918,7 +1918,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2026,
       "durationMin": 87,
       "lengthSeconds": 5194,
-      "collection": "ai_cinema",
+      "collection": "english_classic",
       "genres": [
         "Drama"
       ],
@@ -2144,7 +2144,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2026,
       "durationMin": 210,
       "lengthSeconds": 12601,
-      "collection": "ai_cinema",
+      "collection": "english_classic",
       "genres": [
         "Fantasy",
         "Action"
@@ -2176,7 +2176,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2026,
       "durationMin": 76,
       "lengthSeconds": 4571,
-      "collection": "ai_cinema",
+      "collection": "english_classic",
       "genres": [
         "Fantasy",
         "Drama"
@@ -2601,7 +2601,7 @@ window.MOVIES_DATA = {
       "releaseYear": 1977,
       "durationMin": 87,
       "lengthSeconds": 5198,
-      "collection": "english_classic",
+      "collection": "other",
       "genres": [
         "Comedy",
         "Drama"
@@ -2695,7 +2695,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2026,
       "durationMin": 67,
       "lengthSeconds": 4001,
-      "collection": "ai_cinema",
+      "collection": "english_classic",
       "genres": [
         "Sci-Fi",
         "Action",
@@ -2957,7 +2957,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2026,
       "durationMin": 91,
       "lengthSeconds": 5484,
-      "collection": "ai_cinema",
+      "collection": "english_classic",
       "genres": [
         "Action",
         "Thriller"
@@ -3318,7 +3318,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2026,
       "durationMin": 78,
       "lengthSeconds": 4654,
-      "collection": "ai_cinema",
+      "collection": "english_classic",
       "genres": [
         "Sci-Fi",
         "Thriller"
@@ -3479,7 +3479,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2026,
       "durationMin": 224,
       "lengthSeconds": 13426,
-      "collection": "ai_cinema",
+      "collection": "english_classic",
       "genres": [
         "Historical",
         "Drama"
@@ -3510,7 +3510,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2026,
       "durationMin": 74,
       "lengthSeconds": 4449,
-      "collection": "ai_cinema",
+      "collection": "english_classic",
       "genres": [
         "Drama",
         "Romance",
@@ -3674,7 +3674,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2026,
       "durationMin": 139,
       "lengthSeconds": 8365,
-      "collection": "ai_cinema",
+      "collection": "english_classic",
       "genres": [
         "Fantasy",
         "Horror",
@@ -3706,7 +3706,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2026,
       "durationMin": 63,
       "lengthSeconds": 3756,
-      "collection": "ai_cinema",
+      "collection": "english_classic",
       "genres": [
         "Fantasy",
         "Drama"
@@ -3737,7 +3737,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2026,
       "durationMin": 71,
       "lengthSeconds": 4255,
-      "collection": "ai_cinema",
+      "collection": "english_classic",
       "genres": [
         "Drama"
       ],
@@ -3767,7 +3767,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2026,
       "durationMin": 50,
       "lengthSeconds": 3012,
-      "collection": "ai_cinema",
+      "collection": "english_classic",
       "genres": [
         "Fantasy",
         "Action"
@@ -3798,7 +3798,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 55,
       "lengthSeconds": 3273,
-      "collection": "ai_cinema",
+      "collection": "english_classic",
       "genres": [
         "Fantasy",
         "Mystery",
@@ -3993,7 +3993,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2026,
       "durationMin": 75,
       "lengthSeconds": 4517,
-      "collection": "ai_cinema",
+      "collection": "english_classic",
       "genres": [
         "Fantasy",
         "Action"
@@ -4058,7 +4058,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2026,
       "durationMin": 75,
       "lengthSeconds": 4527,
-      "collection": "ai_cinema",
+      "collection": "english_classic",
       "genres": [
         "Drama",
         "Romance",
@@ -4123,7 +4123,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 66,
       "lengthSeconds": 3985,
-      "collection": "ai_cinema",
+      "collection": "english_classic",
       "genres": [
         "Fantasy",
         "Drama"
@@ -4351,7 +4351,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2026,
       "durationMin": 75,
       "lengthSeconds": 4524,
-      "collection": "ai_cinema",
+      "collection": "english_classic",
       "genres": [
         "Sci-Fi",
         "Action"
@@ -4415,7 +4415,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2026,
       "durationMin": 63,
       "lengthSeconds": 3766,
-      "collection": "ai_cinema",
+      "collection": "english_classic",
       "genres": [
         "Fantasy",
         "Action",
@@ -4580,7 +4580,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 78,
       "lengthSeconds": 4701,
-      "collection": "ai_cinema",
+      "collection": "english_classic",
       "genres": [
         "Romance",
         "Drama"
@@ -4643,7 +4643,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2026,
       "durationMin": 60,
       "lengthSeconds": 3609,
-      "collection": "ai_cinema",
+      "collection": "english_classic",
       "genres": [
         "Fantasy",
         "Action",
@@ -4739,7 +4739,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2026,
       "durationMin": 94,
       "lengthSeconds": 5656,
-      "collection": "ai_cinema",
+      "collection": "english_classic",
       "genres": [
         "Fantasy",
         "Action"
@@ -4961,7 +4961,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2026,
       "durationMin": 67,
       "lengthSeconds": 4030,
-      "collection": "ai_cinema",
+      "collection": "english_classic",
       "genres": [
         "Fantasy",
         "Action"
@@ -5023,7 +5023,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2026,
       "durationMin": 111,
       "lengthSeconds": 6686,
-      "collection": "ai_cinema",
+      "collection": "english_classic",
       "genres": [
         "Sci-Fi",
         "Action"
@@ -5282,7 +5282,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2026,
       "durationMin": 108,
       "lengthSeconds": 6483,
-      "collection": "ai_cinema",
+      "collection": "english_classic",
       "genres": [
         "Fantasy",
         "Drama",
@@ -5346,7 +5346,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2026,
       "durationMin": 80,
       "lengthSeconds": 4800,
-      "collection": "ai_cinema",
+      "collection": "english_classic",
       "genres": [
         "Sci-Fi",
         "Action",
@@ -5410,7 +5410,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2026,
       "durationMin": 132,
       "lengthSeconds": 7913,
-      "collection": "ai_cinema",
+      "collection": "english_classic",
       "genres": [
         "Sci-Fi",
         "Drama",
@@ -5474,7 +5474,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2026,
       "durationMin": 75,
       "lengthSeconds": 4485,
-      "collection": "ai_cinema",
+      "collection": "english_classic",
       "genres": [
         "Drama",
         "Romance"
@@ -5506,7 +5506,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 86,
       "lengthSeconds": 5160,
-      "collection": "ai_cinema",
+      "collection": "english_classic",
       "genres": [
         "Sci-Fi",
         "Action"
@@ -5725,7 +5725,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2026,
       "durationMin": 92,
       "lengthSeconds": 5497,
-      "collection": "ai_cinema",
+      "collection": "english_classic",
       "genres": [
         "Fantasy",
         "Drama",
@@ -5757,7 +5757,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2026,
       "durationMin": 87,
       "lengthSeconds": 5213,
-      "collection": "ai_cinema",
+      "collection": "english_classic",
       "genres": [
         "Fantasy",
         "Action"
@@ -5788,7 +5788,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2026,
       "durationMin": 109,
       "lengthSeconds": 6520,
-      "collection": "ai_cinema",
+      "collection": "english_classic",
       "genres": [
         "Sci-Fi",
         "Action",
@@ -5820,7 +5820,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 66,
       "lengthSeconds": 3973,
-      "collection": "ai_cinema",
+      "collection": "english_classic",
       "genres": [
         "Drama"
       ],
@@ -5884,7 +5884,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2026,
       "durationMin": 75,
       "lengthSeconds": 4476,
-      "collection": "ai_cinema",
+      "collection": "english_classic",
       "genres": [
         "Drama"
       ],
@@ -5914,7 +5914,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 86,
       "lengthSeconds": 5157,
-      "collection": "ai_cinema",
+      "collection": "english_classic",
       "genres": [
         "Fantasy",
         "Romance",
@@ -5946,7 +5946,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 98,
       "lengthSeconds": 5878,
-      "collection": "ai_cinema",
+      "collection": "english_classic",
       "genres": [
         "Fantasy",
         "Drama"
@@ -5977,7 +5977,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2026,
       "durationMin": 157,
       "lengthSeconds": 9403,
-      "collection": "ai_cinema",
+      "collection": "english_classic",
       "genres": [
         "Horror",
         "Mystery",
@@ -6171,7 +6171,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 87,
       "lengthSeconds": 5227,
-      "collection": "ai_cinema",
+      "collection": "english_classic",
       "genres": [
         "Drama",
         "Romance"
@@ -6202,7 +6202,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2026,
       "durationMin": 87,
       "lengthSeconds": 5237,
-      "collection": "ai_cinema",
+      "collection": "english_classic",
       "genres": [
         "Romance",
         "Drama",
@@ -6234,7 +6234,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2026,
       "durationMin": 61,
       "lengthSeconds": 3678,
-      "collection": "ai_cinema",
+      "collection": "english_classic",
       "genres": [
         "Horror",
         "Drama"
@@ -6330,7 +6330,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2026,
       "durationMin": 78,
       "lengthSeconds": 4668,
-      "collection": "ai_cinema",
+      "collection": "english_classic",
       "genres": [
         "Fantasy",
         "Action"
@@ -6361,7 +6361,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2026,
       "durationMin": 60,
       "lengthSeconds": 3603,
-      "collection": "ai_cinema",
+      "collection": "english_classic",
       "genres": [
         "Drama"
       ],
@@ -6391,7 +6391,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 163,
       "lengthSeconds": 9787,
-      "collection": "ai_cinema",
+      "collection": "english_classic",
       "genres": [
         "Drama",
         "Romance"
@@ -6487,7 +6487,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 103,
       "lengthSeconds": 6152,
-      "collection": "ai_cinema",
+      "collection": "english_classic",
       "genres": [
         "Romance",
         "Drama"
@@ -6550,7 +6550,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 114,
       "lengthSeconds": 6864,
-      "collection": "ai_cinema",
+      "collection": "english_classic",
       "genres": [
         "Fantasy",
         "Romance",
@@ -6582,7 +6582,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 88,
       "lengthSeconds": 5285,
-      "collection": "ai_cinema",
+      "collection": "english_classic",
       "genres": [
         "Drama",
         "Thriller"
@@ -6613,7 +6613,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2026,
       "durationMin": 78,
       "lengthSeconds": 4681,
-      "collection": "ai_cinema",
+      "collection": "english_classic",
       "genres": [
         "Fantasy",
         "Action"
@@ -6676,7 +6676,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2026,
       "durationMin": 72,
       "lengthSeconds": 4294,
-      "collection": "ai_cinema",
+      "collection": "english_classic",
       "genres": [
         "Sci-Fi",
         "Mystery"
@@ -6737,7 +6737,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 67,
       "lengthSeconds": 4019,
-      "collection": "ai_cinema",
+      "collection": "english_classic",
       "genres": [
         "Drama",
         "Romance"
@@ -6800,7 +6800,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2026,
       "durationMin": 89,
       "lengthSeconds": 5369,
-      "collection": "ai_cinema",
+      "collection": "english_classic",
       "genres": [
         "Fantasy",
         "Action"
@@ -6959,7 +6959,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 53,
       "lengthSeconds": 3191,
-      "collection": "ai_cinema",
+      "collection": "english_classic",
       "genres": [
         "Romance",
         "Drama"
@@ -6990,7 +6990,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 69,
       "lengthSeconds": 4135,
-      "collection": "ai_cinema",
+      "collection": "english_classic",
       "genres": [
         "Drama",
         "Thriller"
@@ -7245,7 +7245,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2026,
       "durationMin": 83,
       "lengthSeconds": 4951,
-      "collection": "ai_cinema",
+      "collection": "english_classic",
       "genres": [
         "Sci-Fi",
         "Action"
@@ -7436,7 +7436,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2026,
       "durationMin": 84,
       "lengthSeconds": 5062,
-      "collection": "ai_cinema",
+      "collection": "english_classic",
       "genres": [
         "Sci-Fi",
         "Drama"
@@ -7500,7 +7500,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2026,
       "durationMin": 60,
       "lengthSeconds": 3624,
-      "collection": "ai_cinema",
+      "collection": "english_classic",
       "genres": [
         "Fantasy",
         "Action"
@@ -7693,7 +7693,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 91,
       "lengthSeconds": 5488,
-      "collection": "ai_cinema",
+      "collection": "english_classic",
       "genres": [
         "Drama",
         "Thriller"
@@ -7822,7 +7822,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2026,
       "durationMin": 65,
       "lengthSeconds": 3921,
-      "collection": "ai_cinema",
+      "collection": "english_classic",
       "genres": [
         "Fantasy",
         "Action",
@@ -7917,7 +7917,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2026,
       "durationMin": 83,
       "lengthSeconds": 4965,
-      "collection": "ai_cinema",
+      "collection": "english_classic",
       "genres": [
         "Fantasy",
         "Action",
@@ -7950,7 +7950,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2026,
       "durationMin": 51,
       "lengthSeconds": 3075,
-      "collection": "ai_cinema",
+      "collection": "english_classic",
       "genres": [
         "Horror",
         "Sci-Fi",
@@ -8014,7 +8014,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2026,
       "durationMin": 103,
       "lengthSeconds": 6196,
-      "collection": "ai_cinema",
+      "collection": "english_classic",
       "genres": [
         "Fantasy",
         "Action",
@@ -8046,7 +8046,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2026,
       "durationMin": 68,
       "lengthSeconds": 4070,
-      "collection": "ai_cinema",
+      "collection": "english_classic",
       "genres": [
         "Fantasy",
         "Drama"
@@ -8109,7 +8109,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 128,
       "lengthSeconds": 7650,
-      "collection": "ai_cinema",
+      "collection": "english_classic",
       "genres": [
         "Sci-Fi",
         "Action"
@@ -8140,7 +8140,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2026,
       "durationMin": 58,
       "lengthSeconds": 3473,
-      "collection": "ai_cinema",
+      "collection": "english_classic",
       "genres": [
         "Sci-Fi",
         "Action"
@@ -8268,7 +8268,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2026,
       "durationMin": 95,
       "lengthSeconds": 5684,
-      "collection": "ai_cinema",
+      "collection": "english_classic",
       "genres": [
         "Drama",
         "Romance"
@@ -8331,7 +8331,7 @@ window.MOVIES_DATA = {
       "releaseYear": null,
       "durationMin": 70,
       "lengthSeconds": 4224,
-      "collection": "ai_cinema",
+      "collection": "english_classic",
       "genres": [
         "Sci-Fi",
         "Horror",
@@ -8585,7 +8585,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2026,
       "durationMin": 78,
       "lengthSeconds": 4670,
-      "collection": "ai_cinema",
+      "collection": "english_classic",
       "genres": [
         "Action",
         "Thriller",
@@ -8747,7 +8747,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2026,
       "durationMin": 67,
       "lengthSeconds": 4031,
-      "collection": "ai_cinema",
+      "collection": "english_classic",
       "genres": [
         "Fantasy",
         "Drama"
@@ -9099,7 +9099,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2026,
       "durationMin": 60,
       "lengthSeconds": 3601,
-      "collection": "ai_cinema",
+      "collection": "english_classic",
       "genres": [
         "Sci-Fi",
         "Horror",
@@ -9517,7 +9517,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2026,
       "durationMin": 62,
       "lengthSeconds": 3704,
-      "collection": "ai_cinema",
+      "collection": "english_classic",
       "genres": [
         "Sci-Fi",
         "Action"
@@ -9548,7 +9548,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2026,
       "durationMin": 50,
       "lengthSeconds": 3001,
-      "collection": "ai_cinema",
+      "collection": "english_classic",
       "genres": [
         "Fantasy",
         "Horror",
@@ -9678,7 +9678,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2026,
       "durationMin": 69,
       "lengthSeconds": 4132,
-      "collection": "ai_cinema",
+      "collection": "english_classic",
       "genres": [
         "Action",
         "Drama",
@@ -10256,7 +10256,7 @@ window.MOVIES_DATA = {
       "releaseYear": 2024,
       "durationMin": 88,
       "lengthSeconds": 5275,
-      "collection": "ai_cinema",
+      "collection": "english_classic",
       "genres": [
         "Animation",
         "Sci-Fi"
