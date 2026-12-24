@@ -7,6 +7,22 @@ All notable changes to the hello_web data pages. Newest first.
 ### Stock Market
 - **Daily report (Wednesday, Dec 23, 2026):** Sentiment **Cautiously Bullish** (Medium confidence) | Bullish: ANT, AVGO, DAL | Bearish: CDNS, LRCX, INTC
 
+### Asian Businesses
+- **Added (Restaurants & Cafés):** Da-Ming Tea Shop (大茗) — 7325 166th Ave NE, Suite F120, Redmond, WA 98052 (sources: damingtea.com, redmondtowncenter.com, nrn.com)
+- **Added (Restaurants & Cafés):** CHICHA San Chen (吃茶三千) — 188 Bellevue Square, Bellevue, WA 98004 (sources: chichasanchen.com, bellevuecollection.com, downtownbellevue.com)
+- **Added (Restaurants & Cafés):** Mama Xita BBQ — 550 106th Ave NE, Suite 101, Bellevue, WA 98004 (sources: mamaxitabbq.com, visitbellevue.com, doordash.com)
+- **Added (Retail & Shopping):** TESO Life (Alderwood Mall) — 3000 184th St SW, Lynnwood, WA 98037 (sources: heraldnet.com, alderwoodmall.com, tesolife.com)
+- **Added (Restaurants & Cafés):** Goban Korean BBQ — 1015 103rd Ave NE, Bellevue, WA 98004 (sources: gobanbbq.com, downtownbellevue.com, visitbellevue.com, resy.com)
+- **Removed (branch):** Kedai Makan (Capitol Hill, Seattle) — Capitol Hill location at 1449 E Pine St permanently closed on November 15, 2026 after its lease expired, corroborated by Capitol Hill Seattle Blog, Hoodline, and seabiz.rip. Official site kedaimakansea.com and local coverage confirm the Belltown location at 2234 1st Ave remains open. (sources: kedaimakansea.com, capitolhillseattle.com, hoodline.com, seabiz.rip)
+- **Updated:** H Mart — added branch: 951 NW Ballard Way, Seattle, WA 98107; added branch: 4216 University Way NE, Seattle, WA 98105; added branch: 1601 2nd Ave, Seattle, WA 98101; added branch: 101 Terry Ave N, Seattle, WA 98109; added branch: 7589 170th Ave NE, Redmond, WA 98052 (sources: hmartus.com, hmart.com, king5.com, myballard.com, bellevuedowntown.com, discoverslu.com)
+- **Updated:** Holiday China (耀华旅游) — added branch: 602 7th Ave S, Seattle, WA 98104 (sources: holidaychina.com, visania.com)
+- **Updated:** Hongxin Wealth & Tax Planning (美国宏信集团) — phone (Bellevue): "unverified" -> "(425) 954-7313" (sources: hongxincpa.com)
+- **Updated:** International Community Health Services (ICHS) — added branch: 939 Golf Drive S, Seattle, WA 98144 (sources: ichs.com, hrsa.gov, cdc.gov, djc.com)
+- **Updated:** Joe Bae Salon — note: Temporarily closed: Relocating: open through final day Tue, Dec 29, 2026 at 136 102nd Ave SE, then merging into sister location Joon by Joe Bae at 111 108th Ave NE, Suite 150, Bellevue, WA 98004 starting Thu, Dec 31, 2026 (existing bookings transfer automatically).; added branch: 111 108th Ave NE, Suite 150, Bellevue, WA 98004 (sources: joebaesalon.com, downtownbellevue.com, joonbyjoebae.com, visitbellevue.com)
+- **Updated:** Kedai Makan — added branch: 2234 1st Ave, Seattle, WA 98121 (sources: kedaimakansea.com, capitolhillseattle.com, hoodline.com, seabiz.rip)
+- **Updated:** Kizuki Ramen & Izakaya — added branch: 319 NE Thornton Pl, Seattle, WA 98125; added branch: 14845 Main St, Bellevue, WA 98007; added branch: 575 Bellevue Way NE, Space 252, Bellevue, WA 98004; added branch: 7325 166th Ave NE, Ste F126, Redmond, WA 98052; added branch: 505 Rainier Ave N, Renton, WA 98057; added branch: 3000 184th St SW, Ste 947, Lynnwood, WA 98037 (sources: kizuki.com, redmondtowncenter.com, visitrenton.com, visitbellevue.com, westseattleblog.com)
+- **Updated:** KOBO — phone (Chinatown-ID): "unverified" -> "(206) 381-3000"; phone (Capitol Hill): "unverified" -> "(206) 726-0704" (sources: koboseattle.com, ma.to)
+
 ## 2026-12-22
 
 ### Stock Market
