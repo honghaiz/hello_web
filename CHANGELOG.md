@@ -23,6 +23,30 @@ All notable changes to the hello_web data pages. Newest first.
 - **Updated:** Kizuki Ramen & Izakaya — added branch: 319 NE Thornton Pl, Seattle, WA 98125; added branch: 14845 Main St, Bellevue, WA 98007; added branch: 575 Bellevue Way NE, Space 252, Bellevue, WA 98004; added branch: 7325 166th Ave NE, Ste F126, Redmond, WA 98052; added branch: 505 Rainier Ave N, Renton, WA 98057; added branch: 3000 184th St SW, Ste 947, Lynnwood, WA 98037 (sources: kizuki.com, redmondtowncenter.com, visitrenton.com, visitbellevue.com, westseattleblog.com)
 - **Updated:** KOBO — phone (Chinatown-ID): "unverified" -> "(206) 381-3000"; phone (Capitol Hill): "unverified" -> "(206) 726-0704" (sources: koboseattle.com, ma.to)
 
+### Seattle Events
+- **Expired (pruned):** WildLanterns Theme Nights, Sensory Station Pop-Ups, SkillCon Seattle 2026: Obscure Sports Festival, Stand-Up Comedy: Josh Ocean Thomas, 11th Annual Nepal Festival 2026, College Basketball & NHL Action, Edmonds Museum Holiday Market, Storytime at the Garden (K–2), Solstice Sunrise Walk, Yuletide on Front Street (Make Music Day Winter)
+- **Updated:** Redmond Lights — cost/parking updated (sources: redmond.gov, letsconnectredmond.com)
+- **Updated:** Renton Clam Lights at Gene Coulon Memorial Beach Park — cost/parking updated (sources: ivars.com)
+- **Updated:** Point Defiance Zoo & Aquarium Zoolights — cost/parking updated (sources: pdza.org, parkstacoma.gov)
+- **Updated:** Schack Art Center: 2026 Holiday Exhibition + Market — cost/parking updated (sources: schack.org, liveineverett.com)
+- **Updated:** Snowflake Lane — cost/parking updated (sources: bellevuecollection.com, bellevueexplorer.com, downtownbellevue.com, kiro7.com)
+- **Updated:** Pioneer Square First Thursday Art Walk & Free Museum Day — cost/parking updated (sources: pioneersquare.org, nordicmuseum.org, everout.com)
+- **Updated:** Lake Sammamish State Park Polar Bear Plunge — cost/parking updated (sources: lakesammamishfriends.org, issaquahwa.gov, seattleschild.com)
+- **Updated:** Alaska Airlines New Year's at the Needle & Seattle Center NYE — cost/parking updated (sources: spaceneedle.com, seattlecenter.com, seattle.gov)
+- **Updated:** Next Stop Comedy at Side Hustle Taproom — cost/parking updated (sources: nextstopcomedy.com, revel.show, venunite.com)
+- **Added (seasonal):** MoPOP: Halo: The Great Journey (2026-10-14..2027-05-16; sources: mopop.org, knkx.org, pnwacquainted.com)
+- **Added (seasonal):** Tulalip Lights & Ice (2026-11-21..2027-01-10; sources: quilcedavillage.com, tulalipnews.com, greaterseattleonthecheap.com)
+- **Added (dated):** Seattle Kraken vs. Vancouver Canucks (2027-01-03..2027-01-03; sources: climatepledgearena.com, nhl.com, ticketmaster.com)
+- **Added (seasonal):** Proctor Farmers' Market Winter Season (2027-01-09..2027-03-27; sources: proctorfarmersmarket.com, thenetworkpnw.com, tacomafoodie.com)
+- **Added (dated):** Moms Unhinged Standup Comedy Show (2027-01-12..2027-01-12; sources: meydenbauer.com, momsunhinged.com)
+- **Added (seasonal):** Village Theatre: Agatha Christie's And Then There Were None (2027-01-12..2027-02-14; sources: villagetheatre.org, visitissaquahwa.com)
+- **Added (dated):** Monster Jam Freestyle Mania (2027-01-15..2027-01-17; sources: tacomadome.org, monsterjam.com, seattleschild.com)
+- **Added (dated):** Good Day Sunshine: Band on the Run + Greatest Hits (2027-01-16..2027-01-16; sources: kpcenter.org, shazam.com)
+- **Added (dated):** Ignite the Northwest VEX Robotics Competition (2027-01-16..2027-01-18; sources: lynnwoodtimes.com, igniterobotics.org, vex.com)
+- **Added (dated):** 44th Annual Seattle MLK Jr. Celebration (Rally & March) (2027-01-18..2027-01-18; sources: seattlemlkcoalition.org, centraldistrictcpda.org, zevago.app)
+- **Added (dated):** Washington State History Museum MLK Day Free Admission & Nihonjin Face (2027-01-18..2027-01-18; sources: visitpiercecounty.com, tacomairl.com, blackbaudhosting.com)
+- **Added (dated):** Washington State Parks MLK Day Free Day (2027-01-18..2027-01-18; sources: wa.gov)
+
 ## 2026-12-22
 
 ### Stock Market
