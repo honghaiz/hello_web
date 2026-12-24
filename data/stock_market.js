@@ -21,10 +21,237 @@
  *     }
  */
 window.STOCK_MARKET_DATA = {
-  lastUpdated: '2026-12-23',
+  lastUpdated: '2026-12-24',
   maxReports: 5,
 
   reports: [
+    {
+      "date": "2026-12-24",
+      "asOfSession": "Thursday, Dec 24, 2026 (1:00 PM ET early close)",
+      "generatedAt": "2026-12-24T22:02:08.518Z",
+      "snapshot": [
+        {
+          "name": "S&P 500",
+          "value": "7,430.93",
+          "change": "+0.71% (+52.49)",
+          "direction": "up",
+          "takeaway": "Closed at a six-week high in the holiday-shortened Christmas Eve session as all 11 sectors rose on U.S.-China trade truce relief."
+        },
+        {
+          "name": "Nasdaq Composite",
+          "value": "25,187.15",
+          "change": "+0.63% (+158.19)",
+          "direction": "up",
+          "takeaway": "Secured a second consecutive winning week as mega-cap AI momentum offset caution around pending semiconductor export legislation."
+        },
+        {
+          "name": "Dow Jones Industrial Average",
+          "value": "50,539.15",
+          "change": "+0.86% (+432.69)",
+          "direction": "up",
+          "takeaway": "Led major U.S. benchmarks with all 30 components finishing higher to open the year-end Santa Claus rally period."
+        },
+        {
+          "name": "Russell 2000",
+          "value": "2,701.40",
+          "change": "+0.47% (+12.62)",
+          "direction": "up",
+          "takeaway": "Participated modestly in broad holiday risk-on buying even as 5%-plus long-term Treasury yields restrained small-cap outperformance."
+        },
+        {
+          "name": "10-Year U.S. Treasury Yield",
+          "value": "5.03%",
+          "change": "0 bps",
+          "direction": "flat",
+          "takeaway": "Held steady above the 5% threshold after Wednesday's hotter-than-expected 3.4% November core PCE inflation reading."
+        },
+        {
+          "name": "CBOE VIX",
+          "value": "15.56",
+          "change": "-0.77% (-0.12)",
+          "direction": "down",
+          "takeaway": "Edged lower in light Christmas Eve trading, reflecting subdued near-term hedging demand despite elevated interest rates."
+        }
+      ],
+      "topNews": [
+        {
+          "headline": "U.S. and China Extend Busan Trade Truce by Six Months Through July 2027",
+          "summary": "U.S. Treasury Secretary Scott Bessent and U.S. Trade Representative Jamieson Greer announced a six-month extension of the tariff-capping Busan Agreement with China, pushing its expiration from January 10, 2027 to July 10, 2027. China's Ministry of Commerce confirmed the extension on Thursday, easing fears of imminent tariff hikes and critical-mineral export curbs even as Washington prepares to sign the Export Controls Modernization Act of 2026 tightening AI chip restrictions.",
+          "marketImpact": "Eliminates an imminent January tariff cliff and reduces near-term supply-chain tail risk for multinationals, fueling a broad Christmas Eve rally across all 11 S&P 500 sectors while unwinding defensive spikes in rare-earth stocks.",
+          "date": "2026-12-24",
+          "sources": [
+            "theguardian.com",
+            "cnn.com",
+            "euronext.com",
+            "stockanalysis.com"
+          ]
+        },
+        {
+          "headline": "Anthropic Surpasses $2 Trillion Valuation Five Weeks After Its IPO",
+          "summary": "Shares of newly public AI developer Anthropic (NASDAQ: ANT) rose 2.71% on Christmas Eve to a record close of $157.05, pushing its market capitalization above the $2 trillion mark roughly five weeks after its November 19 IPO priced at $83 per share. The latest leg higher follows strong market reception for its Claude Opus 5.6 and Sonnet 5.6 models and its recent inclusion in the Nasdaq-100.",
+          "marketImpact": "Reinforces mega-cap AI leadership as a primary driver of Nasdaq and S&P 500 gains, sustaining investor demand for AI infrastructure, enterprise server, and data-center power equities heading into 2027.",
+          "date": "2026-12-24",
+          "sources": [
+            "fool.com",
+            "stockcircle.com",
+            "stockanalysis.com"
+          ]
+        },
+        {
+          "headline": "November Core PCE Inflation Accelerates to 3-Year High of 3.4%, Keeping 10-Year Yield Above 5%",
+          "summary": "The Bureau of Economic Analysis reported that year-over-year core PCE inflation—the Federal Reserve's preferred gauge—rose to 3.4% in November from 3.3% in October, beating the 3.3% consensus for its fourth straight acceleration and highest reading since late 2023. Headline PCE held at 3.8% year-over-year, keeping the 10-year Treasury yield pinned near 5.03% just two weeks after the Fed's unanimous 25 bps rate hike to 4.00%–4.25%.",
+          "marketImpact": "Sticky inflation well above the Fed's 2% target keeps additional 2027 rate hikes in play, limiting equity multiple expansion and heightening sensitivity to next week's FOMC minutes and Treasury auctions.",
+          "date": "2026-12-23",
+          "sources": [
+            "bea.gov",
+            "morningstar.com",
+            "thestreet.com",
+            "tradingeconomics.com"
+          ]
+        }
+      ],
+      "weekAhead": [
+        {
+          "event": "December FOMC Meeting Minutes",
+          "dateAndTime": "Wednesday, Dec 30, 2026 — 2:00 PM ET",
+          "expectation": "Investors expect detailed rationale behind the committee's unanimous 12–0 decision on Dec 8–9 to hike the federal funds target range by 25 bps to 4.00%–4.25%, plus insight into officials' threshold for additional 2027 hikes.",
+          "impact": "Any hawkish tilt reinforcing further tightening after the 3.4% core PCE print could push yields higher and spark a pullback in thin year-end liquidity, while balanced language could sustain the Santa Claus rally.",
+          "sources": [
+            "federalreserve.gov",
+            "scotiabank.com",
+            "tradingeconomics.com"
+          ]
+        },
+        {
+          "event": "U.S. Treasury $183 Billion Note Auctions (2-Year, 5-Year & 7-Year)",
+          "dateAndTime": "Monday, Dec 28, 2026 (2Y & 5Y, 1:00 PM ET) & Tuesday, Dec 29, 2026 (7Y, 1:00 PM ET)",
+          "expectation": "Treasury will sell $69B in 2-year notes and $70B in 5-year notes on Monday, followed by $44B in 7-year notes on Tuesday (all settling Dec 31), testing demand with benchmark yields above 5%.",
+          "impact": "Tailed auctions or weak indirect demand amid light holiday participation could drive long-end Treasury yields higher and weigh on rate-sensitive growth and small-cap stocks.",
+          "sources": [
+            "treasury.gov",
+            "financialjuice.com",
+            "macrobullseye.com"
+          ]
+        },
+        {
+          "event": "ISM Chicago Business Survey (Chicago PMI — December)",
+          "dateAndTime": "Wednesday, Dec 30, 2026 — 9:45 AM ET",
+          "expectation": "Consensus anticipates a reading near 57.0 versus 57.4 in November, pointing to continued expansion in regional manufacturing and business activity.",
+          "impact": "A stronger-than-expected print would reinforce resilient growth and higher-for-longer rate expectations, whereas a sharp slowdown could revive concerns over high-rate drag entering 2027.",
+          "sources": [
+            "scotiabank.com",
+            "cmegroup.com",
+            "investing.com",
+            "myfxbook.com"
+          ]
+        }
+      ],
+      "sentiment": {
+        "rating": "Cautiously Bullish",
+        "confidence": "Medium",
+        "horizon": "Next 7 days",
+        "drivers": [
+          "Trade & Seasonal Tailwinds: The six-month extension of the U.S.-China Busan trade truce to July 2027 removed an imminent January tariff overhang just as the historically favorable Santa Claus rally window begins.",
+          "Broad Participation & AI Leadership: All 11 S&P 500 sectors and all 30 Dow components rose on Dec 24 (438 S&P advancers vs. 60 decliners), anchored by mega-cap AI strength as Anthropic surpassed a $2 trillion valuation.",
+          "Contained Volatility: The VIX eased to 15.56 (-0.77%) ahead of the Christmas holiday, signaling calm near-term hedging demand and supportive year-end positioning despite thin liquidity.",
+          "Rate & Inflation Ceiling: A 10-year Treasury yield anchored near 5.03% after November core PCE rose to 3.4% YoY—alongside $183B in Treasury note auctions next week—caps valuation expansion and tempers upside conviction."
+        ],
+        "invalidationRisk": "A hawkish surprise in the Dec 30 FOMC minutes or weak demand at the Dec 28–29 Treasury auctions that pushes the 10-year Treasury yield decisively above 5.10%–5.15%, triggering a year-end risk-off pullback in thin holiday trading."
+      },
+      "bullishStocks": [
+        {
+          "ticker": "ANT",
+          "company": "Anthropic",
+          "sector": "Information Technology",
+          "price": "$157.05",
+          "move": "+2.71%",
+          "thesis": "Anthropic hit a record close and crossed $2 trillion in market value just five weeks after its Nov 19 IPO ($83/share), propelled by strong institutional demand following its Claude Opus 5.6 and Sonnet 5.6 launches and Nasdaq-100 inclusion. Sustained momentum into year-end window dressing and enterprise AI adoption keeps near-term upside catalysts intact.",
+          "keyRisk": "Stretched post-IPO valuation multiples and elevated trading volatility leave shares vulnerable to sharp profit-taking or higher-yield multiple compression.",
+          "sources": [
+            "fool.com",
+            "stockcircle.com",
+            "stockanalysis.com"
+          ]
+        },
+        {
+          "ticker": "GNRC",
+          "company": "Generac Holdings Inc.",
+          "sector": "Industrials",
+          "price": "$239.55",
+          "move": "+6.41%",
+          "thesis": "Generac surged after analysts noted a proposed Department of Energy bulk-power grid security rulemaking came in milder than feared, clearing a major regulatory overhang without restricting core equipment. Backed by a $4.5 billion data-center backup power backlog and supportive notes from Jefferies and Piper Sandler, momentum favors near-term follow-through.",
+          "keyRisk": "Tighter final DOE compliance requirements, project deployment delays, or higher financing costs from 5%-plus yields could slow commercial and residential generator orders.",
+          "sources": [
+            "kalkine.ca",
+            "gurufocus.com",
+            "seekingalpha.com",
+            "tradingview.com"
+          ]
+        },
+        {
+          "ticker": "DELL",
+          "company": "Dell Technologies Inc.",
+          "sector": "Information Technology",
+          "price": "$371.15",
+          "move": "+2.88%",
+          "thesis": "Dell climbed on passive fund inflows tied to its Russell Top 50 Index inclusion alongside strong conviction in its $132.3 billion AI server backlog and over $22 billion in quarterly AI server revenue. Constructive Wall Street price targets (including RBC Capital at $550) and durable enterprise AI infrastructure spending support continued near-term strength.",
+          "keyRisk": "Rising memory and component costs, financing constraints among smaller neocloud buyers, or post-rebalance profit-taking after a 170%-plus 2026 rally could weigh on margins and share performance.",
+          "sources": [
+            "investing.com",
+            "tradingview.com",
+            "nasdaq.com",
+            "seekingalpha.com"
+          ]
+        }
+      ],
+      "bearishStocks": [
+        {
+          "ticker": "MP",
+          "company": "MP Materials Corp.",
+          "sector": "Materials",
+          "price": "$37.87",
+          "move": "-5.51%",
+          "thesis": "MP Materials dropped sharply as the six-month extension of the U.S.-China Busan trade truce to July 2027 reduced immediate fears of Chinese rare-earth export restrictions. Because shares had spiked earlier in the week on embargo speculation, further unwinding of that geopolitical risk premium poses near-term downside pressure.",
+          "keyRisk": "Renewed U.S.-China trade friction or retaliatory rare-earth export curbs following the signing of U.S. AI chip export legislation could quickly reignite domestic supply-chain buying.",
+          "sources": [
+            "mining.com",
+            "tickeron.com",
+            "macrotrends.net",
+            "investing.com"
+          ]
+        },
+        {
+          "ticker": "AMD",
+          "company": "Advanced Micro Devices, Inc.",
+          "sector": "Information Technology",
+          "price": "$481.10",
+          "move": "-1.34%",
+          "thesis": "AMD slipped on Christmas Eve even as the broader market rallied after President Trump confirmed plans to sign the bipartisan Export Controls Modernization Act of 2026, tightening oversight on advanced AI semiconductor exports to China. Heightened compliance burdens and potential revenue headwinds in restricted markets create a near-term overhang for shares.",
+          "keyRisk": "Stronger-than-expected hyperscaler AI accelerator demand outside China or narrower-than-feared regulatory enforcement could spark a swift rebound.",
+          "sources": [
+            "kalkine.ca",
+            "tradingkey.com",
+            "tipranks.com",
+            "stocktitan.net"
+          ]
+        },
+        {
+          "ticker": "TER",
+          "company": "Teradyne, Inc.",
+          "sector": "Information Technology",
+          "price": "$220.35",
+          "move": "-2.67%",
+          "thesis": "Teradyne was one of the weakest S&P 500 performers on Dec 24 as semiconductor equipment names faced profit-taking, export-control uncertainty, and cautious positioning ahead of the holiday break. Its high beta and sharp earlier-December rally leave the stock exposed to further consolidation if hawkish FOMC minutes push yields higher.",
+          "keyRisk": "Accelerating high-bandwidth memory and AI chip test-equipment orders or renewed semiconductor sector rotation could drive a rapid upside recovery.",
+          "sources": [
+            "thestreet.com",
+            "marketbeat.com",
+            "gurufocus.com"
+          ]
+        }
+      ],
+      "disclaimer": "This summary is for informational purposes only and does not constitute investment advice, a recommendation, or an offer to buy or sell any securities."
+    },
     {
       "date": "2026-12-23",
       "asOfSession": "Wednesday, Dec 23, 2026",
@@ -941,245 +1168,6 @@ window.STOCK_MARKET_DATA = {
         }
       ],
       "disclaimer": "This market summary is for informational purposes only and does not constitute financial, investment, or trading advice."
-    },
-    {
-      "date": "2026-12-16",
-      "asOfSession": "Wednesday, Dec 16, 2026",
-      "generatedAt": "2026-12-16T22:12:42.396Z",
-      "snapshot": [
-        {
-          "name": "S&P 500",
-          "value": "6,974.08",
-          "change": "+1.17% (+80.62 pts)",
-          "direction": "up",
-          "takeaway": "Rebounded from a multi-day sell-off to finish just below 7,000, led by a sharp recovery in semiconductor and large-cap technology shares."
-        },
-        {
-          "name": "Nasdaq Composite",
-          "value": "23,448.50",
-          "change": "+1.48% (+342.07 pts)",
-          "direction": "up",
-          "takeaway": "Outperformed major benchmarks as chipmakers surged on U.S.-China export thaw signals and Micron's $8.5 billion domestic memory agreement with Apple."
-        },
-        {
-          "name": "Dow Jones Industrial Average",
-          "value": "47,916.42",
-          "change": "+0.43% (+202.91 pts)",
-          "direction": "up",
-          "takeaway": "Snapped a steep multi-session slide that had briefly turned the blue-chip index negative for 2026, though lagging energy and industrial stocks limited gains."
-        },
-        {
-          "name": "Russell 2000",
-          "value": "2,606.77",
-          "change": "+0.82% (+21.22 pts)",
-          "direction": "up",
-          "takeaway": "Small caps joined the broad relief bounce, supported by clinical-trial biotech surges despite elevated Treasury yields and softer flash PMI readings."
-        },
-        {
-          "name": "10-Year U.S. Treasury Yield",
-          "value": "4.84%",
-          "change": "+0.2 bps (approx., within 4.84%–4.91% range)",
-          "direction": "up",
-          "takeaway": "Long-end yields held elevated near 4.84% as sticky PMI input-cost pressures and the Fed's hawkish 2027 rate outlook offset slowing factory activity."
-        },
-        {
-          "name": "CBOE VIX",
-          "value": "24.23",
-          "change": "-4.61% (-1.17 pts)",
-          "direction": "down",
-          "takeaway": "Implied volatility eased from Tuesday's 25.40 close during the equity bounce, but remained elevated above 24 ahead of Friday's Triple Witching expiration."
-        }
-      ],
-      "topNews": [
-        {
-          "headline": "Semiconductor Surge Fuels Tech Rebound on U.S.-China Export Signals and $8.5B Micron-Apple Deal",
-          "summary": "U.S. equities snapped a punishing multi-day slump as semiconductor shares rallied nearly 6%, paced by AMD (+9.30%) and Micron (+7.37%). Sentiment improved after reports from a Trump-Xi dinner indicated U.S. willingness to allow more computing chip exports to China, reinforced by Apple's $8.5 billion commitment to source U.S.-made LPDDR5X memory from Micron's Virginia facility.",
-          "marketImpact": "Chipmakers powered the Nasdaq (+1.48%) and S&P 500 (+1.17%) out of a multi-day rout, offering near-term stabilization for AI hardware valuations after weeks of heavy selling.",
-          "date": "2026-12-16",
-          "sources": [
-            "fool.com",
-            "tradingkey.com",
-            "kiplinger.com",
-            "micron.com",
-            "apnews.com"
-          ]
-        },
-        {
-          "headline": "December Flash PMIs and Industrial Output Miss Estimates While Core Retail Sales Hold Firm",
-          "summary": "S&P Global's preliminary December PMIs fell short across the board—with the Composite PMI dropping to 51.3, Services to 51.7, and Manufacturing to 52.2—while November industrial production unexpectedly dipped 0.1%. Although headline November retail sales were flat (0.0%) due to a 5.3% drop in gas station receipts, the core retail control group beat expectations at +0.7% MoM on resilient early holiday spending.",
-          "marketImpact": "Cooling private-sector momentum alongside accelerating PMI input-cost inflation reinforced stagflationary worries, keeping Treasury yields elevated and limiting blue-chip upside.",
-          "date": "2026-12-16",
-          "sources": [
-            "spglobal.com",
-            "tradingeconomics.com",
-            "newsquawk.com",
-            "xtb.com"
-          ]
-        },
-        {
-          "headline": "Markets Digest Hawkish Fed Rate Hike to 4.00%–4.25% as Officials Emphasize 2% Inflation Target",
-          "summary": "Wall Street remained cautious following the Federal Reserve's unanimous December 9 rate hike of 25 bps to 4.00%–4.25% under Chair Kevin Warsh, which came with a dot plot signaling two additional hikes in 2027. Speaking on December 16, Fed Vice Chair for Supervision Michelle Bowman flagged persistent inflation pressures and questioned the sustainability of the AI capex boom while reiterating commitment to returning inflation to 2%.",
-          "marketImpact": "Higher-for-longer policy expectations and 10-year yields near 4.84%–4.91% continue to compress equity multiples and keep implied volatility elevated above 24 despite Wednesday's bounce.",
-          "date": "2026-12-16",
-          "sources": [
-            "kiplinger.com",
-            "axios.com",
-            "seekingalpha.com",
-            "cfodive.com",
-            "fortune.com"
-          ]
-        }
-      ],
-      "weekAhead": [
-        {
-          "event": "Micron (MU), Nike (NKE), and Accenture (ACN) Quarterly Earnings",
-          "dateAndTime": "Thursday, Dec 17, 2026 (ACN 8:00 AM ET BMO; MU 4:30 PM ET & NKE ~5:00 PM ET AMC)",
-          "expectation": "MU Q1 FY2027 consensus ~$61.8B–$62.3B revenue and ~$38.29–$38.50 adjusted EPS; NKE Q2 FY2027 consensus ~$11.1B revenue (-10% to -11% YoY) and ~$0.34–$0.39 EPS.",
-          "impact": "Micron serves as a critical barometer for AI memory pricing and HBM margins after its Apple deal, while Nike and Accenture test global consumer discretionary health, China demand, and enterprise IT budgets.",
-          "sources": [
-            "tipranks.com",
-            "seekingalpha.com",
-            "accenture.com",
-            "nike.com",
-            "nasdaq.com"
-          ]
-        },
-        {
-          "event": "Final 2026 Triple Witching Options Expiration & S&P 500 / Nasdaq-100 Rebalancing",
-          "dateAndTime": "Friday, Dec 18, 2026 (9:30 AM – 4:00 PM ET; index changes effective Monday, Dec 21 open)",
-          "expectation": "Concurrent expiration of quarterly stock index futures, stock index options, and single-stock/ETF options alongside institutional closing-cross flows for the annual Nasdaq-100 reconstitution and quarterly S&P 500 rebalance.",
-          "impact": "Heavy contract rolls and passive index adjustments typically trigger surging trading volumes and sharp intraday price swings around the opening and closing auctions, especially with VIX above 24.",
-          "sources": [
-            "cboe.com",
-            "admiralmarkets.com",
-            "jorgai.com",
-            "squawkflow.com"
-          ]
-        },
-        {
-          "event": "November 2026 PCE Inflation (Personal Income & Outlays) & Q3 2026 GDP (Third Estimate)",
-          "dateAndTime": "Wednesday, Dec 23, 2026 at 8:30 AM ET",
-          "expectation": "Consensus looks for firm monthly PCE/Core PCE near +0.3% MoM (Cleveland Fed nowcast tracks +0.06% headline / +0.25% core); Q3 GDP third estimate finalizes the 4.3% annualized second-estimate reading.",
-          "impact": "As the Fed's preferred inflation gauge released into thin pre-Christmas liquidity, any upside Core PCE surprise would cement market bets on a back-to-back January 2027 rate hike and pressure rate-sensitive equities.",
-          "sources": [
-            "bea.gov",
-            "clevelandfed.org",
-            "tradingview.com",
-            "nerdwallet.com"
-          ]
-        }
-      ],
-      "sentiment": {
-        "rating": "Cautiously Bearish",
-        "confidence": "Medium",
-        "horizon": "Next 7 days",
-        "drivers": [
-          "Hawkish Rates & Yield Headwind: Following the Fed's December 9 rate hike to 4.00%–4.25% and dot plot signaling two additional 2027 hikes, the 10-year Treasury yield remains pinned near 4.84%–4.91%, constraining equity valuation multiples.",
-          "Stagflationary Macro Data: December S&P Global flash PMIs missed sharply across manufacturing and services (Composite down to 51.3) and November industrial production contracted 0.1%, yet accelerating input-cost inflation leaves little room for near-term monetary relief.",
-          "Narrow Relief Breadth: Wednesday's +1.17% S&P 500 bounce was heavily concentrated in oversold semiconductors (SOXX +6.57%) following a multi-day sell-off that erased earlier yearly index gains, while energy, healthcare, and industrials lagged.",
-          "Elevated Volatility & Positioning: With VIX still elevated at 24.23, Friday's Triple Witching derivatives expiry and S&P 500/Nasdaq-100 index rebalances risk amplifying two-way price swings as pre-holiday liquidity thins."
-        ],
-        "invalidationRisk": "A blowout beat and raised FY2027 guidance from Micron on December 17 paired with a softer-than-expected November Core PCE print on December 23 that pulls the 10-year Treasury yield meaningfully below 4.70% could ignite a broad year-end rally above 7,000 on the S&P 500."
-      },
-      "bullishStocks": [
-        {
-          "ticker": "MU",
-          "company": "Micron Technology, Inc.",
-          "sector": "Information Technology / Semiconductors",
-          "price": "$798.04",
-          "move": "+7.37%",
-          "thesis": "Micron and Apple announced a landmark $8.5 billion commitment for U.S.-made LPDDR5X memory manufactured at Micron's Manassas, Virginia plant to power Apple's in-house 5G modems. The deal adds substantial momentum heading directly into Micron's Q1 FY2027 earnings release after the close on December 17, where investors anticipate continued AI and High Bandwidth Memory (HBM) strength.",
-          "keyRisk": "With consensus expecting massive Q1 FY2027 numbers (~$61.8B–$62.3B revenue and ~$38.30+ adjusted EPS) and shares already up sharply, any disappointment in HBM margin guidance or supply commentary on December 17 could trigger sharp profit-taking.",
-          "sources": [
-            "micron.com",
-            "fool.com",
-            "tradingkey.com",
-            "investing.com",
-            "tipranks.com"
-          ]
-        },
-        {
-          "ticker": "AMD",
-          "company": "Advanced Micro Devices, Inc.",
-          "sector": "Information Technology / Semiconductors",
-          "price": "$454.45",
-          "move": "+9.30%",
-          "thesis": "AMD led Wednesday's large-cap chip surge after reports from a Trump-Xi dinner indicated U.S. openness to broader computing chip exports to China, easing regulatory overhang on international data center revenue. As a key alternative AI hardware provider, AMD is positioned for continued follow-through if Micron's December 17 results validate sustained AI infrastructure demand.",
-          "keyRisk": "Stricter formal semiconductor export restrictions via the FY 2027 NDAA or a reversal in informal U.S.-China trade rhetoric could quickly erase Wednesday's relief gains.",
-          "sources": [
-            "fool.com",
-            "tradingnews.com",
-            "manufacturingdive.com",
-            "kiplinger.com"
-          ]
-        },
-        {
-          "ticker": "ALKS",
-          "company": "Alkermes plc",
-          "sector": "Health Care / Biotechnology",
-          "price": "$61.59",
-          "move": "+15.35%",
-          "thesis": "Alkermes rallied after reporting positive topline Phase 2 Vibrance-3 trial results for its oral orexin-2 receptor agonist alixorexton in idiopathic hypersomnia, hitting both primary sleepiness and secondary symptom endpoints with favorable tolerability. Becoming the first OX2R agonist with positive Phase 2 efficacy in IH clears the way for a global Phase 3 program and supports near-term analyst price-target upgrades.",
-          "keyRisk": "Near-term profit-taking after the sharp clinical-data spike, potential Phase 3 trial timeline delays, or emerging competition in the orexin-2 receptor agonist class could limit further multiple expansion.",
-          "sources": [
-            "alkermes.com",
-            "investing.com",
-            "kalkinemedia.com",
-            "gurufocus.com",
-            "tipranks.com"
-          ]
-        }
-      ],
-      "bearishStocks": [
-        {
-          "ticker": "NKE",
-          "company": "NIKE, Inc.",
-          "sector": "Consumer Discretionary / Apparel & Footwear",
-          "price": "$33.71",
-          "move": "-0.27%",
-          "thesis": "Trading near multi-year lows and down roughly 47% year-to-date, Nike enters Q2 FY2027 earnings after the close on December 17 with consensus forecasting a 10%–11% YoY revenue drop to ~$11.1 billion and zero upward analyst revisions. Ongoing Greater China weakness, heavy promotional discounting across Jordan and sportswear inventory resets, and Moody's downgrade to A3 create acute guidance risk.",
-          "keyRisk": "Faster-than-expected stabilization in Greater China demand, cleaner wholesale order books, or stronger gross margin guidance under CEO Elliott Hill's turnaround plan could spark a sharp short-covering rally.",
-          "sources": [
-            "investing.com",
-            "seekingalpha.com",
-            "gurufocus.com",
-            "tradingkey.com",
-            "nasdaq.com"
-          ]
-        },
-        {
-          "ticker": "RKLB",
-          "company": "Rocket Lab USA, Inc.",
-          "sector": "Industrials / Aerospace & Defense",
-          "price": "$53.29",
-          "move": "-6.54%",
-          "thesis": "Rocket Lab tumbled on December 16 after receiving final FCC approval for its roughly $8 billion acquisition of Iridium Communications, with deal completion expected around December 17. Near-term equity dilution concerns, merger-arbitrage hedging flows, and execution risks tied to integrating a major satellite network weigh heavily on near-term upside.",
-          "keyRisk": "Post-closing unwinding of merger-arbitrage hedges or stronger-than-expected combined cash flow and synergy guidance following the Iridium integration could trigger a quick technical rebound.",
-          "sources": [
-            "investing.com",
-            "fool.com",
-            "gurufocus.com",
-            "kalkine.com.au"
-          ]
-        },
-        {
-          "ticker": "STLA",
-          "company": "Stellantis N.V.",
-          "sector": "Consumer Discretionary / Automobiles",
-          "price": "~$2.75 (intraday range $2.71–$3.06; exact close $2.73–$2.79)",
-          "move": "-9.6% (approx.)",
-          "thesis": "Stellantis sank to fresh 52-week lows on December 16 following reports that the automaker is deferring year-end payments to at least four suppliers into 2027 to preserve cash. The liquidity red flag compounds plans announced earlier in the week to temporarily idle nine North American assembly plants in Q1 2027 amid bloated dealer inventories and negative industrial free cash flow.",
-          "keyRisk": "Evidence of successful inventory clearance, an asset sale or liquidity infusion, or improved North American retail incentives could trigger an oversold relief bounce off multi-year lows.",
-          "sources": [
-            "fool.com",
-            "seekingalpha.com",
-            "investing.com",
-            "businessinsider.com",
-            "gurufocus.com"
-          ]
-        }
-      ],
-      "disclaimer": "For informational purposes only and not financial, investment, or trading advice; market data reflects verified reporting as of December 16, 2026 and all investing involves risk."
     }
   ],
 };
