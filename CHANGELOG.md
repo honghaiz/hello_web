@@ -47,6 +47,11 @@ All notable changes to the hello_web data pages. Newest first.
 - **Added (dated):** Washington State History Museum MLK Day Free Admission & Nihonjin Face (2027-01-18..2027-01-18; sources: visitpiercecounty.com, tacomairl.com, blackbaudhosting.com)
 - **Added (dated):** Washington State Parks MLK Day Free Day (2027-01-18..2027-01-18; sources: wa.gov)
 
+### Movies
+- **Mix:** AI Asian 100, AI other 92, Human Asian 100, Human other 100 (total 392).
+- **Trimmed (lowest likes/views over quota):** 45
+- **Added (80):** Super Dumpling (Kung Food) [Human, 93m], Riki Rhino: The Bird Kingdom [Human, 109m], My Girlfriend is a Cop [Human, 80m], Love Switch [Human, 87m], 장군님 출근하십니다 (The General Goes to Work) [AI, 94m], The School Bully Thinks She's an Easy Target [Human, 97m], Mystery of Chess Boxing [Human, 87m], The Circus [Human, 72m] (+72 more)
+
 ## 2026-12-22
 
 ### Stock Market
