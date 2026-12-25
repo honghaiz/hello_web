@@ -1,0 +1,1005 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
+  <meta http-equiv="Pragma" content="no-cache" />
+  <title>Greater Seattle Pickleball — Courts &amp; Play Times</title>
+  <meta name="description" content="Filterable directory of Greater Seattle pickleball courts and weekly drop-in play times from Time for Pickleball, with distance from 98011, indoor/outdoor, and price filters." />
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #1e293b;
+      --card-hover: #243449;
+      --border: #334155;
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --indoor: #a78bfa;
+      --indoor-soft: rgba(167, 139, 250, 0.16);
+      --outdoor: #34d399;
+      --outdoor-soft: rgba(52, 211, 153, 0.15);
+      --both: #fbbf24;
+      --both-soft: rgba(251, 191, 36, 0.15);
+      --free: #4ade80;
+      --free-soft: rgba(74, 222, 128, 0.15);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+      padding: 2rem 1.25rem 3.5rem;
+    }
+
+    main {
+      max-width: 1220px;
+      margin: 0 auto;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 1.4rem;
+    }
+
+    header h1 {
+      font-size: 2.2rem;
+      color: var(--accent);
+      margin-bottom: 0.35rem;
+    }
+
+    header p {
+      color: var(--muted);
+      font-size: 1rem;
+      max-width: 740px;
+      margin: 0 auto;
+    }
+
+    .stats-bar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.6rem;
+      margin-top: 0.85rem;
+      font-size: 0.84rem;
+    }
+
+    .stat-pill {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 0.25rem 0.75rem;
+      color: var(--muted);
+    }
+
+    .stat-pill strong { color: var(--text); }
+    .stat-pill.indoor strong { color: var(--indoor); }
+    .stat-pill.outdoor strong { color: var(--outdoor); }
+    .stat-pill.free strong { color: var(--free); }
+    .stat-pill.updated strong { color: var(--accent); }
+
+    /* ---------- Top-Level Tabs ---------- */
+    .tabs-bar {
+      display: flex;
+      justify-content: center;
+      gap: 0.6rem;
+      margin-bottom: 1.1rem;
+    }
+
+    .tab-btn {
+      font: inherit;
+      font-size: 0.96rem;
+      font-weight: 600;
+      background: var(--card);
+      color: var(--muted);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 0.55rem 1.25rem;
+      cursor: pointer;
+      transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+    }
+
+    .tab-btn:hover {
+      color: var(--text);
+      border-color: var(--accent);
+    }
+
+    .tab-btn.active {
+      background: rgba(56, 189, 248, 0.16);
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    /* ---------- Sticky Filter Toolbar ---------- */
+    .toolbar {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: linear-gradient(var(--bg) 88%, rgba(15, 23, 42, 0.85) 95%, transparent);
+      padding: 0.6rem 0 0.9rem;
+      margin-bottom: 1rem;
+    }
+
+    .toolbar-panel {
+      background: rgba(30, 41, 59, 0.95);
+      backdrop-filter: blur(8px);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 0.9rem 1rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.7rem;
+    }
+
+    .toolbar-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.45rem;
+    }
+
+    .toolbar-row[hidden] {
+      display: none !important;
+    }
+
+    .search-wrap {
+      flex: 1 1 260px;
+      min-width: 210px;
+    }
+
+    .search-input {
+      width: 100%;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      color: var(--text);
+      font: inherit;
+      font-size: 0.92rem;
+      padding: 0.48rem 0.75rem;
+    }
+
+    .search-input:focus {
+      outline: 2px solid rgba(56, 189, 248, 0.45);
+      border-color: var(--accent);
+    }
+
+    select.ctrl-select {
+      background: var(--bg);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      font: inherit;
+      font-size: 0.86rem;
+      padding: 0.46rem 0.65rem;
+      cursor: pointer;
+    }
+
+    .pill-btn, .reset-btn {
+      font: inherit;
+      font-size: 0.82rem;
+      background: var(--bg);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 0.32rem 0.75rem;
+      cursor: pointer;
+      transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+      white-space: nowrap;
+    }
+
+    .reset-btn {
+      border-radius: 8px;
+      color: var(--muted);
+      padding: 0.44rem 0.75rem;
+    }
+
+    .pill-btn:hover, .reset-btn:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    .pill-btn.active {
+      background: rgba(56, 189, 248, 0.18);
+      border-color: var(--accent);
+      color: var(--accent);
+      font-weight: 600;
+    }
+
+    .pill-btn[data-setting="Indoor"].active {
+      background: var(--indoor-soft);
+      border-color: var(--indoor);
+      color: var(--indoor);
+    }
+
+    .pill-btn[data-setting="Outdoor"].active {
+      background: var(--outdoor-soft);
+      border-color: var(--outdoor);
+      color: var(--outdoor);
+    }
+
+    .pill-btn[data-setting="Both"].active {
+      background: var(--both-soft);
+      border-color: var(--both);
+      color: var(--both);
+    }
+
+    .pill-btn[data-price="Free"].active {
+      background: var(--free-soft);
+      border-color: var(--free);
+      color: var(--free);
+    }
+
+    .group-label {
+      font-size: 0.74rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+      margin-right: 0.15rem;
+    }
+
+    .multi-hint {
+      font-size: 0.72rem;
+      color: var(--muted);
+      font-style: italic;
+    }
+
+    .divider {
+      width: 1px;
+      height: 20px;
+      background: var(--border);
+      margin: 0 0.25rem;
+    }
+
+    .results-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-bottom: 0.9rem;
+      font-size: 0.86rem;
+      color: var(--muted);
+    }
+
+    /* ---------- Card Grid ---------- */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+      gap: 1.1rem;
+    }
+
+    .court-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.05rem 1.1rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.55rem;
+      transition: border-color 0.15s ease, background-color 0.15s ease;
+    }
+
+    .court-card:hover {
+      background: var(--card-hover);
+      border-color: #475569;
+    }
+
+    .card-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 0.6rem;
+    }
+
+    .card-title {
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--text);
+      line-height: 1.3;
+    }
+
+    .card-city {
+      font-size: 0.82rem;
+      color: var(--muted);
+      margin-top: 0.1rem;
+    }
+
+    .dist-chip {
+      font-size: 0.78rem;
+      font-weight: 700;
+      font-variant-numeric: tabular-nums;
+      color: var(--accent);
+      background: rgba(56, 189, 248, 0.14);
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      border-radius: 999px;
+      padding: 0.16rem 0.58rem;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .dist-chip.unknown {
+      color: var(--muted);
+      background: rgba(148, 163, 184, 0.12);
+      border-color: var(--border);
+      font-weight: 500;
+    }
+
+    .badge-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.35rem;
+      align-items: center;
+    }
+
+    .badge {
+      font-size: 0.74rem;
+      font-weight: 600;
+      border-radius: 6px;
+      padding: 0.14rem 0.5rem;
+      border: 1px solid var(--border);
+      background: rgba(15, 23, 42, 0.65);
+      color: var(--muted);
+    }
+
+    .badge.setting-Indoor { color: var(--indoor); background: var(--indoor-soft); border-color: rgba(167, 139, 250, 0.4); }
+    .badge.setting-Outdoor { color: var(--outdoor); background: var(--outdoor-soft); border-color: rgba(52, 211, 153, 0.4); }
+    .badge.setting-Both { color: var(--both); background: var(--both-soft); border-color: rgba(251, 191, 36, 0.4); }
+    .badge.price-Free { color: var(--free); background: var(--free-soft); border-color: rgba(74, 222, 128, 0.4); }
+    .badge.price-paid { color: #fde68a; background: rgba(251, 191, 36, 0.12); border-color: rgba(251, 191, 36, 0.35); }
+    .badge.day-badge { color: #7dd3fc; background: rgba(56, 189, 248, 0.14); border-color: rgba(56, 189, 248, 0.35); }
+
+    .time-banner {
+      font-size: 0.96rem;
+      font-weight: 700;
+      color: #f8fafc;
+      background: rgba(15, 23, 42, 0.6);
+      border-left: 3px solid var(--accent);
+      padding: 0.35rem 0.65rem;
+      border-radius: 0 6px 6px 0;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .card-meta {
+      font-size: 0.85rem;
+      color: #cbd5e1;
+      display: flex;
+      flex-direction: column;
+      gap: 0.28rem;
+    }
+
+    .card-meta strong {
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    .card-notes {
+      font-size: 0.81rem;
+      color: var(--muted);
+      background: rgba(15, 23, 42, 0.55);
+      border-radius: 6px;
+      padding: 0.4rem 0.6rem;
+      border: 1px solid rgba(51, 65, 85, 0.6);
+    }
+
+    .card-footer {
+      margin-top: auto;
+      padding-top: 0.55rem;
+      border-top: 1px solid rgba(51, 65, 85, 0.65);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem 0.85rem;
+      align-items: center;
+      font-size: 0.82rem;
+    }
+
+    .link-btn {
+      font: inherit;
+      font-size: 0.78rem;
+      background: rgba(56, 189, 248, 0.12);
+      color: var(--accent);
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      border-radius: 6px;
+      padding: 0.2rem 0.55rem;
+      cursor: pointer;
+    }
+
+    .link-btn:hover {
+      background: rgba(56, 189, 248, 0.22);
+    }
+
+    .empty-state {
+      text-align: center;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 2.5rem 1.25rem;
+      color: var(--muted);
+      grid-column: 1 / -1;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 2.5rem;
+      color: var(--muted);
+      font-size: 0.82rem;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Greater Seattle Pickleball</h1>
+      <p>
+        Public &amp; club pickleball courts and weekly drop-in play times sourced from
+        <a href="https://www.timeforpickleball.com/Locations.html" target="_blank" rel="noopener noreferrer">Time for Pickleball</a>,
+        with straight-line distances from ZIP <strong>98011</strong> (Bothell, WA).
+      </p>
+      <div class="stats-bar" id="stats-bar"></div>
+    </header>
+
+    <div class="tabs-bar" role="tablist" aria-label="Pickleball views">
+      <button type="button" class="tab-btn active" role="tab" aria-selected="true" data-tab="courts">
+        Courts Directory
+      </button>
+      <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="schedule">
+        Play Times (Mon–Sun)
+      </button>
+    </div>
+
+    <section class="toolbar" aria-label="Pickleball filters">
+      <div class="toolbar-panel">
+        <div class="toolbar-row">
+          <div class="search-wrap">
+            <input
+              id="search-input"
+              class="search-input"
+              type="search"
+              placeholder="Search court name, city, address, or notes..."
+              aria-label="Search pickleball courts and play times"
+            />
+          </div>
+
+          <select id="distance-select" class="ctrl-select" aria-label="Filter by distance from 98011">
+            <option value="all">Distance from 98011: Any</option>
+            <option value="5">&le; 5 miles from 98011</option>
+            <option value="10">&le; 10 miles from 98011</option>
+            <option value="15">&le; 15 miles from 98011</option>
+            <option value="25">&le; 25 miles from 98011</option>
+            <option value="50">&le; 50 miles from 98011</option>
+          </select>
+
+          <select id="sort-select" class="ctrl-select" aria-label="Sort results"></select>
+
+          <button type="button" id="btn-reset" class="reset-btn">Reset Filters</button>
+        </div>
+
+        <div class="toolbar-row" id="day-row" hidden>
+          <span class="group-label">Day</span>
+          <button type="button" class="pill-btn active" data-day="all">All Days</button>
+          <button type="button" class="pill-btn" data-day="Monday">Monday</button>
+          <button type="button" class="pill-btn" data-day="Tuesday">Tuesday</button>
+          <button type="button" class="pill-btn" data-day="Wednesday">Wednesday</button>
+          <button type="button" class="pill-btn" data-day="Thursday">Thursday</button>
+          <button type="button" class="pill-btn" data-day="Friday">Friday</button>
+          <button type="button" class="pill-btn" data-day="Saturday">Saturday</button>
+          <button type="button" class="pill-btn" data-day="Sunday">Sunday</button>
+        </div>
+
+        <div class="toolbar-row" id="setting-price-row">
+          <span class="group-label">Court Type</span>
+          <button type="button" class="pill-btn active" data-setting="all">All</button>
+          <button type="button" class="pill-btn" data-setting="Indoor">Indoor</button>
+          <button type="button" class="pill-btn" data-setting="Outdoor">Outdoor</button>
+          <button type="button" class="pill-btn" data-setting="Both">Both</button>
+
+          <span class="divider"></span>
+          <span class="group-label">Price</span>
+          <button type="button" class="pill-btn active" data-price="all">All</button>
+          <button type="button" class="pill-btn" data-price="Free">Free</button>
+          <button type="button" class="pill-btn" data-price="$">$</button>
+          <button type="button" class="pill-btn" data-price="$$">$$</button>
+          <button type="button" class="pill-btn" data-price="$$$">$$$</button>
+          <button type="button" class="pill-btn" data-price="Other">Other</button>
+          <span class="multi-hint">(multi-select)</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="results-meta" id="results-meta"></div>
+
+    <section class="grid" id="cards-grid" aria-live="polite"></section>
+
+    <footer>
+      Data synced weekly from
+      <a href="https://www.timeforpickleball.com/Locations.html" target="_blank" rel="noopener noreferrer">Time for Pickleball Locations</a> &amp;
+      <a href="https://www.timeforpickleball.com/Calendar.html" target="_blank" rel="noopener noreferrer">Calendar</a> &bull;
+      JSON tables: <code>data/pickleball_courts.json</code> &amp; <code>data/pickleball_schedule.json</code>
+    </footer>
+  </main>
+
+  <script>
+    function initApp(DATA) {
+      const COURTS = Array.isArray(DATA?.courts) ? DATA.courts : [];
+      const SESSIONS = Array.isArray(DATA?.sessions) ? DATA.sessions : [];
+      const LAST_UPDATED = DATA?.lastUpdated || 'N/A';
+      const ORIGIN_ZIP = DATA?.originZip || '98011';
+
+      const PRICE_RANK = { Free: 0, '$': 1, '$$': 2, '$$$': 3, Other: 4 };
+      const DAY_RANK = {
+        Monday: 0,
+        Tuesday: 1,
+        Wednesday: 2,
+        Thursday: 3,
+        Friday: 4,
+        Saturday: 5,
+        Sunday: 6,
+      };
+
+      const state = {
+        tab: 'courts',
+        query: '',
+        setting: 'all',
+        prices: new Set(), // empty Set means 'All' (multi-select)
+        maxDistance: 'all',
+        day: 'all', // defaults to All Days
+        courtsSort: 'distance_asc',
+        scheduleSort: 'time_asc',
+      };
+
+      function escapeHtml(str) {
+        return String(str || '')
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;')
+          .replace(/'/g, '&#39;');
+      }
+
+      function safeUrl(url) {
+        const s = String(url || '').trim();
+        return /^https?:\/\//i.test(s) ? s : '';
+      }
+
+      function renderStats() {
+        const indoor = COURTS.filter((c) => c.setting === 'Indoor' || c.setting === 'Both').length;
+        const outdoor = COURTS.filter((c) => c.setting === 'Outdoor' || c.setting === 'Both').length;
+        const free = COURTS.filter((c) => c.priceTier === 'Free').length;
+
+        document.getElementById('stats-bar').innerHTML = [
+          `<span class="stat-pill"><strong>${COURTS.length}</strong> Courts</span>`,
+          `<span class="stat-pill indoor"><strong>${indoor}</strong> Indoor</span>`,
+          `<span class="stat-pill outdoor"><strong>${outdoor}</strong> Outdoor</span>`,
+          `<span class="stat-pill free"><strong>${free}</strong> Free</span>`,
+          `<span class="stat-pill"><strong>${SESSIONS.length}</strong> Weekly Sessions</span>`,
+          `<span class="stat-pill updated">Updated <strong>${escapeHtml(LAST_UPDATED)}</strong></span>`,
+        ].join('');
+      }
+
+      function syncSortDropdown() {
+        const sel = document.getElementById('sort-select');
+        if (state.tab === 'courts') {
+          sel.innerHTML = `
+            <option value="distance_asc">Sort: Closest to ${escapeHtml(ORIGIN_ZIP)}</option>
+            <option value="price_asc">Sort: Price (Low &rarr; High)</option>
+            <option value="courts_desc">Sort: Most Courts</option>
+            <option value="city_asc">Sort: City (A&ndash;Z)</option>
+            <option value="name_asc">Sort: Name (A&ndash;Z)</option>
+          `;
+          sel.value = state.courtsSort;
+        } else {
+          sel.innerHTML = `
+            <option value="time_asc">Sort: Start Time (Earliest)</option>
+            <option value="distance_asc">Sort: Closest to ${escapeHtml(ORIGIN_ZIP)}</option>
+            <option value="price_asc">Sort: Price (Low &rarr; High)</option>
+            <option value="name_asc">Sort: Court Name (A&ndash;Z)</option>
+          `;
+          sel.value = state.scheduleSort;
+        }
+      }
+
+      function matchesCommonFilters(item) {
+        if (state.setting !== 'all') {
+          if (state.setting === 'Indoor' && item.setting !== 'Indoor' && item.setting !== 'Both') return false;
+          if (state.setting === 'Outdoor' && item.setting !== 'Outdoor' && item.setting !== 'Both') return false;
+          if (state.setting === 'Both' && item.setting !== 'Both') return false;
+        }
+
+        if (state.prices.size > 0 && !state.prices.has(item.priceTier || 'Other')) {
+          return false;
+        }
+
+        if (state.maxDistance !== 'all') {
+          const limit = Number(state.maxDistance);
+          if (item.distanceMiles === null || item.distanceMiles === undefined || Number(item.distanceMiles) > limit) {
+            return false;
+          }
+        }
+
+        const q = state.query.trim().toLowerCase();
+        if (q) {
+          const hay = [
+            item.name,
+            item.courtName,
+            item.city,
+            item.address,
+            item.priceDetail,
+            item.notes,
+            item.timeText,
+            item.day,
+          ]
+            .join(' ')
+            .toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
+
+        return true;
+      }
+
+      function renderPriceBadge(tier) {
+        const t = tier || 'Other';
+        const cls = t === 'Free' ? 'price-Free' : t === 'Other' ? '' : 'price-paid';
+        return `<span class="badge ${cls}">${escapeHtml(t)}</span>`;
+      }
+
+      function renderDistanceChip(dist) {
+        if (dist === null || dist === undefined || !Number.isFinite(Number(dist))) {
+          return `<span class="dist-chip unknown">Distance N/A</span>`;
+        }
+        return `<span class="dist-chip">${Number(dist).toFixed(1)} mi</span>`;
+      }
+
+      function renderCourts() {
+        const list = COURTS.filter(matchesCommonFilters);
+        list.sort((a, b) => {
+          if (state.courtsSort === 'distance_asc') {
+            const da = a.distanceMiles ?? Infinity;
+            const db = b.distanceMiles ?? Infinity;
+            return da - db || a.name.localeCompare(b.name);
+          }
+          if (state.courtsSort === 'price_asc') {
+            const pa = PRICE_RANK[a.priceTier] ?? 9;
+            const pb = PRICE_RANK[b.priceTier] ?? 9;
+            return pa - pb || (a.distanceMiles ?? Infinity) - (b.distanceMiles ?? Infinity);
+          }
+          if (state.courtsSort === 'courts_desc') {
+            return (b.courtCount || 0) - (a.courtCount || 0) || (a.distanceMiles ?? Infinity) - (b.distanceMiles ?? Infinity);
+          }
+          if (state.courtsSort === 'city_asc') {
+            return (a.city || '').localeCompare(b.city || '') || a.name.localeCompare(b.name);
+          }
+          return a.name.localeCompare(b.name);
+        });
+
+        document.getElementById('results-meta').innerHTML = `
+          <span>Showing <strong>${list.length}</strong> of ${COURTS.length} courts</span>
+          <span>Distances measured from ZIP <strong>${escapeHtml(ORIGIN_ZIP)}</strong></span>
+        `;
+
+        const grid = document.getElementById('cards-grid');
+        if (list.length === 0) {
+          grid.innerHTML = `<div class="empty-state">No courts match your current filters. Try widening the distance or resetting price/type filters.</div>`;
+          return;
+        }
+
+        grid.innerHTML = list
+          .map((c) => {
+            const mapsUrl = safeUrl(c.mapsUrl);
+            const siteUrl = safeUrl(c.website);
+            const priceUrl = safeUrl(c.priceUrl);
+            const daysCount = Array.isArray(c.scheduledDays) ? c.scheduledDays.length : 0;
+
+            return `
+              <article class="court-card">
+                <div class="card-head">
+                  <div>
+                    <h3 class="card-title">${escapeHtml(c.name)}</h3>
+                    ${c.city ? `<div class="card-city">${escapeHtml(c.city)}</div>` : ''}
+                  </div>
+                  ${renderDistanceChip(c.distanceMiles)}
+                </div>
+
+                <div class="badge-row">
+                  <span class="badge setting-${escapeHtml(c.setting)}">${escapeHtml(c.setting)}</span>
+                  ${renderPriceBadge(c.priceTier)}
+                  ${c.courts ? `<span class="badge">${escapeHtml(c.courts)}</span>` : ''}
+                </div>
+
+                <div class="card-meta">
+                  ${
+                    c.address
+                      ? `<div><strong>Address:</strong> ${
+                          mapsUrl
+                            ? `<a href="${escapeHtml(mapsUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(c.address)}</a>`
+                            : escapeHtml(c.address)
+                        }</div>`
+                      : ''
+                  }
+                  ${
+                    c.priceDetail && c.priceDetail !== c.priceTier
+                      ? `<div><strong>Fee info:</strong> ${
+                          priceUrl
+                            ? `<a href="${escapeHtml(priceUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(c.priceDetail)}</a>`
+                            : escapeHtml(c.priceDetail)
+                        }</div>`
+                      : ''
+                  }
+                  ${c.phone ? `<div><strong>Phone:</strong> <a href="tel:${escapeHtml(c.phone.replace(/[^0-9+]/g, ''))}">${escapeHtml(c.phone)}</a></div>` : ''}
+                </div>
+
+                ${c.notes ? `<div class="card-notes">${escapeHtml(c.notes)}</div>` : ''}
+
+                <div class="card-footer">
+                  ${siteUrl ? `<a href="${escapeHtml(siteUrl)}" target="_blank" rel="noopener noreferrer">Website &#8599;</a>` : ''}
+                  ${mapsUrl ? `<a href="${escapeHtml(mapsUrl)}" target="_blank" rel="noopener noreferrer">Google Maps &#8599;</a>` : ''}
+                  ${
+                    daysCount > 0
+                      ? `<button type="button" class="link-btn" data-jump-court="${escapeHtml(c.name)}">Play Times (${daysCount}d)</button>`
+                      : ''
+                  }
+                </div>
+              </article>
+            `;
+          })
+          .join('');
+      }
+
+      function renderSchedule() {
+        const list = SESSIONS.filter((s) => {
+          if (state.day !== 'all' && s.day !== state.day) return false;
+          return matchesCommonFilters(s);
+        });
+
+        list.sort((a, b) => {
+          if (state.scheduleSort === 'time_asc') {
+            return (
+              (DAY_RANK[a.day] ?? 9) - (DAY_RANK[b.day] ?? 9) ||
+              (a.startMinutes ?? 9999) - (b.startMinutes ?? 9999) ||
+              (a.distanceMiles ?? Infinity) - (b.distanceMiles ?? Infinity)
+            );
+          }
+          if (state.scheduleSort === 'distance_asc') {
+            return (
+              (a.distanceMiles ?? Infinity) - (b.distanceMiles ?? Infinity) ||
+              (DAY_RANK[a.day] ?? 9) - (DAY_RANK[b.day] ?? 9) ||
+              (a.startMinutes ?? 9999) - (b.startMinutes ?? 9999)
+            );
+          }
+          if (state.scheduleSort === 'price_asc') {
+            return (
+              (PRICE_RANK[a.priceTier] ?? 9) - (PRICE_RANK[b.priceTier] ?? 9) ||
+              (a.distanceMiles ?? Infinity) - (b.distanceMiles ?? Infinity)
+            );
+          }
+          return (a.courtName || '').localeCompare(b.courtName || '');
+        });
+
+        document.getElementById('results-meta').innerHTML = `
+          <span>Showing <strong>${list.length}</strong> of ${SESSIONS.length} weekly sessions</span>
+          <span>${state.day === 'all' ? 'All Days (Mon–Sun)' : escapeHtml(state.day)} &bull; Distance from <strong>${escapeHtml(ORIGIN_ZIP)}</strong></span>
+        `;
+
+        const grid = document.getElementById('cards-grid');
+        if (list.length === 0) {
+          grid.innerHTML = `<div class="empty-state">No play-time sessions match your current filters. Try another day or widen your distance/price filters.</div>`;
+          return;
+        }
+
+        grid.innerHTML = list
+          .map((s) => {
+            const schedUrl = safeUrl(s.scheduleUrl);
+            const mapsUrl = safeUrl(s.mapsUrl);
+            return `
+              <article class="court-card">
+                <div class="time-banner">
+                  <span>${escapeHtml(s.timeText)}</span>
+                  <span class="badge day-badge">${escapeHtml(s.day)}</span>
+                </div>
+
+                <div class="card-head">
+                  <div>
+                    <h3 class="card-title">${escapeHtml(s.courtName)}</h3>
+                    ${s.city ? `<div class="card-city">${escapeHtml(s.city)}</div>` : ''}
+                  </div>
+                  ${renderDistanceChip(s.distanceMiles)}
+                </div>
+
+                <div class="badge-row">
+                  <span class="badge setting-${escapeHtml(s.setting)}">${escapeHtml(s.setting)}</span>
+                  ${renderPriceBadge(s.priceTier)}
+                </div>
+
+                ${
+                  s.address
+                    ? `<div class="card-meta"><div><strong>Address:</strong> ${
+                        mapsUrl
+                          ? `<a href="${escapeHtml(mapsUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(s.address)}</a>`
+                          : escapeHtml(s.address)
+                      }</div></div>`
+                    : ''
+                }
+
+                ${s.notes ? `<div class="card-notes">${escapeHtml(s.notes)}</div>` : ''}
+
+                <div class="card-footer">
+                  ${schedUrl ? `<a href="${escapeHtml(schedUrl)}" target="_blank" rel="noopener noreferrer">Official Schedule &#8599;</a>` : ''}
+                  ${mapsUrl ? `<a href="${escapeHtml(mapsUrl)}" target="_blank" rel="noopener noreferrer">Google Maps &#8599;</a>` : ''}
+                </div>
+              </article>
+            `;
+          })
+          .join('');
+      }
+
+      function render() {
+        document.getElementById('day-row').hidden = state.tab !== 'schedule';
+        if (state.tab === 'courts') renderCourts();
+        else renderSchedule();
+      }
+
+      function syncPricePills() {
+        document.querySelectorAll('#setting-price-row button[data-price]').forEach((btn) => {
+          const val = btn.dataset.price;
+          if (val === 'all') btn.classList.toggle('active', state.prices.size === 0);
+          else btn.classList.toggle('active', state.prices.has(val));
+        });
+      }
+
+      function switchTab(nextTab) {
+        state.tab = nextTab;
+        document.querySelectorAll('.tabs-bar .tab-btn').forEach((btn) => {
+          const active = btn.dataset.tab === nextTab;
+          btn.classList.toggle('active', active);
+          btn.setAttribute('aria-selected', String(active));
+        });
+        syncSortDropdown();
+        render();
+      }
+
+      // Wire events
+      document.querySelector('.tabs-bar').addEventListener('click', (e) => {
+        const btn = e.target.closest('button[data-tab]');
+        if (!btn) return;
+        switchTab(btn.dataset.tab);
+      });
+
+      document.getElementById('search-input').addEventListener('input', (e) => {
+        state.query = e.target.value;
+        render();
+      });
+
+      document.getElementById('distance-select').addEventListener('change', (e) => {
+        state.maxDistance = e.target.value;
+        render();
+      });
+
+      document.getElementById('sort-select').addEventListener('change', (e) => {
+        if (state.tab === 'courts') state.courtsSort = e.target.value;
+        else state.scheduleSort = e.target.value;
+        render();
+      });
+
+      document.getElementById('day-row').addEventListener('click', (e) => {
+        const btn = e.target.closest('button[data-day]');
+        if (!btn) return;
+        state.day = btn.dataset.day;
+        document
+          .querySelectorAll('#day-row button[data-day]')
+          .forEach((b) => b.classList.toggle('active', b === btn));
+        render();
+      });
+
+      document.getElementById('setting-price-row').addEventListener('click', (e) => {
+        const setBtn = e.target.closest('button[data-setting]');
+        if (setBtn) {
+          state.setting = setBtn.dataset.setting;
+          document
+            .querySelectorAll('#setting-price-row button[data-setting]')
+            .forEach((b) => b.classList.toggle('active', b === setBtn));
+          render();
+          return;
+        }
+
+        const priceBtn = e.target.closest('button[data-price]');
+        if (priceBtn) {
+          const val = priceBtn.dataset.price;
+          if (val === 'all') {
+            state.prices.clear();
+          } else {
+            if (state.prices.has(val)) state.prices.delete(val);
+            else state.prices.add(val);
+          }
+          syncPricePills();
+          render();
+        }
+      });
+
+      document.getElementById('btn-reset').addEventListener('click', () => {
+        state.query = '';
+        state.setting = 'all';
+        state.prices.clear();
+        state.maxDistance = 'all';
+        state.day = 'all';
+        document.getElementById('search-input').value = '';
+        document.getElementById('distance-select').value = 'all';
+        document
+          .querySelectorAll('#setting-price-row button[data-setting]')
+          .forEach((b) => b.classList.toggle('active', b.dataset.setting === 'all'));
+        document
+          .querySelectorAll('#day-row button[data-day]')
+          .forEach((b) => b.classList.toggle('active', b.dataset.day === 'all'));
+        syncPricePills();
+        render();
+      });
+
+      document.getElementById('cards-grid').addEventListener('click', (e) => {
+        const jump = e.target.closest('button[data-jump-court]');
+        if (!jump) return;
+        const name = jump.dataset.jumpCourt || '';
+        state.query = name;
+        state.day = 'all';
+        document.getElementById('search-input').value = name;
+        document
+          .querySelectorAll('#day-row button[data-day]')
+          .forEach((b) => b.classList.toggle('active', b.dataset.day === 'all'));
+        switchTab('schedule');
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      });
+
+      renderStats();
+      syncSortDropdown();
+      render();
+    }
+
+    (async function loadDataAndInit() {
+      const bust = location.protocol === 'file:' ? '' : '?v=' + Date.now();
+      // Prefer canonical JSON tables over HTTP; fall back to JS wrapper for file:// opens
+      if (location.protocol !== 'file:') {
+        try {
+          const [cRes, sRes] = await Promise.all([
+            fetch('data/pickleball_courts.json' + bust),
+            fetch('data/pickleball_schedule.json' + bust),
+          ]);
+          if (cRes.ok && sRes.ok) {
+            const [cJson, sJson] = await Promise.all([cRes.json(), sRes.json()]);
+            initApp({
+              lastUpdated: cJson.lastUpdated || sJson.lastUpdated,
+              originZip: cJson.originZip || '98011',
+              courts: cJson.courts || [],
+              sessions: sJson.sessions || [],
+            });
+            return;
+          }
+        } catch {
+          // Fall through to script loader
+        }
+      }
+
+      const s = document.createElement('script');
+      s.src = 'data/pickleball_data.js' + bust;
+      s.onload = () => initApp(window.PICKLEBALL_DATA || {});
+      s.onerror = () => initApp({});
+      document.body.appendChild(s);
+    })();
+  </script>
+</body>
+</html>

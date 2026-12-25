@@ -107,9 +107,27 @@ updates **both** Asian Businesses and Seattle Events together by default.
   ```bash
   /Users/honghaiz/my_apps/hello_web/scripts/run_weekly.sh
   ```
-- **Run all unit tests (businesses + events + stocks + movies):**
+- **Run all unit tests (businesses + events + stocks + movies + pickleball):**
   ```bash
-  node --test /Users/honghaiz/my_apps/hello_web/scripts/test_weekly_update.mjs /Users/honghaiz/my_apps/hello_web/scripts/test_update_events.mjs /Users/honghaiz/my_apps/hello_web/scripts/test_update_stocks.mjs /Users/honghaiz/my_apps/hello_web/scripts/test_update_movies.mjs
+  node --test /Users/honghaiz/my_apps/hello_web/scripts/test_weekly_update.mjs /Users/honghaiz/my_apps/hello_web/scripts/test_update_events.mjs /Users/honghaiz/my_apps/hello_web/scripts/test_update_stocks.mjs /Users/honghaiz/my_apps/hello_web/scripts/test_update_movies.mjs /Users/honghaiz/my_apps/hello_web/scripts/test_update_pickleball.mjs
+  ```
+
+---
+
+## Pickleball (`pickleball.html`)
+
+**Edit only [`data/pickleball_courts.json`](data/pickleball_courts.json) and [`data/pickleball_schedule.json`](data/pickleball_schedule.json)** (or let [`scripts/update_pickleball.mjs`](scripts/update_pickleball.mjs) sync them).
+The Wednesday 5:00 PM `launchd` runner [`scripts/run_weekly.sh`](scripts/run_weekly.sh) updates **Asian Businesses**, **Seattle Events**, **Movies**, and **Pickleball** together by default.
+
+### Scope & Rules
+- **Sources:** Scrapes `https://www.timeforpickleball.com/Locations.html` (courts) and `https://www.timeforpickleball.com/Calendar.html` (Monday–Sunday drop-in play times; excludes the `Any Day` section).
+- **Distance from 98011:** Extracts coordinates from each court's Google Maps URL (with cached Nominatim fallback in `data/pickleball_geocache.json`) and computes straight-line Haversine miles from ZIP **98011** (Bothell, WA).
+- **Two tabs:** **Courts Directory** and **Play Times (Mon–Sun)**, sharing Indoor/Outdoor, multi-select Price Range (`Free`, `\$`, `\$\$`, `\$\$\$`, `Other`), Distance from 98011, and Search filters.
+
+### Commands
+- **Dry-run Pickleball only:**
+  ```bash
+  /Users/honghaiz/my_apps/hello_web/scripts/run_weekly.sh --only pickleball --dry-run
   ```
 
 ---
@@ -156,7 +174,25 @@ The Wednesday 5:00 PM `launchd` runner [`scripts/run_weekly.sh`](scripts/run_wee
   ```bash
   /Users/honghaiz/my_apps/hello_web/scripts/run_weekly.sh --only movies --dry-run
   ```
-- **Run all unit tests (businesses + events + stocks + movies):**
+- **Run all unit tests (businesses + events + stocks + movies + pickleball):**
   ```bash
-  node --test /Users/honghaiz/my_apps/hello_web/scripts/test_weekly_update.mjs /Users/honghaiz/my_apps/hello_web/scripts/test_update_events.mjs /Users/honghaiz/my_apps/hello_web/scripts/test_update_stocks.mjs /Users/honghaiz/my_apps/hello_web/scripts/test_update_movies.mjs
+  node --test /Users/honghaiz/my_apps/hello_web/scripts/test_weekly_update.mjs /Users/honghaiz/my_apps/hello_web/scripts/test_update_events.mjs /Users/honghaiz/my_apps/hello_web/scripts/test_update_stocks.mjs /Users/honghaiz/my_apps/hello_web/scripts/test_update_movies.mjs /Users/honghaiz/my_apps/hello_web/scripts/test_update_pickleball.mjs
+  ```
+
+---
+
+## Pickleball (`pickleball.html`)
+
+**Edit only [`data/pickleball_courts.json`](data/pickleball_courts.json) and [`data/pickleball_schedule.json`](data/pickleball_schedule.json)** (or let [`scripts/update_pickleball.mjs`](scripts/update_pickleball.mjs) sync them).
+The Wednesday 5:00 PM `launchd` runner [`scripts/run_weekly.sh`](scripts/run_weekly.sh) updates **Asian Businesses**, **Seattle Events**, **Movies**, and **Pickleball** together by default.
+
+### Scope & Rules
+- **Sources:** Scrapes `https://www.timeforpickleball.com/Locations.html` (courts) and `https://www.timeforpickleball.com/Calendar.html` (Monday–Sunday drop-in play times; excludes the `Any Day` section).
+- **Distance from 98011:** Extracts coordinates from each court's Google Maps URL (with cached Nominatim fallback in `data/pickleball_geocache.json`) and computes straight-line Haversine miles from ZIP **98011** (Bothell, WA).
+- **Two tabs:** **Courts Directory** and **Play Times (Mon–Sun)**, sharing Indoor/Outdoor, multi-select Price Range (`Free`, `\$`, `\$\$`, `\$\$\$`, `Other`), Distance from 98011, and Search filters.
+
+### Commands
+- **Dry-run Pickleball only:**
+  ```bash
+  /Users/honghaiz/my_apps/hello_web/scripts/run_weekly.sh --only pickleball --dry-run
   ```

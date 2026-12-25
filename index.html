@@ -239,6 +239,7 @@
         <li><a id="nav-asian-businesses" href="#asian-businesses" data-view="asian-businesses">Asian Businesses</a></li>
         <li><a id="nav-stock-market" href="#stock-market" data-view="stock-market">Stock Market</a></li>
         <li><a id="nav-movies" href="#movies" data-view="movies">Movies</a></li>
+        <li><a id="nav-pickleball" href="#pickleball" data-view="pickleball">Pickleball</a></li>
       </ul>
     </nav>
   </aside>
@@ -247,6 +248,7 @@
   <iframe id="view-asian-businesses" class="page-frame" title="Asian Businesses" data-src="asian_businesses.html" hidden></iframe>
   <iframe id="view-stock-market" class="page-frame" title="Stock Market" data-src="stock_market.html" hidden></iframe>
   <iframe id="view-movies" class="page-frame" title="Movies" data-src="movies.html" hidden></iframe>
+  <iframe id="view-pickleball" class="page-frame" title="Pickleball" data-src="pickleball.html" hidden></iframe>
 
   <main id="view-main">
     <header>
@@ -324,6 +326,20 @@
         </p>
         <a class="card-link" href="#movies">Open App &rarr;</a>
       </div>
+
+      <div class="card app-card">
+        <div class="card-top">
+          <h2>Pickleball</h2>
+          <span class="schedule-badge">Weekly &middot; Wed 5 PM</span>
+        </div>
+        <p>
+          Greater Seattle pickleball courts and Monday&ndash;Sunday drop-in play
+          times sourced from Time for Pickleball &mdash; filterable by indoor /
+          outdoor, multi-select price range, day of the week, and distance from
+          ZIP 98011.
+        </p>
+        <a class="card-link" href="#pickleball">Open App &rarr;</a>
+      </div>
     </section>
 
     <footer>
@@ -338,6 +354,7 @@
       'asian-businesses': document.getElementById('view-asian-businesses'),
       'stock-market': document.getElementById('view-stock-market'),
       'movies': document.getElementById('view-movies'),
+      'pickleball': document.getElementById('view-pickleball'),
     };
     const links = document.querySelectorAll('.sidebar a[data-view]');
     const loadedAt = {};

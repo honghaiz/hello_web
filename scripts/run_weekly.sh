@@ -41,12 +41,12 @@ while [ $# -gt 0 ]; do
       ;;
     --only)
       if [ $# -lt 2 ]; then
-        echo "Missing value for --only (expected: businesses, events, or movies)" >&2
+        echo "Missing value for --only (expected: businesses, events, movies, or pickleball)" >&2
         exit 1
       fi
       MODE="$2"
-      if [ "$MODE" != "businesses" ] && [ "$MODE" != "events" ] && [ "$MODE" != "movies" ]; then
-        echo "Invalid --only value: $MODE (expected: businesses, events, or movies)" >&2
+      if [ "$MODE" != "businesses" ] && [ "$MODE" != "events" ] && [ "$MODE" != "movies" ] && [ "$MODE" != "pickleball" ]; then
+        echo "Invalid --only value: $MODE (expected: businesses, events, movies, or pickleball)" >&2
         exit 1
       fi
       shift 2
@@ -198,6 +198,10 @@ fi
 
 if [ "$MODE" = "all" ] || [ "$MODE" = "movies" ]; then
   run_job "Movies" "$ROOT/scripts/update_movies.mjs"
+fi
+
+if [ "$MODE" = "all" ] || [ "$MODE" = "pickleball" ]; then
+  run_job "Pickleball" "$ROOT/scripts/update_pickleball.mjs"
 fi
 
 if [ "$HAS_FAIL" -ne 0 ]; then
