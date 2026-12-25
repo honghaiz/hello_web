@@ -7,6 +7,9 @@ All notable changes to the hello_web data pages. Newest first.
 ### Pickleball
 - **Synced from Time for Pickleball:** 202 courts (201 with distance from 98011), 336 Mon–Sun play-time sessions.
 
+### Stock Market
+- **Daily report (Thursday, Dec 24, 2026 (1:00 PM ET early close; U.S. markets closed Friday, Dec 25 for Christmas Day)):** Sentiment **Cautiously Bullish** (Medium confidence) | Bullish: NVDA, GNRC, MP | Bearish: AMAT, MRVL, NKE
+
 ## 2026-12-24
 
 ### Stock Market
