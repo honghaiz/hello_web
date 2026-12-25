@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
   <meta http-equiv="Pragma" content="no-cache" />
-  <title>Curated YouTube Movies — Asian Cinema, English Classics &amp; Other</title>
-  <meta name="description" content="A HackerTube-inspired curated catalog of verified full-length YouTube movies (>= 50 minutes), across Asian cinema, English classics, and other international films (Human-Made and AI-Generated)." />
+  <title>Curated YouTube Movies — Asian Cinema, English Classics, AI Cinema &amp; Other</title>
+  <meta name="description" content="A HackerTube-inspired curated catalog of verified full-length YouTube movies (>= 50 minutes), across Asian cinema, English classics, AI cinema (future AI &amp; superintelligence), and other international films." />
   <style>
     :root {
       --bg: #0f172a;
@@ -439,7 +439,8 @@
 
     .tag.col-asian { color: #7dd3fc; border-color: rgba(56, 189, 248, 0.3); }
     .tag.col-english_classic { color: #fde68a; border-color: rgba(251, 191, 36, 0.3); }
-    .tag.col-other { color: #e9d5ff; border-color: rgba(192, 132, 252, 0.38); }
+    .tag.col-ai_cinema { color: #e9d5ff; border-color: rgba(192, 132, 252, 0.38); }
+    .tag.col-other { color: #fda4af; border-color: rgba(251, 113, 133, 0.35); }
 
     .synopsis {
       font-size: 0.87rem;
@@ -663,7 +664,8 @@
 
           <select id="sort-select" class="ctrl-select" aria-label="Sort movies">
             <option value="upload_desc">Sort: Newest on YouTube</option>
-            <option value="popular_desc">Sort: Most Liked</option>
+            <option value="likes_desc">Sort: Most Liked (# of Likes)</option>
+            <option value="views_desc">Sort: Most Viewed (# of Views)</option>
             <option value="year_desc">Sort: Release Year (Newest)</option>
             <option value="year_asc">Sort: Classic Year (Oldest)</option>
             <option value="duration_desc">Sort: Longest First</option>
@@ -677,6 +679,7 @@
           <button type="button" class="pill-btn active" data-collection="all">All</button>
           <button type="button" class="pill-btn" data-collection="asian">Asian Cinema</button>
           <button type="button" class="pill-btn" data-collection="english_classic">English Classics</button>
+          <button type="button" class="pill-btn" data-collection="ai_cinema">AI Cinema</button>
           <button type="button" class="pill-btn" data-collection="other">Other</button>
 
           <span class="divider"></span>
@@ -809,6 +812,7 @@
       function collectionLabel(col) {
         if (col === 'asian' || col === 'chinese') return 'Asian Cinema';
         if (col === 'english_classic') return 'English Classics';
+        if (col === 'ai_cinema') return 'AI Cinema';
         if (col === 'other') return 'Other';
         return col;
       }
@@ -915,8 +919,11 @@
           if (state.sort === 'duration_desc') {
             return (b.lengthSeconds || 0) - (a.lengthSeconds || 0);
           }
-          if (state.sort === 'popular_desc') {
+          if (state.sort === 'likes_desc' || state.sort === 'popular_desc') {
             return (b.likeCount || 0) - (a.likeCount || 0) || (b.viewCount || 0) - (a.viewCount || 0);
+          }
+          if (state.sort === 'views_desc') {
+            return (b.viewCount || 0) - (a.viewCount || 0) || (b.likeCount || 0) - (a.likeCount || 0);
           }
           if (state.sort === 'duration_asc') {
             return (a.lengthSeconds || 0) - (b.lengthSeconds || 0);

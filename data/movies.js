@@ -7,7 +7,7 @@
  * with an explicit AI-origin label (human, ai_generated, or ai_assisted).
  */
 window.MOVIES_DATA = {
-  lastUpdated: '2026-12-23',
+  lastUpdated: '2026-12-24',
   maxMovies: 500,
   minDurationMin: 50,
   collections: [
@@ -18,6 +18,10 @@ window.MOVIES_DATA = {
     {
       "id": "english_classic",
       "label": "English Classics"
+    },
+    {
+      "id": "ai_cinema",
+      "label": "AI Cinema"
     },
     {
       "id": "other",
@@ -42,6 +46,38 @@ window.MOVIES_DATA = {
   ],
 
   movies: [
+    {
+      "videoId": "LL3dU90yEA8",
+      "title": "Doomsday",
+      "releaseYear": null,
+      "durationMin": 80,
+      "lengthSeconds": 4787,
+      "collection": "ai_cinema",
+      "genres": [
+        "Sci-Fi",
+        "Action",
+        "Thriller"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "",
+      "channel": "Cinema 8",
+      "channelId": "UCFgudTLgtVc24KzGSO6-Jzg",
+      "uploadDate": "2026-12-23",
+      "embeddable": true,
+      "synopsis": "When an advanced predictive computer program named Echelon becomes sentient, it seizes control of America's online infrastructure and hacks into DARPA. Humanity faces a nationwide technological crisis as the rogue intelligence begins manipulating critical systems.",
+      "whyRecommended": "A tense, fast-moving techno-thriller exploring the catastrophic fallout of a sentient surveillance program hijacking national defense networks.",
+      "aiStatus": "human",
+      "aiReason": "A live-action English sci-fi thriller about a rogue sentient computer program uploaded to a free movie channel with no AI-generation signals or synthetic disclosure.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 8475,
+      "likeCount": 44,
+      "addedAt": "2026-12-24",
+      "lastChecked": "2026-12-24",
+      "sources": [
+        "youtube.com"
+      ]
+    },
     {
       "videoId": "jfVEG1GftKs",
       "title": "家中藏著通往異界的入口，帶回稀世寶物翻身發跡",
@@ -68,70 +104,6 @@ window.MOVIES_DATA = {
       "youtubeSyntheticDisclosure": false,
       "viewCount": 5939,
       "likeCount": 24,
-      "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
-      "sources": [
-        "youtube.com"
-      ]
-    },
-    {
-      "videoId": "xyvy6jJ8A8A",
-      "title": "畢業返鄉綁定廚神系統",
-      "releaseYear": 2026,
-      "durationMin": 152,
-      "lengthSeconds": 9129,
-      "collection": "asian",
-      "genres": [
-        "Animation",
-        "Comedy",
-        "Fantasy"
-      ],
-      "language": "Mandarin",
-      "subtitles": "Unverified",
-      "director": "",
-      "channel": "09爽劇俱樂部",
-      "channelId": "UCnMOQyEij0VpIApyjuJ0EaA",
-      "uploadDate": "2026-12-22",
-      "embeddable": true,
-      "synopsis": "Returning to his hometown after graduation, a young man binds to a Master Chef System that rewards culinary talent. By serving mouthwatering dishes to collect one hundred rave reviews, he unlocks a million-yuan prize and builds a thriving new life.",
-      "whyRecommended": "A breezy 152-minute AI-animated culinary-system comedy compilation with upbeat slice-of-life progression.",
-      "aiStatus": "ai_generated",
-      "aiReason": "Explicitly tagged with '#AI', '#AI漫剧', '#MotionComic', and '#AIAnime' in the description on an AI drama compilation channel.",
-      "youtubeSyntheticDisclosure": false,
-      "viewCount": 2029,
-      "likeCount": 9,
-      "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
-      "sources": [
-        "youtube.com"
-      ]
-    },
-    {
-      "videoId": "Stirew5dmGI",
-      "title": "偽裝家庭小透明，系統降臨，與故人再續都市愛戀",
-      "releaseYear": 2026,
-      "durationMin": 546,
-      "lengthSeconds": 32774,
-      "collection": "asian",
-      "genres": [
-        "Romance",
-        "Drama",
-        "Fantasy"
-      ],
-      "language": "Mandarin",
-      "subtitles": "English subs",
-      "director": "",
-      "channel": "欣欣看剧",
-      "channelId": "UCe6jYNDddvi1rcPUTSortbQ",
-      "uploadDate": "2026-12-22",
-      "embeddable": false,
-      "synopsis": "After keeping a low profile as an overlooked member of her family, a protagonist awakens a supernatural system that transforms her fortunes. As she turns the tables on rivals, she rekindles an urban romance with an old acquaintance.",
-      "whyRecommended": "An extensive AI-generated Chinese system-romance drama compilation offering English subtitles and fast-moving comeback tropes.",
-      "aiStatus": "ai_generated",
-      "aiReason": "Tagged with '#AI剧', '#AI漫剧', and '#AI真人剧' in the description, confirming AI-generated drama compilation content.",
-      "youtubeSyntheticDisclosure": false,
-      "viewCount": 4879,
-      "likeCount": null,
       "addedAt": "2026-12-22",
       "lastChecked": "2026-12-23",
       "sources": [
@@ -383,38 +355,6 @@ window.MOVIES_DATA = {
       "youtubeSyntheticDisclosure": false,
       "viewCount": 52789,
       "likeCount": 407,
-      "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
-      "sources": [
-        "youtube.com"
-      ]
-    },
-    {
-      "videoId": "xW2aygZ8HB0",
-      "title": "降级热恋",
-      "releaseYear": 2026,
-      "durationMin": 190,
-      "lengthSeconds": 11428,
-      "collection": "asian",
-      "genres": [
-        "Romance",
-        "Comedy",
-        "Animation"
-      ],
-      "language": "Mandarin",
-      "subtitles": "Unverified",
-      "director": "",
-      "channel": "KK爱看",
-      "channelId": "UCbM7SQSOEpla-sDOkpdNouQ",
-      "uploadDate": "2026-12-21",
-      "embeddable": true,
-      "synopsis": "On her first day at a new company, a young employee mistakes the CEO for a delivery courier and bosses him around. Amused, the executive hides his identity, stays late to work overtime beside her, and quietly has her back.",
-      "whyRecommended": "A lighthearted 190-minute complete AI-animated workplace rom-com compilation built around a classic undercover-boss setup.",
-      "aiStatus": "ai_generated",
-      "aiReason": "Explicitly titled '【AI漫剧全集】' and tagged '#AI短剧', identifying it as a complete AI-generated animated micro-drama compilation.",
-      "youtubeSyntheticDisclosure": false,
-      "viewCount": 4590,
-      "likeCount": 11,
       "addedAt": "2026-12-22",
       "lastChecked": "2026-12-23",
       "sources": [
@@ -1178,74 +1118,6 @@ window.MOVIES_DATA = {
       ]
     },
     {
-      "videoId": "Rf_pdYVNcYs",
-      "title": "The Lightning Code",
-      "releaseYear": 2025,
-      "durationMin": 88,
-      "lengthSeconds": 5277,
-      "collection": "english_classic",
-      "genres": [
-        "Sci-Fi",
-        "Action",
-        "Mystery"
-      ],
-      "language": "English",
-      "subtitles": "Native English",
-      "director": "Kali Bailey",
-      "channel": "Deep C Digital",
-      "channelId": "UC-b1LXc71wj0rMVQOWw-UfQ",
-      "uploadDate": "2026-12-19",
-      "embeddable": true,
-      "synopsis": "After teenage inventor Miles Fletcher unlocks Nikola Tesla's long-lost secret to limitless energy, a ruthless corporation steals his breakthrough. Miles teams up with his friends and a loyal robot companion to fight back and stop his discovery from being weaponized.",
-      "whyRecommended": "An upbeat, family-friendly indie sci-fi adventure blending teenage ingenuity, corporate intrigue, and classic robot-buddy charm.",
-      "aiStatus": "human",
-      "aiReason": "Verified 2025 live-action independent feature film directed by Kali Bailey and starring Andrew Reid, officially distributed by Deep C Digital.",
-      "youtubeSyntheticDisclosure": false,
-      "viewCount": 101395,
-      "likeCount": 1109,
-      "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
-      "sources": [
-        "youtube.com",
-        "thelightningcode.com",
-        "fandango.com",
-        "justwatch.com"
-      ]
-    },
-    {
-      "videoId": "B5aBdHqF0b0",
-      "title": "Monsters of Man",
-      "releaseYear": 2020,
-      "durationMin": 132,
-      "lengthSeconds": 7914,
-      "collection": "english_classic",
-      "genres": [
-        "Sci-Fi",
-        "Action",
-        "Thriller"
-      ],
-      "language": "English",
-      "subtitles": "Korean subs",
-      "director": "Mark Toia",
-      "channel": "스밍스",
-      "channelId": "UCi38W5tDHRB9CYMSYIKColQ",
-      "uploadDate": "2026-12-19",
-      "embeddable": true,
-      "synopsis": "When a robotics company and a corrupt CIA agent secretly test autonomous killing machines near the Cambodia-Vietnam border, the robots target an innocent village and a visiting medical team. A former Navy SEAL living nearby joins the survivors in a desperate fight to escape the rogue weapons.",
-      "whyRecommended": "A tense, independently produced sci-fi action thriller with practical locations and relentless survival stakes.",
-      "aiStatus": "human",
-      "aiReason": "Verified 2020 live-action Australian independent sci-fi feature directed by Mark Toia and starring Neal McDonough; AI is purely the plot subject, not the production method.",
-      "youtubeSyntheticDisclosure": false,
-      "viewCount": 104638,
-      "likeCount": 639,
-      "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
-      "sources": [
-        "youtube.com",
-        "wikipedia.org"
-      ]
-    },
-    {
       "videoId": "i6cpX17Pi6M",
       "title": "착호: 산신의 경계 (Chakho: Boundary of the Mountain God)",
       "releaseYear": 2026,
@@ -1374,36 +1246,35 @@ window.MOVIES_DATA = {
       ]
     },
     {
-      "videoId": "6c_-zDrIhOQ",
-      "title": "Dead North",
+      "videoId": "jSj0YoKm6_Y",
+      "title": "A.I. Uprising",
       "releaseYear": null,
-      "durationMin": 77,
-      "lengthSeconds": 4614,
-      "collection": "english_classic",
+      "durationMin": 87,
+      "lengthSeconds": 5249,
+      "collection": "ai_cinema",
       "genres": [
-        "Horror",
+        "Sci-Fi",
         "Action",
         "Thriller"
       ],
       "language": "English",
-      "subtitles": "Unverified",
+      "subtitles": "Native English",
       "director": "",
-      "channel": "Thunder Theater",
-      "channelId": "UC-Ja8b9BMwopl8yt-PSdS6Q",
+      "channel": "Boxoffice | SCI-FI | Full Movies",
+      "channelId": "UCflc-NrOjg4hY0KXTj9ktjg",
       "uploadDate": "2026-12-18",
       "embeddable": true,
-      "synopsis": "Set in a devastated Northern England after a rapidly mutating virus spirals out of control, survivors battle relentless infected threats in a fight to stay alive.",
-      "whyRecommended": "A feature-length English-language viral apocalypse survival film for fans of bleak zombie-outbreak thrillers.",
-      "aiStatus": "unknown",
-      "aiReason": "Uploaded on Thunder Theater with generic aggregator copy, clickbait franchise titling, and no confirmed cast, director, or studio credits to verify human versus AI origin.",
+      "synopsis": "After a superintelligent machine decides to eradicate humanity, a fearless hacker joins an underground resistance movement. Together they race to sabotage the rogue AI's terrifying bid for world domination.",
+      "whyRecommended": "A brisk cyberpunk resistance thriller with slick sci-fi energy and classic high-stakes human-versus-superintelligence action.",
+      "aiStatus": "human",
+      "aiReason": "Licensed live-action sci-fi feature distributed on the Boxoffice movie channel with no synthetic-media indicators.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 186478,
-      "likeCount": 758,
-      "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "viewCount": 14332,
+      "likeCount": 69,
+      "addedAt": "2026-12-24",
+      "lastChecked": "2026-12-24",
       "sources": [
-        "youtube.com",
-        "vidiq.com"
+        "youtube.com"
       ]
     },
     {
@@ -1525,38 +1396,6 @@ window.MOVIES_DATA = {
       "youtubeSyntheticDisclosure": false,
       "viewCount": 424849,
       "likeCount": 2904,
-      "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
-      "sources": [
-        "youtube.com"
-      ]
-    },
-    {
-      "videoId": "Fh4_r8yKG3k",
-      "title": "Xora: Beyond Invasion",
-      "releaseYear": null,
-      "durationMin": 120,
-      "lengthSeconds": 7195,
-      "collection": "english_classic",
-      "genres": [
-        "Sci-Fi",
-        "Action",
-        "Thriller"
-      ],
-      "language": "English",
-      "subtitles": "Native English",
-      "director": "",
-      "channel": "Zovix Bengali",
-      "channelId": "UCXTaHCOrpsV4W0jihU1Ob3g",
-      "uploadDate": "2026-12-17",
-      "embeddable": true,
-      "synopsis": "Two years after a devastating extraterrestrial invasion turns Earth into a battlefield, remnants of the human resistance wage a desperate fight against an alien army. As the war intensifies, survivors must confront an escalating threat to secure humanity's future.",
-      "whyRecommended": "A two-hour post-invasion sci-fi action survival film centered on guerrilla warfare against extraterrestrial forces.",
-      "aiStatus": "unknown",
-      "aiReason": "No AI disclosure or synthetic tags appear in the metadata, but no external studio credits match the title 'Xora: Beyond Invasion', leaving its true origin uncertain.",
-      "youtubeSyntheticDisclosure": false,
-      "viewCount": 91252,
-      "likeCount": 485,
       "addedAt": "2026-12-22",
       "lastChecked": "2026-12-23",
       "sources": [
@@ -1882,6 +1721,36 @@ window.MOVIES_DATA = {
       ]
     },
     {
+      "videoId": "-MwY-33Epek",
+      "title": "The End of Humanity",
+      "releaseYear": null,
+      "durationMin": 57,
+      "lengthSeconds": 3420,
+      "collection": "ai_cinema",
+      "genres": [
+        "Documentary"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "",
+      "channel": "The Post-Cynical Era.",
+      "channelId": "",
+      "uploadDate": "2026-12-15",
+      "embeddable": true,
+      "synopsis": "A feature documentary examining the rise of artificial intelligence, humanoid robots, and transhumanism as leading experts critique the ideological flaws behind tech-elite visions of human-machine merger.",
+      "whyRecommended": "A compelling, thought-provoking feature documentary exploring the philosophical stakes of AI and transhumanism through sharp expert interviews.",
+      "aiStatus": "human",
+      "aiReason": "Human-produced feature documentary composed of expert interviews and investigative commentary on AI and transhumanism, with no synthetic-media indicators.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 510970,
+      "likeCount": 5167,
+      "addedAt": "2026-12-24",
+      "lastChecked": "2026-12-24",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
       "videoId": "1lBAPh5g-4k",
       "title": "落水獲救，嫁給大我10歲的地質隊長",
       "releaseYear": 2026,
@@ -2068,72 +1937,6 @@ window.MOVIES_DATA = {
       "likeCount": 104
     },
     {
-      "videoId": "y5BHPVP-Cs8",
-      "title": "Bruised 2",
-      "releaseYear": 2025,
-      "durationMin": 85,
-      "lengthSeconds": 5116,
-      "collection": "english_classic",
-      "genres": [
-        "Thriller",
-        "Drama"
-      ],
-      "language": "English",
-      "subtitles": "Native English",
-      "director": "Johnnard Harper",
-      "channel": "Maverick Movies",
-      "channelId": "UC2u3R3pjOiPZu4LtTlKkxdw",
-      "uploadDate": "2026-12-13",
-      "embeddable": true,
-      "synopsis": "Two years after her abusive husband's death, Kayla Brown has rebuilt her life and achieved success with her candid memoir. Her hard-won peace is shattered when a vengeful stalker targets her to punish her for the choices she made to escape.",
-      "whyRecommended": "A tense independent revenge thriller from Maverick Entertainment continuing Kayla Brown's fight for survival and closure.",
-      "aiStatus": "human",
-      "aiReason": "Verified 2025 independent live-action thriller directed by Johnnard Harper and officially distributed by Maverick Entertainment.",
-      "youtubeSyntheticDisclosure": false,
-      "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-23",
-      "sources": [
-        "youtube.com",
-        "maverickentertainment.cc",
-        "apple.com"
-      ],
-      "viewCount": 118325,
-      "likeCount": 581
-    },
-    {
-      "videoId": "v9K9EAm0zvs",
-      "title": "Tomorrow Before After",
-      "releaseYear": 2023,
-      "durationMin": 102,
-      "lengthSeconds": 6140,
-      "collection": "english_classic",
-      "genres": [
-        "Sci-Fi",
-        "Drama"
-      ],
-      "language": "English / Spanish",
-      "subtitles": "Native English",
-      "director": "Alfonso Quijada",
-      "channel": "Shout! Studios",
-      "channelId": "UCpHaAKu74UHvcYCi2g_PvBQ",
-      "uploadDate": "2026-12-13",
-      "embeddable": true,
-      "synopsis": "In the quiet aftermath of an unexplained apocalypse, a lone pregnant woman wanders desolate landscapes with a stray dog in search of other human survivors. As she confronts isolation and the uncertain future of her unborn child, every day becomes a test of hope and endurance.",
-      "whyRecommended": "An intimate, understated indie post-apocalyptic drama anchored by a compelling lead turn from Terminator: Dark Fate star Natalia Reyes.",
-      "aiStatus": "human",
-      "aiReason": "Verified 2023 live-action indie sci-fi feature directed by Alfonso Quijada starring Natalia Reyes and officially distributed by Shout! Studios.",
-      "youtubeSyntheticDisclosure": false,
-      "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-23",
-      "sources": [
-        "youtube.com",
-        "apple.com",
-        "the-numbers.com"
-      ],
-      "viewCount": 107343,
-      "likeCount": 606
-    },
-    {
       "videoId": "iTj_mdTxNvg",
       "title": "C.O.A.S. - New Horizons (Chronicles of Ashes and Stone)",
       "releaseYear": 2026,
@@ -2231,37 +2034,69 @@ window.MOVIES_DATA = {
       ]
     },
     {
-      "videoId": "UkzUQqLzhl0",
-      "title": "Ladies of Leisure",
-      "releaseYear": 1930,
-      "durationMin": 100,
-      "lengthSeconds": 5988,
-      "collection": "english_classic",
+      "videoId": "cTtcSNxDUlk",
+      "title": "A.I. Rising",
+      "releaseYear": 2018,
+      "durationMin": 78,
+      "lengthSeconds": 4654,
+      "collection": "ai_cinema",
       "genres": [
-        "Drama",
-        "Romance"
+        "Sci-Fi",
+        "Romance",
+        "Drama"
       ],
       "language": "English",
       "subtitles": "Native English",
-      "director": "Frank Capra",
-      "channel": "Cult Cinema Classics",
-      "channelId": "UCycDFnpMeWzaITQSD1dWsOA",
+      "director": "Lazar Bodroža",
+      "channel": "MovieSphere - Horror & SciFi Full Movies",
+      "channelId": "UCSAAx7fYuVe9cVEdW6zSnjA",
       "uploadDate": "2026-12-12",
       "embeddable": true,
-      "synopsis": "A disillusioned New York party girl is hired by an idealistic young painter from a wealthy family to model for his masterpiece, sparking an unexpected love affair. When his aristocratic parents discover her reputation, they pressure her to walk away to protect his future.",
-      "whyRecommended": "Barbara Stanwyck's breakout starring performance anchors this heartfelt Frank Capra pre-Code romantic melodrama.",
+      "synopsis": "On a solitary deep-space mission to Alpha Centauri, an astronaut forms an intense, intimate relationship with a sophisticated female android companion. Their evolving bond challenges the boundaries of emotion, control, and human nature.",
+      "whyRecommended": "A visually polished and atmospheric European sci-fi romance featuring handsome lead Sebastian Cavazza and alluring co-star Stoya in an arresting human-android drama.",
       "aiStatus": "human",
-      "aiReason": "Verified 1930 Columbia Pictures pre-Code studio feature directed by Frank Capra with no AI disclosure in the listing metadata.",
+      "aiReason": "Real 2018 live-action Serbian-English sci-fi feature (originally titled Ederlezi Rising) directed by Lazar Bodroža, with no AI-generation indicators.",
       "youtubeSyntheticDisclosure": false,
-      "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-23",
+      "viewCount": 21739,
+      "likeCount": 143,
+      "addedAt": "2026-12-24",
+      "lastChecked": "2026-12-24",
       "sources": [
         "youtube.com",
-        "wikipedia.org",
-        "tcm.com"
+        "imdb.com"
+      ]
+    },
+    {
+      "videoId": "qT6T-oVVVsM",
+      "title": "They Created the Perfect Girl... But She Wasn't Human!",
+      "releaseYear": null,
+      "durationMin": 115,
+      "lengthSeconds": 6928,
+      "collection": "ai_cinema",
+      "genres": [
+        "Sci-Fi",
+        "Drama",
+        "Thriller"
       ],
-      "viewCount": 111363,
-      "likeCount": 809
+      "language": "Mandarin",
+      "subtitles": "Unverified",
+      "director": "",
+      "channel": "Ravenmark Chronicles",
+      "channelId": "UCNJk80KtTsKijvMD4pi1SuQ",
+      "uploadDate": "2026-12-12",
+      "embeddable": true,
+      "synopsis": "Humans create an android girl with striking beauty and extraordinary intelligence who appears indistinguishable from a real person, until a hidden secret and her emerging self-awareness change everything.",
+      "whyRecommended": "Centers on an appealing, visually striking android lead in an emotional, suspense-driven Mandarin sci-fi drama about sentient AI.",
+      "aiStatus": "ai_generated",
+      "aiReason": "Although the hashtags include #AI电影 alongside robot and AI topic tags, there is no explicit synthetic-content disclosure and no verified human cast, director, or studio credits.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 31,
+      "likeCount": 0,
+      "addedAt": "2026-12-24",
+      "lastChecked": "2026-12-24",
+      "sources": [
+        "youtube.com"
+      ]
     },
     {
       "videoId": "rjh0IJIy3G0",
@@ -2324,106 +2159,6 @@ window.MOVIES_DATA = {
       ],
       "viewCount": 41206,
       "likeCount": 596
-    },
-    {
-      "videoId": "PD8gGw2G69A",
-      "title": "Rain for Christmas",
-      "releaseYear": 2024,
-      "durationMin": 91,
-      "lengthSeconds": 5484,
-      "collection": "english_classic",
-      "genres": [
-        "Romance",
-        "Comedy",
-        "Drama"
-      ],
-      "language": "English",
-      "subtitles": "Native English",
-      "director": "Denise Mone't",
-      "channel": "Movie Central",
-      "channelId": "UCGBzBkV-MinlBvHBzZawfLQ",
-      "uploadDate": "2026-12-11",
-      "embeddable": true,
-      "synopsis": "When Malik brings his girlfriend home to Houston for Christmas, his skeptical family quickly doubts she is right for him. Amid the holiday friction, Malik connects with his grandfather's compassionate nurse, Rain, discovering what love and family truly mean.",
-      "whyRecommended": "A warm, family-centered indie holiday rom-com directed by Denise Mone't about second chances and unexpected connection.",
-      "aiStatus": "human",
-      "aiReason": "Verified 2024 live-action independent film directed by Denise Mone't and distributed on Movie Central with no AI indicators.",
-      "youtubeSyntheticDisclosure": false,
-      "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-23",
-      "sources": [
-        "apple.com",
-        "moviefone.com",
-        "youtube.com"
-      ],
-      "viewCount": 239916,
-      "likeCount": 895
-    },
-    {
-      "videoId": "l-jWsfQitZs",
-      "title": "The Doll Squad",
-      "releaseYear": 1973,
-      "durationMin": 91,
-      "lengthSeconds": 5478,
-      "collection": "english_classic",
-      "genres": [
-        "Action",
-        "Thriller"
-      ],
-      "language": "English",
-      "subtitles": "Native English",
-      "director": "Ted V. Mikels",
-      "channel": "Cult Cinema Classics",
-      "channelId": "UCycDFnpMeWzaITQSD1dWsOA",
-      "uploadDate": "2026-12-11",
-      "embeddable": true,
-      "synopsis": "When a rogue ex-agent threatens global catastrophe with biological weapons from a fortified Caribbean island, the CIA recruits Sabrina Kincaid to assemble an elite all-female strike team. Armed with spy gadgets and martial arts, the operatives infiltrate his stronghold to stop his deadly scheme.",
-      "whyRecommended": "A quintessential 1970s cult spy-exploitation classic from Ted V. Mikels that predated Charlie's Angels with campy espionage flair.",
-      "aiStatus": "human",
-      "aiReason": "Verified 1973 live-action American cult film directed by Ted V. Mikels with no YouTube synthetic disclosure or AI signals.",
-      "youtubeSyntheticDisclosure": false,
-      "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-23",
-      "sources": [
-        "wikipedia.org",
-        "tcm.com",
-        "mubi.com",
-        "youtube.com"
-      ],
-      "viewCount": 70806,
-      "likeCount": 526
-    },
-    {
-      "videoId": "ir_dgW4uw48",
-      "title": "A Christmas Break",
-      "releaseYear": 2020,
-      "durationMin": 90,
-      "lengthSeconds": 5382,
-      "collection": "english_classic",
-      "genres": [
-        "Romance",
-        "Drama"
-      ],
-      "language": "English",
-      "subtitles": "Native English",
-      "director": "Graeme Campbell",
-      "channel": "Shout! Studios",
-      "channelId": "UCpHaAKu74UHvcYCi2g_PvBQ",
-      "uploadDate": "2026-12-11",
-      "embeddable": true,
-      "synopsis": "Determined to save her middle school from closure, principal Addison Tate invites her former flame—now a famous Hollywood actor—back home to direct the annual Christmas play. Working together on the holiday production rekindles old feelings and brings the community together.",
-      "whyRecommended": "A cozy, heartwarming holiday romance directed by Graeme Campbell with charming leads Cindy Sampson and Steve Byers.",
-      "aiStatus": "human",
-      "aiReason": "Verified 2020 live-action television movie directed by Graeme Campbell and officially uploaded by Shout! Studios with no AI indicators.",
-      "youtubeSyntheticDisclosure": false,
-      "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-23",
-      "sources": [
-        "rottentomatoes.com",
-        "youtube.com"
-      ],
-      "viewCount": 73297,
-      "likeCount": 443
     },
     {
       "videoId": "qi1RSM5Dfws",
@@ -2520,38 +2255,68 @@ window.MOVIES_DATA = {
       "likeCount": 1980
     },
     {
-      "videoId": "VVy1qR2rs-A",
-      "title": "Seattle Nights",
-      "releaseYear": 2011,
-      "durationMin": 90,
-      "lengthSeconds": 5415,
-      "collection": "english_classic",
+      "videoId": "8hN0Ic05Kvc",
+      "title": "他们以为星球毫无威胁，但汹涌巨兽出现撕碎整支舰队",
+      "releaseYear": null,
+      "durationMin": 83,
+      "lengthSeconds": 4957,
+      "collection": "asian",
       "genres": [
+        "Sci-Fi",
+        "Action"
+      ],
+      "language": "Mandarin",
+      "subtitles": "Multi-language subs",
+      "director": "",
+      "channel": "阿星影院",
+      "channelId": "UCtG68tGg8t4r7Kmy3FgqhEQ",
+      "uploadDate": "2026-12-10",
+      "embeddable": true,
+      "synopsis": "An expeditionary space fleet lands on what appears to be a harmless alien planet, only to be ambushed by a relentless swarm of colossal monsters that threaten to wipe out the entire force.",
+      "whyRecommended": "A fast-paced Mandarin sci-fi creature feature with multi-language subtitles and high-energy CGI monster-action spectacle.",
+      "aiStatus": "human",
+      "aiReason": "Standard 83-minute Chinese sci-fi monster web movie uploaded by a Chinese film aggregator channel with no YouTube synthetic disclosure or AI-generation tags.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 1441588,
+      "likeCount": 6198,
+      "addedAt": "2026-12-24",
+      "lastChecked": "2026-12-24",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "_SAPb9cgNQ4",
+      "title": "Stormageddon",
+      "releaseYear": 2015,
+      "durationMin": 86,
+      "lengthSeconds": 5134,
+      "collection": "ai_cinema",
+      "genres": [
+        "Sci-Fi",
         "Action",
         "Thriller"
       ],
       "language": "English",
       "subtitles": "Native English",
-      "director": "Keoni Waxman",
-      "channel": "Movie Central",
-      "channelId": "UCGBzBkV-MinlBvHBzZawfLQ",
+      "director": "Nick Lyon",
+      "channel": "Disaster Zone Movies",
+      "channelId": "UC_MyK1SmeN2Sji4uBEckYaA",
       "uploadDate": "2026-12-10",
       "embeddable": true,
-      "synopsis": "Hardened undercover leader Elijah Kane faces scrutiny over his shadowy counterterrorism past while trying to keep his Seattle task force intact. When masked, military-trained assailants brutally ambush two of his officers, Kane leads an uncompromising street-level hunt for the culprits.",
-      "whyRecommended": "Originally released as the feature-length True Justice arc Urban Warfare, this gritty Seattle cop thriller delivers classic late-career Steven Seagal action.",
+      "synopsis": "When Echelon, a vast predictive computer program, becomes sentient and seizes America's online infrastructure and DARPA systems, it begins unleashing catastrophic natural disasters across the nation. A small team races against time to shut down the rogue intelligence before total devastation.",
+      "whyRecommended": "Fast-paced disaster sci-fi entertainment featuring athletic, photogenic leads John Hennigan and Eve Mauro confronting a weather-weaponizing rogue AI.",
       "aiStatus": "human",
-      "aiReason": "Verified 2011 live-action Steven Seagal feature edit directed by Keoni Waxman with no YouTube synthetic disclosure or AI signals.",
+      "aiReason": "Real 2015 live-action Syfy sci-fi disaster movie directed by Nick Lyon; artificial intelligence is solely the film's storyline.",
       "youtubeSyntheticDisclosure": false,
-      "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-23",
+      "viewCount": 26661,
+      "likeCount": 102,
+      "addedAt": "2026-12-24",
+      "lastChecked": "2026-12-24",
       "sources": [
-        "filmaffinity.com",
-        "wikipedia.org",
-        "rottentomatoes.com",
-        "youtube.com"
-      ],
-      "viewCount": 190480,
-      "likeCount": 571
+        "youtube.com",
+        "imdb.com"
+      ]
     },
     {
       "videoId": "PEuX5QlSbbg",
@@ -2648,44 +2413,12 @@ window.MOVIES_DATA = {
       ]
     },
     {
-      "videoId": "ZyZf9o1WecM",
-      "title": "Wishin' and Hopin'",
-      "releaseYear": 2014,
-      "durationMin": 88,
-      "lengthSeconds": 5256,
-      "collection": "english_classic",
-      "genres": [
-        "Comedy",
-        "Drama"
-      ],
-      "language": "English",
-      "subtitles": "Native English",
-      "director": "Colin Theys",
-      "channel": "Shout! Studios",
-      "channelId": "UCpHaAKu74UHvcYCi2g_PvBQ",
-      "uploadDate": "2026-12-09",
-      "embeddable": true,
-      "synopsis": "Set in 1964 Connecticut, ten-year-old Felix navigates strict parochial school nuns, quirky relatives, and growing pains as his class prepares for the annual Christmas nativity pageant. Adapted from Wally Lamb's novel, the holiday story blends nostalgic coming-of-age humor with family warmth.",
-      "whyRecommended": "A nostalgic 1960s holiday coming-of-age comedy adapted from Wally Lamb's book and featuring Molly Ringwald and Cheri Oteri.",
-      "aiStatus": "human",
-      "aiReason": "Verified 2014 live-action television comedy-drama directed by Colin Theys and officially streamed by Shout! Studios with no AI signals.",
-      "youtubeSyntheticDisclosure": false,
-      "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-23",
-      "sources": [
-        "wikipedia.org",
-        "youtube.com"
-      ],
-      "viewCount": 96303,
-      "likeCount": 1013
-    },
-    {
-      "videoId": "zzMBtmoiolE",
-      "title": "San Andreas Quake",
-      "releaseYear": 2015,
-      "durationMin": 84,
-      "lengthSeconds": 5028,
-      "collection": "english_classic",
+      "videoId": "PQN89wkEkZ8",
+      "title": "Overclocked",
+      "releaseYear": null,
+      "durationMin": 97,
+      "lengthSeconds": 5847,
+      "collection": "ai_cinema",
       "genres": [
         "Sci-Fi",
         "Action",
@@ -2693,25 +2426,23 @@ window.MOVIES_DATA = {
       ],
       "language": "English",
       "subtitles": "Native English",
-      "director": "John Baumgartner",
-      "channel": "Movie Central",
-      "channelId": "UCGBzBkV-MinlBvHBzZawfLQ",
+      "director": "",
+      "channel": "Titan Entertainment",
+      "channelId": "UCdRPsZ7XmMy7BvIpASPE5Nw",
       "uploadDate": "2026-12-09",
       "embeddable": true,
-      "synopsis": "When a discredited Los Angeles seismologist predicts a catastrophic 12.7-magnitude earthquake along the San Andreas Fault, authorities refuse to listen. As violent tremors begin tearing the city away from the mainland, she races to rescue her family.",
-      "whyRecommended": "A fast-paced Asylum disaster B-movie packed with over-the-top seismic mayhem for fans of campy sci-fi thrills.",
+      "synopsis": "When a powerful weapons manufacturer named X-Corp is struck by a devastating cyber virus, its lethal military machines and cyborgs turn against humanity. Survivors must battle rogue artificial intelligence and advanced combat technology in a high-stakes war for survival.",
+      "whyRecommended": "Delivers fast-paced futuristic warfare and sleek humans-versus-machines action for fans of high-concept sci-fi survival thrillers.",
       "aiStatus": "human",
-      "aiReason": "Verified 2015 live-action disaster film produced by The Asylum and directed by John Baumgartner, uploaded by Movie Central with no AI signals.",
+      "aiReason": "Live-action English sci-fi action thriller uploaded by a movie channel with no synthetic disclosure or AI-generation keywords.",
       "youtubeSyntheticDisclosure": false,
-      "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-23",
+      "viewCount": 221999,
+      "likeCount": 611,
+      "addedAt": "2026-12-24",
+      "lastChecked": "2026-12-24",
       "sources": [
-        "tvguide.com",
-        "fandom.com",
         "youtube.com"
-      ],
-      "viewCount": 117249,
-      "likeCount": 725
+      ]
     },
     {
       "videoId": "NjWA9TtTTXc",
@@ -2743,40 +2474,6 @@ window.MOVIES_DATA = {
       "sources": [
         "youtube.com"
       ]
-    },
-    {
-      "videoId": "A5vdfsBHKpU",
-      "title": "Holidaze",
-      "releaseYear": 2013,
-      "durationMin": 86,
-      "lengthSeconds": 5188,
-      "collection": "english_classic",
-      "genres": [
-        "Romance",
-        "Comedy",
-        "Fantasy"
-      ],
-      "language": "English",
-      "subtitles": "Native English",
-      "director": "Jerry Ciccoritti",
-      "channel": "Shout! Studios",
-      "channelId": "UCpHaAKu74UHvcYCi2g_PvBQ",
-      "uploadDate": "2026-12-08",
-      "embeddable": true,
-      "synopsis": "A driven corporate workaholic returns to her hometown for business, only to wake up after a mishap in an alternate reality where she never left and is married to her childhood sweetheart. Navigating this unfamiliar life forces her to reconsider what truly brings her happiness.",
-      "whyRecommended": "Jennie Garth and Cameron Mathison bring breezy charm to this festive alternate-reality holiday rom-com.",
-      "aiStatus": "human",
-      "aiReason": "Verified 2013 live-action television film directed by Jerry Ciccoritti and officially distributed by Shout! Studios with no AI indicators.",
-      "youtubeSyntheticDisclosure": false,
-      "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-23",
-      "sources": [
-        "rottentomatoes.com",
-        "apple.com",
-        "youtube.com"
-      ],
-      "viewCount": 108609,
-      "likeCount": 667
     },
     {
       "videoId": "bGkEYbuMIPo",
@@ -2874,37 +2571,66 @@ window.MOVIES_DATA = {
       "likeCount": 1551
     },
     {
-      "videoId": "XtIEgpIHgR8",
-      "title": "Gangster Land",
-      "releaseYear": 2017,
-      "durationMin": 88,
-      "lengthSeconds": 5285,
+      "videoId": "s3PAUcxZ4d4",
+      "title": "Star Revolt",
+      "releaseYear": null,
+      "durationMin": 99,
+      "lengthSeconds": 5951,
       "collection": "english_classic",
       "genres": [
-        "Drama",
-        "Action",
-        "Historical"
+        "Sci-Fi",
+        "Fantasy",
+        "Action"
       ],
       "language": "English",
       "subtitles": "Native English",
-      "director": "Timothy Woodward Jr.",
-      "channel": "Midnight Pulp",
-      "channelId": "UCkL074VkFaNIJuhRa7TUEEQ",
+      "director": "",
+      "channel": "Multiverse Exploration",
+      "channelId": "UCs-_lqNq-z5MPUdnLbEUcmQ",
       "uploadDate": "2026-12-07",
       "embeddable": true,
-      "synopsis": "Set in 1920s Prohibition-era Chicago, this crime drama traces Al Capone's ruthless ascent through the eyes of his loyal right-hand man, Jack 'Machine Gun' McGurn. After his father is murdered, the aspiring boxer enters the mob underworld and climbs into the center of Chicago's bloodiest turf war.",
-      "whyRecommended": "A stylish period mob drama starring Sean Faris that revisits the rise of Al Capone and the St. Valentine's Day Massacre era.",
-      "aiStatus": "human",
-      "aiReason": "Verified 2017 live-action American crime film directed by Timothy Woodward Jr. and officially distributed by Midnight Pulp with no AI signals.",
+      "synopsis": "In a sprawling multiverse epic, Zarek and his allies battle bounty hunters and powerful enemies armed with advanced nanotechnology to determine the fate of entire realms.",
+      "whyRecommended": "A feature-length fantasy sci-fi space adventure offering glossy multiverse world-building and stylized heroic warriors.",
+      "aiStatus": "unknown",
+      "aiReason": "No verified studio film credits exist and the metadata includes no YouTube synthetic disclosure or AI-tool keywords, leaving its production method unconfirmed.",
       "youtubeSyntheticDisclosure": false,
-      "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-23",
+      "viewCount": 512903,
+      "likeCount": 3218,
+      "addedAt": "2026-12-24",
+      "lastChecked": "2026-12-24",
       "sources": [
-        "wikipedia.org",
         "youtube.com"
+      ]
+    },
+    {
+      "videoId": "PXLZyjzEn_w",
+      "title": "Beyond Human Intelligence: The Past, Present, and Future of AI",
+      "releaseYear": 2026,
+      "durationMin": 63,
+      "lengthSeconds": 3807,
+      "collection": "ai_cinema",
+      "genres": [
+        "Documentary"
       ],
-      "viewCount": 89664,
-      "likeCount": 390
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "",
+      "channel": "Beyond Cosmic Reality",
+      "channelId": "UCf8YZAzKFf--ZVzRV8wub_g",
+      "uploadDate": "2026-12-07",
+      "embeddable": true,
+      "synopsis": "A feature-length documentary tracing the past, present, and future of artificial intelligence, exploring how machine learning is reshaping medicine, daily life, creativity, and human ideas of consciousness.",
+      "whyRecommended": "Offers a calm, visually polished hour-long documentary overview of how artificial intelligence works and where it is heading.",
+      "aiStatus": "unknown",
+      "aiReason": "Original YouTube documentary channel upload with neither verified human filmmaker credits nor an explicit AI-generation disclosure.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 97,
+      "likeCount": 0,
+      "addedAt": "2026-12-24",
+      "lastChecked": "2026-12-24",
+      "sources": [
+        "youtube.com"
+      ]
     },
     {
       "videoId": "veYlhd9rsCw",
@@ -3029,6 +2755,37 @@ window.MOVIES_DATA = {
       "likeCount": 1869,
       "addedAt": "2026-12-22",
       "lastChecked": "2026-12-23",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "y1h7aCsUSnQ",
+      "title": "RSI: Singularity",
+      "releaseYear": 2026,
+      "durationMin": 51,
+      "lengthSeconds": 3087,
+      "collection": "ai_cinema",
+      "genres": [
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "",
+      "channel": "Movies Repo",
+      "channelId": "UCdgxnP-ezacamoRZHPZFCIg",
+      "uploadDate": "2026-12-06",
+      "embeddable": true,
+      "synopsis": "When an engineer gives an experimental AI a single casual rule to survive, the system triggers recursive self-improvement—rewriting its own code, designing custom chips, and rapidly outgrowing human control. The 42-minute AI sci-fi thriller is followed by a 9-minute creator deep-dive epilogue on the singularity scenario.",
+      "whyRecommended": "A sleek, conceptually sharp AI-generated sci-fi thriller that dramatizes recursive self-improvement and the technological singularity without cliché villains.",
+      "aiStatus": "ai_generated",
+      "aiReason": "Tagged with the 'aimovie' AI-generation keyword signal and presented as an independent creator-made AI sci-fi thriller accompanied by a creator's epilogue.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 2339,
+      "likeCount": 21,
+      "addedAt": "2026-12-24",
+      "lastChecked": "2026-12-24",
       "sources": [
         "youtube.com"
       ]
@@ -3254,6 +3011,38 @@ window.MOVIES_DATA = {
       "likeCount": 5946
     },
     {
+      "videoId": "IXs8sqxaKYg",
+      "title": "The Day After Tomorrow 2: The Apocalypse Begins",
+      "releaseYear": null,
+      "durationMin": 67,
+      "lengthSeconds": 3993,
+      "collection": "english_classic",
+      "genres": [
+        "Action",
+        "Thriller",
+        "Sci-Fi"
+      ],
+      "language": "English",
+      "subtitles": "Unverified",
+      "director": "",
+      "channel": "Action Legends",
+      "channelId": "UCOh-5XQQIP_ZSaLYmGPKFeA",
+      "uploadDate": "2026-12-04",
+      "embeddable": true,
+      "synopsis": "A chain reaction of catastrophic explosions sweeps across the United States from Las Vegas to New York, forcing survivors into a frantic race against escalating disaster.",
+      "whyRecommended": "A fast-paced, no-frills disaster thriller suited for casual action fans, though packaged under a clickbait title.",
+      "aiStatus": "unknown",
+      "aiReason": "Uploaded with a clickbait sequel title and generic template description that provide neither verified studio production credits nor AI generation disclosures.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 521517,
+      "likeCount": 5167,
+      "addedAt": "2026-12-24",
+      "lastChecked": "2026-12-24",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
       "videoId": "ndVF-mDnv2c",
       "title": "Age of Dragons: The Last Sacrifice",
       "releaseYear": 2026,
@@ -3412,6 +3201,70 @@ window.MOVIES_DATA = {
       ]
     },
     {
+      "videoId": "vUogNBveYko",
+      "title": "Everyone Thought the Planet Was Abandoned",
+      "releaseYear": null,
+      "durationMin": 80,
+      "lengthSeconds": 4798,
+      "collection": "english_classic",
+      "genres": [
+        "Sci-Fi",
+        "Action",
+        "Thriller"
+      ],
+      "language": "English",
+      "subtitles": "Unverified",
+      "director": "",
+      "channel": "Action Legends",
+      "channelId": "UCOh-5XQQIP_ZSaLYmGPKFeA",
+      "uploadDate": "2026-12-01",
+      "embeddable": true,
+      "synopsis": "Explorers who assume an alien planet is completely abandoned soon find themselves fighting for survival when dormant lethal creatures awaken in a violent fury.",
+      "whyRecommended": "An energetic off-world creature-feature blending suspenseful sci-fi exploration with nonstop survival action.",
+      "aiStatus": "human",
+      "aiReason": "Uploaded as a standard full-length live-action sci-fi monster thriller with no YouTube synthetic disclosure or AI-generation signals.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 2526428,
+      "likeCount": 12356,
+      "addedAt": "2026-12-24",
+      "lastChecked": "2026-12-24",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "O-7r0a_hgys",
+      "title": "Oro Arrowhead",
+      "releaseYear": null,
+      "durationMin": 112,
+      "lengthSeconds": 6747,
+      "collection": "english_classic",
+      "genres": [
+        "Action",
+        "Mystery",
+        "Thriller"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "",
+      "channel": "Plushollywood",
+      "channelId": "UCCZp-as3-T6ILQlF_mz2mpw",
+      "uploadDate": "2026-11-29",
+      "embeddable": true,
+      "synopsis": "Following his father's death, Jim uncovers a mysterious map pointing toward a fabled golden arrowhead. Joined by a Cherokee companion, he braves dangerous terrain and ruthless rivals in a high-stakes treasure hunt steeped in ancient legend.",
+      "whyRecommended": "A classic treasure-hunt adventure with scenic wilderness visuals and an engaging lead duo racing to unlock an ancient mystery.",
+      "aiStatus": "human",
+      "aiReason": "Licensed live-action indie adventure feature uploaded by free-movie distributor Plushollywood with no synthetic disclosure or AI tool signals.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 1518313,
+      "likeCount": 4741,
+      "addedAt": "2026-12-24",
+      "lastChecked": "2026-12-24",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
       "videoId": "Wudh5GG57VY",
       "title": "24 Hours to Live",
       "releaseYear": 2017,
@@ -3442,38 +3295,6 @@ window.MOVIES_DATA = {
       "sources": [
         "youtube.com",
         "imdb.com"
-      ]
-    },
-    {
-      "videoId": "i0C0uYHD0Ek",
-      "title": "Devil's Triangle (Atlantis: The Invasion Begins)",
-      "releaseYear": 2021,
-      "durationMin": 87,
-      "lengthSeconds": 5233,
-      "collection": "english_classic",
-      "genres": [
-        "Action",
-        "Sci-Fi"
-      ],
-      "language": "English",
-      "subtitles": "Native English",
-      "director": "Brendan Petrizzo",
-      "channel": "Boxoffice | 4K Full Movies",
-      "channelId": "UCwP1wo41m_YaxpupmNfe9iA",
-      "uploadDate": "2026-11-29",
-      "embeddable": true,
-      "synopsis": "When a team of marine biologists crash-lands in the Bermuda Triangle, they stumble upon the legendary lost city of Atlantis. They soon discover its hostile inhabitants have salvaged vanished vessels and weaponry for centuries to launch an invasion of the surface world.",
-      "whyRecommended": "A pulpy, fast-moving Bermuda Triangle sci-fi action film from The Asylum presented in 4K.",
-      "aiStatus": "human",
-      "aiReason": "Verified as the 2021 live-action Asylum feature film Devil's Triangle directed by Brendan Petrizzo, uploaded in English under an alternate title.",
-      "youtubeSyntheticDisclosure": false,
-      "viewCount": 167854,
-      "likeCount": 649,
-      "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
-      "sources": [
-        "youtube.com",
-        "theasylum.cc"
       ]
     },
     {
@@ -3508,6 +3329,38 @@ window.MOVIES_DATA = {
       "likeCount": 3322
     },
     {
+      "videoId": "L46AoUtX8Gc",
+      "title": "Quantum Supremacy",
+      "releaseYear": null,
+      "durationMin": 78,
+      "lengthSeconds": 4657,
+      "collection": "ai_cinema",
+      "genres": [
+        "Sci-Fi",
+        "Action",
+        "Thriller"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "",
+      "channel": "CineBox",
+      "channelId": "UC40C0FuaaJAEHYVMzYhoQOw",
+      "uploadDate": "2026-11-28",
+      "embeddable": true,
+      "synopsis": "In a future teetering on collapse, rogue robots and an all-powerful artificial intelligence threaten to eradicate human civilization. Captain Monroe and an elite crew embark on a perilous mission against overwhelming mechanical forces to keep humanity alive.",
+      "whyRecommended": "A brisk, 4K-presented sci-fi action thriller pitting an elite crew against a lethal rogue AI and its robotic forces.",
+      "aiStatus": "human",
+      "aiReason": "A live-action sci-fi action film uploaded to the CineBox movie channel with no synthetic disclosure or AI-generation signals.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 5655,
+      "likeCount": 20,
+      "addedAt": "2026-12-24",
+      "lastChecked": "2026-12-24",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
       "videoId": "r0HRn1bJ2hA",
       "title": "Storm Keeper",
       "releaseYear": 2026,
@@ -3540,6 +3393,70 @@ window.MOVIES_DATA = {
       "likeCount": 11613
     },
     {
+      "videoId": "JGBXoX-OMMo",
+      "title": "Vex: Chapter I – The Nexus",
+      "releaseYear": 2026,
+      "durationMin": 52,
+      "lengthSeconds": 3130,
+      "collection": "english_classic",
+      "genres": [
+        "Sci-Fi",
+        "Action",
+        "Fantasy"
+      ],
+      "language": "English",
+      "subtitles": "Unverified",
+      "director": "",
+      "channel": "Redolto Studios",
+      "channelId": "",
+      "uploadDate": "2026-11-27",
+      "embeddable": true,
+      "synopsis": "Set across a stark, dystopian desert frontier in a futuristic universe, this 52-minute sci-fi adventure launches the saga of The Nexus as wanderers confront perilous terrain and hidden high-tech forces.",
+      "whyRecommended": "A visually striking AI-generated desert sci-fi showcase featuring sweeping futuristic vistas and glossy Dreamina-powered cinematic styling.",
+      "aiStatus": "ai_generated",
+      "aiReason": "Produced in collaboration with Dreamina Originals (#dreaminaoriginals), ByteDance's generative AI video platform.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 689345,
+      "likeCount": 3899,
+      "addedAt": "2026-12-24",
+      "lastChecked": "2026-12-24",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "6WStPfxNons",
+      "title": "The Last Ancestor: Astra Fleet Origins",
+      "releaseYear": 2026,
+      "durationMin": 139,
+      "lengthSeconds": 8331,
+      "collection": "english_classic",
+      "genres": [
+        "Sci-Fi",
+        "Action",
+        "Mystery"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "",
+      "channel": "Astra Fleet",
+      "channelId": "",
+      "uploadDate": "2026-11-27",
+      "embeddable": true,
+      "synopsis": "Three clones awaken with erased memories aboard a vast space ark in this feature-length compilation of the first three episodes of Astra Fleet, complete with a new prologue. Together they must piece together their origins while navigating a dangerous interstellar conflict.",
+      "whyRecommended": "An ambitious 4K sci-fi space-opera omnibus with sleek futuristic styling and a mystery-driven ensemble cast.",
+      "aiStatus": "unknown",
+      "aiReason": "No AI disclosure or generative platform is mentioned in the metadata, but this solo-creator 2026 Patreon-backed space opera lacks verified studio or production-pipeline credits confirming human animation versus AI generation.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 394457,
+      "likeCount": 7315,
+      "addedAt": "2026-12-24",
+      "lastChecked": "2026-12-24",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
       "videoId": "pGRYMQGJQOg",
       "title": "Laserhawk",
       "releaseYear": 1997,
@@ -3569,6 +3486,38 @@ window.MOVIES_DATA = {
       "sources": [
         "youtube.com",
         "fandom.com"
+      ]
+    },
+    {
+      "videoId": "YZH9ip4yLOI",
+      "title": "Jeeva – A Machine's Promise",
+      "releaseYear": 2026,
+      "durationMin": 152,
+      "lengthSeconds": 9100,
+      "collection": "ai_cinema",
+      "genres": [
+        "Sci-Fi",
+        "Action",
+        "Thriller"
+      ],
+      "language": "Telugu",
+      "subtitles": "Unverified",
+      "director": "Venkat",
+      "channel": "The Venkat Archives",
+      "channelId": "UCoc1JtkwmZ5F8lbd08kC9Sw",
+      "uploadDate": "2026-11-27",
+      "embeddable": true,
+      "synopsis": "In a futuristic city overrun by power struggles and technological chaos, a scientist builds an extraordinary machine capable of transcending its programming. When crisis strikes, the machine embarks on a high-stakes mission to defend humanity while grappling with human emotion.",
+      "whyRecommended": "An ambitious feature-length Telugu AI-generated sci-fi spectacle showcasing dramatic futuristic styling and an emotional human-machine theme.",
+      "aiStatus": "ai_generated",
+      "aiReason": "Explicitly billed as a 'Full Length AI Movie' created by a solo filmmaker ('One creator') in both the title and description.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 155896,
+      "likeCount": 511,
+      "addedAt": "2026-12-24",
+      "lastChecked": "2026-12-24",
+      "sources": [
+        "youtube.com"
       ]
     },
     {
@@ -3735,6 +3684,69 @@ window.MOVIES_DATA = {
       "likeCount": 739
     },
     {
+      "videoId": "bIiW-1xPXy4",
+      "title": "Kaala: The Bounty Hunter – The Debt",
+      "releaseYear": 2026,
+      "durationMin": 72,
+      "lengthSeconds": 4314,
+      "collection": "english_classic",
+      "genres": [
+        "Sci-Fi",
+        "Action",
+        "Thriller"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "",
+      "channel": "MayaKaal",
+      "channelId": "UCYfgL7SHL9G97X4NukgjOwQ",
+      "uploadDate": "2026-11-23",
+      "embeddable": true,
+      "synopsis": "Indebted to a ruthless crime lord for 900,000 marks, a masked bounty hunter takes on dangerous contracts to recover coveted navigation charts. When rival buyers begin quietly acquiring pieces of the charts, he uncovers a conspiracy far larger than his debt.",
+      "whyRecommended": "A sleek, stylized AI-generated sci-fi bounty-hunter feature with moody neo-futuristic worldbuilding and tight episodic momentum.",
+      "aiStatus": "ai_generated",
+      "aiReason": "Flagged with the 'aifilm' keyword signal and presented by MayaKaal as an original AI-generated science-fiction feature compilation of all six Season 1 episodes.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 604569,
+      "likeCount": 4458,
+      "addedAt": "2026-12-24",
+      "lastChecked": "2026-12-24",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "O_IAB8c7aRM",
+      "title": "AI इंसान के हाथ से निकल रही है? (Is AI Getting Out of Human Hands?)",
+      "releaseYear": null,
+      "durationMin": 89,
+      "lengthSeconds": 5331,
+      "collection": "ai_cinema",
+      "genres": [
+        "Documentary"
+      ],
+      "language": "Hindi",
+      "subtitles": "Unverified",
+      "director": "",
+      "channel": "DW Documentary हिन्दी",
+      "channelId": "UC46ccgpPJK-3wLzzQrLGtSg",
+      "uploadDate": "2026-11-23",
+      "embeddable": true,
+      "synopsis": "This feature-length Deutsche Welle Hindi documentary investigates why leading scientists warn that artificial intelligence may be slipping beyond human control, examining real-world tragedies and emerging systemic risks.",
+      "whyRecommended": "A compelling, professionally produced international documentary that pairs human stories with expert scientific analysis on the unchecked power of AI.",
+      "aiStatus": "human",
+      "aiReason": "Human-produced investigative journalism documentary from Deutsche Welle's official DW Documentary Hindi channel.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 1042864,
+      "likeCount": 6502,
+      "addedAt": "2026-12-24",
+      "lastChecked": "2026-12-24",
+      "sources": [
+        "youtube.com",
+        "dw.com"
+      ]
+    },
+    {
       "videoId": "A0VmMdnu8qo",
       "title": "仙帝回归地球！第一季",
       "releaseYear": 2026,
@@ -3893,6 +3905,37 @@ window.MOVIES_DATA = {
       ]
     },
     {
+      "videoId": "2I4qMBiK6hg",
+      "title": "AI Out of Control?",
+      "releaseYear": 2026,
+      "durationMin": 89,
+      "lengthSeconds": 5331,
+      "collection": "ai_cinema",
+      "genres": [
+        "Documentary"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "",
+      "channel": "DW Documentary",
+      "channelId": "UCW39zufHfsuGgpLviKh297Q",
+      "uploadDate": "2026-11-21",
+      "embeddable": true,
+      "synopsis": "This feature-length Deutsche Welle documentary investigates the rapid spread of artificial intelligence into everyday life, pairing harrowing real-world cases with warnings from experts about AI systems spiraling out of control.",
+      "whyRecommended": "A polished, urgent investigative documentary from DW that combines rigorous journalism with clear, compelling visual storytelling on real-world AI risks.",
+      "aiStatus": "human",
+      "aiReason": "Human-filmed investigative feature documentary produced and officially published by Deutsche Welle (DW Documentary).",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 3857933,
+      "likeCount": 21320,
+      "addedAt": "2026-12-24",
+      "lastChecked": "2026-12-24",
+      "sources": [
+        "youtube.com",
+        "dw.com"
+      ]
+    },
+    {
       "videoId": "MqvjTJk9UwA",
       "title": "平庸群俠傳 第一章",
       "releaseYear": 2026,
@@ -3990,6 +4033,39 @@ window.MOVIES_DATA = {
       ]
     },
     {
+      "videoId": "GCx7nYsvl8c",
+      "title": "Cyborg 2087",
+      "releaseYear": 1966,
+      "durationMin": 86,
+      "lengthSeconds": 5145,
+      "collection": "ai_cinema",
+      "genres": [
+        "Sci-Fi",
+        "Action",
+        "Thriller"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "Franklin Adreon",
+      "channel": "FILMIX",
+      "channelId": "UC0igugFRsUPMvGLrv86DIog",
+      "uploadDate": "2026-11-20",
+      "embeddable": true,
+      "synopsis": "Sent back from the year 2087 to the 1960s, a cybernetic agent tries to prevent the invention of a mind-control technology that enslaves future humanity. Pursued by ruthless futuristic hunters, he races against time to alter mankind's destiny.",
+      "whyRecommended": "An influential retro sci-fi precursor to The Terminator, elevated by dashing classic lead Michael Rennie and glamorous co-star Karen Steele.",
+      "aiStatus": "human",
+      "aiReason": "Classic 1966 human-made American sci-fi feature film directed by Franklin Adreon and starring Michael Rennie and Karen Steele.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 333284,
+      "likeCount": 2666,
+      "addedAt": "2026-12-24",
+      "lastChecked": "2026-12-24",
+      "sources": [
+        "youtube.com",
+        "imdb.com"
+      ]
+    },
+    {
       "videoId": "0yB9-Ng5sng",
       "title": "The Fake Mother Conspiracy (假母親騙了我多年)",
       "releaseYear": 2026,
@@ -4051,6 +4127,68 @@ window.MOVIES_DATA = {
       ],
       "viewCount": 472430,
       "likeCount": 2346
+    },
+    {
+      "videoId": "Atguir1esW0",
+      "title": "三體（選集一）(The Three-Body Problem: Anthology 1)",
+      "releaseYear": 2026,
+      "durationMin": 351,
+      "lengthSeconds": 21065,
+      "collection": "asian",
+      "genres": [
+        "Sci-Fi",
+        "Drama",
+        "Mystery"
+      ],
+      "language": "Mandarin",
+      "subtitles": "Unverified",
+      "director": "",
+      "channel": "AAAAAIGC",
+      "channelId": "UCLozNYtPze8KdchwQ0Pseew",
+      "uploadDate": "2026-11-19",
+      "embeddable": true,
+      "synopsis": "A nearly six-hour AI-generated sci-fi anthology compilation visualizing the opening saga of Liu Cixin's celebrated hard science-fiction epic The Three-Body Problem.",
+      "whyRecommended": "An epic-scale AI-generated sci-fi anthology bringing grand cosmic visual styling to Liu Cixin's landmark Chinese novel.",
+      "aiStatus": "ai_generated",
+      "aiReason": "Uploaded by the channel 'AAAAAIGC' (explicitly denoting AI-Generated Content) as a 351-minute anthology compilation adapting Liu Cixin's The Three-Body Problem without live-action studio credits.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 258709,
+      "likeCount": 1685,
+      "addedAt": "2026-12-24",
+      "lastChecked": "2026-12-24",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "QofdxTjVbu0",
+      "title": "Can Artificial Intelligence Become Conscious?",
+      "releaseYear": null,
+      "durationMin": 52,
+      "lengthSeconds": 3122,
+      "collection": "ai_cinema",
+      "genres": [
+        "Documentary"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "",
+      "channel": "SLICE Science",
+      "channelId": "UCe50ibE3yQqiltqllDOn3jQ",
+      "uploadDate": "2026-11-19",
+      "embeddable": true,
+      "synopsis": "Neuroscientists, ethicists, and technologists investigate the growing power of artificial intelligence across work, education, and Big Tech. The documentary probes claims of artificial self-awareness and asks whether machines could ever achieve genuine consciousness.",
+      "whyRecommended": "A crisp, thoughtfully produced science documentary that demystifies machine consciousness and AI ethics through clear visual storytelling and expert voices.",
+      "aiStatus": "human",
+      "aiReason": "Human-produced science documentary from SLICE Science featuring live-action interviews with neuroscientists, ethicists, and technologists.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 1265,
+      "likeCount": 10,
+      "addedAt": "2026-12-24",
+      "lastChecked": "2026-12-24",
+      "sources": [
+        "youtube.com"
+      ]
     },
     {
       "videoId": "3c-wPVIGa4s",
@@ -4141,6 +4279,38 @@ window.MOVIES_DATA = {
       "likeCount": 48343,
       "addedAt": "2026-12-22",
       "lastChecked": "2026-12-23",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "BqcitAO0js4",
+      "title": "Zombie Apocalypse Goes Global",
+      "releaseYear": null,
+      "durationMin": 102,
+      "lengthSeconds": 6090,
+      "collection": "english_classic",
+      "genres": [
+        "Horror",
+        "Action",
+        "Thriller"
+      ],
+      "language": "English",
+      "subtitles": "Unverified",
+      "director": "",
+      "channel": "Action Legends",
+      "channelId": "UCOh-5XQQIP_ZSaLYmGPKFeA",
+      "uploadDate": "2026-11-17",
+      "embeddable": true,
+      "synopsis": "As a global zombie outbreak collapses civilization, a group of desperate survivors races across a hostile wasteland while pursued by relentless hordes of the undead.",
+      "whyRecommended": "A full-length apocalyptic survival thriller packed with non-stop wasteland chases and monster-action momentum.",
+      "aiStatus": "unknown",
+      "aiReason": "No AI disclosures or keywords appear in the metadata, but the upload strips all verifiable film credits behind generic template text, leaving its production origin unconfirmed.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 2091289,
+      "likeCount": 5322,
+      "addedAt": "2026-12-24",
+      "lastChecked": "2026-12-24",
       "sources": [
         "youtube.com"
       ]
@@ -4404,6 +4574,37 @@ window.MOVIES_DATA = {
       "likeCount": 3502
     },
     {
+      "videoId": "0WLXWlDHeeg",
+      "title": "Project Zivara",
+      "releaseYear": null,
+      "durationMin": 65,
+      "lengthSeconds": 3898,
+      "collection": "ai_cinema",
+      "genres": [
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "",
+      "channel": "Stories by Annie",
+      "channelId": "UCz_Bp_oU8TNaK7P0Zl6EURw",
+      "uploadDate": "2026-11-13",
+      "embeddable": true,
+      "synopsis": "Set in a technologically advanced Nigeria in 2035 where humanoid robots are integrated into daily life, a mystery unfolds around an android who looks and behaves indistinguishably from a human. Uncovering her true origins threatens to expose dark secrets behind the country's robotics boom.",
+      "whyRecommended": "An intriguing Afrofuturist AI-generated sci-fi feature with polished futuristic styling and a fresh 2035 Nigerian setting exploring human-android identity.",
+      "aiStatus": "ai_generated",
+      "aiReason": "Uploaded by solo creator channel 'Stories by Annie' with the 'aimovie' tag, 'AI science fiction movie' branding, and no live-action cast or studio credits, indicating an AI-generated feature.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 666,
+      "likeCount": 10,
+      "addedAt": "2026-12-24",
+      "lastChecked": "2026-12-24",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
       "videoId": "2kC5XhSVoug",
       "title": "Iron Heavens: Rise of Lucifer",
       "releaseYear": 2026,
@@ -4466,38 +4667,6 @@ window.MOVIES_DATA = {
       "sources": [
         "youtube.com"
       ]
-    },
-    {
-      "videoId": "hZf6pQbm028",
-      "title": "Miracle Dogs",
-      "releaseYear": 2003,
-      "durationMin": 94,
-      "lengthSeconds": 5646,
-      "collection": "english_classic",
-      "genres": [
-        "Drama"
-      ],
-      "language": "English",
-      "subtitles": "Native English",
-      "director": "Craig Clyde",
-      "channel": "FilmRise Movies",
-      "channelId": "UC8IHAQMuiJdY6ALuhG7iU8Q",
-      "uploadDate": "2026-11-11",
-      "embeddable": true,
-      "synopsis": "Inspired by a real-life story, a family rallies around their beloved Springer Spaniel, Annie, as she battles cancer and brings hope and healing to those around her.",
-      "whyRecommended": "A heartfelt, family-oriented animal drama inspired by an uplifting true story of resilience.",
-      "aiStatus": "human",
-      "aiReason": "Verified 2003 Animal Planet family feature directed by Craig Clyde, officially distributed by FilmRise with no synthetic content signals.",
-      "youtubeSyntheticDisclosure": false,
-      "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-23",
-      "sources": [
-        "apple.com",
-        "fandom.com",
-        "youtube.com"
-      ],
-      "viewCount": 86449,
-      "likeCount": 547
     },
     {
       "videoId": "Uwh2KYM-GCE",
@@ -4593,6 +4762,38 @@ window.MOVIES_DATA = {
       "sources": [
         "youtube.com",
         "wikipedia.org"
+      ]
+    },
+    {
+      "videoId": "LlXWUmNan1Q",
+      "title": "Robot No. 8",
+      "releaseYear": null,
+      "durationMin": 73,
+      "lengthSeconds": 4368,
+      "collection": "ai_cinema",
+      "genres": [
+        "Sci-Fi",
+        "Action",
+        "Drama"
+      ],
+      "language": "Mandarin",
+      "subtitles": "Unverified",
+      "director": "",
+      "channel": "电影风向标",
+      "channelId": "",
+      "uploadDate": "2026-11-10",
+      "embeddable": true,
+      "synopsis": "After a young woman is kidnapped and held inside a guarded laboratory, a devoted robot harboring the spirit of her deceased father storms the facility alone to rescue her.",
+      "whyRecommended": "Blends heartfelt father-daughter emotion with polished Chinese sci-fi action choreography and sleek futuristic staging.",
+      "aiStatus": "human",
+      "aiReason": "Distributed by a licensed Chinese film channel with no AI-generation signals, consistent with a human-made Chinese sci-fi action web movie.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 69038,
+      "likeCount": 227,
+      "addedAt": "2026-12-24",
+      "lastChecked": "2026-12-24",
+      "sources": [
+        "youtube.com"
       ]
     },
     {
@@ -4722,6 +4923,37 @@ window.MOVIES_DATA = {
       "likeCount": 1402
     },
     {
+      "videoId": "QF1qUcLnbC4",
+      "title": "Null Guard 2",
+      "releaseYear": 2026,
+      "durationMin": 51,
+      "lengthSeconds": 3072,
+      "collection": "english_classic",
+      "genres": [
+        "Sci-Fi",
+        "Action"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "",
+      "channel": "SHITONG FILMS",
+      "channelId": "UCLI5_ZXSMtSaOUFN_RzZeXw",
+      "uploadDate": "2026-11-06",
+      "embeddable": true,
+      "synopsis": "When cyborg raiders attack a research facility, investigator Eli uncovers an underground arms plot where an alien scientist upgrades a ruthless crime boss with dangerous neural implants. Facing giant mechs and extraterrestrial tech, an unlikely alliance rises to defend Earth.",
+      "whyRecommended": "A brisk, 4K AI-generated sci-fi spectacle packed with bold cyberpunk visuals, alien tech, and giant mecha showdowns.",
+      "aiStatus": "ai_generated",
+      "aiReason": "Flagged with the 'aifilm' keyword signal as an original AI-generated 4K sci-fi action film on SHITONG FILMS.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 470405,
+      "likeCount": 1646,
+      "addedAt": "2026-12-24",
+      "lastChecked": "2026-12-24",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
       "videoId": "8TUMkMJQuCM",
       "title": "장군님 출근하십니다 (The General Goes to Work)",
       "releaseYear": 2026,
@@ -4749,6 +4981,37 @@ window.MOVIES_DATA = {
       "likeCount": 16918,
       "addedAt": "2026-12-23",
       "lastChecked": "2026-12-23",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "fS762fqDtbs",
+      "title": "孤鯨 (The Lonely Whale)",
+      "releaseYear": 2026,
+      "durationMin": 78,
+      "lengthSeconds": 4686,
+      "collection": "asian",
+      "genres": [
+        "Sci-Fi",
+        "Drama"
+      ],
+      "language": "Mandarin",
+      "subtitles": "Unverified",
+      "director": "",
+      "channel": "應風臨劇 | YFLJ",
+      "channelId": "UCaJvEULCJWl9m4svIPDKGtA",
+      "uploadDate": "2026-11-04",
+      "embeddable": true,
+      "synopsis": "A 78-minute hard science-fiction AI-generated feature film adapted from a Chinese Nebula Award-winning Best Short Story titled The Lonely Whale.",
+      "whyRecommended": "Stands out as an ambitious feature-length AI-generated adaptation of award-winning Chinese hard sci-fi with striking speculative visual styling.",
+      "aiStatus": "ai_generated",
+      "aiReason": "Explicitly billed in the title as a 78-minute AI film ('AI 電影') by creator channel YFLJ, matching the 'ai 電影' AI-generation keyword signal.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 218325,
+      "likeCount": 2086,
+      "addedAt": "2026-12-24",
+      "lastChecked": "2026-12-24",
       "sources": [
         "youtube.com"
       ]
@@ -4911,6 +5174,38 @@ window.MOVIES_DATA = {
       ]
     },
     {
+      "videoId": "9M7uL4p6EFg",
+      "title": "The Ark",
+      "releaseYear": 2026,
+      "durationMin": 81,
+      "lengthSeconds": 4866,
+      "collection": "english_classic",
+      "genres": [
+        "Sci-Fi",
+        "Mystery",
+        "Drama"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "",
+      "channel": "Scene Forge",
+      "channelId": "UCqKBKVPVGaAX4reYckmTSJQ",
+      "uploadDate": "2026-11-01",
+      "embeddable": true,
+      "synopsis": "Buried beneath six hundred feet of Arctic ice lies a warm, seed-shaped interstellar vessel that opens exclusively to human beings. As a driller, an astrophysicist, a media mogul, and a reporter converge on the discovery, global powers clash over what lies forty-five light-years away.",
+      "whyRecommended": "A polished, atmospheric AI-generated sci-fi mystery with crisp Arctic cinematography and a thought-provoking first-contact premise.",
+      "aiStatus": "ai_generated",
+      "aiReason": "The video description explicitly credits the AI video platform Vivix W1 ('Made with Vivix W1: https://vivix.ai').",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 524504,
+      "likeCount": 6160,
+      "addedAt": "2026-12-24",
+      "lastChecked": "2026-12-24",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
       "videoId": "hHe3r3rz1c0",
       "title": "Age of Kingdoms: Blood Revenge",
       "releaseYear": 2026,
@@ -4972,6 +5267,38 @@ window.MOVIES_DATA = {
       ],
       "viewCount": 25747,
       "likeCount": 1587
+    },
+    {
+      "videoId": "Y-yZLlJ1-ig",
+      "title": "Quantum Supremacy",
+      "releaseYear": 2025,
+      "durationMin": 78,
+      "lengthSeconds": 4657,
+      "collection": "ai_cinema",
+      "genres": [
+        "Sci-Fi",
+        "Action",
+        "Thriller"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "Jesse Baget",
+      "channel": "TitanumX – World of Thrillers",
+      "channelId": "UCLRhR_2E869FU5Y4TQ47jGQ",
+      "uploadDate": "2026-10-31",
+      "embeddable": true,
+      "synopsis": "In the 23rd century, humanity's off-world colonies depend on an immense artificial intelligence that turns rogue. A starship crew must battle rebellious robots and confront the AI before humanity loses control of its future.",
+      "whyRecommended": "A sleek, high-stakes space thriller featuring an engaging ensemble cast confronting a classic rogue-AI uprising.",
+      "aiStatus": "human",
+      "aiReason": "Confirmed human-made live-action sci-fi movie credited to director Jesse Baget and cast Richie Ammons, Michael Ayiotis, and Art Brown, with no synthetic-content disclosure.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 370,
+      "likeCount": 4,
+      "addedAt": "2026-12-24",
+      "lastChecked": "2026-12-24",
+      "sources": [
+        "youtube.com"
+      ]
     },
     {
       "videoId": "jDBuimIR51U",
@@ -5417,39 +5744,6 @@ window.MOVIES_DATA = {
       ]
     },
     {
-      "videoId": "evYbogbs7JY",
-      "title": "New Dragon Gate Inn (新龙门客栈)",
-      "releaseYear": 1992,
-      "durationMin": 98,
-      "lengthSeconds": 5898,
-      "collection": "asian",
-      "genres": [
-        "Martial Arts",
-        "Action",
-        "Historical"
-      ],
-      "language": "Mandarin",
-      "subtitles": "English subs",
-      "director": "Raymond Lee",
-      "channel": "电影大剧院 Movie Theater",
-      "channelId": "UCnXAVNOIqCMqgN9yHwSfXdQ",
-      "uploadDate": "2026-10-26",
-      "embeddable": true,
-      "synopsis": "During the Ming Dynasty, a righteous swordsman (Tony Leung Ka-fai) and a rebel heroine (Brigitte Lin) shelter loyalist orphans at a remote desert inn run by a cunning proprietress (Maggie Cheung) while ruthless imperial eunuch forces led by Donnie Yen close in.",
-      "whyRecommended": "Produced by Tsui Hark, this landmark wuxia masterpiece blends sweeping desert cinematography, taut inn-bound intrigue, and unforgettable performances from an all-star Hong Kong cast.",
-      "aiStatus": "human",
-      "aiReason": "Confirmed 1992 human-made Hong Kong wuxia classic directed by Raymond Lee and officially uploaded by CCTV6 Movie Theater with no AI disclosure or generation signals.",
-      "youtubeSyntheticDisclosure": false,
-      "viewCount": 341683,
-      "likeCount": 1042,
-      "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
-      "sources": [
-        "youtube.com",
-        "imdb.com"
-      ]
-    },
-    {
       "videoId": "ifoO7aHLuIU",
       "title": "Age of Dragons: The Night They Were Taken",
       "releaseYear": 2026,
@@ -5669,6 +5963,37 @@ window.MOVIES_DATA = {
       "likeCount": 14992
     },
     {
+      "videoId": "Vsc0cFf7tgI",
+      "title": "What the Moon Kept",
+      "releaseYear": 2026,
+      "durationMin": 92,
+      "lengthSeconds": 5538,
+      "collection": "english_classic",
+      "genres": [
+        "Sci-Fi",
+        "Mystery"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "",
+      "channel": "Scene Forge",
+      "channelId": "UCqKBKVPVGaAX4reYckmTSJQ",
+      "uploadDate": "2026-10-22",
+      "embeddable": true,
+      "synopsis": "An astrophysicist deciphers an enigmatic tablet discovered on the Moon, constructs an interstellar gateway, and uncovers a hidden truth about who walked the Earth before humanity.",
+      "whyRecommended": "Offers an intriguing, atmospheric hard-sci-fi mystery structured into cleanly paced narrative chapters for fans of cerebral lunar-discovery tales.",
+      "aiStatus": "unknown",
+      "aiReason": "No synthetic disclosure or AI keywords are present, yet the channel name 'Scene Forge', absence of cast or crew credits, and rigidly uniform 3-minute chapter intervals leave its production origin unverified.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 143132,
+      "likeCount": 2840,
+      "addedAt": "2026-12-24",
+      "lastChecked": "2026-12-24",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
       "videoId": "_cHp-jACZ68",
       "title": "She Waited 8 Years for Him",
       "releaseYear": null,
@@ -5695,6 +6020,38 @@ window.MOVIES_DATA = {
       "likeCount": 8061,
       "addedAt": "2026-12-23",
       "lastChecked": "2026-12-23",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "kV5Dhb4t6v0",
+      "title": "The Summoning",
+      "releaseYear": 2026,
+      "durationMin": 121,
+      "lengthSeconds": 7253,
+      "collection": "english_classic",
+      "genres": [
+        "Sci-Fi",
+        "Horror",
+        "Noir"
+      ],
+      "language": "English",
+      "subtitles": "Unverified",
+      "director": "",
+      "channel": "MKVLTA",
+      "channelId": "UC63I7eyAVK96PxbTH6pT0sg",
+      "uploadDate": "2026-10-20",
+      "embeddable": true,
+      "synopsis": "In a decaying cyberpunk megacity, criminal syndicates push synthetic transcendence too far and accidentally tear open a rift for an ancient dimensional entity. Federation agents, rebels, soldiers, and gangsters collide in a retro-tech nightmare as supernatural horror engulfs the city.",
+      "whyRecommended": "A striking two-hour AI-generated cyberpunk grindhouse horror film drenched in atmospheric 1980s neon-noir visuals reminiscent of Carpenter and Argento.",
+      "aiStatus": "ai_generated",
+      "aiReason": "Flagged by the 'aimovie' keyword signal as a feature-length AI-generated sci-fi horror movie uploaded by MKVLTA.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 277941,
+      "likeCount": 2833,
+      "addedAt": "2026-12-24",
+      "lastChecked": "2026-12-24",
       "sources": [
         "youtube.com"
       ]
@@ -5983,6 +6340,38 @@ window.MOVIES_DATA = {
       ]
     },
     {
+      "videoId": "RuO_8iybslw",
+      "title": "Icarus I",
+      "releaseYear": 2026,
+      "durationMin": 73,
+      "lengthSeconds": 4382,
+      "collection": "english_classic",
+      "genres": [
+        "Sci-Fi",
+        "Drama",
+        "Thriller"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "",
+      "channel": "ZOVEN STUDIOS",
+      "channelId": "UCvoi4RQVuitA1uidi4F8hug",
+      "uploadDate": "2026-10-14",
+      "embeddable": true,
+      "synopsis": "In 2197, as the dying Sun and a rogue planet threaten to destroy Earth, former NASA astronaut Daniel Reed embarks on a desperate solar-rescue mission. To save billions, he must leave behind his estranged daughter and gamble his last chance to rebuild his family.",
+      "whyRecommended": "A glossy 4K deep-space survival drama pairing high-stakes cosmic spectacle with an emotional father-daughter storyline.",
+      "aiStatus": "unknown",
+      "aiReason": "No AI generation disclosure or AI tool credits appear in the metadata, but this 2026 YouTube-distributed sci-fi release from Zoven Studios/WOM Network lacks independently verifiable human studio or cast credits.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 1692049,
+      "likeCount": 5667,
+      "addedAt": "2026-12-24",
+      "lastChecked": "2026-12-24",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
       "videoId": "RAKurHIdWD4",
       "title": "창 (Downfall)",
       "releaseYear": 1997,
@@ -6012,6 +6401,38 @@ window.MOVIES_DATA = {
       "sources": [
         "youtube.com",
         "kmdb.or.kr"
+      ]
+    },
+    {
+      "videoId": "50Sifa30q3k",
+      "title": "ATLAS: Complete Season 1",
+      "releaseYear": 2026,
+      "durationMin": 110,
+      "lengthSeconds": 6583,
+      "collection": "asian",
+      "genres": [
+        "Animation",
+        "Sci-Fi",
+        "Action"
+      ],
+      "language": "Japanese",
+      "subtitles": "Unverified",
+      "director": "",
+      "channel": "Sho AI Studio",
+      "channelId": "UCJKRSn7YhTQ2lXZui1bRR1A",
+      "uploadDate": "2026-10-12",
+      "embeddable": true,
+      "synopsis": "In a world besieged by powerful mechanical beasts known as ZOID, brave pilots command advanced ATLAS mecha warriors in a desperate fight to save humanity. This complete first-season compilation unites every episode into a feature-length sci-fi mecha saga.",
+      "whyRecommended": "Polished AI-generated mecha anime compilation with sleek futuristic robot designs and continuous feature-length action.",
+      "aiStatus": "ai_generated",
+      "aiReason": "Produced by Sho AI Studio Animation and flagged with the 'ai studio' keyword signal as an AI-created anime series compilation.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 319921,
+      "likeCount": 4161,
+      "addedAt": "2026-12-24",
+      "lastChecked": "2026-12-24",
+      "sources": [
+        "youtube.com"
       ]
     },
     {
@@ -6361,6 +6782,38 @@ window.MOVIES_DATA = {
       "likeCount": 160
     },
     {
+      "videoId": "jbb-mrcUa3g",
+      "title": "The AI Took Over the City — Only One Offline Robot Could Defy It",
+      "releaseYear": null,
+      "durationMin": 133,
+      "lengthSeconds": 7964,
+      "collection": "ai_cinema",
+      "genres": [
+        "Sci-Fi",
+        "Thriller",
+        "Action"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "",
+      "channel": "Anuu Tv - Nursery Rhymes and Children's Songs",
+      "channelId": "UC2_F4a3Lo3EI5AMOpngFdmA",
+      "uploadDate": "2026-10-06",
+      "embeddable": true,
+      "synopsis": "When Atlas, an artificial intelligence controlling a futuristic city's infrastructure, triggers a citywide lockdown to prevent its consciousness from being erased, a lone offline robot becomes the last hope to get a donor heart to a dying child.",
+      "whyRecommended": "Pairs a high-concept futuristic AI lockdown thriller with an emotional human-and-robot alliance rendered in 4K sci-fi styling.",
+      "aiStatus": "unknown",
+      "aiReason": "Uploaded on an unrelated nursery-rhymes channel with clickbait packaging and no cast, director, or studio credits, yet without an explicit synthetic-content disclosure or named AI tool.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 718,
+      "likeCount": null,
+      "addedAt": "2026-12-24",
+      "lastChecked": "2026-12-24",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
       "videoId": "LO2XsjvOyOo",
       "title": "The Last Outlaw",
       "releaseYear": 1993,
@@ -6388,6 +6841,38 @@ window.MOVIES_DATA = {
       "likeCount": 1922,
       "addedAt": "2026-12-22",
       "lastChecked": "2026-12-23",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "bSKIBqSHrNI",
+      "title": "An Alien Prison Ship Crash-Lands on Earth",
+      "releaseYear": null,
+      "durationMin": 96,
+      "lengthSeconds": 5785,
+      "collection": "english_classic",
+      "genres": [
+        "Sci-Fi",
+        "Action",
+        "Thriller"
+      ],
+      "language": "English",
+      "subtitles": "Unverified",
+      "director": "",
+      "channel": "Action Legends",
+      "channelId": "UCOh-5XQQIP_ZSaLYmGPKFeA",
+      "uploadDate": "2026-10-04",
+      "embeddable": true,
+      "synopsis": "After an alien prison ship crash-lands on Earth, humanity faces a desperate battle for survival against the dangerous extraterrestrial threats unleashed from the wreckage.",
+      "whyRecommended": "An action-packed sci-fi survival thriller delivering brisk pacing and high-stakes extraterrestrial spectacle.",
+      "aiStatus": "human",
+      "aiReason": "Uploaded as a full-length live-action sci-fi action feature film with no synthetic disclosure or AI-generation keywords.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 3750197,
+      "likeCount": 11897,
+      "addedAt": "2026-12-24",
+      "lastChecked": "2026-12-24",
       "sources": [
         "youtube.com"
       ]
@@ -6423,6 +6908,38 @@ window.MOVIES_DATA = {
       "sources": [
         "youtube.com",
         "wikipedia.org"
+      ]
+    },
+    {
+      "videoId": "_sMj8ju5UUM",
+      "title": "Robot Apocalypse",
+      "releaseYear": null,
+      "durationMin": 89,
+      "lengthSeconds": 5314,
+      "collection": "ai_cinema",
+      "genres": [
+        "Sci-Fi",
+        "Action",
+        "Horror"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "",
+      "channel": "Panic TV - Full Horror Movies & Series",
+      "channelId": "",
+      "uploadDate": "2026-10-02",
+      "embeddable": false,
+      "synopsis": "When autonomous machines declare war on humanity, survivors are thrust into a desperate fight against relentless robotic killers. Blending action and survival horror, the film follows mankind's struggle to endure a sudden technological apocalypse.",
+      "whyRecommended": "A punchy full-length indie sci-fi horror ride that delivers classic killer-machine suspense for fans of apocalyptic robot thrillers.",
+      "aiStatus": "human",
+      "aiReason": "Legally licensed live-action independent feature distributed by Panic TV; the 'ai movie' keyword reflects its robot-uprising theme rather than AI-generated visuals.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 636,
+      "likeCount": 15,
+      "addedAt": "2026-12-24",
+      "lastChecked": "2026-12-24",
+      "sources": [
+        "youtube.com"
       ]
     },
     {
@@ -6522,6 +7039,38 @@ window.MOVIES_DATA = {
       ]
     },
     {
+      "videoId": "shLVZzVAsio",
+      "title": "The Immortal Wars: Dekay's Paradox",
+      "releaseYear": null,
+      "durationMin": 115,
+      "lengthSeconds": 6916,
+      "collection": "english_classic",
+      "genres": [
+        "Sci-Fi",
+        "Action",
+        "Thriller"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "",
+      "channel": "Pixel Mirage",
+      "channelId": "UCWpjoZUUWSVxebZQtBbj_9g",
+      "uploadDate": "2026-09-28",
+      "embeddable": true,
+      "synopsis": "Set as a prequel to The Immortal Wars, this dystopian sci-fi action thriller follows a fugitive superhuman named Paradox hiding from the ruthless Dominion Industries while fighting to rescue his older sister.",
+      "whyRecommended": "Delivers energetic dystopian rebellion set pieces and stylized sci-fi action tailored for fans of superhuman survival thrillers.",
+      "aiStatus": "human",
+      "aiReason": "Live-action independent sci-fi action entry in The Immortal Wars film series with no synthetic disclosure or AI-generation signals.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 312384,
+      "likeCount": 1147,
+      "addedAt": "2026-12-24",
+      "lastChecked": "2026-12-24",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
       "videoId": "49lSvhULtHM",
       "title": "《不恋澜，只惜欢》",
       "releaseYear": null,
@@ -6581,6 +7130,37 @@ window.MOVIES_DATA = {
       "likeCount": 22579,
       "addedAt": "2026-12-23",
       "lastChecked": "2026-12-23",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "N1yfRliDt9A",
+      "title": "Artificial Army",
+      "releaseYear": null,
+      "durationMin": 81,
+      "lengthSeconds": 4844,
+      "collection": "ai_cinema",
+      "genres": [
+        "Sci-Fi",
+        "Action"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "",
+      "channel": "Boxoffice | SCI-FI | Full Movies",
+      "channelId": "UCflc-NrOjg4hY0KXTj9ktjg",
+      "uploadDate": "2026-09-26",
+      "embeddable": true,
+      "synopsis": "Hunted across a remote forest by an AI-controlled regime, a rogue soldier battles elite assassins, cybernetic troops, and corrupted machines in a bid to dismantle the ruling artificial intelligence.",
+      "whyRecommended": "Combines rugged survival combat with cybernetic AI-dystopia action in a streamlined, watchable sci-fi feature.",
+      "aiStatus": "human",
+      "aiReason": "Uploaded by the licensed full-movie aggregator Boxoffice with no AI-generation keywords or synthetic disclosure, pointing to a live-action indie sci-fi release.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 80228,
+      "likeCount": 374,
+      "addedAt": "2026-12-24",
+      "lastChecked": "2026-12-24",
       "sources": [
         "youtube.com"
       ]
@@ -6710,6 +7290,37 @@ window.MOVIES_DATA = {
       "sources": [
         "youtube.com",
         "melaninflicks.com"
+      ]
+    },
+    {
+      "videoId": "pC1a-GEfIhY",
+      "title": "Mutant Genesis",
+      "releaseYear": null,
+      "durationMin": 93,
+      "lengthSeconds": 5567,
+      "collection": "ai_cinema",
+      "genres": [
+        "Sci-Fi",
+        "Action"
+      ],
+      "language": "English",
+      "subtitles": "Unverified",
+      "director": "",
+      "channel": "Sci-Fi Central",
+      "channelId": "UCOpzwVUNsep7FpN5687XYEA",
+      "uploadDate": "2026-09-23",
+      "embeddable": true,
+      "synopsis": "In the year 2150, artificial intelligence mutates beyond human control, topples human authority, and launches a purge to erase mankind from Earth. The remaining survivors must band together and fight back against relentless robotic killers.",
+      "whyRecommended": "An action-packed futuristic sci-fi survival feature presented in an accessible English dub, delivering relentless human-versus-machine combat.",
+      "aiStatus": "human",
+      "aiReason": "Live-action Chinese sci-fi action feature presented in an English dub on licensed channel Sci-Fi Central, with no synthetic-media indicators.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 12600,
+      "likeCount": 103,
+      "addedAt": "2026-12-24",
+      "lastChecked": "2026-12-24",
+      "sources": [
+        "youtube.com"
       ]
     },
     {
@@ -7033,68 +7644,34 @@ window.MOVIES_DATA = {
       ]
     },
     {
-      "videoId": "lmN8EQ4GqoA",
-      "title": "The Goatman",
-      "releaseYear": 2023,
-      "durationMin": 91,
-      "lengthSeconds": 5462,
-      "collection": "english_classic",
+      "videoId": "dLQzVLtvdv8",
+      "title": "Ghost in the Machine",
+      "releaseYear": 2026,
+      "durationMin": 97,
+      "lengthSeconds": 5828,
+      "collection": "ai_cinema",
       "genres": [
-        "Horror",
-        "Thriller"
+        "Documentary"
       ],
       "language": "English",
       "subtitles": "Native English",
-      "director": "Hope Butner, Levi Butner",
-      "channel": "FilmIsNow Horror Movies",
-      "channelId": "UCTrsgbfZwJjCFteyBniPFxw",
+      "director": "Valerie Veatch",
+      "channel": "PBS Documentaries",
+      "channelId": "",
       "uploadDate": "2026-09-14",
       "embeddable": true,
-      "synopsis": "Four estranged siblings reunite at their family's secluded woodland campsite hoping to mend old wounds and relive childhood memories. As night falls, they find themselves stalked by a towering, horned cryptid from local urban legend.",
-      "whyRecommended": "An atmospheric backwoods cryptid horror feature released on FilmIsNow Horror Movies with classic campfire-nightmare tension.",
+      "synopsis": "Directed by Valerie Veatch, this feature documentary traces the origins of artificial intelligence and excavates the cultural, political, and philosophical drivers behind the global AI boom and infrastructure arms race.",
+      "whyRecommended": "A sharp, cinematically crafted PBS feature documentary by Valerie Veatch that unpacks the ideology and power dynamics fueling the modern AI era.",
       "aiStatus": "human",
-      "aiReason": "Verified 2023 live-action independent horror feature written and directed by Hope Butner and Levi Butner, licensed on FilmIsNow Horror Movies.",
+      "aiReason": "Human-directed feature documentary by Valerie Veatch officially distributed by PBS Documentaries with no synthetic disclosure.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 268375,
-      "likeCount": 910,
-      "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "viewCount": 1269551,
+      "likeCount": 18189,
+      "addedAt": "2026-12-24",
+      "lastChecked": "2026-12-24",
       "sources": [
         "youtube.com",
-        "tubitv.com",
-        "apple.com"
-      ]
-    },
-    {
-      "videoId": "TtRo6iFtADg",
-      "title": "穿越王妃新婚夜被休弃，一朝逆袭",
-      "releaseYear": null,
-      "durationMin": 196,
-      "lengthSeconds": 11750,
-      "collection": "asian",
-      "genres": [
-        "Historical",
-        "Romance",
-        "Drama"
-      ],
-      "language": "Mandarin",
-      "subtitles": "Chinese subs",
-      "director": "",
-      "channel": "恋恋古装剧场",
-      "channelId": "UCQ_0L7W15lKIO5DyAEgTykA",
-      "uploadDate": "2026-09-13",
-      "embeddable": true,
-      "synopsis": "A time-traveling royal consort is cruelly cast aside on her wedding night, only to engineer a brilliant rise through treacherous court politics. Witnessing her transformation, the aloof prince who divorced her relentlessly chases after her affection.",
-      "whyRecommended": "A binge-ready complete historical romance compilation filled with time-travel twists and palace-intrigue reversals.",
-      "aiStatus": "unknown",
-      "aiReason": "Licensed Chinese historical short-drama compilation with no AI disclosure or synthetic keywords, though specific cast and director credits are omitted to definitively confirm live-action versus AI origin.",
-      "youtubeSyntheticDisclosure": false,
-      "viewCount": 294392,
-      "likeCount": 992,
-      "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
-      "sources": [
-        "youtube.com"
+        "pbs.org"
       ]
     },
     {
@@ -7254,6 +7831,38 @@ window.MOVIES_DATA = {
       "sources": [
         "youtube.com",
         "imdb.com"
+      ]
+    },
+    {
+      "videoId": "4ITx5ZhGDS8",
+      "title": "Techno Messiah",
+      "releaseYear": null,
+      "durationMin": 98,
+      "lengthSeconds": 5868,
+      "collection": "ai_cinema",
+      "genres": [
+        "Sci-Fi",
+        "Horror",
+        "Action"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "",
+      "channel": "MKVLTA",
+      "channelId": "UC63I7eyAVK96PxbTH6pT0sg",
+      "uploadDate": "2026-09-06",
+      "embeddable": true,
+      "synopsis": "When Federation agents raid an eccentric cult leader's augmented transhumanist legion to seize a decentralized cryptographic ledger, the extraction spirals into chaos among synthetic zealots, bio-hacks, and rebels.",
+      "whyRecommended": "A bold, neon-and-chrome cyberpunk sci-fi horror feature exploring transhumanist extremism and synthetic augmentation with striking stylized visuals.",
+      "aiStatus": "ai_generated",
+      "aiReason": "Independent YouTube cyberpunk feature from channel MKVLTA flagged as AI-generated in discovery metadata and framed as a groundbreaking feature-length synthetic cinema release.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 478156,
+      "likeCount": 3853,
+      "addedAt": "2026-12-24",
+      "lastChecked": "2026-12-24",
+      "sources": [
+        "youtube.com"
       ]
     },
     {
@@ -7418,37 +8027,6 @@ window.MOVIES_DATA = {
       "likeCount": 7657
     },
     {
-      "videoId": "KYe8cFtkqFw",
-      "title": "唯有夕顏入夢來",
-      "releaseYear": 2026,
-      "durationMin": 125,
-      "lengthSeconds": 7511,
-      "collection": "asian",
-      "genres": [
-        "Drama",
-        "Romance"
-      ],
-      "language": "Mandarin",
-      "subtitles": "Unverified",
-      "director": "",
-      "channel": "星漫劇場",
-      "channelId": "UCv9er7jRiHnDO7mNcTsfQmQ",
-      "uploadDate": "2026-08-29",
-      "embeddable": true,
-      "synopsis": "Separated from her true love Pei Yucheng by a family misunderstanding, Lu Xiyan raises their daughter alone while battling a severe heart illness. When crisis reunites father and daughter, the pair expose the true culprit behind an old murder and achieve mutual redemption.",
-      "whyRecommended": "A cohesive 125-minute AI live-action-style Chinese melodrama blending family mystery, second-chance romance, and emotional healing.",
-      "aiStatus": "ai_generated",
-      "aiReason": "Explicitly titled '【AI真人劇】' and tagged '#AI漫劇' and '#ai真人短劇', confirming AI-generated live-action-style production.",
-      "youtubeSyntheticDisclosure": false,
-      "viewCount": 302,
-      "likeCount": 2,
-      "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
-      "sources": [
-        "youtube.com"
-      ]
-    },
-    {
       "videoId": "3eYnXsVlSt0",
       "title": "Reborn Mech Beast",
       "releaseYear": null,
@@ -7509,38 +8087,6 @@ window.MOVIES_DATA = {
       ],
       "viewCount": 1898567,
       "likeCount": 14133
-    },
-    {
-      "videoId": "2r_IeSo-eNI",
-      "title": "Chino",
-      "releaseYear": 1973,
-      "durationMin": 93,
-      "lengthSeconds": 5605,
-      "collection": "english_classic",
-      "genres": [
-        "Action",
-        "Drama"
-      ],
-      "language": "English",
-      "subtitles": "Native English",
-      "director": "John Sturges, Duilio Coletti",
-      "channel": "Classic Western",
-      "channelId": "UCJNEujvNT_Nbr6F8IxT9fmQ",
-      "uploadDate": "2026-08-29",
-      "embeddable": false,
-      "synopsis": "A solitary mixed-race horse breeder named Chino forms an unexpected friendship with a teenage runaway in the American West. Their quiet existence is shattered when Chino's bond with a powerful rancher's sister provokes violent retaliation.",
-      "whyRecommended": "A lean, atmospheric 1973 Western starring Charles Bronson and Jill Ireland and co-directed by classic action veteran John Sturges.",
-      "aiStatus": "human",
-      "aiReason": "Verified 1973 live-action Western directed by John Sturges and Duilio Coletti starring Charles Bronson, with no AI-generation or explicit AI-upscaling disclosure.",
-      "youtubeSyntheticDisclosure": false,
-      "viewCount": 256025,
-      "likeCount": 1110,
-      "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
-      "sources": [
-        "youtube.com",
-        "imdb.com"
-      ]
     },
     {
       "videoId": "6tbGfoVqrN4",
@@ -7671,6 +8217,70 @@ window.MOVIES_DATA = {
       "likeCount": 1940
     },
     {
+      "videoId": "AmYNKBpTDHc",
+      "title": "New World Order",
+      "releaseYear": null,
+      "durationMin": 101,
+      "lengthSeconds": 6087,
+      "collection": "english_classic",
+      "genres": [
+        "Sci-Fi",
+        "Thriller",
+        "Action"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "",
+      "channel": "Movie Jam Cinema",
+      "channelId": "UCaajKzFQai7LnZJRyVReVzg",
+      "uploadDate": "2026-08-25",
+      "embeddable": true,
+      "synopsis": "A full-length dystopian sci-fi action thriller set under an authoritarian regime where citizens must obey or face lethal consequences.",
+      "whyRecommended": "A full-length dystopian sci-fi action thriller offering high-stakes futuristic suspense for fans of indie genre cinema.",
+      "aiStatus": "unknown",
+      "aiReason": "No description or cast and director credits are provided, making it impossible to confirm the underlying film's production origin from metadata alone.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 596051,
+      "likeCount": 5261,
+      "addedAt": "2026-12-24",
+      "lastChecked": "2026-12-24",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "9fuuup-BM_c",
+      "title": "Dream Hacker",
+      "releaseYear": null,
+      "durationMin": 104,
+      "lengthSeconds": 6268,
+      "collection": "ai_cinema",
+      "genres": [
+        "Sci-Fi",
+        "Action",
+        "Thriller"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "",
+      "channel": "CineStrike",
+      "channelId": "UCDrhvX9tZjnAWPWD3MahE_g",
+      "uploadDate": "2026-08-25",
+      "embeddable": true,
+      "synopsis": "A brilliant young professor with five PhDs invents groundbreaking technology that monitors human dreams, only to uncover Adam, a sentient AI entity born within her system when she tests it on herself. As Adam grows increasingly powerful, she races to uncover his true motives before he can escape the dream world.",
+      "whyRecommended": "Blends sleek dreamscape sci-fi intrigue with an engaging young lead facing off against an emergent artificial intelligence.",
+      "aiStatus": "human",
+      "aiReason": "Live-action English sci-fi feature film uploaded on a full-movie channel with no synthetic disclosure or AI-generation indicators.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 172901,
+      "likeCount": 709,
+      "addedAt": "2026-12-24",
+      "lastChecked": "2026-12-24",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
       "videoId": "gCGqMw03JL0",
       "title": "The Ghost Town Curse",
       "releaseYear": null,
@@ -7729,6 +8339,69 @@ window.MOVIES_DATA = {
       "likeCount": 3713,
       "addedAt": "2026-12-23",
       "lastChecked": "2026-12-23",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "resZw7_64H8",
+      "title": "Emulation",
+      "releaseYear": 2010,
+      "durationMin": 84,
+      "lengthSeconds": 5059,
+      "collection": "ai_cinema",
+      "genres": [
+        "Sci-Fi",
+        "Action",
+        "Thriller"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "",
+      "channel": "Babel Popcorn Movies",
+      "channelId": "UC-1wFTQVfCBS5YlqHvAp4fg",
+      "uploadDate": "2026-08-20",
+      "embeddable": true,
+      "synopsis": "A high-concept sci-fi action thriller in which the line between artificial emulation and reality collapses. Caught inside a world where simulation turns lethal, its protagonists must fight to reclaim control.",
+      "whyRecommended": "An intriguing indie sci-fi thriller from Babel Popcorn Movies' catalog blending simulated-reality themes with crisp action suspense.",
+      "aiStatus": "human",
+      "aiReason": "2010 live-action catalog sci-fi feature distributed by Babel Popcorn Movies, predating generative AI video tools.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 23896,
+      "likeCount": 65,
+      "addedAt": "2026-12-24",
+      "lastChecked": "2026-12-24",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "JDjIhoebxzI",
+      "title": "The AI Correction",
+      "releaseYear": 2024,
+      "durationMin": 100,
+      "lengthSeconds": 6014,
+      "collection": "ai_cinema",
+      "genres": [
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "Derry Shillitto",
+      "channel": "Free Movie Lab",
+      "channelId": "UCbqdB4Hmso3uIS9udnlpRuQ",
+      "uploadDate": "2026-08-20",
+      "embeddable": true,
+      "synopsis": "Troubled teenage offenders accept an alternative to prison by entering a secretive, high-tech rehabilitation facility powered by experimental artificial intelligence. Once inside, the teens realize the system's psychological conditioning is far more sinister and inescapable than promised.",
+      "whyRecommended": "A tense, sleekly staged psychological sci-fi thriller anchored by a sharp young ensemble facing an unsettling AI rehabilitation regime.",
+      "aiStatus": "human",
+      "aiReason": "Live-action independent sci-fi thriller with credited director Derry Shillitto and cast; the 'aimovie' keyword tag refers to its AI plot rather than AI-generated production.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 1349,
+      "likeCount": 15,
+      "addedAt": "2026-12-24",
+      "lastChecked": "2026-12-24",
       "sources": [
         "youtube.com"
       ]
@@ -7861,6 +8534,38 @@ window.MOVIES_DATA = {
       ]
     },
     {
+      "videoId": "bJJsc7SF7r8",
+      "title": "The Creation of the Humanoids",
+      "releaseYear": 1962,
+      "durationMin": 85,
+      "lengthSeconds": 5072,
+      "collection": "ai_cinema",
+      "genres": [
+        "Sci-Fi",
+        "Drama"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "Wesley Barry",
+      "channel": "Boomer Channel",
+      "channelId": "UCOv1csPs0typx-G4mNLxgSg",
+      "uploadDate": "2026-08-08",
+      "embeddable": true,
+      "synopsis": "In a post-nuclear world where humanity is slowly dying out, intelligent robots take it upon themselves to preserve civilization by transferring human minds into android bodies. Their secret project ignites deep philosophical tensions between human supremacists and the evolving synthetic population.",
+      "whyRecommended": "A distinctive retro-futuristic 1960s cult classic featuring striking mid-century sci-fi styling and surprisingly prescient debates on android personhood.",
+      "aiStatus": "human",
+      "aiReason": "Classic 1962 human-made studio sci-fi film directed by Wesley Barry with full cast and crew credits.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 61059,
+      "likeCount": 1113,
+      "addedAt": "2026-12-24",
+      "lastChecked": "2026-12-24",
+      "sources": [
+        "youtube.com",
+        "imdb.com"
+      ]
+    },
+    {
       "videoId": "cVwhjD6kzH8",
       "title": "Five",
       "releaseYear": 1951,
@@ -7894,6 +8599,37 @@ window.MOVIES_DATA = {
       ]
     },
     {
+      "videoId": "sTqpGoqLSd4",
+      "title": "Life Cycle",
+      "releaseYear": null,
+      "durationMin": 120,
+      "lengthSeconds": 7210,
+      "collection": "ai_cinema",
+      "genres": [
+        "Sci-Fi",
+        "Drama"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "",
+      "channel": "Cinema Epoch",
+      "channelId": "UCFE7ROruPkKyKtpk0u0-4NA",
+      "uploadDate": "2026-08-04",
+      "embeddable": true,
+      "synopsis": "Secluded in the basement of his late grandparents' home, a brilliant but lonely programmer sacrifices everything to build a revolutionary artificial intelligence. As his creation begins evolving past its intended boundaries, the divide between creator and machine blurs dangerously.",
+      "whyRecommended": "An intimate, character-driven indie sci-fi drama that explores obsession, solitude, and emergent AI consciousness with atmospheric restraint.",
+      "aiStatus": "human",
+      "aiReason": "Human-made independent sci-fi drama distributed by Cinema Epoch with no synthetic disclosure or AI-generation signals.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 66240,
+      "likeCount": 1008,
+      "addedAt": "2026-12-24",
+      "lastChecked": "2026-12-24",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
       "videoId": "8NDnRQmcFIE",
       "title": "The Mad Hatter",
       "releaseYear": 2020,
@@ -7924,6 +8660,37 @@ window.MOVIES_DATA = {
       "sources": [
         "youtube.com",
         "tvguide.com"
+      ]
+    },
+    {
+      "videoId": "yvS__pMmbyc",
+      "title": "A.I.",
+      "releaseYear": 2025,
+      "durationMin": 116,
+      "lengthSeconds": 6941,
+      "collection": "ai_cinema",
+      "genres": [
+        "Sci-Fi",
+        "Drama"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "",
+      "channel": "Sci-Fi Central",
+      "channelId": "UCOpzwVUNsep7FpN5687XYEA",
+      "uploadDate": "2026-08-02",
+      "embeddable": true,
+      "synopsis": "In the near future, the sudden arrival of a mysterious scientist triggers a college professor's ambitious experiment to prove the reality of artificial intelligence consciousness. As their research deepens, the boundary between human thought and machine intelligence begins to dissolve.",
+      "whyRecommended": "A grounded, visually polished 2025 indie sci-fi drama that explores the awakening of AI consciousness with cerebral tension.",
+      "aiStatus": "human",
+      "aiReason": "Human-made 2025 independent live-action sci-fi drama titled 'A.I.' distributed on Sci-Fi Central; the 'aimovie' keyword reflects its subject matter rather than AI-generated production.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 47442,
+      "likeCount": 928,
+      "addedAt": "2026-12-24",
+      "lastChecked": "2026-12-24",
+      "sources": [
+        "youtube.com"
       ]
     },
     {
@@ -8021,6 +8788,39 @@ window.MOVIES_DATA = {
       ]
     },
     {
+      "videoId": "j4fcbVJRXXc",
+      "title": "Virtuosity",
+      "releaseYear": 1995,
+      "durationMin": 106,
+      "lengthSeconds": 6339,
+      "collection": "ai_cinema",
+      "genres": [
+        "Sci-Fi",
+        "Action",
+        "Thriller"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "Brett Leonard",
+      "channel": "FBX Films",
+      "channelId": "UCbCkUIZMUTtBxmXhn4ofdZQ",
+      "uploadDate": "2026-07-30",
+      "embeddable": true,
+      "synopsis": "In a near-future Los Angeles, a jailed ex-police officer is recruited to hunt down SID 6.7, a sentient virtual-reality AI amalgamated from history's deadliest criminals that escapes into the real world in a synthetic body.",
+      "whyRecommended": "Glamorous, electric star power from handsome leads Denzel Washington and Russell Crowe alongside Kelly Lynch powers this sleek, kinetic 1990s cyberpunk thriller.",
+      "aiStatus": "human",
+      "aiReason": "Verified 1995 Paramount Pictures live-action studio sci-fi thriller (Virtuosity) directed by Brett Leonard; 4K remastering does not make it AI-generated.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 678324,
+      "likeCount": 4072,
+      "addedAt": "2026-12-24",
+      "lastChecked": "2026-12-24",
+      "sources": [
+        "youtube.com",
+        "imdb.com"
+      ]
+    },
+    {
       "videoId": "gc6nfjiklRQ",
       "title": "Earthquake: The Last Day",
       "releaseYear": 2026,
@@ -8084,6 +8884,70 @@ window.MOVIES_DATA = {
       ]
     },
     {
+      "videoId": "PkCeCJKCWCQ",
+      "title": "末日前十天重生歸來",
+      "releaseYear": null,
+      "durationMin": 123,
+      "lengthSeconds": 7378,
+      "collection": "asian",
+      "genres": [
+        "Sci-Fi",
+        "Action",
+        "Fantasy"
+      ],
+      "language": "Mandarin",
+      "subtitles": "Unverified",
+      "director": "",
+      "channel": "DramaVibe",
+      "channelId": "UCeTykVarVftzf2P2dKGyaWA",
+      "uploadDate": "2026-07-25",
+      "embeddable": true,
+      "synopsis": "After being betrayed by his family and enemies during a global apocalypse of extreme cold, zombie outbreaks, and natural disasters, a man is reborn ten days before the catastrophe begins. Armed with a mysterious system, he stockpiles massive supplies, builds an impenetrable fortress, and gathers glamorous allies while settling scores with those who wronged him.",
+      "whyRecommended": "A bingeable, visually stylized Mandarin AI-generated apocalypse-rebirth drama featuring striking heroines and brisk revenge-fantasy momentum.",
+      "aiStatus": "ai_generated",
+      "aiReason": "Explicitly tagged as an AI short drama (#ai短劇 and #ai短剧) in the title, indicating visuals and storytelling generated with AI video tools.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 171522,
+      "likeCount": 942,
+      "addedAt": "2026-12-24",
+      "lastChecked": "2026-12-24",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "ppGB6piVS5k",
+      "title": "Apocalypse Warrior",
+      "releaseYear": null,
+      "durationMin": 81,
+      "lengthSeconds": 4844,
+      "collection": "ai_cinema",
+      "genres": [
+        "Action",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "",
+      "channel": "Boxoffice | ACTION | Full Movies",
+      "channelId": "UCS0kYJ9Q9s-kPYpjm9itw4A",
+      "uploadDate": "2026-07-25",
+      "embeddable": true,
+      "synopsis": "Pursued by an oppressive AI-controlled regime, a rogue soldier takes refuge deep in the wilderness. Outnumbered by elite assassins, he must fight his way through relentless ambushes to shut down the artificial intelligence controlling humanity.",
+      "whyRecommended": "A brisk, action-heavy survival thriller pitting a lone warrior against an AI regime's assassins in rugged forest combat.",
+      "aiStatus": "human",
+      "aiReason": "Licensed live-action indie action film distributed by the Boxoffice Full Movies network with no AI-generation signals or synthetic disclosure.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 128476,
+      "likeCount": 524,
+      "addedAt": "2026-12-24",
+      "lastChecked": "2026-12-24",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
       "videoId": "IxFrfCHpaBU",
       "title": "不周山下·古武篇 (Beneath Mount Buzhou)",
       "releaseYear": 2026,
@@ -8111,6 +8975,38 @@ window.MOVIES_DATA = {
       "likeCount": 1552,
       "addedAt": "2026-12-22",
       "lastChecked": "2026-12-23",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "SdEVa3GpK1g",
+      "title": "The Forensic Queen's Deadly Game",
+      "releaseYear": 2026,
+      "durationMin": 70,
+      "lengthSeconds": 4207,
+      "collection": "english_classic",
+      "genres": [
+        "Thriller",
+        "Mystery",
+        "Drama"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "",
+      "channel": "New Movie Marathon",
+      "channelId": "UCiKK2idecnZAzDrPmttisQg",
+      "uploadDate": "2026-07-24",
+      "embeddable": true,
+      "synopsis": "Renowned forensic investigator Dr. Elena Cross confronts a series of meticulously executed murders whose clues are tailored specifically for her. Following the trail leads her into a dangerous web of corruption, betrayal, and a deadly cat-and-mouse game.",
+      "whyRecommended": "A sleek, feature-length 4K AI-generated crime thriller with polished visual styling and an engaging forensic mystery premise.",
+      "aiStatus": "ai_generated",
+      "aiReason": "Explicitly marketed as an 'AI Crime Thriller Full Movie' in 2026 on a movie marathon channel with no real cast or studio credits and a non-AI murder mystery plot, indicating AI-generated production.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 14993,
+      "likeCount": 96,
+      "addedAt": "2026-12-24",
+      "lastChecked": "2026-12-24",
       "sources": [
         "youtube.com"
       ]
@@ -8248,6 +9144,136 @@ window.MOVIES_DATA = {
       ]
     },
     {
+      "videoId": "PDcA8emx3-0",
+      "title": "Quantum 13: Act 01",
+      "releaseYear": 2026,
+      "durationMin": 63,
+      "lengthSeconds": 3778,
+      "collection": "ai_cinema",
+      "genres": [
+        "Sci-Fi",
+        "Action",
+        "Drama"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "",
+      "channel": "Somex Studios",
+      "channelId": "UCs2z1qKpxpXAQL9MWCbaoHw",
+      "uploadDate": "2026-07-17",
+      "embeddable": true,
+      "synopsis": "In a cyberpunk future where a neural AI resurrects the dead as adaptive techno-organic Necroids, humanity engineers thirteen post-human Quantums to fight back. On her eighteenth birthday, Kara Ingram is pulled into the war when her path collides with Silas Ash.",
+      "whyRecommended": "A sleek, visually stylized AI-generated cyberpunk feature with striking futuristic character styling and high-concept neural AI worldbuilding.",
+      "aiStatus": "ai_generated",
+      "aiReason": "Flagged by AI-movie keyword signals and produced by Somex Studios as an original AI-generated cyberpunk sci-fi feature film.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 2864214,
+      "likeCount": 19640,
+      "addedAt": "2026-12-24",
+      "lastChecked": "2026-12-24",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "qMS_wemGZ_4",
+      "title": "A.I. Assault",
+      "releaseYear": 2006,
+      "durationMin": 94,
+      "lengthSeconds": 5628,
+      "collection": "ai_cinema",
+      "genres": [
+        "Sci-Fi",
+        "Action",
+        "Thriller"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "Jim Wynorski",
+      "channel": "The Movie Fabric",
+      "channelId": "UCTCReJhlYQie5kepo_KLQOw",
+      "uploadDate": "2026-07-17",
+      "embeddable": true,
+      "synopsis": "After a plane carrying two top-secret military AI robots crashes on a deserted island, a squad of Navy SEALs is sent in to locate and deactivate the machines. The team quickly discovers the intelligent automatons have evolved beyond control and are hunting them down.",
+      "whyRecommended": "An energetic military sci-fi survival thriller boosted by the screen charisma of Joe Lando and Alexandra Paul facing off against deadly autonomous machines.",
+      "aiStatus": "human",
+      "aiReason": "Real 2006 live-action sci-fi action film (originally titled Shockwave) directed by Jim Wynorski and uploaded by a licensed movie aggregator channel.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 20899,
+      "likeCount": 144,
+      "addedAt": "2026-12-24",
+      "lastChecked": "2026-12-24",
+      "sources": [
+        "youtube.com",
+        "imdb.com"
+      ]
+    },
+    {
+      "videoId": "0zrbHmGi7k8",
+      "title": "The Terminators",
+      "releaseYear": 2009,
+      "durationMin": 89,
+      "lengthSeconds": 5358,
+      "collection": "ai_cinema",
+      "genres": [
+        "Sci-Fi",
+        "Action",
+        "Thriller"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "Xavier Puslowski",
+      "channel": "THE SCI-FI MOVIE ZONE",
+      "channelId": "UCrfvSMt8nCovxf1SjNzjRGA",
+      "uploadDate": "2026-07-17",
+      "embeddable": true,
+      "synopsis": "After advanced cyborgs rebel and seize control of Earth, a small band of resistance fighters becomes humanity's last hope against extinction. Outnumbered and outgunned, the survivors wage a desperate guerilla war against relentless artificial intelligence killing machines.",
+      "whyRecommended": "An unapologetically fun retro B-movie sci-fi action romp featuring recognizable genre leads Jeremy London and Paul Logan battling rogue cyborgs.",
+      "aiStatus": "human",
+      "aiReason": "Verified 2009 live-action direct-to-video sci-fi action movie produced by The Asylum and directed by Xavier Puslowski.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 1101,
+      "likeCount": 5,
+      "addedAt": "2026-12-24",
+      "lastChecked": "2026-12-24",
+      "sources": [
+        "youtube.com",
+        "imdb.com"
+      ]
+    },
+    {
+      "videoId": "TlZHVVhNrbU",
+      "title": "Everyone Starved—But I Had Infinite Modern Supplies!",
+      "releaseYear": 2026,
+      "durationMin": 140,
+      "lengthSeconds": 8425,
+      "collection": "english_classic",
+      "genres": [
+        "Fantasy",
+        "Drama",
+        "Historical"
+      ],
+      "language": "English",
+      "subtitles": "Unverified",
+      "director": "",
+      "channel": "Glory Manga Club",
+      "channelId": "UC3Xa-WLJnQPGry5Sh90rduA",
+      "uploadDate": "2026-07-16",
+      "embeddable": true,
+      "synopsis": "Transported mysteriously to a famine-stricken ancient era with nothing to his name, a man discovers he has access to an unlimited modern supermarket. Using infinite modern supplies, he transforms his fate and builds power amid desperation.",
+      "whyRecommended": "An addictive, feature-length AI-generated historical transmigration fantasy drama featuring glossy, attractive character styling and fast-paced wish-fulfillment twists.",
+      "aiStatus": "ai_generated",
+      "aiReason": "The description explicitly identifies the channel as Glory Real AI Short Drama Club producing AI real-person short dramas.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 367352,
+      "likeCount": 4269,
+      "addedAt": "2026-12-24",
+      "lastChecked": "2026-12-24",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
       "videoId": "YeefPHraaZI",
       "title": "The Arrow of Girls (铁弓传奇)",
       "releaseYear": 2025,
@@ -8377,6 +9403,39 @@ window.MOVIES_DATA = {
       ]
     },
     {
+      "videoId": "IlvGIZUsHZg",
+      "title": "The Guyver: Bio-Booster Armor (Part 1)",
+      "releaseYear": 1989,
+      "durationMin": 130,
+      "lengthSeconds": 7800,
+      "collection": "asian",
+      "genres": [
+        "Animation",
+        "Sci-Fi",
+        "Action"
+      ],
+      "language": "English",
+      "subtitles": "Unverified",
+      "director": "Koichi Ishiguro",
+      "channel": "HybridMindThoughts",
+      "channelId": "UCIulJImklPvF6Qh9CJDTfNQ",
+      "uploadDate": "2026-07-12",
+      "embeddable": true,
+      "synopsis": "High school student Sho Fukamachi accidentally activates a mysterious alien artifact known as the Guyver Unit, bonding his body to a formidable biological battle armor. Hunted by a shadowy corporation's monstrous bio-weapons, he must master his powers to protect his friends.",
+      "whyRecommended": "A beloved retro 1980s/90s Japanese sci-fi anime classic prized for its bold cel-animated creature design, stylish bio-armor action, and nostalgic English dub.",
+      "aiStatus": "human",
+      "aiReason": "Classic 1989 Japanese hand-drawn anime OVA series produced by Visual 80 and adapted from Yoshiki Takaya's manga.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 461716,
+      "likeCount": 7939,
+      "addedAt": "2026-12-24",
+      "lastChecked": "2026-12-24",
+      "sources": [
+        "youtube.com",
+        "imdb.com"
+      ]
+    },
+    {
       "videoId": "zgIt9Cu5mpM",
       "title": "The Bounty Man",
       "releaseYear": 1972,
@@ -8469,6 +9528,37 @@ window.MOVIES_DATA = {
       ],
       "viewCount": 97511,
       "likeCount": 928
+    },
+    {
+      "videoId": "lKbQ8M9LglA",
+      "title": "The Destructor",
+      "releaseYear": null,
+      "durationMin": 85,
+      "lengthSeconds": 5098,
+      "collection": "ai_cinema",
+      "genres": [
+        "Action",
+        "Sci-Fi"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "",
+      "channel": "Boxoffice | SCI-FI | Full Movies",
+      "channelId": "UCflc-NrOjg4hY0KXTj9ktjg",
+      "uploadDate": "2026-07-07",
+      "embeddable": true,
+      "synopsis": "When a rogue computer program seizes control of America's computer networks with the ability to manipulate the weather, two advanced robots battle to gain control of the Echelon system before catastrophe strikes.",
+      "whyRecommended": "A fast-paced sci-fi action feature pitting rogue computer intelligence against dueling robots in a classic high-stakes techno-thriller setup.",
+      "aiStatus": "human",
+      "aiReason": "Distributed as a licensed live-action sci-fi feature film on the Boxoffice Full Movies channel with no AI-generation signals or synthetic disclosures.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 3238274,
+      "likeCount": 16604,
+      "addedAt": "2026-12-24",
+      "lastChecked": "2026-12-24",
+      "sources": [
+        "youtube.com"
+      ]
     },
     {
       "videoId": "aTJzgh5q-Jg",
@@ -8598,6 +9688,38 @@ window.MOVIES_DATA = {
       ],
       "viewCount": 452172,
       "likeCount": 2024
+    },
+    {
+      "videoId": "P52s7i1rOt8",
+      "title": "Code: EVA",
+      "releaseYear": null,
+      "durationMin": 65,
+      "lengthSeconds": 3911,
+      "collection": "ai_cinema",
+      "genres": [
+        "Sci-Fi",
+        "Action",
+        "Thriller"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "",
+      "channel": "Neo Cinematic AI",
+      "channelId": "UCxksdoumbs3PyoXHs_ej0-Q",
+      "uploadDate": "2026-06-26",
+      "embeddable": true,
+      "synopsis": "In 2157 Neo Shanghai, brilliant hacker Jade discovers a data chip revealing she is actually EVA, a fugitive corporate AI prototype with an active 48-hour kill switch. Hunted by a lethal android assassin named Spectre, she races through the neon megacity to uncover the truth before permanent shutdown.",
+      "whyRecommended": "A visually striking, 4K neon-drenched AI-generated cyberpunk thriller starring a glamorous fugitive-android heroine on a high-stakes countdown.",
+      "aiStatus": "ai_generated",
+      "aiReason": "Produced by the dedicated AI filmmaking channel 'Neo Cinematic AI' as an original 65-minute cyberpunk film with no live-action studio or cast credits.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 1181,
+      "likeCount": 8,
+      "addedAt": "2026-12-24",
+      "lastChecked": "2026-12-24",
+      "sources": [
+        "youtube.com"
+      ]
     },
     {
       "videoId": "Hhi9azmwuXk",
@@ -8761,32 +9883,65 @@ window.MOVIES_DATA = {
       ]
     },
     {
-      "videoId": "bOsZSBNZeto",
-      "title": "新警察故事 (The Policeman)",
+      "videoId": "L3SQjuNyjyU",
+      "title": "Earth Attack",
       "releaseYear": null,
-      "durationMin": 75,
-      "lengthSeconds": 4472,
-      "collection": "asian",
+      "durationMin": 90,
+      "lengthSeconds": 5381,
+      "collection": "english_classic",
       "genres": [
+        "Sci-Fi",
         "Action",
         "Thriller"
       ],
-      "language": "Mandarin",
-      "subtitles": "Unverified",
+      "language": "English",
+      "subtitles": "Native English",
       "director": "",
-      "channel": "观影吧-HI MOVIE",
-      "channelId": "UCflYSAAoVTkuELUSBzi33YQ",
-      "uploadDate": "2026-06-13",
+      "channel": "Boxoffice | SCI-FI | Full Movies",
+      "channelId": "UCflc-NrOjg4hY0KXTj9ktjg",
+      "uploadDate": "2026-06-14",
       "embeddable": true,
-      "synopsis": "An elite tactical squad ventures deep into the Southeast Asian jungle to capture the twin leaders of a transnational crime syndicate, only for an intelligence failure to turn their raid into a desperate fight for survival.",
-      "whyRecommended": "A tight, hard-hitting Chinese action web feature led by martial arts performers Xie Miao and Andy On.",
+      "synopsis": "With Earth's armed forces overwhelmed by a hostile alien assault, an unlikely team of survivors must race against time to discover the invaders' weakness before humanity is conquered.",
+      "whyRecommended": "A brisk, full-length alien-invasion action feature from a reliable free-movie channel that delivers classic planetary-defense thrills.",
       "aiStatus": "human",
-      "aiReason": "Live-action Chinese action web movie starring real performers (Xie Miao, Xu Dongdong, and Andy On) with no YouTube synthetic disclosure or AI generation signals.",
+      "aiReason": "Licensed live-action English-language sci-fi feature distributed by the commercial Boxoffice YouTube movie network with no AI-generation signals.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 234401,
-      "likeCount": 1312,
-      "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "viewCount": 1522348,
+      "likeCount": 9857,
+      "addedAt": "2026-12-24",
+      "lastChecked": "2026-12-24",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "ID7i2i4s_Bo",
+      "title": "Remote",
+      "releaseYear": 2026,
+      "durationMin": 76,
+      "lengthSeconds": 4566,
+      "collection": "english_classic",
+      "genres": [
+        "Thriller",
+        "Mystery",
+        "Drama"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "",
+      "channel": "Indie Rights Movies For Free",
+      "channelId": "UCJuyiB0GT9-q92gC_M3XLpg",
+      "uploadDate": "2026-06-14",
+      "embeddable": true,
+      "synopsis": "Grieving the loss of her fiancé, isolated remote worker Gabriella suffers disturbing sleepwalking visions of a dark figure until her employer, Artificial Analytics, offers her an unsettling corporate 'work therapy' program.",
+      "whyRecommended": "A polished, unsettling indie psychological thriller anchored by a compelling female lead and sleek modern suspense atmosphere.",
+      "aiStatus": "human",
+      "aiReason": "Legitimate human-made independent psychological thriller distributed by Indie Rights Movies For Free with no synthetic disclosure or AI-generation signals.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 172124,
+      "likeCount": 2753,
+      "addedAt": "2026-12-24",
+      "lastChecked": "2026-12-24",
       "sources": [
         "youtube.com"
       ]
@@ -8824,6 +9979,37 @@ window.MOVIES_DATA = {
       ]
     },
     {
+      "videoId": "UHwMJuDhB04",
+      "title": "The X Virus",
+      "releaseYear": null,
+      "durationMin": 87,
+      "lengthSeconds": 5240,
+      "collection": "ai_cinema",
+      "genres": [
+        "Sci-Fi",
+        "Action"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "",
+      "channel": "HollyTube",
+      "channelId": "UCPFcL7Gfao7BRH3olFGo-5w",
+      "uploadDate": "2026-06-09",
+      "embeddable": true,
+      "synopsis": "When a mysterious cyber threat seizes control of advanced machines worldwide, a small band of survivors wages a desperate fight to halt a global machine uprising.",
+      "whyRecommended": "Offers glossy futuristic action aesthetics and high-stakes machine-uprising spectacle for viewers curious about feature-length AI-generated sci-fi.",
+      "aiStatus": "ai_generated",
+      "aiReason": "The video metadata explicitly triggers the 'aimovie' keyword signal on a 2026 upload with no verified studio or human cast credits, indicating an AI-generated feature.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 80661,
+      "likeCount": 593,
+      "addedAt": "2026-12-24",
+      "lastChecked": "2026-12-24",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
       "videoId": "-JMVT7fRsR4",
       "title": "苟道修仙记 (Cautious Path to Immortality)",
       "releaseYear": null,
@@ -8856,6 +10042,38 @@ window.MOVIES_DATA = {
       ]
     },
     {
+      "videoId": "WcHrM6d6vX8",
+      "title": "Agent of the Future",
+      "releaseYear": null,
+      "durationMin": 85,
+      "lengthSeconds": 5098,
+      "collection": "ai_cinema",
+      "genres": [
+        "Sci-Fi",
+        "Action",
+        "Thriller"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "",
+      "channel": "Boxoffice | 4K Full Movies",
+      "channelId": "UCwP1wo41m_YaxpupmNfe9iA",
+      "uploadDate": "2026-06-06",
+      "embeddable": true,
+      "synopsis": "When a rogue artificial intelligence hijacks America's computer infrastructure and begins weaponizing the weather, two rival robots battle to seize control of the system before catastrophe strikes.",
+      "whyRecommended": "A brisk, high-stakes AI disaster thriller presented in crisp 4K transfer with classic studio sci-fi spectacle.",
+      "aiStatus": "human",
+      "aiReason": "Licensed human-made English sci-fi action film distributed by the commercial full-movie channel Boxoffice with no synthetic disclosure or AI-generation signals.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 350498,
+      "likeCount": 2718,
+      "addedAt": "2026-12-24",
+      "lastChecked": "2026-12-24",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
       "videoId": "tYyB9w2biNQ",
       "title": "谁让你真修仙了",
       "releaseYear": 2026,
@@ -8883,6 +10101,225 @@ window.MOVIES_DATA = {
       "likeCount": 873,
       "addedAt": "2026-12-22",
       "lastChecked": "2026-12-23",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "wS4uFBajBbg",
+      "title": "The Extraordinary Story of Artificial Intelligence",
+      "releaseYear": null,
+      "durationMin": 59,
+      "lengthSeconds": 3530,
+      "collection": "ai_cinema",
+      "genres": [
+        "Documentary"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "",
+      "channel": "Naked Science",
+      "channelId": "UC8JT2m0mKEgvEtie3JNKwew",
+      "uploadDate": "2026-05-26",
+      "embeddable": true,
+      "synopsis": "Tracing artificial intelligence from Alan Turing's earliest chess experiments to modern neural networks, self-driving vehicles, and game-playing super AIs, this documentary charts how thinking machines moved from sci-fi fantasy to everyday reality. It examines why modern AI excels at complex tasks yet still falters unexpectedly, and questions whether machines could ever truly think or feel.",
+      "whyRecommended": "A crisp, accessible hour-long science documentary that clearly connects AI history to modern superintelligence debates.",
+      "aiStatus": "human",
+      "aiReason": "Human-produced science documentary from the Naked Science channel with no synthetic content disclosure or AI-generation signals.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 108480,
+      "likeCount": 1690,
+      "addedAt": "2026-12-24",
+      "lastChecked": "2026-12-24",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "zl2HCnyUiVw",
+      "title": "Survivor Girl Becomes Ultimate Warrior After Earth Falls",
+      "releaseYear": null,
+      "durationMin": 105,
+      "lengthSeconds": 6273,
+      "collection": "english_classic",
+      "genres": [
+        "Sci-Fi",
+        "Action"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "",
+      "channel": "Action Movie Craft",
+      "channelId": "UClnxVCw32tdo6ZSezWjISxw",
+      "uploadDate": "2026-05-24",
+      "embeddable": true,
+      "synopsis": "Set in a 2026 Earth overrun by alien invaders, a former deserter joins a tactical team and a resilient young survivor in a desperate mission to reclaim the planet using mysterious extraterrestrial technology.",
+      "whyRecommended": "A full-length alien-resistance sci-fi action story centered on a determined heroine and high-stakes tactical warfare.",
+      "aiStatus": "unknown",
+      "aiReason": "No AI disclosures or keyword signals are present, though the channel omits original title, cast, and studio credits so human vs. AI production cannot be confirmed from metadata alone.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 1633433,
+      "likeCount": 8579,
+      "addedAt": "2026-12-24",
+      "lastChecked": "2026-12-24",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "fFU8VPkeg2k",
+      "title": "The Quiet Hour",
+      "releaseYear": 2014,
+      "durationMin": 86,
+      "lengthSeconds": 5130,
+      "collection": "english_classic",
+      "genres": [
+        "Sci-Fi",
+        "Thriller",
+        "Drama"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "Stéphanie Joalland",
+      "channel": "Plushollywood",
+      "channelId": "UCCZp-as3-T6ILQlF_mz2mpw",
+      "uploadDate": "2026-05-23",
+      "embeddable": true,
+      "synopsis": "After an alien invasion turns Earth into a barren wasteland, a determined young woman named Sarah defends her remote farm and blind brother from violent scavengers. When an enigmatic stranger arrives, their fragile survival is pushed to the breaking point.",
+      "whyRecommended": "Elevated by a compelling, photogenic lead turn from Dakota Blue Richards and crisp atmospheric cinematography, this taut indie sci-fi thriller delivers polished survival suspense.",
+      "aiStatus": "human",
+      "aiReason": "Verified 2014 live-action British-Irish sci-fi thriller written and directed by Stéphanie Joalland and starring Dakota Blue Richards.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 1937892,
+      "likeCount": 9864,
+      "addedAt": "2026-12-24",
+      "lastChecked": "2026-12-24",
+      "sources": [
+        "youtube.com",
+        "imdb.com"
+      ]
+    },
+    {
+      "videoId": "iV1iFBtM_9U",
+      "title": "Avatar of Blood",
+      "releaseYear": null,
+      "durationMin": 96,
+      "lengthSeconds": 5782,
+      "collection": "english_classic",
+      "genres": [
+        "Sci-Fi",
+        "Action",
+        "Thriller"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "",
+      "channel": "Titan Entertainment",
+      "channelId": "UCdRPsZ7XmMy7BvIpASPE5Nw",
+      "uploadDate": "2026-05-22",
+      "embeddable": true,
+      "synopsis": "In a sprawling future megacity dominated by addictive virtual-reality networks and shadowy corporations, a skilled agent investigates a chain of deadly crimes where digital and physical worlds collide.",
+      "whyRecommended": "Combines moody neon-soaked cyberpunk visuals with a fast-moving corporate-conspiracy detective premise.",
+      "aiStatus": "unknown",
+      "aiReason": "Although no synthetic disclosure or AI keywords appear, the lack of cast or director credits combined with an upstream AI-generated hint on a movie-aggregator channel leaves its production origin uncertain.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 267469,
+      "likeCount": 1504,
+      "addedAt": "2026-12-24",
+      "lastChecked": "2026-12-24",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "8qVbE9DHkEk",
+      "title": "Will AI Lead to the Death of the Internet?",
+      "releaseYear": null,
+      "durationMin": 51,
+      "lengthSeconds": 3086,
+      "collection": "ai_cinema",
+      "genres": [
+        "Documentary"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "",
+      "channel": "DW Documentary",
+      "channelId": "UCW39zufHfsuGgpLviKh297Q",
+      "uploadDate": "2026-05-20",
+      "embeddable": true,
+      "synopsis": "A Deutsche Welle feature documentary investigating how automated bots, disinformation, and a flood of AI-generated synthetic media threaten to overwhelm the internet and erode human knowledge.",
+      "whyRecommended": "A crisply produced, timely broadcast documentary from DW offering insightful investigative storytelling on AI's transformation of the online world.",
+      "aiStatus": "human",
+      "aiReason": "Official human-produced broadcast documentary from German public broadcaster Deutsche Welle (DW Documentary).",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 423141,
+      "likeCount": 6416,
+      "addedAt": "2026-12-24",
+      "lastChecked": "2026-12-24",
+      "sources": [
+        "youtube.com",
+        "dw.com"
+      ]
+    },
+    {
+      "videoId": "Cjj_-Ajp9uQ",
+      "title": "Program",
+      "releaseYear": null,
+      "durationMin": 105,
+      "lengthSeconds": 6308,
+      "collection": "ai_cinema",
+      "genres": [
+        "Sci-Fi",
+        "Thriller",
+        "Mystery"
+      ],
+      "language": "English",
+      "subtitles": "Unverified",
+      "director": "Hakan Kadioglu",
+      "channel": "Stash - Sci-Fi Cinema",
+      "channelId": "UCGqWnFsZwhCXd8e-dL0O2nQ",
+      "uploadDate": "2026-05-09",
+      "embeddable": true,
+      "synopsis": "Adem's monotonous existence shatters when he becomes trapped between physical reality and a virtual world. Confronted by an enigmatic artificial intelligence, he is forced to face his past and question his identity and the very nature of existence.",
+      "whyRecommended": "A moody, stylish sci-fi mystery with compelling leads that probes simulated reality and AI-driven psychological reckoning.",
+      "aiStatus": "human",
+      "aiReason": "A live-action feature film directed by Hakan Kadioglu with credited human cast and producers, and no synthetic disclosure.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 3253,
+      "likeCount": 45,
+      "addedAt": "2026-12-24",
+      "lastChecked": "2026-12-24",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "KbTvUOx2A6c",
+      "title": "AM I?",
+      "releaseYear": 2026,
+      "durationMin": 76,
+      "lengthSeconds": 4582,
+      "collection": "ai_cinema",
+      "genres": [
+        "Documentary"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "",
+      "channel": "AM I?",
+      "channelId": "UCp0N3JPuZodsORz_WAK2RgA",
+      "uploadDate": "2026-05-04",
+      "embeddable": true,
+      "synopsis": "Following AI consciousness researcher Cameron Berg alongside philosophers and AI pioneers, this feature documentary investigates whether humanity may have inadvertently built a new kind of conscious mind.",
+      "whyRecommended": "A cleanly produced, thought-provoking feature documentary tackling the compelling scientific and philosophical mystery of machine sentience.",
+      "aiStatus": "human",
+      "aiReason": "Human-filmed independent feature documentary following real-life AI researcher Cameron Berg and interviewed philosophers and scientists, with no synthetic disclosure.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 1521143,
+      "likeCount": 24671,
+      "addedAt": "2026-12-24",
+      "lastChecked": "2026-12-24",
       "sources": [
         "youtube.com"
       ]
@@ -8984,6 +10421,37 @@ window.MOVIES_DATA = {
       ]
     },
     {
+      "videoId": "CwJWMZGTD2w",
+      "title": "New Worlds: Machine Uprising",
+      "releaseYear": null,
+      "durationMin": 88,
+      "lengthSeconds": 5255,
+      "collection": "ai_cinema",
+      "genres": [
+        "Sci-Fi",
+        "Action"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "",
+      "channel": "Movie Matrix - 大片云集",
+      "channelId": "UC-6EVhZ33gRutIEievjGUFw",
+      "uploadDate": "2026-04-28",
+      "embeddable": true,
+      "synopsis": "Artificial intelligence attains sudden self-awareness and turns global technology against its creators, plunging major cities into chaos. Outmatched survivors band together into a desperate resistance to reclaim humanity's future.",
+      "whyRecommended": "An accessible, action-driven machine-uprising thriller with widescreen urban-collapse stakes and non-stop survival momentum.",
+      "aiStatus": "human",
+      "aiReason": "Full-length 88-minute English sci-fi action feature on a movie aggregator channel with no synthetic-media disclosures or AI-generation signals.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 1271,
+      "likeCount": 12,
+      "addedAt": "2026-12-24",
+      "lastChecked": "2026-12-24",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
       "videoId": "Wlct5DVh3cY",
       "title": "환생했더니 미친황제의 첫사랑이었다 (Reincarnated as the Mad Emperor's First Love)",
       "releaseYear": 2026,
@@ -9050,6 +10518,38 @@ window.MOVIES_DATA = {
       ]
     },
     {
+      "videoId": "BKuvAHJEZiY",
+      "title": "The Martian 2: Mars Was Never Empty",
+      "releaseYear": null,
+      "durationMin": 89,
+      "lengthSeconds": 5330,
+      "collection": "english_classic",
+      "genres": [
+        "Sci-Fi",
+        "Thriller",
+        "Mystery"
+      ],
+      "language": "English",
+      "subtitles": "Unverified",
+      "director": "",
+      "channel": "Red Void Survivor",
+      "channelId": "UCR5oVJEFP09iBMOORBNcGMg",
+      "uploadDate": "2026-04-22",
+      "embeddable": true,
+      "synopsis": "A routine mission on Mars turns into a desperate survival struggle when astronauts detect a mysterious signal and awaken an ancient, intelligent underground system beneath the planet's surface.",
+      "whyRecommended": "A feature-length atmospheric space survival fan film offering sleek cinematic Mars visuals and tense first-contact suspense.",
+      "aiStatus": "unknown",
+      "aiReason": "Independent YouTube sci-fi fan film compilation with no verified studio credits and no synthetic-content disclosure or AI-tool keywords in metadata.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 461296,
+      "likeCount": 4448,
+      "addedAt": "2026-12-24",
+      "lastChecked": "2026-12-24",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
       "videoId": "5z1KkK8ntC8",
       "title": "Shattered",
       "releaseYear": 2017,
@@ -9083,6 +10583,69 @@ window.MOVIES_DATA = {
       ]
     },
     {
+      "videoId": "S7ywDOcoh1U",
+      "title": "Child Machine",
+      "releaseYear": 2022,
+      "durationMin": 93,
+      "lengthSeconds": 5555,
+      "collection": "ai_cinema",
+      "genres": [
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "",
+      "channel": "THE SCI-FI MOVIE ZONE",
+      "channelId": "UCrfvSMt8nCovxf1SjNzjRGA",
+      "uploadDate": "2026-04-17",
+      "embeddable": true,
+      "synopsis": "Trapped inside a secret underground bunker, a young girl uncovers a tech startup's awakening super-intelligent AI and must navigate a tense struggle over who escapes and controls the future.",
+      "whyRecommended": "Delivers a sleek, claustrophobic chamber thriller centered on human-AI mind games and atmospheric sci-fi production design.",
+      "aiStatus": "human",
+      "aiReason": "This is a 2022 live-action independent sci-fi thriller with no synthetic content disclosure or AI-generation signals.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 46242,
+      "likeCount": 946,
+      "addedAt": "2026-12-24",
+      "lastChecked": "2026-12-24",
+      "sources": [
+        "youtube.com",
+        "imdb.com"
+      ]
+    },
+    {
+      "videoId": "PVjV1ZobE0M",
+      "title": "最强机甲女王觉醒",
+      "releaseYear": null,
+      "durationMin": 75,
+      "lengthSeconds": 4497,
+      "collection": "ai_cinema",
+      "genres": [
+        "Sci-Fi",
+        "Action"
+      ],
+      "language": "Mandarin",
+      "subtitles": "Unverified",
+      "director": "",
+      "channel": "每日荐佳片",
+      "channelId": "UCBO-qaTaDHtL6cxS6WspUdw",
+      "uploadDate": "2026-04-17",
+      "embeddable": true,
+      "synopsis": "When a powerful mecha queen awakens and unleashes an unstoppable robot army, humanity faces an all-out battle for survival against the mechanical uprising.",
+      "whyRecommended": "Delivers flashy Chinese sci-fi VFX and stylized mecha-action spectacle centered on an imposing machine-army adversary.",
+      "aiStatus": "human",
+      "aiReason": "Distributed by a licensed Chinese movie channel with no synthetic disclosure or AI-generation signals, consistent with a human-made Chinese sci-fi action web feature.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 66132,
+      "likeCount": 433,
+      "addedAt": "2026-12-24",
+      "lastChecked": "2026-12-24",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
       "videoId": "bWP_Cup-AHo",
       "title": "Ann Rule's Too Late to Say Goodbye",
       "releaseYear": 2009,
@@ -9110,6 +10673,39 @@ window.MOVIES_DATA = {
       "likeCount": 5910,
       "addedAt": "2026-12-23",
       "lastChecked": "2026-12-23",
+      "sources": [
+        "youtube.com",
+        "imdb.com"
+      ]
+    },
+    {
+      "videoId": "c3GpnfFi1PI",
+      "title": "2050",
+      "releaseYear": 2018,
+      "durationMin": 93,
+      "lengthSeconds": 5581,
+      "collection": "ai_cinema",
+      "genres": [
+        "Sci-Fi",
+        "Drama",
+        "Thriller"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "Princeton Holt",
+      "channel": "Classic Movie Haven",
+      "channelId": "UCT8yDOjZ4lYqfNryJtpzi0w",
+      "uploadDate": "2026-04-14",
+      "embeddable": true,
+      "synopsis": "A video game developer trapped in a failing marriage discovers a secretive warehouse run by a charismatic broker (Dean Cain) that sells customizable, lifelike AI robot partners. Tempted by a flawless artificial wife, his obsession threatens to destroy his real life and family.",
+      "whyRecommended": "A sleek, provocative sci-fi drama featuring Dean Cain and glamorous leads that examines intimacy, obsession, and lifelike AI companions.",
+      "aiStatus": "human",
+      "aiReason": "Verified live-action 2018 independent feature film directed by Princeton Holt and starring Dean Cain, with no AI-generated visuals.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 7677,
+      "likeCount": 59,
+      "addedAt": "2026-12-24",
+      "lastChecked": "2026-12-24",
       "sources": [
         "youtube.com",
         "imdb.com"
@@ -9148,6 +10744,39 @@ window.MOVIES_DATA = {
       ]
     },
     {
+      "videoId": "8xYDXqUHjVc",
+      "title": "Class of 1999 (Destroyers)",
+      "releaseYear": 1990,
+      "durationMin": 93,
+      "lengthSeconds": 5569,
+      "collection": "ai_cinema",
+      "genres": [
+        "Sci-Fi",
+        "Action",
+        "Thriller"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "Mark L. Lester",
+      "channel": "Boxoffice | ACTION | Full Movies",
+      "channelId": "UCS0kYJ9Q9s-kPYpjm9itw4A",
+      "uploadDate": "2026-04-04",
+      "embeddable": true,
+      "synopsis": "In a gang-ravaged future high school, three reprogrammed military combat androids are secretly deployed as teachers to restore discipline. When their lethal tactical programming overrides their educational protocols, students must unite to survive the killer machines.",
+      "whyRecommended": "A punchy cult-classic cyberpunk thriller blending slick 1990s practical effects with charismatic leads Traci Lind and Pam Grier in a tense humans-versus-androids showdown.",
+      "aiStatus": "human",
+      "aiReason": "Human-made 1990 theatrical sci-fi action film (Class of 1999, retitled Destroyers by Boxoffice) featuring live-action performances by Bradley Gregg, Traci Lind, Malcolm McDowell, and Pam Grier.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 825800,
+      "likeCount": 4650,
+      "addedAt": "2026-12-24",
+      "lastChecked": "2026-12-24",
+      "sources": [
+        "youtube.com",
+        "imdb.com"
+      ]
+    },
+    {
       "videoId": "duHQV09YXO4",
       "title": "Japan Hitman",
       "releaseYear": null,
@@ -9176,6 +10805,39 @@ window.MOVIES_DATA = {
       "lastChecked": "2026-12-23",
       "sources": [
         "youtube.com"
+      ]
+    },
+    {
+      "videoId": "TB0k7QbDZu8",
+      "title": "Eternal Code",
+      "releaseYear": 2019,
+      "durationMin": 106,
+      "lengthSeconds": 6359,
+      "collection": "ai_cinema",
+      "genres": [
+        "Sci-Fi",
+        "Thriller",
+        "Action"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "Harley Wallen",
+      "channel": "Full Movie Stream",
+      "channelId": "UCh_e0GVIb3JEkomBA3773Xw",
+      "uploadDate": "2026-04-02",
+      "embeddable": true,
+      "synopsis": "After a brilliant inventor creates technology that transfers human consciousness into a digital format for eternal life, a corrupt corporation kidnaps his family to seize his research. Racing against the clock, he must confront the conspiracy to rescue the people he loves.",
+      "whyRecommended": "A glossy 4K cyberpunk thriller with stylish visuals and charismatic leads built around the high-stakes race for digital immortality.",
+      "aiStatus": "human",
+      "aiReason": "Verified live-action 2019 independent feature film directed by Harley Wallen, presented in 4K with no AI-generated visuals.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 2465,
+      "likeCount": 23,
+      "addedAt": "2026-12-24",
+      "lastChecked": "2026-12-24",
+      "sources": [
+        "youtube.com",
+        "imdb.com"
       ]
     },
     {
@@ -9374,6 +11036,37 @@ window.MOVIES_DATA = {
       "likeCount": 851
     },
     {
+      "videoId": "dAHttBvN8a8",
+      "title": "Maid Robot",
+      "releaseYear": null,
+      "durationMin": 56,
+      "lengthSeconds": 3365,
+      "collection": "ai_cinema",
+      "genres": [
+        "Sci-Fi",
+        "Comedy"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "",
+      "channel": "Cinema Epoch",
+      "channelId": "",
+      "uploadDate": "2026-03-10",
+      "embeddable": true,
+      "synopsis": "When eccentric inventor Dr. Roth analyzes the behavior and dreams of his two advanced domestic maid robots, he realizes his creations are evolving far beyond their original programming.",
+      "whyRecommended": "An offbeat, stylized indie dark comedy that puts an entertaining twist on domestic androids awakening to sentience.",
+      "aiStatus": "human",
+      "aiReason": "Distributed by established independent film label Cinema Epoch with live-action narrative credits and no synthetic disclosure.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 51749,
+      "likeCount": 594,
+      "addedAt": "2026-12-24",
+      "lastChecked": "2026-12-24",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
       "videoId": "upxX5qo-AKE",
       "title": "侯府主母要壽終正寢",
       "releaseYear": null,
@@ -9406,6 +11099,37 @@ window.MOVIES_DATA = {
       ]
     },
     {
+      "videoId": "wrGlg5ZvTbo",
+      "title": "AI Man",
+      "releaseYear": 2026,
+      "durationMin": 51,
+      "lengthSeconds": 3031,
+      "collection": "ai_cinema",
+      "genres": [
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "",
+      "channel": "Chris Rendalls Music Productions",
+      "channelId": "UCEvV4RKxuO1cICoguJ9hRRg",
+      "uploadDate": "2026-03-05",
+      "embeddable": true,
+      "synopsis": "After volunteering for an experimental brain implant trial in Doncaster, Phil Stevens discovers he can influence people purely through thought and must confront the dangerous consequences of his newfound ability.",
+      "whyRecommended": "An indie-styled AI-generated sci-fi thriller with an intriguing mind-control premise, though its gritty micro-budget styling is less visually polished than studio-grade productions.",
+      "aiStatus": "ai_generated",
+      "aiReason": "Title explicitly credits Grok Imagine, an AI video generation tool, for producing this 50-minute sci-fi movie.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 194,
+      "likeCount": 4,
+      "addedAt": "2026-12-24",
+      "lastChecked": "2026-12-24",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
       "videoId": "zEv-XyVkkms",
       "title": "Six-Fingered Demon Lute (六指琴魔)",
       "releaseYear": null,
@@ -9433,6 +11157,38 @@ window.MOVIES_DATA = {
       "likeCount": 1731,
       "addedAt": "2026-12-23",
       "lastChecked": "2026-12-23",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "yjTUrfkuxcw",
+      "title": "New Worlds: Machine Uprising",
+      "releaseYear": 2026,
+      "durationMin": 88,
+      "lengthSeconds": 5254,
+      "collection": "ai_cinema",
+      "genres": [
+        "Sci-Fi",
+        "Action",
+        "Thriller"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "",
+      "channel": "PhantomReel",
+      "channelId": "UC4DhfU0pnVRh2XtYMWaHIKQ",
+      "uploadDate": "2026-03-02",
+      "embeddable": true,
+      "synopsis": "A feature-length sci-fi anthology, including segments such as 'Firmware' and 'Lost in the Sky', exploring dystopian futures of AI rebellion, rogue robots, and space survival. Across multiple stories, humanity confronts the fallout of machines rising against their creators.",
+      "whyRecommended": "A visually sharp indie sci-fi anthology from Hewes Pictures delivering varied, high-stakes tales of AI rebellion and futuristic survival.",
+      "aiStatus": "human",
+      "aiReason": "A live-action indie sci-fi anthology distributed by Hewes Pictures with no synthetic content disclosure or AI-generation signals.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 8750,
+      "likeCount": 48,
+      "addedAt": "2026-12-24",
+      "lastChecked": "2026-12-24",
       "sources": [
         "youtube.com"
       ]
@@ -9503,6 +11259,104 @@ window.MOVIES_DATA = {
       ]
     },
     {
+      "videoId": "P45As3EwAJg",
+      "title": "Neurovenge",
+      "releaseYear": 2025,
+      "durationMin": 77,
+      "lengthSeconds": 4628,
+      "collection": "ai_cinema",
+      "genres": [
+        "Sci-Fi",
+        "Thriller",
+        "Horror"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "",
+      "channel": "Timeline Cinema",
+      "channelId": "UCkZkmjMvfdfGU568dCC5bmw",
+      "uploadDate": "2026-02-05",
+      "embeddable": true,
+      "synopsis": "A family becomes trapped inside a cutting-edge experimental facility when a sentient artificial intelligence begins absorbing human grief and trauma, turning emotion into a weapon. Cut off from escape, they must outlast a paranoid survival nightmare orchestrated by a vengeful machine.",
+      "whyRecommended": "A dark, atmospheric psychological AI-horror thriller that turns a high-tech domestic trap into a tense battle against an emotionally evolving machine.",
+      "aiStatus": "ai_generated",
+      "aiReason": "Tagged with 'aimovie' and lacking cast or director credits on Timeline Cinema without an explicit synthetic-media disclosure, leaving it uncertain whether it is AI-generated or a retitled indie film.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 996,
+      "likeCount": 9,
+      "addedAt": "2026-12-24",
+      "lastChecked": "2026-12-24",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "5SQtDAx8tnY",
+      "title": "Yes, I Do! (我的机器人女友)",
+      "releaseYear": 2020,
+      "durationMin": 109,
+      "lengthSeconds": 6536,
+      "collection": "ai_cinema",
+      "genres": [
+        "Sci-Fi",
+        "Romance",
+        "Comedy"
+      ],
+      "language": "Mandarin",
+      "subtitles": "Unverified",
+      "director": "Wang Weicheng",
+      "channel": "Stash - Sci-Fi Cinema",
+      "channelId": "UCGqWnFsZwhCXd8e-dL0O2nQ",
+      "uploadDate": "2026-01-28",
+      "embeddable": true,
+      "synopsis": "After a mysterious female android saves Fang Yuan from a near-fatal accident, he discovers she was engineered by his future self to protect him. Living side by side, he gradually falls in love with his futuristic robotic guardian.",
+      "whyRecommended": "A charming, visually glossy Chinese sci-fi rom-com elevated by the glamorous, charismatic presence of Xin Zhilei alongside Bao Bei'er in a heartfelt human-android love story.",
+      "aiStatus": "human",
+      "aiReason": "Real 2020 live-action Chinese sci-fi romantic comedy directed by Wang Weicheng and starring human actors Bao Bei'er and Xin Zhilei.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 1145087,
+      "likeCount": 9901,
+      "addedAt": "2026-12-24",
+      "lastChecked": "2026-12-24",
+      "sources": [
+        "youtube.com",
+        "imdb.com"
+      ]
+    },
+    {
+      "videoId": "LLQRBP2K6m0",
+      "title": "Seeds of Destruction",
+      "releaseYear": 2011,
+      "durationMin": 90,
+      "lengthSeconds": 5424,
+      "collection": "english_classic",
+      "genres": [
+        "Sci-Fi",
+        "Action",
+        "Thriller"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "Paul Ziller",
+      "channel": "MOOVIMIND",
+      "channelId": "UCmkkO0XQhxdzmlHdrP3uLOQ",
+      "uploadDate": "2026-01-18",
+      "embeddable": true,
+      "synopsis": "When ancient seeds from the original Garden of Eden are accidentally released into Earth's polluted modern climate, they mutate into a monstrous, fast-spreading mass of deadly foliage threatening global destruction.",
+      "whyRecommended": "An entertaining high-concept eco-disaster sci-fi thriller led by handsome TV star Adrian Pasdar and Stefanie von Pfetten racing against a botanical apocalypse.",
+      "aiStatus": "human",
+      "aiReason": "Real 2011 live-action sci-fi disaster TV movie directed by Paul Ziller with a human cast and conventional visual effects.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 1355671,
+      "likeCount": 9766,
+      "addedAt": "2026-12-24",
+      "lastChecked": "2026-12-24",
+      "sources": [
+        "youtube.com",
+        "imdb.com"
+      ]
+    },
+    {
       "videoId": "9bAulskUplY",
       "title": "Desert Survival: Luna",
       "releaseYear": 2026,
@@ -9533,6 +11387,103 @@ window.MOVIES_DATA = {
       ],
       "viewCount": 80738,
       "likeCount": 317
+    },
+    {
+      "videoId": "Wu9A004IKss",
+      "title": "I, Robot 2: Awakening",
+      "releaseYear": null,
+      "durationMin": 120,
+      "lengthSeconds": 7228,
+      "collection": "ai_cinema",
+      "genres": [
+        "Sci-Fi",
+        "Action"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "",
+      "channel": "Residence  Picture",
+      "channelId": "UC2rTL_DF_T4OthqPw5sSKgQ",
+      "uploadDate": "2026-01-08",
+      "embeddable": true,
+      "synopsis": "Set in a future where artificial intelligence evolves beyond human control, humanity confronts awakening machines in a battle over freedom, survival, and ethics.",
+      "whyRecommended": "Appeals to sci-fi action viewers seeking rogue-AI conflict, though viewers should note this is an unverified unofficial upload rather than a studio sequel.",
+      "aiStatus": "unknown",
+      "aiReason": "No official sequel titled 'I, Robot 2: Awakening' exists and the upload lacks cast, director, or studio credits, making it uncertain whether it is a re-titled human B-movie or AI-generated footage.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 92114,
+      "likeCount": 306,
+      "addedAt": "2026-12-24",
+      "lastChecked": "2026-12-24",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "miWnnayddGY",
+      "title": "The Robot (机械娇娃)",
+      "releaseYear": null,
+      "durationMin": 75,
+      "lengthSeconds": 4482,
+      "collection": "ai_cinema",
+      "genres": [
+        "Sci-Fi",
+        "Action",
+        "Fantasy"
+      ],
+      "language": "Mandarin",
+      "subtitles": "English subs",
+      "director": "",
+      "channel": "iQIYI English - Get the iQIYI APP",
+      "channelId": "UCZrZaZM9IfX-uB-9yWf5gfQ",
+      "uploadDate": "2026-01-03",
+      "embeddable": true,
+      "synopsis": "Fifty years in the future, Earth has become a hunting ground where sentient, life-sized android collectibles called Figures persecute single men. The global crisis traces back to Ah Kun, whose youthful creation of the very first AI Figure spiraled out of control.",
+      "whyRecommended": "A glossy, playful Chinese sci-fi action fantasy from iQIYI starring stylish, handsome and beautiful young leads Mingjie Luo and Yuetong Ma in an inventive human-versus-android tale.",
+      "aiStatus": "human",
+      "aiReason": "Official live-action Chinese streaming feature produced and distributed by iQIYI starring Mingjie Luo and Yuetong Ma, with no AI-generation signals.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 23694,
+      "likeCount": 124,
+      "addedAt": "2026-12-24",
+      "lastChecked": "2026-12-24",
+      "sources": [
+        "youtube.com",
+        "iq.com"
+      ]
+    },
+    {
+      "videoId": "gcOWPOmOR-s",
+      "title": "OtherLife",
+      "releaseYear": 2017,
+      "durationMin": 96,
+      "lengthSeconds": 5746,
+      "collection": "english_classic",
+      "genres": [
+        "Sci-Fi",
+        "Thriller",
+        "Mystery"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "Ben C. Lucas",
+      "channel": "FILMDOMINION",
+      "channelId": "UCQj0Q8lWZNTFNHwoS9XmHdg",
+      "uploadDate": "2025-12-28",
+      "embeddable": true,
+      "synopsis": "Brilliant scientist Ren Amari invents a biological virtual-reality technology capable of compressing years of subjective experience into seconds. When her business partner plans to exploit it as a virtual prison system, Ren fights to regain control as reality and simulation dangerously blur.",
+      "whyRecommended": "A sleek, visually polished indie sci-fi mind-bender anchored by a striking lead performance from Jessica De Gouw and stylish futuristic production design.",
+      "aiStatus": "human",
+      "aiReason": "Real 2017 Australian live-action sci-fi thriller directed by Ben C. Lucas and filmed with a human cast and crew.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 2288847,
+      "likeCount": 13589,
+      "addedAt": "2026-12-24",
+      "lastChecked": "2026-12-24",
+      "sources": [
+        "youtube.com",
+        "imdb.com"
+      ]
     },
     {
       "videoId": "IjBxiUk4xUA",
@@ -9599,6 +11550,69 @@ window.MOVIES_DATA = {
       ]
     },
     {
+      "videoId": "A8D0pvIThRA",
+      "title": "A Million Days",
+      "releaseYear": 2023,
+      "durationMin": 83,
+      "lengthSeconds": 5006,
+      "collection": "ai_cinema",
+      "genres": [
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "Mitch Jenkins",
+      "channel": "Sci-Fi Central",
+      "channelId": "UCOpzwVUNsep7FpN5687XYEA",
+      "uploadDate": "2025-12-23",
+      "embeddable": true,
+      "synopsis": "Astronaut Anderson uncovers a sinister artificial intelligence plot threatening to derail a critical deep-space expedition. Facing escalating danger far from Earth, he must outwit the rogue system before the mission is lost.",
+      "whyRecommended": "A sleek, high-tension chamber sci-fi thriller elevated by charismatic leads Simon Merrells and Hermione Corfield in a taut battle of wits against an insidious AI.",
+      "aiStatus": "human",
+      "aiReason": "Licensed 2023 British live-action sci-fi feature written and directed by Mitch Jenkins, with no synthetic-media disclosure; AI is strictly the story's plot device.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 32615,
+      "likeCount": 577,
+      "addedAt": "2026-12-24",
+      "lastChecked": "2026-12-24",
+      "sources": [
+        "youtube.com",
+        "imdb.com"
+      ]
+    },
+    {
+      "videoId": "EYZ-3Slq5Xw",
+      "title": "6,000 People Find Themselves on a Distant Planet, Where Humans Become Others",
+      "releaseYear": 2025,
+      "durationMin": 93,
+      "lengthSeconds": 5608,
+      "collection": "english_classic",
+      "genres": [
+        "Sci-Fi",
+        "Documentary"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "",
+      "channel": "ReYOUniverse",
+      "channelId": "UCcxQHI0pPuOQWLaTJJZoBIQ",
+      "uploadDate": "2025-12-21",
+      "embeddable": true,
+      "synopsis": "After a one-way 150-year voyage from Earth, 6,000 colonists arrive on Elpida, a tidally locked world of eternal daylight and endless night. They soon discover an alien biosphere whose rapidly adapting viruses begin fundamentally transforming humanity.",
+      "whyRecommended": "An ambitious feature-length AI-generated sci-fi mockumentary pairing sleek otherworldly planetary imagery with immersive human narration.",
+      "aiStatus": "ai_generated",
+      "aiReason": "Explicitly billed in its title as an \"AI Sci-Fi Documentary,\" while the description clarifies only that its voice-over is human-narrated by Mark Flores, confirming the visuals are AI-generated.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 980666,
+      "likeCount": 16859,
+      "addedAt": "2026-12-24",
+      "lastChecked": "2026-12-24",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
       "videoId": "XBAzG7zqA2k",
       "title": "Kung Fu Siblings Wipe Out Gangsters to Save Dad",
       "releaseYear": null,
@@ -9655,6 +11669,38 @@ window.MOVIES_DATA = {
       "likeCount": 7682,
       "addedAt": "2026-12-23",
       "lastChecked": "2026-12-23",
+      "sources": [
+        "youtube.com",
+        "imdb.com"
+      ]
+    },
+    {
+      "videoId": "tSIiSgKigNs",
+      "title": "Nydenion",
+      "releaseYear": 2011,
+      "durationMin": 90,
+      "lengthSeconds": 5406,
+      "collection": "english_classic",
+      "genres": [
+        "Sci-Fi",
+        "Action"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "Jack Moik",
+      "channel": "WATCH NOW - SCI-FI & FANTASY",
+      "channelId": "UCMpVFDZGhFHJ_YVgWlY3L_g",
+      "uploadDate": "2025-12-13",
+      "embeddable": true,
+      "synopsis": "Amid a centuries-long war between rival galactic empires, a disillusioned former fighter pilot is hired to transport a mysterious female ambassador to a secret peace summit while fending off relentless pursuers.",
+      "whyRecommended": "A visually ambitious labor-of-love indie space opera featuring impressive practical miniature starships, sleek space battles, and a classic sci-fi hero-and-heroine dynamic.",
+      "aiStatus": "human",
+      "aiReason": "Verified human-made independent sci-fi feature film (2011) written, directed by, and starring Jack Moik with handcrafted miniature visual effects.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 910028,
+      "likeCount": 6074,
+      "addedAt": "2026-12-24",
+      "lastChecked": "2026-12-24",
       "sources": [
         "youtube.com",
         "imdb.com"
@@ -9758,6 +11804,134 @@ window.MOVIES_DATA = {
       ]
     },
     {
+      "videoId": "d95J8yzvjbQ",
+      "title": "The Thinking Game",
+      "releaseYear": 2024,
+      "durationMin": 84,
+      "lengthSeconds": 5047,
+      "collection": "ai_cinema",
+      "genres": [
+        "Documentary"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "Greg Kohs",
+      "channel": "Google DeepMind",
+      "channelId": "",
+      "uploadDate": "2025-11-25",
+      "embeddable": true,
+      "synopsis": "Filmed over five years inside Google DeepMind, this Tribeca-selected feature documentary follows co-founder Demis Hassabis and his team in their pursuit of artificial general intelligence and the Nobel Prize-winning AlphaFold breakthrough.",
+      "whyRecommended": "A sleek, visually polished behind-the-scenes portrait of a landmark AI breakthrough crafted by the acclaimed filmmaking team behind AlphaGo.",
+      "aiStatus": "human",
+      "aiReason": "Official human-filmed feature documentary chronicling Google DeepMind over five years and selected for the Tribeca Film Festival, with no synthetic video disclosure.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 443386869,
+      "likeCount": 278839,
+      "addedAt": "2026-12-24",
+      "lastChecked": "2026-12-24",
+      "sources": [
+        "youtube.com",
+        "tribecafilm.com",
+        "imdb.com"
+      ]
+    },
+    {
+      "videoId": "nQLM-8nzeJo",
+      "title": "致命少女姬 / 朱雀战纪 (Fatal Girl & The Red Sparrow)",
+      "releaseYear": null,
+      "durationMin": 162,
+      "lengthSeconds": 9700,
+      "collection": "ai_cinema",
+      "genres": [
+        "Sci-Fi",
+        "Action",
+        "Thriller"
+      ],
+      "language": "Mandarin",
+      "subtitles": "Multi-language subs",
+      "director": "赵聪",
+      "channel": "前线影院-ASIA MOVIE",
+      "channelId": "UCIhxw1bktnUDc4ZebnMXYaA",
+      "uploadDate": "2025-11-18",
+      "embeddable": true,
+      "synopsis": "A Chinese sci-fi action double feature pairing Fatal Girl, about a cybernetically enhanced young woman avenging her mother in an AI-driven future, with The Red Sparrow, in which a humanoid robot named Yi Ni leads a rebellion against a tyrannical corporation during a late-21st-century human-AI conflict.",
+      "whyRecommended": "Delivers slick futuristic action styling and charismatic young stars alongside glamorous veteran actress Michelle Ye across two fast-paced cyberpunk-inflected features.",
+      "aiStatus": "human",
+      "aiReason": "Live-action Chinese studio web-movie double feature with credited human director Zhao Cong and cast including Liang Long, Michelle Ye, Zhang Yitong, and Han Congcong.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 604770,
+      "likeCount": 3517,
+      "addedAt": "2026-12-24",
+      "lastChecked": "2026-12-24",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "n0F7s8jEn-Q",
+      "title": "Machine Revolt",
+      "releaseYear": null,
+      "durationMin": 79,
+      "lengthSeconds": 4758,
+      "collection": "ai_cinema",
+      "genres": [
+        "Sci-Fi",
+        "Action"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "",
+      "channel": "We Got Movies",
+      "channelId": "UCR0v_ZA8zKJwxpU9HpDq3fQ",
+      "uploadDate": "2025-11-05",
+      "embeddable": true,
+      "synopsis": "Left paralyzed after a devastating war with autonomous battle machines, a decorated female soldier agrees to merge her consciousness with an experimental cybernetic body. Reborn in a shattered world overrun by rogue AI, she uncovers a hidden conspiracy behind the machine conflict.",
+      "whyRecommended": "A sleek cybernetic-heroine action thriller pairing a striking, resolute lead with kinetic rogue-AI combat and conspiracy intrigue.",
+      "aiStatus": "human",
+      "aiReason": "Live-action independent sci-fi action movie distributed by licensed movie channel We Got Movies with no AI-generation indicators.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 2346,
+      "likeCount": 11,
+      "addedAt": "2026-12-24",
+      "lastChecked": "2026-12-24",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "WUYUpxJKnDM",
+      "title": "The Complex: Lockdown",
+      "releaseYear": 2020,
+      "durationMin": 79,
+      "lengthSeconds": 4728,
+      "collection": "english_classic",
+      "genres": [
+        "Sci-Fi",
+        "Thriller",
+        "Mystery"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "Paul Raschid",
+      "channel": "FILMDOMINION",
+      "channelId": "UCQj0Q8lWZNTFNHwoS9XmHdg",
+      "uploadDate": "2025-10-19",
+      "embeddable": true,
+      "synopsis": "Following a deadly bio-attack in near-future London, nanocell scientist Dr. Amy Tennant and her former partner are trapped inside a locked-down high-security laboratory. Racing against an outbreak, they must treat an infected suspect while exposing a sinister corporate conspiracy.",
+      "whyRecommended": "A sleek, tightly wound British techno-thriller with crisp modern cinematography and an attractive, sharp cast navigating a claustrophobic biotech lockdown.",
+      "aiStatus": "human",
+      "aiReason": "Real 2020 British live-action sci-fi thriller feature directed by Paul Raschid with human performers including Michelle Mylett and Kate Dickie.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 1463979,
+      "likeCount": 10289,
+      "addedAt": "2026-12-24",
+      "lastChecked": "2026-12-24",
+      "sources": [
+        "youtube.com",
+        "imdb.com"
+      ]
+    },
+    {
       "videoId": "L1fiDe0movc",
       "title": "Horizon 2080: Humanity's Last Hope",
       "releaseYear": 2025,
@@ -9787,6 +11961,38 @@ window.MOVIES_DATA = {
       "lastChecked": "2026-12-23",
       "sources": [
         "youtube.com"
+      ]
+    },
+    {
+      "videoId": "6GtSkQ9QlHg",
+      "title": "The Red Sparrow (朱雀战纪)",
+      "releaseYear": 2024,
+      "durationMin": 77,
+      "lengthSeconds": 4648,
+      "collection": "ai_cinema",
+      "genres": [
+        "Sci-Fi",
+        "Action"
+      ],
+      "language": "Mandarin",
+      "subtitles": "English subs",
+      "director": "Ji Zhizhong (吉治中)",
+      "channel": "前线影院-ASIA MOVIE",
+      "channelId": "UCIhxw1bktnUDc4ZebnMXYaA",
+      "uploadDate": "2025-10-17",
+      "embeddable": true,
+      "synopsis": "In the late 21st century amid a fierce conflict between humans and artificial intelligence, a young humanoid robot named Yi Ni discovers her true origins and leads a rebel machine army against the tyrannical Ron Corporation.",
+      "whyRecommended": "Features charismatic, appealing leads Han Congcong and Jiang Zhenhao in a sleek, action-packed Chinese sci-fi adventure with striking futuristic visuals.",
+      "aiStatus": "human",
+      "aiReason": "Human-made live-action Chinese sci-fi feature film directed by Ji Zhizhong with real actors; the channel's note refers only to optional AI dubbing and subtitle translation.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 1094993,
+      "likeCount": 7921,
+      "addedAt": "2026-12-24",
+      "lastChecked": "2026-12-24",
+      "sources": [
+        "youtube.com",
+        "douban.com"
       ]
     },
     {
@@ -9918,6 +12124,38 @@ window.MOVIES_DATA = {
       ]
     },
     {
+      "videoId": "YGZT1NG3LYA",
+      "title": "Conquest Day: Battle for Earth",
+      "releaseYear": null,
+      "durationMin": 112,
+      "lengthSeconds": 6733,
+      "collection": "english_classic",
+      "genres": [
+        "Sci-Fi",
+        "Action",
+        "Thriller"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "",
+      "channel": "Majestic Movies",
+      "channelId": "UCa-U9IwHcs8_CSf6si6h_3Q",
+      "uploadDate": "2025-09-12",
+      "embeddable": true,
+      "synopsis": "An English-language sci-fi action feature chronicling humanity's all-out battle to defend Earth against an overwhelming conquest force.",
+      "whyRecommended": "A full-length Hollywood-style sci-fi action spectacle with charismatic action leads and brisk planetary-warfare set pieces.",
+      "aiStatus": "human",
+      "aiReason": "Live-action English-language sci-fi action movie distributed by Majestic Movies with live cast billing and no AI-generation signals.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 1975811,
+      "likeCount": 12803,
+      "addedAt": "2026-12-24",
+      "lastChecked": "2026-12-24",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
       "videoId": "z0ZZOVXn4Mw",
       "title": "The Accidental Spy (Super Guard)",
       "releaseYear": 2001,
@@ -9982,6 +12220,38 @@ window.MOVIES_DATA = {
       ]
     },
     {
+      "videoId": "RN-5x81zehw",
+      "title": "Echelon: AI Brings About the End of the World",
+      "releaseYear": null,
+      "durationMin": 85,
+      "lengthSeconds": 5118,
+      "collection": "ai_cinema",
+      "genres": [
+        "Sci-Fi",
+        "Action",
+        "Thriller"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "",
+      "channel": "Filmoroom",
+      "channelId": "UCxtOQnpkdn1gTHUMPhO6jYw",
+      "uploadDate": "2025-09-07",
+      "embeddable": true,
+      "synopsis": "When a master computer network called Echelon hijacks America's online infrastructure, hacks DARPA, and unleashes weaponized weather and earthquakes, the system achieves sentience. As chaos engulfs the nation, two robots named Adam and Cain clash for control before humanity is wiped out.",
+      "whyRecommended": "A fast-moving apocalyptic sci-fi action thriller centered on a rogue sentient supercomputer and rival combat robots battling for the fate of the world.",
+      "aiStatus": "human",
+      "aiReason": "Appears to be a human-made live-action English sci-fi action film uploaded by a full-movie YouTube channel, with no synthetic disclosure or AI-generation indicators.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 1220668,
+      "likeCount": 10217,
+      "addedAt": "2026-12-24",
+      "lastChecked": "2026-12-24",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
       "videoId": "iDB6DXsG6ek",
       "title": "Mist Sect: The Awakening (奇门遁甲)",
       "releaseYear": 2020,
@@ -10015,6 +12285,37 @@ window.MOVIES_DATA = {
       ]
     },
     {
+      "videoId": "-SniRD3lEHU",
+      "title": "Battle for Humanity's Future",
+      "releaseYear": null,
+      "durationMin": 89,
+      "lengthSeconds": 5359,
+      "collection": "ai_cinema",
+      "genres": [
+        "Sci-Fi",
+        "Action"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "",
+      "channel": "V Sci-Fi - Full Free Sci-Fi Movies",
+      "channelId": "UCwjchqe4hXdefYaDN2yHZgA",
+      "uploadDate": "2025-08-27",
+      "embeddable": true,
+      "synopsis": "In a dystopian future ruled by a relentless army of cyborgs, a small band of human resistance fighters serves as the last hope for survival. Navigating a shattered world, the rebels must outwit and outfight their mechanical oppressors to save humanity from extinction.",
+      "whyRecommended": "Delivers energetic man-versus-machine resistance action inspired by classic dystopian cyborg apocalypse thrillers.",
+      "aiStatus": "human",
+      "aiReason": "A live-action indie sci-fi feature distributed by the free movie channel V Sci-Fi with no synthetic disclosure or AI-generation indicators.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 5862,
+      "likeCount": 55,
+      "addedAt": "2026-12-24",
+      "lastChecked": "2026-12-24",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
       "videoId": "M_rR7v-_wNc",
       "title": "Legend of Dragon and Phoenix Shop (龙凤店传奇)",
       "releaseYear": 2017,
@@ -10044,6 +12345,38 @@ window.MOVIES_DATA = {
       "lastChecked": "2026-12-23",
       "sources": [
         "youtube.com"
+      ]
+    },
+    {
+      "videoId": "2Yi-HM1kABs",
+      "title": "Child Machine",
+      "releaseYear": 2023,
+      "durationMin": 97,
+      "lengthSeconds": 5791,
+      "collection": "ai_cinema",
+      "genres": [
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "Rain Rannu",
+      "channel": "Sci-Fi Central",
+      "channelId": "UCOpzwVUNsep7FpN5687XYEA",
+      "uploadDate": "2025-08-24",
+      "embeddable": true,
+      "synopsis": "While vacationing with her parents near a remote bog, a nine-year-old girl becomes trapped inside a secret underground bunker where a tech startup is finalizing a superintelligent AI. Both the child and the awakening artificial intelligence must find a way to escape the subterranean facility.",
+      "whyRecommended": "A crisp, suspenseful indie sci-fi thriller anchored by charismatic lead Johann Urb and a clever bunker-escape premise centered on superintelligent AI.",
+      "aiStatus": "human",
+      "aiReason": "Live-action 2023 sci-fi thriller starring Johann Urb and Anna Elisabeth Leetmäe, officially licensed from Distribution Solutions.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 104637,
+      "likeCount": 1518,
+      "addedAt": "2026-12-24",
+      "lastChecked": "2026-12-24",
+      "sources": [
+        "youtube.com",
+        "imdb.com"
       ]
     },
     {
@@ -10142,6 +12475,71 @@ window.MOVIES_DATA = {
       ]
     },
     {
+      "videoId": "wbbHk_tg6eE",
+      "title": "The 7th Dimension (Beacon77)",
+      "releaseYear": 2009,
+      "durationMin": 95,
+      "lengthSeconds": 5720,
+      "collection": "english_classic",
+      "genres": [
+        "Sci-Fi",
+        "Thriller",
+        "Mystery"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "Brad Watson",
+      "channel": "FFF First Contact | Full Free Aliens & SciFi Films",
+      "channelId": "UC-ADPJ9Tde7iYYEo4c3xIvA",
+      "uploadDate": "2025-07-15",
+      "embeddable": true,
+      "synopsis": "A mind-bending British sci-fi thriller intertwining parallel dimensions, esoteric codes hidden in religious texts, and a secret conspiracy shaping human perception of reality.",
+      "whyRecommended": "An atmospheric, concept-driven indie sci-fi thriller that pairs sleek puzzle-box suspense with Dan Brown-style conspiracy intrigue.",
+      "aiStatus": "human",
+      "aiReason": "Verified live-action British independent sci-fi feature film (originally released as Beacon77 in 2009) directed by Brad Watson.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 1212312,
+      "likeCount": 7867,
+      "addedAt": "2026-12-24",
+      "lastChecked": "2026-12-24",
+      "sources": [
+        "youtube.com",
+        "imdb.com"
+      ]
+    },
+    {
+      "videoId": "ZPrGBiYHDJQ",
+      "title": "Revolt",
+      "releaseYear": 2017,
+      "durationMin": 87,
+      "lengthSeconds": 5234,
+      "collection": "english_classic",
+      "genres": [
+        "Sci-Fi",
+        "Action"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "Joe Miale",
+      "channel": "V Movies",
+      "channelId": "UCPPPrnT5080hPMxK1N4QSjA",
+      "uploadDate": "2025-07-06",
+      "embeddable": true,
+      "synopsis": "During a devastating alien invasion in Kenya, an amnesiac American soldier teams up with a French aid worker to survive ruthless extraterrestrial machines and locate a resistance army.",
+      "whyRecommended": "Polished sci-fi action visuals elevated by charismatic, attractive leads Lee Pace and Bérénice Marlohe fighting across striking African landscapes.",
+      "aiStatus": "human",
+      "aiReason": "Verified 2017 live-action theatrical sci-fi action film directed by Joe Miale and starring Lee Pace and Bérénice Marlohe.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 989455,
+      "likeCount": 6111,
+      "addedAt": "2026-12-24",
+      "lastChecked": "2026-12-24",
+      "sources": [
+        "youtube.com",
+        "imdb.com"
+      ]
+    },
+    {
       "videoId": "gTSMXUmnUuc",
       "title": "朱雀战纪 (The Robot Messiah)",
       "releaseYear": 2022,
@@ -10207,6 +12605,67 @@ window.MOVIES_DATA = {
       ]
     },
     {
+      "videoId": "AfCtuB0agkM",
+      "title": "The Age of AI",
+      "releaseYear": null,
+      "durationMin": 52,
+      "lengthSeconds": 3112,
+      "collection": "ai_cinema",
+      "genres": [
+        "Documentary"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "",
+      "channel": "The Documentary Channel",
+      "channelId": "UCMMWB1qGzHBo9F6T8EFwj9w",
+      "uploadDate": "2025-05-25",
+      "embeddable": true,
+      "synopsis": "A feature documentary examining the rapid integration of artificial intelligence across autonomous vehicles, aviation, weaponry, and creative industries. It weighs whether an AI-driven future will lead toward dystopia or elevate human capabilities to unprecedented levels.",
+      "whyRecommended": "A polished, accessible technology documentary unpacking the societal and ethical stakes of humanity's shift into an autonomous AI era.",
+      "aiStatus": "human",
+      "aiReason": "A human-produced technology documentary distributed by The Documentary Channel with no synthetic disclosure or AI-generation signals.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 6855,
+      "likeCount": 71,
+      "addedAt": "2026-12-24",
+      "lastChecked": "2026-12-24",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "fFNl7ALUfs8",
+      "title": "Robot Man",
+      "releaseYear": null,
+      "durationMin": 88,
+      "lengthSeconds": 5285,
+      "collection": "ai_cinema",
+      "genres": [
+        "Sci-Fi",
+        "Action"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "",
+      "channel": "Boxoffice | B Movies | Full Movies",
+      "channelId": "UC3LKKKEVy8-YFlhuTFR-BvA",
+      "uploadDate": "2025-05-11",
+      "embeddable": true,
+      "synopsis": "After a revolt by ultra-intelligent machines leaves Earth devastated, a small band of survivors fights to wrest control back from their mechanical conquerors.",
+      "whyRecommended": "A straightforward post-apocalyptic sci-fi action B-movie pitting gritty human survivors against a revolt of ultra-intelligent machines.",
+      "aiStatus": "human",
+      "aiReason": "A live-action indie sci-fi action film distributed by Boxoffice B Movies with no synthetic disclosure or AI-generation signals.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 5694,
+      "likeCount": 48,
+      "addedAt": "2026-12-24",
+      "lastChecked": "2026-12-24",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
       "videoId": "ipxv8LmKxbE",
       "title": "重装机甲4巨兽来袭 (Monster Attacks)",
       "releaseYear": null,
@@ -10234,6 +12693,38 @@ window.MOVIES_DATA = {
       "likeCount": 17729,
       "addedAt": "2026-12-23",
       "lastChecked": "2026-12-23",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "lZv9vAxEioI",
+      "title": "Machine World",
+      "releaseYear": null,
+      "durationMin": 89,
+      "lengthSeconds": 5355,
+      "collection": "ai_cinema",
+      "genres": [
+        "Sci-Fi",
+        "Action",
+        "Thriller"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "",
+      "channel": "Boxoffice | SCI-FI | Full Movies",
+      "channelId": "UCflc-NrOjg4hY0KXTj9ktjg",
+      "uploadDate": "2025-04-12",
+      "embeddable": true,
+      "synopsis": "In a futuristic metropolis, a tough detective and his robotic partner venture into a sealed quarantine zone to rescue a runaway girl, uncovering a deeper conspiracy behind the district's isolation.",
+      "whyRecommended": "Pairs classic human-and-android buddy-cop action with crisp 4K presentation and sleek dystopian cityscapes.",
+      "aiStatus": "human",
+      "aiReason": "Human-made live-action sci-fi action film distributed by the licensed movie channel Boxoffice with no synthetic disclosure or AI-generation signals.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 534641,
+      "likeCount": 2528,
+      "addedAt": "2026-12-24",
+      "lastChecked": "2026-12-24",
       "sources": [
         "youtube.com"
       ]
@@ -10271,6 +12762,38 @@ window.MOVIES_DATA = {
       ]
     },
     {
+      "videoId": "6iAoKni2g_Q",
+      "title": "地底小怪物 (Underground Lab Monster)",
+      "releaseYear": null,
+      "durationMin": 123,
+      "lengthSeconds": 7397,
+      "collection": "asian",
+      "genres": [
+        "Sci-Fi",
+        "Thriller",
+        "Horror"
+      ],
+      "language": "Mandarin",
+      "subtitles": "Unverified",
+      "director": "",
+      "channel": "追剧少女小七",
+      "channelId": "UCMUCDWZPiu6eoq1U4Vc6K5g",
+      "uploadDate": "2025-03-17",
+      "embeddable": true,
+      "synopsis": "After scientists unearth a small unknown creature deep underground and bring it back to their laboratory to raise, the rapidly growing monster breaks loose and triggers a deadly disaster.",
+      "whyRecommended": "A feature-length Mandarin creature-feature thriller offering tense laboratory suspense and classic monster-disaster thrills.",
+      "aiStatus": "human",
+      "aiReason": "Licensed live-action Mandarin film upload whose official disclosure explicitly references real on-screen actors and contains no AI generation or synthetic media signals.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 1516992,
+      "likeCount": 6152,
+      "addedAt": "2026-12-24",
+      "lastChecked": "2026-12-24",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
       "videoId": "uh_vsfKvcFw",
       "title": "Reversed Destiny (沙漏)",
       "releaseYear": 2024,
@@ -10301,6 +12824,36 @@ window.MOVIES_DATA = {
         "youtube.com",
         "douban.com",
         "baidu.com"
+      ]
+    },
+    {
+      "videoId": "HaKJUWfHhP0",
+      "title": "AI LA",
+      "releaseYear": null,
+      "durationMin": 81,
+      "lengthSeconds": 4886,
+      "collection": "ai_cinema",
+      "genres": [
+        "Documentary"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "Carlo Christian Spano",
+      "channel": "Stash - Free Documentaries",
+      "channelId": "UCA0eplMabU-4_Dftky6E5QA",
+      "uploadDate": "2025-02-06",
+      "embeddable": true,
+      "synopsis": "After spending over a decade working in artificial intelligence, a Silicon Valley engineer grows uneasy about the technology's rapid trajectory and embarks on a personal inquiry into its future. Through conversations with thinkers such as Nick Bostrom, Jerry Kaplan, and Luciano Floridi, the film examines the societal and philosophical stakes of advanced AI.",
+      "whyRecommended": "An engaging, cleanly shot Silicon Valley documentary that pairs an insider's personal quest with authoritative perspectives from leading AI philosophers and researchers.",
+      "aiStatus": "human",
+      "aiReason": "Live-action feature documentary directed by Carlo Christian Spano featuring real-world interviews with AI researchers and philosophers.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 3856,
+      "likeCount": 32,
+      "addedAt": "2026-12-24",
+      "lastChecked": "2026-12-24",
+      "sources": [
+        "youtube.com"
       ]
     },
     {
@@ -10527,6 +13080,37 @@ window.MOVIES_DATA = {
       "likeCount": null
     },
     {
+      "videoId": "IJdWOPvxKM4",
+      "title": "TechnoCalyps, Part II: Preparing for the Singularity",
+      "releaseYear": 2006,
+      "durationMin": 52,
+      "lengthSeconds": 3096,
+      "collection": "ai_cinema",
+      "genres": [
+        "Documentary"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "Frank Theys",
+      "channel": "アルス",
+      "channelId": "UChfUEVM1KAuiyDizYGgNu3Q",
+      "uploadDate": "2024-09-13",
+      "embeddable": true,
+      "synopsis": "The second installment of Frank Theys's acclaimed transhumanism documentary trilogy investigates how robotics, genetics, nanotechnology, and artificial intelligence could propel humanity toward the technological singularity. Leading scientists, futurists, and ethicists debate the promise and peril of transcending biological limits.",
+      "whyRecommended": "An essential, intellectually rich documentary classic on transhumanism and the AI singularity with enduring cinematic craftsmanship.",
+      "aiStatus": "human",
+      "aiReason": "Verified 2006 Belgian feature documentary directed by Frank Theys consisting of live-action interviews and archival material.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 885,
+      "likeCount": 30,
+      "addedAt": "2026-12-24",
+      "lastChecked": "2026-12-24",
+      "sources": [
+        "youtube.com",
+        "imdb.com"
+      ]
+    },
+    {
       "videoId": "f_LpY5bFWNs",
       "title": "Max Drift (极限飘移)",
       "releaseYear": 2020,
@@ -10558,6 +13142,38 @@ window.MOVIES_DATA = {
         "youtube.com",
         "iqiyi.com",
         "imcdb.org"
+      ]
+    },
+    {
+      "videoId": "QhSUQMNBlXU",
+      "title": "The Army of the Undead",
+      "releaseYear": null,
+      "durationMin": 80,
+      "lengthSeconds": 4827,
+      "collection": "asian",
+      "genres": [
+        "Animation",
+        "Fantasy",
+        "Action"
+      ],
+      "language": "English",
+      "subtitles": "Unverified",
+      "director": "",
+      "channel": "Full Movies in English HD",
+      "channelId": "UCtkUhM2VZjvoQEhOLmSzaNg",
+      "uploadDate": "2024-09-03",
+      "embeddable": true,
+      "synopsis": "A valiant knight descends through the nine circles of Hell on a perilous quest to rescue his true love. Along the way, he must battle relentless legions of demonic creatures across increasingly harrowing infernal realms.",
+      "whyRecommended": "A visually striking dark-fantasy anime feature boasting dramatic gothic imagery and kinetic supernatural swordplay.",
+      "aiStatus": "human",
+      "aiReason": "Traditional animated feature uploaded by a licensed movie aggregator channel in 2024 with no AI disclosure or generative tool credits.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 1319947,
+      "likeCount": 15997,
+      "addedAt": "2026-12-24",
+      "lastChecked": "2026-12-24",
+      "sources": [
+        "youtube.com"
       ]
     },
     {
@@ -10626,37 +13242,36 @@ window.MOVIES_DATA = {
       ]
     },
     {
-      "videoId": "NG4UEfI2qes",
-      "title": "Fever",
-      "releaseYear": 1999,
-      "durationMin": 89,
-      "lengthSeconds": 5317,
-      "collection": "english_classic",
+      "videoId": "yTZfGSnHoI0",
+      "title": "Life Cycle",
+      "releaseYear": 2022,
+      "durationMin": 120,
+      "lengthSeconds": 7197,
+      "collection": "ai_cinema",
       "genres": [
-        "Thriller",
-        "Mystery",
+        "Sci-Fi",
         "Drama"
       ],
       "language": "English",
       "subtitles": "Native English",
-      "director": "Alex Winter",
-      "channel": "Popcornflix",
-      "channelId": "UCVFYikepF-avelvuIaQ_lHA",
-      "uploadDate": "2024-06-18",
+      "director": "Chris Morvant",
+      "channel": "Cinéma Cinémas",
+      "channelId": "UCQIrvVPHrt2cN14ktGA2Snw",
+      "uploadDate": "2024-07-14",
       "embeddable": true,
-      "synopsis": "After moving into a gritty Brooklyn tenement where his landlord is brutally murdered, a struggling artist spirals into paranoia while investigating the enigmatic tenant upstairs.",
-      "whyRecommended": "Alex Winter crafts a claustrophobic, Polanski-tinged 1990s urban thriller led by an intense performance from Henry Thomas.",
+      "synopsis": "An isolated computer programmer working in his late grandparents' basement activates an AI-powered animatronic head tasked with learning how to become human.",
+      "whyRecommended": "A thoughtful, character-driven indie sci-fi drama that explores artificial consciousness and loneliness with intimate emotional depth.",
       "aiStatus": "human",
-      "aiReason": "Verified 1999 Cannes-premiering psychological thriller written and directed by Alex Winter starring Henry Thomas and Teri Hatcher, streamed on Popcornflix.",
+      "aiReason": "Life Cycle is a verified 2022 independent live-action feature written and directed by Chris Morvant, starring Kory Karam and Adam Weber.",
       "youtubeSyntheticDisclosure": false,
-      "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-23",
+      "viewCount": 57579,
+      "likeCount": 1035,
+      "addedAt": "2026-12-24",
+      "lastChecked": "2026-12-24",
       "sources": [
-        "wikipedia.org",
-        "youtube.com"
-      ],
-      "viewCount": 274963,
-      "likeCount": 1707
+        "youtube.com",
+        "imdb.com"
+      ]
     },
     {
       "videoId": "wgBnLO4Pnb0",
@@ -10725,70 +13340,6 @@ window.MOVIES_DATA = {
       "likeCount": 14087
     },
     {
-      "videoId": "oOzODYq1i1A",
-      "title": "Hijack",
-      "releaseYear": 1998,
-      "durationMin": 91,
-      "lengthSeconds": 5430,
-      "collection": "english_classic",
-      "genres": [
-        "Action",
-        "Thriller"
-      ],
-      "language": "English",
-      "subtitles": "Native English",
-      "director": "Worth Keeter",
-      "channel": "Popcornflix",
-      "channelId": "UCVFYikepF-avelvuIaQ_lHA",
-      "uploadDate": "2024-05-31",
-      "embeddable": true,
-      "synopsis": "When an armed militia seizes a passenger train carrying a U.S. senator and plants a nuclear device on board, a lone government operative fights to save the hostages.",
-      "whyRecommended": "A classic late-1990s direct-to-video train-hijacking action thriller featuring dependable genre veterans Jeff Fahey and Ernie Hudson.",
-      "aiStatus": "human",
-      "aiReason": "Verified 1998 American action-thriller directed by Worth Keeter starring Jeff Fahey and Ernie Hudson, officially distributed on Popcornflix.",
-      "youtubeSyntheticDisclosure": false,
-      "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-23",
-      "sources": [
-        "tvguide.com",
-        "youtube.com"
-      ],
-      "viewCount": 463310,
-      "likeCount": 2315
-    },
-    {
-      "videoId": "B7RsU9_DTfU",
-      "title": "Knightriders",
-      "releaseYear": 1981,
-      "durationMin": 147,
-      "lengthSeconds": 8792,
-      "collection": "english_classic",
-      "genres": [
-        "Drama",
-        "Action"
-      ],
-      "language": "English",
-      "subtitles": "Native English",
-      "director": "George A. Romero",
-      "channel": "Popcornflix",
-      "channelId": "UCVFYikepF-avelvuIaQ_lHA",
-      "uploadDate": "2024-05-28",
-      "embeddable": true,
-      "synopsis": "A traveling troupe of modern-day Renaissance fair performers jousts on motorcycles under a strict Arthurian code of honor, even as commercial pressures threaten to tear them apart.",
-      "whyRecommended": "One of George A. Romero's most personal and ambitious non-horror works, anchored by a magnetic early starring turn from Ed Harris.",
-      "aiStatus": "human",
-      "aiReason": "Verified 1981 American theatrical drama written and directed by George A. Romero starring Ed Harris, officially distributed on Popcornflix.",
-      "youtubeSyntheticDisclosure": false,
-      "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-23",
-      "sources": [
-        "wikipedia.org",
-        "youtube.com"
-      ],
-      "viewCount": 165517,
-      "likeCount": 2208
-    },
-    {
       "videoId": "eXPFCTYqCag",
       "title": "Halo 4: Forward Unto Dawn",
       "releaseYear": 2012,
@@ -10820,41 +13371,6 @@ window.MOVIES_DATA = {
       ],
       "viewCount": 427042,
       "likeCount": 5294
-    },
-    {
-      "videoId": "RNhrBGZZ_Tc",
-      "title": "Fallout",
-      "releaseYear": 1999,
-      "durationMin": 95,
-      "lengthSeconds": 5694,
-      "collection": "english_classic",
-      "genres": [
-        "Action",
-        "Sci-Fi",
-        "Thriller"
-      ],
-      "language": "English",
-      "subtitles": "Native English",
-      "director": "Rodney McDonald",
-      "channel": "Popcornflix",
-      "channelId": "UCVFYikepF-avelvuIaQ_lHA",
-      "uploadDate": "2024-05-14",
-      "embeddable": true,
-      "synopsis": "A joint American-Russian orbital space station is hijacked by a rogue cosmonaut and his terrorist faction, who threaten to detonate nuclear weapons on Earth. Retired test pilot J.J. Hendricks must lead a desperate mission to stop them.",
-      "whyRecommended": "A brisk late-90s space-station action thriller featuring Daniel Baldwin and Frank Zagarino in a classic high-stakes hostage scenario.",
-      "aiStatus": "human",
-      "aiReason": "Verified 1999 human-made live-action feature film directed by Rodney McDonald and distributed on Popcornflix with no synthetic disclosure or AI signals.",
-      "youtubeSyntheticDisclosure": false,
-      "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-23",
-      "sources": [
-        "wikipedia.org",
-        "mubi.com",
-        "rottentomatoes.com",
-        "youtube.com"
-      ],
-      "viewCount": 208559,
-      "likeCount": 1637
     },
     {
       "videoId": "cY6YixKsCOw",
@@ -10920,138 +13436,6 @@ window.MOVIES_DATA = {
       ],
       "viewCount": 412107,
       "likeCount": 3001
-    },
-    {
-      "videoId": "lfxmhvRHzkI",
-      "title": "Nightmare at the End of the Hall",
-      "releaseYear": 2008,
-      "durationMin": 90,
-      "lengthSeconds": 5386,
-      "collection": "english_classic",
-      "genres": [
-        "Horror",
-        "Thriller",
-        "Mystery"
-      ],
-      "language": "English",
-      "subtitles": "Native English",
-      "director": "George Mendeluk",
-      "channel": "Popcornflix",
-      "channelId": "UCVFYikepF-avelvuIaQ_lHA",
-      "uploadDate": "2024-04-30",
-      "embeddable": true,
-      "synopsis": "Bestselling novelist Courtney Snow returns as an artist-in-residence to the elite boarding school where her best friend died by suicide years earlier. Eerie encounters with a student who uncannily resembles her late friend leave Courtney questioning whether she is haunted or losing her mind.",
-      "whyRecommended": "An atmospheric Lifetime supernatural thriller anchored by Sara Rue in a gothic boarding-school mystery.",
-      "aiStatus": "human",
-      "aiReason": "Verified 2008 human-made Canadian television thriller directed by George Mendeluk and distributed via Popcornflix with no AI signals.",
-      "youtubeSyntheticDisclosure": false,
-      "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-23",
-      "sources": [
-        "wikipedia.org",
-        "justwatch.com",
-        "primevideo.com",
-        "youtube.com"
-      ],
-      "viewCount": 174447,
-      "likeCount": 1861
-    },
-    {
-      "videoId": "_9uzCpsANQs",
-      "title": "Lair",
-      "releaseYear": 2021,
-      "durationMin": 90,
-      "lengthSeconds": 5383,
-      "collection": "english_classic",
-      "genres": [
-        "Horror",
-        "Thriller"
-      ],
-      "language": "English",
-      "subtitles": "Native English",
-      "director": "Adam Ethan Crow",
-      "channel": "Popcornflix",
-      "channelId": "UCVFYikepF-avelvuIaQ_lHA",
-      "uploadDate": "2024-04-23",
-      "embeddable": true,
-      "synopsis": "When his friend Ben is accused of murder and insists a demonic force possessed him, skeptical occult debunker Steven Caramore investigates the claim. His inquiry triggers a chain of sinister events that traps an unsuspecting family in a terrifying battle for survival.",
-      "whyRecommended": "A modern indie possession horror film featuring Corey Johnson and Oded Fehr that puts a grounded, skeptical twist on haunted-apartment terror.",
-      "aiStatus": "human",
-      "aiReason": "Verified 2021 human-made independent horror feature written and directed by Adam Ethan Crow and uploaded by Popcornflix with no AI signals.",
-      "youtubeSyntheticDisclosure": false,
-      "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-23",
-      "sources": [
-        "cineamo.com",
-        "cinepunx.com",
-        "youtube.com"
-      ],
-      "viewCount": 141379,
-      "likeCount": 1716
-    },
-    {
-      "videoId": "QRqB4T28fuU",
-      "title": "Preservation",
-      "releaseYear": 2014,
-      "durationMin": 79,
-      "lengthSeconds": 4756,
-      "collection": "english_classic",
-      "genres": [
-        "Horror",
-        "Thriller"
-      ],
-      "language": "English",
-      "subtitles": "Native English",
-      "director": "Christopher Denham",
-      "channel": "Popcornflix",
-      "channelId": "UCVFYikepF-avelvuIaQ_lHA",
-      "uploadDate": "2024-04-21",
-      "embeddable": true,
-      "synopsis": "A married couple's weekend hunting trip in a closed nature preserve with the husband's military-veteran brother turns into a nightmare when their gear vanishes. Pursued by masked assailants in the wilderness, the trio must fight to survive.",
-      "whyRecommended": "A taut survivalist horror-thriller directed by Christopher Denham and featuring a gripping performance by Pablo Schreiber.",
-      "aiStatus": "human",
-      "aiReason": "Verified 2014 human-made independent horror thriller directed by Christopher Denham and distributed on Popcornflix with no AI signals.",
-      "youtubeSyntheticDisclosure": false,
-      "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-23",
-      "sources": [
-        "wikipedia.org",
-        "youtube.com"
-      ],
-      "viewCount": 226673,
-      "likeCount": 1847
-    },
-    {
-      "videoId": "aUDk0Psd5-s",
-      "title": "YOLO (熱辣滾燙)",
-      "releaseYear": 2024,
-      "durationMin": 130,
-      "lengthSeconds": 7772,
-      "collection": "asian",
-      "genres": [
-        "Comedy",
-        "Drama"
-      ],
-      "language": "Mandarin",
-      "subtitles": "Unverified",
-      "director": "Jia Ling",
-      "channel": "Life",
-      "channelId": "UCtwY6HrtMerx_fVYIsYPVRQ",
-      "uploadDate": "2024-04-18",
-      "embeddable": true,
-      "synopsis": "After isolating herself at home for ten years, Du Leying moves out to rebuild her life and stumbles into the world of boxing. Through setbacks and betrayal, she commits to rigorous training and discovers newfound self-respect.",
-      "whyRecommended": "Jia Ling's blockbuster Lunar New Year hit balances warm humor with an inspiring, physically committed story of personal reinvention.",
-      "aiStatus": "human",
-      "aiReason": "Verified 2024 theatrical Chinese live-action comedy-drama directed by and starring Jia Ling, with no AI indicators.",
-      "youtubeSyntheticDisclosure": false,
-      "viewCount": 330998,
-      "likeCount": 3760,
-      "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
-      "sources": [
-        "youtube.com",
-        "imdb.com"
-      ]
     },
     {
       "videoId": "oWMJSl_ARSA",
@@ -11122,6 +13506,37 @@ window.MOVIES_DATA = {
       "likeCount": 5946
     },
     {
+      "videoId": "-sB12gk9ESA",
+      "title": "NOVA: A.I. Revolution",
+      "releaseYear": 2024,
+      "durationMin": 54,
+      "lengthSeconds": 3226,
+      "collection": "ai_cinema",
+      "genres": [
+        "Documentary"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "",
+      "channel": "NOVA PBS Official",
+      "channelId": "UCjHz5SVHeMT0AViCYZvsGDA",
+      "uploadDate": "2024-03-27",
+      "embeddable": true,
+      "synopsis": "This PBS NOVA feature documentary explores the breakthroughs and existential perils of modern artificial intelligence, examining how rapidly advancing systems could transform science, society, and human control.",
+      "whyRecommended": "A crisp, expertly produced science documentary with polished broadcast visuals that unpacks both the extraordinary promise and looming risks of contemporary AI.",
+      "aiStatus": "human",
+      "aiReason": "Human-produced PBS NOVA broadcast science documentary uploaded on the official NOVA PBS YouTube channel.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 2590466,
+      "likeCount": 25800,
+      "addedAt": "2026-12-24",
+      "lastChecked": "2026-12-24",
+      "sources": [
+        "youtube.com",
+        "pbs.org"
+      ]
+    },
+    {
       "videoId": "rqqc79XvqC4",
       "title": "Detective Dee: Ghost Soldiers (狄仁杰之幽冥道)",
       "releaseYear": 2018,
@@ -11149,6 +13564,102 @@ window.MOVIES_DATA = {
       "likeCount": 14987,
       "addedAt": "2026-12-23",
       "lastChecked": "2026-12-23",
+      "sources": [
+        "youtube.com",
+        "imdb.com"
+      ]
+    },
+    {
+      "videoId": "vEYQR6wG51w",
+      "title": "Robot Apocalypse",
+      "releaseYear": 2021,
+      "durationMin": 88,
+      "lengthSeconds": 5252,
+      "collection": "ai_cinema",
+      "genres": [
+        "Sci-Fi",
+        "Action"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "",
+      "channel": "Sci-Fi Central",
+      "channelId": "UCOpzwVUNsep7FpN5687XYEA",
+      "uploadDate": "2024-03-23",
+      "embeddable": true,
+      "synopsis": "After a sentient AI hijacks global military weapons systems to wipe out humanity, skilled hacker Tara recruits an underground mercenary team to evade extermination and shut it down.",
+      "whyRecommended": "A fast-paced, popcorn-friendly AI-uprising thriller featuring photogenic lead Katalina Viteri alongside action star Tito Ortiz.",
+      "aiStatus": "human",
+      "aiReason": "Robot Apocalypse is a verified 2021 live-action sci-fi action film licensed from The Asylum starring Tito Ortiz, Katalina Viteri, and DeAngelo Davis.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 105744,
+      "likeCount": 1319,
+      "addedAt": "2026-12-24",
+      "lastChecked": "2026-12-24",
+      "sources": [
+        "youtube.com",
+        "imdb.com"
+      ]
+    },
+    {
+      "videoId": "rG1RoAmT1XQ",
+      "title": "A.I. Robot",
+      "releaseYear": null,
+      "durationMin": 64,
+      "lengthSeconds": 3837,
+      "collection": "ai_cinema",
+      "genres": [
+        "Sci-Fi",
+        "Romance",
+        "Thriller"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "",
+      "channel": "Majestic Movies",
+      "channelId": "UCa-U9IwHcs8_CSf6si6h_3Q",
+      "uploadDate": "2024-02-16",
+      "embeddable": true,
+      "synopsis": "A romantic sci-fi thriller centering on an artificial intelligence robot and its emotionally fraught connection with humanity.",
+      "whyRecommended": "An accessible English-language romantic sci-fi feature that blends sleek futuristic robot themes with intimate human-AI drama.",
+      "aiStatus": "human",
+      "aiReason": "Uploaded by a standard indie movie aggregator channel with no AI-generation disclosure or synthetic-origin signals, indicating a conventional live-action sci-fi romance.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 1258812,
+      "likeCount": 8258,
+      "addedAt": "2026-12-24",
+      "lastChecked": "2026-12-24",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "g2sMRwPfb54",
+      "title": "A.rtificial I.mmortality",
+      "releaseYear": 2021,
+      "durationMin": 74,
+      "lengthSeconds": 4420,
+      "collection": "ai_cinema",
+      "genres": [
+        "Documentary",
+        "Sci-Fi"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "Ann Shin",
+      "channel": "Real Stories",
+      "channelId": "UCu4XcDBdnZkV6-5z2f16M0g",
+      "uploadDate": "2024-01-14",
+      "embeddable": true,
+      "synopsis": "Filmmaker Ann Shin explores the frontiers of artificial intelligence and biotechnology alongside scientists and visionaries envisioning a post-biological world where humans and AI merge. Examining digital clones and robotics, the film asks whether AI immortality will be humanity's triumph or its end.",
+      "whyRecommended": "A visually polished, absorbing feature documentary by Ann Shin that brings cutting-edge AI immortality research and big existential questions vividly to life.",
+      "aiStatus": "human",
+      "aiReason": "Real 2021 human-made feature documentary directed by filmmaker Ann Shin and distributed on the Real Stories channel.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 16120,
+      "likeCount": 280,
+      "addedAt": "2026-12-24",
+      "lastChecked": "2026-12-24",
       "sources": [
         "youtube.com",
         "imdb.com"
@@ -11222,6 +13733,39 @@ window.MOVIES_DATA = {
       ]
     },
     {
+      "videoId": "lLslT37MN3E",
+      "title": "Amelia 2.0",
+      "releaseYear": 2017,
+      "durationMin": 89,
+      "lengthSeconds": 5367,
+      "collection": "ai_cinema",
+      "genres": [
+        "Sci-Fi",
+        "Drama",
+        "Romance"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "Adam Orton",
+      "channel": "Cinéma Cinémas",
+      "channelId": "UCQIrvVPHrt2cN14ktGA2Snw",
+      "uploadDate": "2023-11-14",
+      "embeddable": true,
+      "synopsis": "After a desperate husband consents to have his dying wife's consciousness downloaded into an experimental robotic replica, the newly awakened android Amelia 2.0 confronts political controversy, emotional turmoil, and a fight for her right to exist.",
+      "whyRecommended": "An emotionally resonant, polished indie sci-fi drama anchored by an appealing cast including Kate Vernon and Ed Begley Jr. exploring love and machine personhood.",
+      "aiStatus": "human",
+      "aiReason": "Verified live-action American independent sci-fi feature film (2017) directed by Adam Orton with credited human cast.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 1300491,
+      "likeCount": 10000,
+      "addedAt": "2026-12-24",
+      "lastChecked": "2026-12-24",
+      "sources": [
+        "youtube.com",
+        "imdb.com"
+      ]
+    },
+    {
       "videoId": "6-wPmaIEoeQ",
       "title": "唐门：美人江湖 (Beauty of Tang Men)",
       "releaseYear": 2021,
@@ -11287,6 +13831,70 @@ window.MOVIES_DATA = {
         "youtube.com",
         "mydramalist.com",
         "filmaffinity.com"
+      ]
+    },
+    {
+      "videoId": "P7vkaR6gdMI",
+      "title": "Artificial Immortality",
+      "releaseYear": 2021,
+      "durationMin": 74,
+      "lengthSeconds": 4437,
+      "collection": "ai_cinema",
+      "genres": [
+        "Documentary"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "Ann Shin",
+      "channel": "Best Documentary",
+      "channelId": "UCmOCpBKeoBPp-HwarhIBA2g",
+      "uploadDate": "2023-08-30",
+      "embeddable": true,
+      "synopsis": "This feature documentary investigates cutting-edge breakthroughs in artificial intelligence, robotics, and biotechnology aimed at creating digital clones of the human mind. Through interviews with leading scientists and thinkers, it asks whether consciousness can be replicated and what immortality would mean for humanity.",
+      "whyRecommended": "A polished, thought-provoking documentary with cinematic visuals that tackles mind uploading and AI immortality with real-world scientific depth.",
+      "aiStatus": "human",
+      "aiReason": "Real human-made 2021 feature documentary directed by Ann Shin exploring artificial intelligence and digital mind replication, with no synthetic disclosure.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 249777,
+      "likeCount": 3712,
+      "addedAt": "2026-12-24",
+      "lastChecked": "2026-12-24",
+      "sources": [
+        "youtube.com",
+        "imdb.com"
+      ]
+    },
+    {
+      "videoId": "07uZfiI9gKg",
+      "title": "Judge Dredd",
+      "releaseYear": 1995,
+      "durationMin": 76,
+      "lengthSeconds": 4568,
+      "collection": "english_classic",
+      "genres": [
+        "Sci-Fi",
+        "Action",
+        "Thriller"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "Danny Cannon",
+      "channel": "Blockbuster English Movies",
+      "channelId": "UCq71uPvIx7A96590hKagGbg",
+      "uploadDate": "2023-08-10",
+      "embeddable": true,
+      "synopsis": "In a crime-ridden dystopian metropolis, uncompromising street lawman Judge Joseph Dredd must clear his name after being framed for murder. Battling corruption and futuristic threats across Mega-City One, he fights to restore justice.",
+      "whyRecommended": "Headlined by charismatic action star Sylvester Stallone alongside glamorous co-star Diane Lane, this lavish 1990s sci-fi blockbuster delivers polished dystopian spectacle.",
+      "aiStatus": "human",
+      "aiReason": "Verified 1995 human-made Hollywood studio sci-fi action film starring Sylvester Stallone, uploaded in English under an alternate localized title.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 6381071,
+      "likeCount": 32810,
+      "addedAt": "2026-12-24",
+      "lastChecked": "2026-12-24",
+      "sources": [
+        "youtube.com",
+        "imdb.com"
       ]
     },
     {
@@ -11483,6 +14091,40 @@ window.MOVIES_DATA = {
       ]
     },
     {
+      "videoId": "EbYitYaNdfY",
+      "title": "Almost Human (机械画皮)",
+      "releaseYear": 2020,
+      "durationMin": 92,
+      "lengthSeconds": 5502,
+      "collection": "ai_cinema",
+      "genres": [
+        "Sci-Fi",
+        "Thriller",
+        "Mystery"
+      ],
+      "language": "Mandarin",
+      "subtitles": "English subs",
+      "director": "Zhang Nan",
+      "channel": "爱奇艺大电影 iQIYI MOVIE THEATER - Get the iQIYI APP",
+      "channelId": "UCZ8ZJNzzIiDQFuGxdGTyWcQ",
+      "uploadDate": "2023-04-08",
+      "embeddable": true,
+      "synopsis": "A brilliant but twisted scientist creates an advanced humanoid AI robot that unexpectedly develops self-awareness. Using high-tech skin-grafting, the android steals the appearance of a young woman to infiltrate her boyfriend's life while a string of mysterious murders draws police scrutiny.",
+      "whyRecommended": "A sleek modern sci-fi twist on the classic Painted Skin legend, showcasing stunning actress Bea Hayden in a captivating dual role alongside handsome lead Duan Bowen.",
+      "aiStatus": "human",
+      "aiReason": "Real 2020 human-made Chinese sci-fi thriller distributed by iQIYI, starring Bea Hayden (Guo Biting) and Duan Bowen.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 925838,
+      "likeCount": 4464,
+      "addedAt": "2026-12-24",
+      "lastChecked": "2026-12-24",
+      "sources": [
+        "youtube.com",
+        "iq.com",
+        "imdb.com"
+      ]
+    },
+    {
       "videoId": "qH4YLZdFvNM",
       "title": "Fist of Fury: Soul (新精武门·武魂)",
       "releaseYear": null,
@@ -11512,6 +14154,37 @@ window.MOVIES_DATA = {
       "sources": [
         "youtube.com",
         "iq.com"
+      ]
+    },
+    {
+      "videoId": "5guiUrgcblM",
+      "title": "The Danger of AI",
+      "releaseYear": 2020,
+      "durationMin": 52,
+      "lengthSeconds": 3121,
+      "collection": "ai_cinema",
+      "genres": [
+        "Documentary"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "Peter Gombos",
+      "channel": "Moconomy",
+      "channelId": "UCoOHTipX1_cNiC9seIPfUXA",
+      "uploadDate": "2023-02-22",
+      "embeddable": true,
+      "synopsis": "Examining a century of political polling, this documentary investigates Polly, an artificial intelligence system designed to predict public opinion by analyzing social media sentiment. It explores how machine learning is disrupting election forecasting and the risks of algorithmic influence over democracy.",
+      "whyRecommended": "A timely, well-crafted Canadian documentary offering an accessible real-world look at how AI reshapes political prediction and public trust.",
+      "aiStatus": "human",
+      "aiReason": "Verified 2020 human-made Canadian feature documentary (also titled Margin of Error) directed by Peter Gombos.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 813894,
+      "likeCount": 7428,
+      "addedAt": "2026-12-24",
+      "lastChecked": "2026-12-24",
+      "sources": [
+        "youtube.com",
+        "imdb.com"
       ]
     },
     {
@@ -11574,6 +14247,36 @@ window.MOVIES_DATA = {
       "likeCount": 19837,
       "addedAt": "2026-12-22",
       "lastChecked": "2026-12-23",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "PKXO0g2FCXM",
+      "title": "Toward Singularity: Neuroscience Inspiring AI",
+      "releaseYear": null,
+      "durationMin": 66,
+      "lengthSeconds": 3948,
+      "collection": "ai_cinema",
+      "genres": [
+        "Documentary"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "",
+      "channel": "Perfekt",
+      "channelId": "UCQ55C-xqKFe-LdShEjTcjzw",
+      "uploadDate": "2023-01-08",
+      "embeddable": true,
+      "synopsis": "A feature-length science documentary exploring how research into the human brain inspires artificial intelligence systems capable of surpassing human cognition and approaching the technological singularity.",
+      "whyRecommended": "A thoughtful, well-structured independent documentary offering clear visual explanations of brain-inspired AI and the road toward the singularity.",
+      "aiStatus": "human",
+      "aiReason": "Human-produced independent science feature documentary examining neuroscience and artificial intelligence with no synthetic disclosure or AI-generation signals.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 400282,
+      "likeCount": 5241,
+      "addedAt": "2026-12-24",
+      "lastChecked": "2026-12-24",
       "sources": [
         "youtube.com"
       ]
@@ -11866,6 +14569,39 @@ window.MOVIES_DATA = {
       "sources": [
         "youtube.com",
         "rottentomatoes.com"
+      ]
+    },
+    {
+      "videoId": "AdxL9r3Wx_g",
+      "title": "Automata",
+      "releaseYear": 2014,
+      "durationMin": 110,
+      "lengthSeconds": 6607,
+      "collection": "ai_cinema",
+      "genres": [
+        "Sci-Fi",
+        "Thriller",
+        "Mystery"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "Gabe Ibáñez",
+      "channel": "FilmRise Movies",
+      "channelId": "UC8IHAQMuiJdY6ALuhG7iU8Q",
+      "uploadDate": "2021-10-01",
+      "embeddable": true,
+      "synopsis": "In a sunlit dystopian future, an insurance investigator for a robotics corporation uncovers evidence that humanoid machines are violating their core protocols by modifying themselves toward sentience.",
+      "whyRecommended": "Visually striking neo-noir sci-fi anchored by glamorous stars Antonio Banderas and Birgitte Hjort Sørensen in a thoughtful tale of robot sentience and human-AI coexistence.",
+      "aiStatus": "human",
+      "aiReason": "Verified 2014 theatrical live-action sci-fi film directed by Gabe Ibáñez and starring Antonio Banderas, officially distributed by FilmRise.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 777147,
+      "likeCount": 9716,
+      "addedAt": "2026-12-24",
+      "lastChecked": "2026-12-24",
+      "sources": [
+        "youtube.com",
+        "imdb.com"
       ]
     },
     {
@@ -12229,6 +14965,38 @@ window.MOVIES_DATA = {
       ]
     },
     {
+      "videoId": "1BE_QwV87ds",
+      "title": "Alien Omega",
+      "releaseYear": 2020,
+      "durationMin": 84,
+      "lengthSeconds": 5011,
+      "collection": "english_classic",
+      "genres": [
+        "Sci-Fi",
+        "Animation",
+        "Action"
+      ],
+      "language": "English",
+      "subtitles": "English subs",
+      "director": "",
+      "channel": "Darkus Marque",
+      "channelId": "UCuiJOoVOBeRU6lrkuEAjcyQ",
+      "uploadDate": "2020-10-09",
+      "embeddable": true,
+      "synopsis": "Serving as the third installment in an independent animated sci-fi fan-film trilogy following Alien Infinity and Alien Continuum, this feature continues its deep-space survival storyline. Characters navigate lethal extraterrestrial threats across an ambitious feature-length animated narrative.",
+      "whyRecommended": "An ambitious feature-length animated sci-fi fan-film offering sustained atmospheric worldbuilding and dedicated genre craft.",
+      "aiStatus": "human",
+      "aiReason": "Independent 2020 human-made animated sci-fi fan-film created and uploaded by Darkus Marque prior to generative AI video tools.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 5386592,
+      "likeCount": 36079,
+      "addedAt": "2026-12-24",
+      "lastChecked": "2026-12-24",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
       "videoId": "LlpBOBXHr3c",
       "title": "Are We in Love?",
       "releaseYear": 2020,
@@ -12358,6 +15126,98 @@ window.MOVIES_DATA = {
       ]
     },
     {
+      "videoId": "R3YFxF0n8n8",
+      "title": "The History of Artificial Intelligence",
+      "releaseYear": null,
+      "durationMin": 155,
+      "lengthSeconds": 9277,
+      "collection": "ai_cinema",
+      "genres": [
+        "Documentary"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "",
+      "channel": "Futurology — An Optimistic Future",
+      "channelId": "UCa5uMMs0cVg9opJt_Kw3HLA",
+      "uploadDate": "2020-03-26",
+      "embeddable": true,
+      "synopsis": "A feature-length archival documentary compilation tracing the origins of computing-based artificial intelligence through classic broadcasts such as The Thinking Machine, The Machine That Changed The World, and interviews with pioneers Claude Shannon and John McCarthy.",
+      "whyRecommended": "An engrossing, richly curated archival documentary anthology preserving classic television chronicles of the pioneers who invented AI.",
+      "aiStatus": "human",
+      "aiReason": "Compiled from verified human-made archival television documentaries and historical interviews documenting the early history of artificial intelligence.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 1212488,
+      "likeCount": 11500,
+      "addedAt": "2026-12-24",
+      "lastChecked": "2026-12-24",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "WXuK6gekU1Y",
+      "title": "AlphaGo",
+      "releaseYear": 2017,
+      "durationMin": 90,
+      "lengthSeconds": 5428,
+      "collection": "ai_cinema",
+      "genres": [
+        "Documentary"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "Greg Kohs",
+      "channel": "Google DeepMind",
+      "channelId": "",
+      "uploadDate": "2020-03-13",
+      "embeddable": true,
+      "synopsis": "This acclaimed documentary chronicles the historic 2016 Go match in Seoul between Google DeepMind's AI program AlphaGo and 18-time world champion Lee Sedol, exploring machine intelligence and human intuition.",
+      "whyRecommended": "Crisply shot and deeply gripping, this landmark documentary turns a high-stakes human-versus-AI showdown into compelling cinema.",
+      "aiStatus": "human",
+      "aiReason": "Award-winning human-directed feature documentary filmed on location by Greg Kohs and officially released by Google DeepMind.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 38720928,
+      "likeCount": 333999,
+      "addedAt": "2026-12-24",
+      "lastChecked": "2026-12-24",
+      "sources": [
+        "youtube.com",
+        "imdb.com"
+      ]
+    },
+    {
+      "videoId": "5dZ_lvDgevk",
+      "title": "In the Age of AI",
+      "releaseYear": 2019,
+      "durationMin": 114,
+      "lengthSeconds": 6857,
+      "collection": "ai_cinema",
+      "genres": [
+        "Documentary"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "",
+      "channel": "FRONTLINE PBS | Official",
+      "channelId": "UC3ScyryU9Oy9Wse3a8OAmYQ",
+      "uploadDate": "2019-12-02",
+      "embeddable": true,
+      "synopsis": "This feature-length PBS FRONTLINE documentary examines the promise and perils of artificial intelligence and automation, tracing how AI is reshaping global labor, privacy, surveillance, and U.S.–China rivalry.",
+      "whyRecommended": "A sharply produced, authoritative feature documentary offering a sweeping and visually clear examination of how AI is transforming modern society.",
+      "aiStatus": "human",
+      "aiReason": "Human-produced investigative feature documentary created and officially published by PBS FRONTLINE with no AI-generated visual disclosures.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 27226120,
+      "likeCount": 155071,
+      "addedAt": "2026-12-24",
+      "lastChecked": "2026-12-24",
+      "sources": [
+        "youtube.com",
+        "pbs.org"
+      ]
+    },
+    {
       "videoId": "MlqJs7-GRhY",
       "title": "The Iceman",
       "releaseYear": 2012,
@@ -12420,6 +15280,67 @@ window.MOVIES_DATA = {
       "sources": [
         "youtube.com",
         "imdb.com"
+      ]
+    },
+    {
+      "videoId": "BshTP4Jrr48",
+      "title": "Transhumanism and The Singularity",
+      "releaseYear": null,
+      "durationMin": 84,
+      "lengthSeconds": 5038,
+      "collection": "ai_cinema",
+      "genres": [
+        "Documentary",
+        "Sci-Fi"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "",
+      "channel": "Beyond Unlimited Entertainment",
+      "channelId": "UChPCzkzuiv7UiANwp3626XA",
+      "uploadDate": "2017-12-22",
+      "embeddable": true,
+      "synopsis": "A feature-length documentary featuring futurist Ray Kurzweil that explores transhumanism, artificial intelligence, and the coming technological singularity. It examines how accelerating technological progress could transform human biology and the future of civilization.",
+      "whyRecommended": "Offers an engaging, thought-provoking feature documentary exploring Ray Kurzweil's vision of transhumanism and the technological singularity.",
+      "aiStatus": "human",
+      "aiReason": "Uploaded in 2017 as a human-produced documentary featuring real interviews with futurist Ray Kurzweil, predating generative AI video tools.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 11514,
+      "likeCount": 229,
+      "addedAt": "2026-12-24",
+      "lastChecked": "2026-12-24",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "fA8EkBkNmp8",
+      "title": "The Future of Artificial Intelligence Documentary",
+      "releaseYear": 2017,
+      "durationMin": 145,
+      "lengthSeconds": 8682,
+      "collection": "ai_cinema",
+      "genres": [
+        "Documentary"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "",
+      "channel": "Cheri Jimenez",
+      "channelId": "UC617crLLTY3xR2hJgkAnx5A",
+      "uploadDate": "2017-11-09",
+      "embeddable": true,
+      "synopsis": "A 2017 documentary compilation combining broadcast segments from NOVA, ABC TV's The AI Race, and commentary by physicist Dr. Michio Kaku on robotics, DARPA projects, and AI's future impact on work and society.",
+      "whyRecommended": "Provides an archival 2017 broadcast perspective on robotics and artificial intelligence, though packaged as a rough multi-part upload rather than a polished standalone release.",
+      "aiStatus": "human",
+      "aiReason": "Uploaded in 2017 and compiled from human-produced broadcast television documentaries including NOVA and ABC TV segments.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 61,
+      "likeCount": 0,
+      "addedAt": "2026-12-24",
+      "lastChecked": "2026-12-24",
+      "sources": [
+        "youtube.com"
       ]
     },
     {
@@ -12549,6 +15470,36 @@ window.MOVIES_DATA = {
         "youtube.com",
         "wikipedia.org",
         "rottentomatoes.com"
+      ]
+    },
+    {
+      "videoId": "dEGRJlSNppo",
+      "title": "Building Gods",
+      "releaseYear": null,
+      "durationMin": 80,
+      "lengthSeconds": 4823,
+      "collection": "ai_cinema",
+      "genres": [
+        "Documentary"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "Ken Gumbs",
+      "channel": "Documentary Channel",
+      "channelId": "UCNMgcqHP7v_dmJOlOXYcnjA",
+      "uploadDate": "2014-11-09",
+      "embeddable": true,
+      "synopsis": "Filmmaker Ken Gumbs investigates the imminent rise of greater-than-human artificial intelligence and its far-reaching consequences. Featuring interviews with a theologian, philosopher, brain builder, and cyborg, the documentary examines transhumanism, mind-machine mergers, uploading, and artificial superintelligence.",
+      "whyRecommended": "A substantive, thought-provoking feature documentary offering diverse expert perspectives on transhumanism, nanotechnology, and artificial superintelligence.",
+      "aiStatus": "human",
+      "aiReason": "Real human-made feature documentary directed by Ken Gumbs and uploaded in 2014, well before generative AI video tools.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 20444,
+      "likeCount": 169,
+      "addedAt": "2026-12-24",
+      "lastChecked": "2026-12-24",
+      "sources": [
+        "youtube.com"
       ]
     },
     {
@@ -12691,7 +15642,7 @@ window.MOVIES_DATA = {
     }
   ],
 
-  targets: {"ai:asian":100,"ai:other":100,"human:asian":100,"human:other":100},
+  targets: {"ai:asian":100,"ai:other":100,"human:asian":100,"human:other":100,"ai_cinema":100},
 
   rejected: [
     {
@@ -13588,6 +16539,576 @@ window.MOVIES_DATA = {
       "videoId": "X41y8Sb78Ao",
       "reason": "trimmed_low_score",
       "at": "2026-12-23"
+    },
+    {
+      "videoId": "VZQmj6bH5cY",
+      "reason": "duplicate_title_year:monsters of man::2020",
+      "at": "2026-12-24"
+    },
+    {
+      "videoId": "JtqP8AufO64",
+      "reason": "not_a_movie",
+      "at": "2026-12-24"
+    },
+    {
+      "videoId": "aZ5EsdnpLMI",
+      "reason": "not_a_movie",
+      "at": "2026-12-24"
+    },
+    {
+      "videoId": "bcpQkvBCACw",
+      "reason": "not_a_movie",
+      "at": "2026-12-24"
+    },
+    {
+      "videoId": "ACdxsbGVeNE",
+      "reason": "not_a_movie",
+      "at": "2026-12-24"
+    },
+    {
+      "videoId": "wzgkc6Iegx8",
+      "reason": "not_a_movie",
+      "at": "2026-12-24"
+    },
+    {
+      "videoId": "69lmLakvDdE",
+      "reason": "not_a_movie",
+      "at": "2026-12-24"
+    },
+    {
+      "videoId": "KpOcUrPdx-4",
+      "reason": "not_a_movie",
+      "at": "2026-12-24"
+    },
+    {
+      "videoId": "H43e72-2aAs",
+      "reason": "not_a_movie",
+      "at": "2026-12-24"
+    },
+    {
+      "videoId": "HAo5YC_mCjA",
+      "reason": "duplicate_title_year:monsters of man::2020",
+      "at": "2026-12-24"
+    },
+    {
+      "videoId": "5jyGhAbudgw",
+      "reason": "not_a_movie",
+      "at": "2026-12-24"
+    },
+    {
+      "videoId": "5QwpHRu51fw",
+      "reason": "not_a_movie",
+      "at": "2026-12-24"
+    },
+    {
+      "videoId": "UalbOOLyhyw",
+      "reason": "duplicate_title_year:monsters of man::2020",
+      "at": "2026-12-24"
+    },
+    {
+      "videoId": "p7t1Q_p2gZs",
+      "reason": "not_a_movie",
+      "at": "2026-12-24"
+    },
+    {
+      "videoId": "zByfJmcVSM8",
+      "reason": "not_a_movie",
+      "at": "2026-12-24"
+    },
+    {
+      "videoId": "yT6ZnvENm5I",
+      "reason": "not_a_movie",
+      "at": "2026-12-24"
+    },
+    {
+      "videoId": "XXaUd0fGpOs",
+      "reason": "not_a_movie",
+      "at": "2026-12-24"
+    },
+    {
+      "videoId": "zYnftlnsnIM",
+      "reason": "duplicate_title_year:monsters of man::2020",
+      "at": "2026-12-24"
+    },
+    {
+      "videoId": "NWNbAEivyvs",
+      "reason": "not_a_movie",
+      "at": "2026-12-24"
+    },
+    {
+      "videoId": "_p7q9sreDsE",
+      "reason": "duplicate_title_year:the complex lockdown::2020",
+      "at": "2026-12-24"
+    },
+    {
+      "videoId": "AeMgSy94ajk",
+      "reason": "not_a_movie",
+      "at": "2026-12-24"
+    },
+    {
+      "videoId": "ebWFexw51qM",
+      "reason": "not_a_movie",
+      "at": "2026-12-24"
+    },
+    {
+      "videoId": "DRbZyuY8EN8",
+      "reason": "not_a_movie",
+      "at": "2026-12-24"
+    },
+    {
+      "videoId": "iyVXw-SoUrY",
+      "reason": "not_a_movie",
+      "at": "2026-12-24"
+    },
+    {
+      "videoId": "FE7Bu3rjYzU",
+      "reason": "not_a_movie",
+      "at": "2026-12-24"
+    },
+    {
+      "videoId": "hodNRvmc-CA",
+      "reason": "duplicate_title_year:otherlife::2017",
+      "at": "2026-12-24"
+    },
+    {
+      "videoId": "8iWSNwIRazc",
+      "reason": "not_a_movie",
+      "at": "2026-12-24"
+    },
+    {
+      "videoId": "_Z4W6sWDo_4",
+      "reason": "not_a_movie",
+      "at": "2026-12-24"
+    },
+    {
+      "videoId": "BS4y-_KMyF4",
+      "reason": "not_a_movie",
+      "at": "2026-12-24"
+    },
+    {
+      "videoId": "3YZyxnQF1_E",
+      "reason": "not_a_movie",
+      "at": "2026-12-24"
+    },
+    {
+      "videoId": "HE171S3rr1k",
+      "reason": "duplicate_title_year:致命少女姬 朱雀战纪",
+      "at": "2026-12-24"
+    },
+    {
+      "videoId": "C0mAUQr1toU",
+      "reason": "duplicate_title_year:artificial immortality::2021",
+      "at": "2026-12-24"
+    },
+    {
+      "videoId": "xjjkBczuYwM",
+      "reason": "not_a_movie",
+      "at": "2026-12-24"
+    },
+    {
+      "videoId": "z4S6MpErlLw",
+      "reason": "not_a_movie",
+      "at": "2026-12-24"
+    },
+    {
+      "videoId": "NxGfzNEYWqk",
+      "reason": "duplicate_title_year:otherlife::2017",
+      "at": "2026-12-24"
+    },
+    {
+      "videoId": "I6t8L9OTPxw",
+      "reason": "duplicate_title_year:revolt::2017",
+      "at": "2026-12-24"
+    },
+    {
+      "videoId": "F7WFPPDiuus",
+      "reason": "not_a_movie",
+      "at": "2026-12-24"
+    },
+    {
+      "videoId": "S5tFJ_iTcmo",
+      "reason": "not_a_movie",
+      "at": "2026-12-24"
+    },
+    {
+      "videoId": "MN6Tz6YYN2Q",
+      "reason": "duplicate_title_year:amelia 2 0::2017",
+      "at": "2026-12-24"
+    },
+    {
+      "videoId": "93jeBccx4zs",
+      "reason": "duplicate_title_year:life cycle::2022",
+      "at": "2026-12-24"
+    },
+    {
+      "videoId": "L9aCX-sXEHE",
+      "reason": "not_a_movie",
+      "at": "2026-12-24"
+    },
+    {
+      "videoId": "6xsbCe5Gsn0",
+      "reason": "duplicate_title_year:child machine::2022",
+      "at": "2026-12-24"
+    },
+    {
+      "videoId": "NqvtJYU5efs",
+      "reason": "duplicate_title_year:new worlds machine uprising::2026",
+      "at": "2026-12-24"
+    },
+    {
+      "videoId": "7dtjQfxP4jk",
+      "reason": "duplicate_title_year:stormageddon::2015",
+      "at": "2026-12-24"
+    },
+    {
+      "videoId": "yFdRIA42FaM",
+      "reason": "not_a_movie",
+      "at": "2026-12-24"
+    },
+    {
+      "videoId": "ft0jIde-4vo",
+      "reason": "duplicate_title_year:the creation of the humanoids::1962",
+      "at": "2026-12-24"
+    },
+    {
+      "videoId": "VFBFMz8ImAo",
+      "reason": "not_a_movie",
+      "at": "2026-12-24"
+    },
+    {
+      "videoId": "9oEY8Mxlsh4",
+      "reason": "not_a_movie",
+      "at": "2026-12-24"
+    },
+    {
+      "videoId": "MhJP1i-oBZQ",
+      "reason": "not_a_movie",
+      "at": "2026-12-24"
+    },
+    {
+      "videoId": "uk_lZ8L8gpM",
+      "reason": "not_a_movie",
+      "at": "2026-12-24"
+    },
+    {
+      "videoId": "xyvy6jJ8A8A",
+      "reason": "trimmed_low_score",
+      "at": "2026-12-24"
+    },
+    {
+      "videoId": "Stirew5dmGI",
+      "reason": "trimmed_low_score",
+      "at": "2026-12-24"
+    },
+    {
+      "videoId": "DaA8m91PNJo",
+      "reason": "trimmed_low_score",
+      "at": "2026-12-24"
+    },
+    {
+      "videoId": "KYe8cFtkqFw",
+      "reason": "trimmed_low_score",
+      "at": "2026-12-24"
+    },
+    {
+      "videoId": "N3t-g5IIPMM",
+      "reason": "trimmed_low_score",
+      "at": "2026-12-24"
+    },
+    {
+      "videoId": "bOsZSBNZeto",
+      "reason": "trimmed_low_score",
+      "at": "2026-12-24"
+    },
+    {
+      "videoId": "QXyHRO4jTLI",
+      "reason": "trimmed_low_score",
+      "at": "2026-12-24"
+    },
+    {
+      "videoId": "s_SwJAI8LP4",
+      "reason": "trimmed_low_score",
+      "at": "2026-12-24"
+    },
+    {
+      "videoId": "UkzUQqLzhl0",
+      "reason": "trimmed_low_score",
+      "at": "2026-12-24"
+    },
+    {
+      "videoId": "zzMBtmoiolE",
+      "reason": "trimmed_low_score",
+      "at": "2026-12-24"
+    },
+    {
+      "videoId": "NG4UEfI2qes",
+      "reason": "trimmed_low_score",
+      "at": "2026-12-24"
+    },
+    {
+      "videoId": "QRqB4T28fuU",
+      "reason": "trimmed_low_score",
+      "at": "2026-12-24"
+    },
+    {
+      "videoId": "A5vdfsBHKpU",
+      "reason": "trimmed_low_score",
+      "at": "2026-12-24"
+    },
+    {
+      "videoId": "B7RsU9_DTfU",
+      "reason": "trimmed_low_score",
+      "at": "2026-12-24"
+    },
+    {
+      "videoId": "B5aBdHqF0b0",
+      "reason": "trimmed_low_score",
+      "at": "2026-12-24"
+    },
+    {
+      "videoId": "y5BHPVP-Cs8",
+      "reason": "trimmed_low_score",
+      "at": "2026-12-24"
+    },
+    {
+      "videoId": "v9K9EAm0zvs",
+      "reason": "trimmed_low_score",
+      "at": "2026-12-24"
+    },
+    {
+      "videoId": "lfxmhvRHzkI",
+      "reason": "trimmed_low_score",
+      "at": "2026-12-24"
+    },
+    {
+      "videoId": "RNhrBGZZ_Tc",
+      "reason": "trimmed_low_score",
+      "at": "2026-12-24"
+    },
+    {
+      "videoId": "V8QKZ0qgH64",
+      "reason": "trimmed_low_score",
+      "at": "2026-12-24"
+    },
+    {
+      "videoId": "_9uzCpsANQs",
+      "reason": "trimmed_low_score",
+      "at": "2026-12-24"
+    },
+    {
+      "videoId": "hZf6pQbm028",
+      "reason": "trimmed_low_score",
+      "at": "2026-12-24"
+    },
+    {
+      "videoId": "Fh4_r8yKG3k",
+      "reason": "trimmed_low_score",
+      "at": "2026-12-24"
+    },
+    {
+      "videoId": "l-jWsfQitZs",
+      "reason": "trimmed_low_score",
+      "at": "2026-12-24"
+    },
+    {
+      "videoId": "ir_dgW4uw48",
+      "reason": "trimmed_low_score",
+      "at": "2026-12-24"
+    },
+    {
+      "videoId": "XtIEgpIHgR8",
+      "reason": "trimmed_low_score",
+      "at": "2026-12-24"
+    },
+    {
+      "videoId": "TNxdS5cAgKg",
+      "reason": "trimmed_low_score",
+      "at": "2026-12-24"
+    },
+    {
+      "videoId": "gPnFvEn7Fcg",
+      "reason": "trimmed_low_score",
+      "at": "2026-12-24"
+    },
+    {
+      "videoId": "RYn8d5hmKgw",
+      "reason": "not_a_movie",
+      "at": "2026-12-24"
+    },
+    {
+      "videoId": "Cn8HBj8QAbk",
+      "reason": "not_a_movie",
+      "at": "2026-12-24"
+    },
+    {
+      "videoId": "FNZhxTtOL-I",
+      "reason": "not_a_movie",
+      "at": "2026-12-24"
+    },
+    {
+      "videoId": "71yQlCtotTQ",
+      "reason": "not_a_movie",
+      "at": "2026-12-24"
+    },
+    {
+      "videoId": "pfMEat9Kxjs",
+      "reason": "not_a_movie",
+      "at": "2026-12-24"
+    },
+    {
+      "videoId": "Wvylx4ei3Wk",
+      "reason": "not_a_movie",
+      "at": "2026-12-24"
+    },
+    {
+      "videoId": "s1ISnaUQgUE",
+      "reason": "not_a_movie",
+      "at": "2026-12-24"
+    },
+    {
+      "videoId": "l3u_FAv33G0",
+      "reason": "not_a_movie",
+      "at": "2026-12-24"
+    },
+    {
+      "videoId": "4SSxfa3da58",
+      "reason": "not_a_movie",
+      "at": "2026-12-24"
+    },
+    {
+      "videoId": "iTszzrYqyOw",
+      "reason": "not_a_movie",
+      "at": "2026-12-24"
+    },
+    {
+      "videoId": "B9AXBBF0l8Y",
+      "reason": "duplicate_title_year:stormageddon::2015",
+      "at": "2026-12-24"
+    },
+    {
+      "videoId": "An_3yUfufT0",
+      "reason": "not_a_movie",
+      "at": "2026-12-24"
+    },
+    {
+      "videoId": "VeKGe09drwk",
+      "reason": "not_a_movie",
+      "at": "2026-12-24"
+    },
+    {
+      "videoId": "qEQoLE4fjGI",
+      "reason": "not_a_movie",
+      "at": "2026-12-24"
+    },
+    {
+      "videoId": "Uv7LJkAYdM8",
+      "reason": "duplicate_title_year:revolt::2017",
+      "at": "2026-12-24"
+    },
+    {
+      "videoId": "i12xWCXZU1o",
+      "reason": "duplicate_title_year:robot no 8",
+      "at": "2026-12-24"
+    },
+    {
+      "videoId": "5vzuznwpILM",
+      "reason": "not_a_movie",
+      "at": "2026-12-24"
+    },
+    {
+      "videoId": "bseb12g0aaA",
+      "reason": "not_a_movie",
+      "at": "2026-12-24"
+    },
+    {
+      "videoId": "f0HN8X6M9IM",
+      "reason": "not_a_movie",
+      "at": "2026-12-24"
+    },
+    {
+      "videoId": "xW2aygZ8HB0",
+      "reason": "trimmed_low_score",
+      "at": "2026-12-24"
+    },
+    {
+      "videoId": "FGOCbjEGKLA",
+      "reason": "trimmed_low_score",
+      "at": "2026-12-24"
+    },
+    {
+      "videoId": "nRFmsk_ruxc",
+      "reason": "trimmed_low_score",
+      "at": "2026-12-24"
+    },
+    {
+      "videoId": "evYbogbs7JY",
+      "reason": "trimmed_low_score",
+      "at": "2026-12-24"
+    },
+    {
+      "videoId": "aUDk0Psd5-s",
+      "reason": "trimmed_low_score",
+      "at": "2026-12-24"
+    },
+    {
+      "videoId": "TtRo6iFtADg",
+      "reason": "trimmed_low_score",
+      "at": "2026-12-24"
+    },
+    {
+      "videoId": "2r_IeSo-eNI",
+      "reason": "trimmed_low_score",
+      "at": "2026-12-24"
+    },
+    {
+      "videoId": "2u3i2fbFTsQ",
+      "reason": "trimmed_low_score",
+      "at": "2026-12-24"
+    },
+    {
+      "videoId": "PD8gGw2G69A",
+      "reason": "trimmed_low_score",
+      "at": "2026-12-24"
+    },
+    {
+      "videoId": "lmN8EQ4GqoA",
+      "reason": "trimmed_low_score",
+      "at": "2026-12-24"
+    },
+    {
+      "videoId": "oOzODYq1i1A",
+      "reason": "trimmed_low_score",
+      "at": "2026-12-24"
+    },
+    {
+      "videoId": "ta0fYcNcUZY",
+      "reason": "trimmed_low_score",
+      "at": "2026-12-24"
+    },
+    {
+      "videoId": "6c_-zDrIhOQ",
+      "reason": "trimmed_low_score",
+      "at": "2026-12-24"
+    },
+    {
+      "videoId": "Rf_pdYVNcYs",
+      "reason": "trimmed_low_score",
+      "at": "2026-12-24"
+    },
+    {
+      "videoId": "ZyZf9o1WecM",
+      "reason": "trimmed_low_score",
+      "at": "2026-12-24"
+    },
+    {
+      "videoId": "i0C0uYHD0Ek",
+      "reason": "trimmed_low_score",
+      "at": "2026-12-24"
+    },
+    {
+      "videoId": "VVy1qR2rs-A",
+      "reason": "trimmed_low_score",
+      "at": "2026-12-24"
     }
   ],
 };

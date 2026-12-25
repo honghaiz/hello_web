@@ -41,7 +41,7 @@ export const DEFAULT_CLASSIFY_BATCH = 15;
 export const MAX_NEW_PER_WEEKLY_RUN = 15;
 export const MAX_REMOVAL_RATIO = 0.25;
 
-export const VALID_COLLECTIONS = ['asian', 'english_classic', 'other'];
+export const VALID_COLLECTIONS = ['asian', 'english_classic', 'ai_cinema', 'other'];
 export const VALID_AI_STATUS = ['human', 'ai_generated', 'unknown'];
 export const VALID_GENRES = [
   'Drama',
@@ -73,6 +73,7 @@ export function parseArgs(argv) {
     targetPerBucket: 100,
     refreshPerBucket: 8,
     maxClassify: 320,
+    onlyBucket: '',
     pruneUnavailable: false,
     addAiMovies: 0,
     minAsianAi: 55,
@@ -104,6 +105,8 @@ export function parseArgs(argv) {
     } else if (arg === '--max-classify' && argv[i + 1]) {
       const n = Number.parseInt(argv[++i], 10);
       if (Number.isFinite(n) && n >= 0 && n <= 1000) opts.maxClassify = n;
+    } else if (arg === '--only-bucket' && argv[i + 1]) {
+      opts.onlyBucket = String(argv[++i]).trim();
     }
     else if (arg === '--verify-limit' && argv[i + 1]) {
       const n = Number.parseInt(argv[++i], 10);
@@ -154,6 +157,7 @@ export function createEmptyMoviesData(todayIso = getTodayIso()) {
     collections: [
       { id: 'asian', label: 'Asian Cinema' },
       { id: 'english_classic', label: 'English Classics' },
+      { id: 'ai_cinema', label: 'AI Cinema' },
       { id: 'other', label: 'Other' },
     ],
     genres: [...VALID_GENRES],
@@ -222,6 +226,7 @@ export function serializeMoviesFile(data, headerComment = DEFAULT_MOVIES_HEADER)
 export function normalizeCollection(col, fallback = 'english_classic') {
   const s = String(col || '').trim().toLowerCase();
   if (VALID_COLLECTIONS.includes(s)) return s;
+  if (/ai_cinema|ai cinema|superintelligence|singularity/.test(s)) return 'ai_cinema';
   if (/asian|korean|chinese|mandarin|cantonese|taiwan|hong kong|japanese|thai|martial|wuxia|xianxia|hokkien/.test(s)) return 'asian';
   if (/english|classic/.test(s)) return 'english_classic';
   if (/other|international|foreign|world|european|latin|french|spanish|italian|german|russian|urdu|hindi|arabic/.test(s)) return 'other';
@@ -438,10 +443,11 @@ For every videoId in the input, decide:
    - false for podcasts, livestreams, interviews, commentary-only talks, video essays, movie recaps, reaction videos, lectures, gameplay walkthroughs, music/ambient streams, or non-fiction tutorials.
 2. Clean metadata:
    - Strip clickbait noise and hashtag spam from title (e.g. remove "FULL MOVIE | FREE | 4K | ENG SUB | #AI短剧"). For Asian titles (Chinese/Korean/Japanese), keep a clean concise title (with English title if provided or brief clean original title).
-   - collection: ALWAYS classify by cultural/language region regardless of whether aiStatus is "human" or "ai_generated":
-     * "asian" for Asian-language or Asian-cinema films (Chinese/Mandarin/Cantonese, Taiwanese, Hong Kong, Korean, Japanese, Southeast Asian, etc.).
-     * "english_classic" for English-language movies (classic, indie, vault, or English-language AI-generated films).
-     * "other" ONLY for non-Asian AND non-English movies (e.g., European, Latin American, Middle Eastern, South Asian/Urdu, Italian, French, Spanish, etc. — whether Human-Made or AI-Generated).
+   - collection: ALWAYS classify by topic/region regardless of whether aiStatus is "human" or "ai_generated":
+     * "ai_cinema" for ANY movie (narrative sci-fi/thriller/drama/anime OR feature documentary) whose central topic/theme is future AI, artificial intelligence, superintelligence, AGI, technological singularity, sentient machines/androids, or human-AI conflict/coexistence — whether Human-Made or AI-Generated, and regardless of language/region.
+     * "asian" for Asian-language or Asian-cinema films (Chinese/Mandarin/Cantonese, Taiwanese, Hong Kong, Korean, Japanese, Southeast Asian, etc.) that are NOT primarily about future AI/superintelligence.
+     * "english_classic" for English-language movies (classic, indie, vault, or English-language AI-generated films) that are NOT primarily about future AI/superintelligence.
+     * "other" ONLY for non-Asian AND non-English movies (e.g., European, Latin American, Middle Eastern, South Asian/Urdu, Italian, French, Spanish, etc. — whether Human-Made or AI-Generated) that are NOT primarily about future AI/superintelligence.
    - Visual appeal preference: when writing "whyRecommended", note appealing lead casts/characters ("beautiful and handsome" leads, glamorous stars, or striking visual styling) when applicable, and favor visually polished narrative films over gritty low-effort uploads.
    - genres: 1–3 from ${JSON.stringify(VALID_GENRES)}.
    - language & subtitles (e.g., "Mandarin", "Cantonese", "Korean", "Japanese", "English"; subtitles like "Chinese subs", "English subs", "Native English", or "Unverified"), releaseYear (integer or null), director (string or "" if unknown), synopsis (1–2 sentences), whyRecommended (1 sentence), sources (real domains).
@@ -680,7 +686,7 @@ export function prependMoviesChangelog(existingMd, dateIso, summary) {
   if (summary.bucketCounts) {
     const bc = summary.bucketCounts;
     lines.push(
-      `- **Mix:** AI Asian ${bc['ai:asian'] || 0}, AI other ${bc['ai:other'] || 0}, Human Asian ${bc['human:asian'] || 0}, Human other ${bc['human:other'] || 0} (total ${summary.totalCount}).`
+      `- **Mix:** AI Asian ${bc['ai:asian'] || 0}, AI other ${bc['ai:other'] || 0}, Human Asian ${bc['human:asian'] || 0}, Human other ${bc['human:other'] || 0}, AI Cinema ${bc['ai_cinema'] || 0} (total ${summary.totalCount}).`
     );
   }
   if (summary.trimmed && summary.trimmed.length) {
@@ -728,11 +734,12 @@ export function prependMoviesChangelog(existingMd, dateIso, summary) {
 
 // -------------------- Popularity & Bucket Quotas --------------------
 
-export const BUCKET_KEYS = ['ai:asian', 'ai:other', 'human:asian', 'human:other'];
+export const BUCKET_KEYS = ['ai:asian', 'ai:other', 'human:asian', 'human:other', 'ai_cinema'];
 export const RECENCY_WEIGHT = 0.4;
 export const RECENCY_WINDOW_DAYS = 730;
 
 export function bucketOf(m) {
+  if (m.collection === 'ai_cinema') return 'ai_cinema';
   const ai = m.aiStatus === 'ai_generated' ? 'ai' : 'human';
   const region = m.collection === 'asian' ? 'asian' : 'other';
   return `${ai}:${region}`;
@@ -783,12 +790,52 @@ export function trimBucketsToTargets(movies, targets, todayIso) {
 }
 
 export function guessCandidateBucket(v) {
+  if (v.defaultCollection === 'ai_cinema') return 'ai_cinema';
   const ai =
     v.youtubeSyntheticDisclosure ||
     v.keywordAiSignal?.signal === 'ai_generated' ||
     v.defaultAiHint === 'ai_generated';
   return `${ai ? 'ai' : 'human'}:${v.defaultCollection === 'asian' ? 'asian' : 'other'}`;
 }
+
+export const AI_CINEMA_QUERIES = [
+  // Topic: Future AI, superintelligence, AGI, singularity, sentient machines (Human-Made & AI-Generated)
+  { query: 'artificial intelligence sci fi full movie', defaultCollection: 'ai_cinema', defaultAiHint: 'human', defaultLanguage: 'English' },
+  { query: 'AI robot future sci fi full movie', defaultCollection: 'ai_cinema', defaultAiHint: 'human', defaultLanguage: 'English' },
+  { query: 'superintelligence artificial intelligence full movie', defaultCollection: 'ai_cinema', defaultAiHint: 'human', defaultLanguage: 'English' },
+  { query: 'singularity artificial intelligence full movie', defaultCollection: 'ai_cinema', defaultAiHint: 'human', defaultLanguage: 'English' },
+  { query: 'android sentient AI sci fi full movie', defaultCollection: 'ai_cinema', defaultAiHint: 'human', defaultLanguage: 'English' },
+  { query: 'rogue AI sci fi thriller full movie', defaultCollection: 'ai_cinema', defaultAiHint: 'human', defaultLanguage: 'English' },
+  { query: 'humanoid robot sci fi full movie', defaultCollection: 'ai_cinema', defaultAiHint: 'human', defaultLanguage: 'English' },
+  { query: 'AI takeover future dystopia full movie', defaultCollection: 'ai_cinema', defaultAiHint: 'human', defaultLanguage: 'English' },
+  { query: 'robot uprising sci fi full movie', defaultCollection: 'ai_cinema', defaultAiHint: 'human', defaultLanguage: 'English' },
+  { query: 'cyberpunk AI consciousness full movie', defaultCollection: 'ai_cinema', defaultAiHint: 'human', defaultLanguage: 'English' },
+  { query: 'artificial intelligence thriller full movie free', defaultCollection: 'ai_cinema', defaultAiHint: 'human', defaultLanguage: 'English' },
+  { query: 'artificial intelligence documentary full', defaultCollection: 'ai_cinema', defaultAiHint: 'human', defaultLanguage: 'English' },
+  { query: 'superintelligence AGI documentary full', defaultCollection: 'ai_cinema', defaultAiHint: 'human', defaultLanguage: 'English' },
+  { query: 'future of artificial intelligence documentary full movie', defaultCollection: 'ai_cinema', defaultAiHint: 'human', defaultLanguage: 'English' },
+  { query: 'technological singularity documentary full', defaultCollection: 'ai_cinema', defaultAiHint: 'human', defaultLanguage: 'English' },
+  { query: 'AI consciousness future humanity documentary', defaultCollection: 'ai_cinema', defaultAiHint: 'human', defaultLanguage: 'English' },
+  { query: 'transhumanism future AI full documentary', defaultCollection: 'ai_cinema', defaultAiHint: 'human', defaultLanguage: 'English' },
+  { query: 'Full AI Sci-Fi Movie artificial intelligence OR robot OR singularity', defaultCollection: 'ai_cinema', defaultAiHint: 'ai_generated', defaultLanguage: 'English' },
+  { query: 'Full AI Movie future superintelligence OR cyberpunk', defaultCollection: 'ai_cinema', defaultAiHint: 'ai_generated', defaultLanguage: 'English' },
+  { query: '人工智能 科幻电影 完整版', defaultCollection: 'ai_cinema', defaultAiHint: 'human', defaultLanguage: 'Mandarin' },
+  { query: '机器人 未来 科幻电影 完整版', defaultCollection: 'ai_cinema', defaultAiHint: 'human', defaultLanguage: 'Mandarin' },
+  { query: 'AI科幻 人工智能 未来 电影 完整版', defaultCollection: 'ai_cinema', defaultAiHint: 'ai_generated', defaultLanguage: 'Mandarin' },
+  { query: 'sci fi movie about artificial intelligence full length', defaultCollection: 'ai_cinema', defaultAiHint: 'human', defaultLanguage: 'English' },
+  { query: 'autonomous AI machine sci fi full movie', defaultCollection: 'ai_cinema', defaultAiHint: 'human', defaultLanguage: 'English' },
+  { query: 'virtual reality AI simulation sci fi full movie', defaultCollection: 'ai_cinema', defaultAiHint: 'human', defaultLanguage: 'English' },
+  { query: 'cyborg android future sci fi full movie free', defaultCollection: 'ai_cinema', defaultAiHint: 'human', defaultLanguage: 'English' },
+  { query: 'artificial general intelligence documentary full', defaultCollection: 'ai_cinema', defaultAiHint: 'human', defaultLanguage: 'English' },
+  { query: 'do you trust this computer AI documentary full', defaultCollection: 'ai_cinema', defaultAiHint: 'human', defaultLanguage: 'English' },
+  { query: 'future of robots and AI documentary full length', defaultCollection: 'ai_cinema', defaultAiHint: 'human', defaultLanguage: 'English' },
+  { query: 'machine intelligence sci fi full movie', defaultCollection: 'ai_cinema', defaultAiHint: 'human', defaultLanguage: 'English' },
+  { query: 'AI apocalypse sci fi full movie', defaultCollection: 'ai_cinema', defaultAiHint: 'human', defaultLanguage: 'English' },
+  { query: 'futuristic AI drama sci fi full movie', defaultCollection: 'ai_cinema', defaultAiHint: 'human', defaultLanguage: 'English' },
+  { query: 'AI anime sci fi full movie', defaultCollection: 'ai_cinema', defaultAiHint: 'human', defaultLanguage: 'Japanese' },
+  { query: '인공지능 로봇 SF 영화 풀버전', defaultCollection: 'ai_cinema', defaultAiHint: 'human', defaultLanguage: 'Korean' },
+  { query: 'Full AI Movie singularity OR superintelligence OR sentient AI', defaultCollection: 'ai_cinema', defaultAiHint: 'ai_generated', defaultLanguage: 'English' },
+];
 
 export const REBALANCE_QUERIES = [
   // AI-generated, Asian (Chinese, Korean, Japanese — favoring polished/glamorous romance, fantasy, wuxia)
@@ -1037,9 +1084,11 @@ export async function main(argv = process.argv.slice(2), overrides = {}) {
     }
     console.log(`Rebalance counts=${JSON.stringify(counts)} deficits=${JSON.stringify(deficits)}`);
 
+    const activeBuckets =
+      opts.onlyBucket && BUCKET_KEYS.includes(opts.onlyBucket) ? [opts.onlyBucket] : BUCKET_KEYS;
     const seen = new Set([...existingIds, ...removedIds, ...rejectedIds]);
     const pool = [];
-    if (fs.existsSync(channelsPath)) {
+    if (!opts.onlyBucket && fs.existsSync(channelsPath)) {
       const registry = JSON.parse(fs.readFileSync(channelsPath, 'utf8'));
       const feeds = await mapWithConcurrency(registry.channels || [], 5, (ch) => fetchChannelFeed(ch), 100);
       for (const feed of feeds) {
@@ -1051,8 +1100,12 @@ export async function main(argv = process.argv.slice(2), overrides = {}) {
         }
       }
     }
+    const allQueries = [...REBALANCE_QUERIES, ...AI_CINEMA_QUERIES];
+    const queriesToRun = opts.onlyBucket
+      ? allQueries.filter((q) => guessCandidateBucket(q) === opts.onlyBucket)
+      : allQueries;
     const searchResults = await mapWithConcurrency(
-      REBALANCE_QUERIES,
+      queriesToRun,
       1,
       (q) => searchYouTubeLongVideos(q.query, q),
       250
@@ -1080,9 +1133,9 @@ export async function main(argv = process.argv.slice(2), overrides = {}) {
       rawByBucket[guessCandidateBucket(c)].push(c);
     }
     const toVerify = [];
-    for (const k of BUCKET_KEYS) {
+    for (const k of activeBuckets) {
       rawByBucket[k].sort((a, b) => (b.viewCount || b.views || 0) - (a.viewCount || a.views || 0));
-      const budget = deficits[k] > 0 ? Math.ceil(deficits[k] * 1.6) + 5 : opts.refreshPerBucket;
+      const budget = deficits[k] > 0 ? Math.ceil(deficits[k] * 1.8) + 10 : opts.refreshPerBucket;
       const cap = Math.max(budget * 2, 16);
       toVerify.push(...rawByBucket[k].slice(0, cap));
     }
@@ -1098,12 +1151,16 @@ export async function main(argv = process.argv.slice(2), overrides = {}) {
     for (const v of verified) {
       v.prelimScore = popularityScore(v, todayIso);
       const k = guessCandidateBucket(v);
-      if (v.prelimScore > minScore[k]) perBucket[k].push(v);
+      if (activeBuckets.includes(k) && v.prelimScore > minScore[k]) perBucket[k].push(v);
     }
     const selectedByBucket = {};
     for (const k of BUCKET_KEYS) {
+      if (!activeBuckets.includes(k)) {
+        selectedByBucket[k] = [];
+        continue;
+      }
       perBucket[k].sort((a, b) => b.prelimScore - a.prelimScore);
-      const budget = deficits[k] > 0 ? Math.ceil(deficits[k] * 1.6) + 5 : opts.refreshPerBucket;
+      const budget = deficits[k] > 0 ? Math.ceil(deficits[k] * 1.8) + 10 : opts.refreshPerBucket;
       selectedByBucket[k] = perBucket[k].slice(0, budget);
     }
     const toClassify = [];
@@ -1358,7 +1415,7 @@ export async function main(argv = process.argv.slice(2), overrides = {}) {
   const passedRssRaw = verifiedRssAll.filter((v) => v.passesDurationGate);
   // Balance RSS pool by collection (prioritizing newest uploads in each collection)
   // so classification sees all collections instead of stalling if one channel publishes daily.
-  const byCol = { other: [], asian: [], english_classic: [] };
+  const byCol = { ai_cinema: [], other: [], asian: [], english_classic: [] };
   for (const v of passedRssRaw) {
     const col = normalizeCollection(v.defaultCollection);
     byCol[col].push(v);
@@ -1367,13 +1424,13 @@ export async function main(argv = process.argv.slice(2), overrides = {}) {
     arr.sort((a, b) => (b.uploadDate || '').localeCompare(a.uploadDate || ''));
   }
   const perColCap = opts.seed
-    ? { other: 100, asian: 200, english_classic: 200 }
-    : { other: 20, asian: 25, english_classic: 25 };
+    ? { ai_cinema: 100, other: 100, asian: 200, english_classic: 200 }
+    : { ai_cinema: 20, other: 20, asian: 25, english_classic: 25 };
   const passedRss = [];
   let idx = 0;
   while (true) {
     let addedAny = false;
-    for (const col of ['other', 'asian', 'english_classic']) {
+    for (const col of ['ai_cinema', 'other', 'asian', 'english_classic']) {
       if (idx < Math.min(byCol[col].length, perColCap[col])) {
         passedRss.push(byCol[col][idx]);
         addedAny = true;
@@ -1514,6 +1571,7 @@ export async function main(argv = process.argv.slice(2), overrides = {}) {
   workingData.lastUpdated = todayIso;
   workingData.maxMovies = opts.maxMovies;
   workingData.minDurationMin = MIN_DURATION_MIN;
+  workingData.collections = createEmptyMoviesData(todayIso).collections;
   aggregate.totalCount = workingData.movies.length;
 
   for (const w of aggregate.warnings) {

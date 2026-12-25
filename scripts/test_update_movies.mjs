@@ -578,7 +578,7 @@ test('serializeMoviesFile round-trips and seeded data/movies.js (if present) mee
       seen.add(m.videoId);
       assert.ok(m.durationMin >= 50, `Expected >= 50m for ${m.title}, got ${m.durationMin}`);
       assert.ok(m.lengthSeconds >= MIN_MOVIE_SECONDS);
-      assert.ok(['asian', 'english_classic', 'other'].includes(m.collection), `Unexpected collection ${m.collection}`);
+      assert.ok(['asian', 'english_classic', 'ai_cinema', 'other'].includes(m.collection), `Unexpected collection ${m.collection}`);
       assert.ok(['human', 'ai_generated', 'unknown'].includes(m.aiStatus), `Unexpected aiStatus ${m.aiStatus}`);
       assert.ok(typeof m.aiReason === 'string' && m.aiReason.length > 0);
     }
@@ -589,6 +589,8 @@ test('bucket quotas: bucketOf, popularityScore recency bias, and trimBucketsToTa
   assert.equal(bucketOf({ aiStatus: 'ai_generated', collection: 'asian' }), 'ai:asian');
   assert.equal(bucketOf({ aiStatus: 'ai_generated', collection: 'english_classic' }), 'ai:other');
   assert.equal(bucketOf({ aiStatus: 'ai_generated', collection: 'other' }), 'ai:other');
+  assert.equal(bucketOf({ aiStatus: 'human', collection: 'ai_cinema' }), 'ai_cinema');
+  assert.equal(bucketOf({ aiStatus: 'ai_generated', collection: 'ai_cinema' }), 'ai_cinema');
   assert.equal(bucketOf({ aiStatus: 'ai_assisted', collection: 'english_classic' }), 'human:other');
   assert.equal(bucketOf({ aiStatus: 'human', collection: 'asian' }), 'human:asian');
 
@@ -604,14 +606,16 @@ test('bucket quotas: bucketOf, popularityScore recency bias, and trimBucketsToTa
     movies.push({ videoId: `h${i}`, aiStatus: 'human', collection: 'asian', likeCount: i * 100, viewCount: i * 1000, uploadDate: '2025-01-01' });
   }
   movies.push({ videoId: 'a1', aiStatus: 'ai_generated', collection: 'other', likeCount: 1, viewCount: 1, uploadDate: '2026-01-01' });
-  const targets = { 'ai:asian': 2, 'ai:other': 2, 'human:asian': 4, 'human:other': 2 };
+  movies.push({ videoId: 't1', aiStatus: 'human', collection: 'ai_cinema', likeCount: 500, viewCount: 5000, uploadDate: '2026-01-01' });
+  const targets = { 'ai:asian': 2, 'ai:other': 2, 'human:asian': 4, 'human:other': 2, ai_cinema: 2 };
   const { kept, trimmed } = trimBucketsToTargets(movies, targets, today);
-  assert.equal(kept.length, 5);
+  assert.equal(kept.length, 6);
   assert.deepEqual(trimmed.map((m) => m.videoId).sort(), ['h0', 'h1']);
-  assert.deepEqual(countBuckets(kept), { 'ai:asian': 0, 'ai:other': 1, 'human:asian': 4, 'human:other': 0 });
+  assert.deepEqual(countBuckets(kept), { 'ai:asian': 0, 'ai:other': 1, 'human:asian': 4, 'human:other': 0, ai_cinema: 1 });
 
   assert.equal(guessCandidateBucket({ defaultAiHint: 'human', defaultCollection: 'asian', keywordAiSignal: { signal: 'ai_generated' } }), 'ai:asian');
   assert.equal(guessCandidateBucket({ defaultAiHint: 'human', defaultCollection: 'english_classic' }), 'human:other');
+  assert.equal(guessCandidateBucket({ defaultAiHint: 'human', defaultCollection: 'ai_cinema' }), 'ai_cinema');
 
   const opts = parseArgs([]);
   assert.equal(opts.rebalance, true);

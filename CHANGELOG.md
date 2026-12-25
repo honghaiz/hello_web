@@ -7,6 +7,16 @@ All notable changes to the hello_web data pages. Newest first.
 ### Stock Market
 - **Daily report (Thursday, Dec 24, 2026 (1:00 PM ET early close)):** Sentiment **Cautiously Bullish** (Medium confidence) | Bullish: ANT, GNRC, DELL | Bearish: MP, AMD, TER
 
+### Movies
+- **Mix:** AI Asian 100, AI other 96, Human Asian 100, Human other 100, AI Cinema 81 (total 477).
+- **Trimmed (lowest likes/views over quota):** 28
+- **Added (106):** The Thinking Game [Human, 84m], AlphaGo [Human, 90m], In the Age of AI [Human, 114m], AI Out of Control? [Human, 89m], The Destructor [Human, 85m], An Alien Prison Ship Crash-Lands on Earth [Human, 96m], Everyone Thought the Planet Was Abandoned [Human, 80m], AM I? [Human, 76m] (+98 more)
+
+### Movies
+- **Mix:** AI Asian 100, AI other 100, Human Asian 100, Human other 100, AI Cinema 86 (total 486).
+- **Trimmed (lowest likes/views over quota):** 17
+- **Added (26):** Quantum 13: Act 01 [AI, 63m], Judge Dredd [Human, 76m], Alien Omega [Human, 84m], The Quiet Hour [Human, 86m], Earth Attack [Human, 90m], Zombie Apocalypse Goes Global [Human, 102m], Survivor Girl Becomes Ultimate Warrior After Earth Falls [Human, 105m], Conquest Day: Battle for Earth [Human, 112m] (+18 more)
+
 ## 2026-12-23
 
 ### Stock Market
