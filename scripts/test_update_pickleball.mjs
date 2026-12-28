@@ -9,6 +9,7 @@ import {
   ORIGIN_LNG,
   extractCoordsFromMapsUrl,
   haversineMiles,
+  enrichDrivingTimes,
   normalizeSetting,
   normalizePriceTier,
   parseCourtCount,
@@ -65,7 +66,7 @@ test('normalizeSetting, normalizePriceTier, parseCourtCount, and parseStartMinut
   assert.equal(parseStartMinutes('10 - 2 p.m.'), 600);
 });
 
-test('parseLocationsHtml and parseCalendarHtml parse cards, strip comments, join court metadata, and exclude Any Day', () => {
+test('parseLocationsHtml and parseCalendarHtml parse cards, strip comments, join court metadata, and exclude Any Day', async () => {
   const sampleLocHtml = `
     <wa-card class="locationTable2">
       <h4 id="BothellTest"><strong>Bothell Landing Park</strong> (Bothell)</h4>
@@ -89,6 +90,18 @@ test('parseLocationsHtml and parseCalendarHtml parse cards, strip comments, join
   assert.equal(courts[0].priceTier, 'Free');
   assert.equal(courts[0].courtCount, 6);
   assert.equal(courts[0].distanceMiles, 0);
+  assert.equal('directionsUrl' in courts[0], false);
+
+  await enrichDrivingTimes(courts, '', {
+    fetchImpl: async () => ({
+      ok: true,
+      async json() {
+        return { durations: [[0, 420]], distances: [[0, 4828]] };
+      },
+    }),
+  });
+  assert.equal(courts[0].driveMinutes, 7);
+  assert.equal(courts[0].driveMiles, 3);
 
   const sampleCalHtml = `
     <div id="accordionMonday">
@@ -124,6 +137,9 @@ test('parseLocationsHtml and parseCalendarHtml parse cards, strip comments, join
   assert.equal(sessions[0].startMinutes, 480);
   assert.equal(sessions[0].courtId, 'BothellTest');
   assert.equal(sessions[0].distanceMiles, 0);
+  assert.equal(sessions[0].driveMinutes, 7);
+  assert.equal(sessions[0].driveMiles, 3);
+  assert.equal('directionsUrl' in sessions[0], false);
   assert.equal(sessions[0].priceTier, 'Free');
   assert.equal(sessions[0].notes, 'All levels welcome');
 

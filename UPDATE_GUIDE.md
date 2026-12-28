@@ -121,7 +121,7 @@ The Wednesday 5:00 PM `launchd` runner [`scripts/run_weekly.sh`](scripts/run_wee
 
 ### Scope & Rules
 - **Sources:** Scrapes `https://www.timeforpickleball.com/Locations.html` (courts) and `https://www.timeforpickleball.com/Calendar.html` (Monday–Sunday drop-in play times; excludes the `Any Day` section).
-- **Distance from 98011:** Extracts coordinates from each court's Google Maps URL (with cached Nominatim fallback in `data/pickleball_geocache.json`) and computes straight-line Haversine miles from ZIP **98011** (Bothell, WA).
+- **Distance from 98011 & driving time from home:** Extracts coordinates from each court's Google Maps URL (with cached Nominatim fallback in `data/pickleball_geocache.json`), computes straight-line Haversine miles from ZIP **98011**, and fetches road-network driving time via OSRM Table API from the gitignored read-only `.home_location.json` config (falling back to ZIP `98011` if absent).
 - **Two tabs:** **Courts Directory** and **Play Times (Mon–Sun)**, sharing Indoor/Outdoor, multi-select Price Range (`Free`, `\$`, `\$\$`, `\$\$\$`, `Other`), Distance from 98011, and Search filters.
 
 ### Commands
@@ -188,7 +188,7 @@ The Wednesday 5:00 PM `launchd` runner [`scripts/run_weekly.sh`](scripts/run_wee
 
 ### Scope & Rules
 - **Sources:** Scrapes `https://www.timeforpickleball.com/Locations.html` (courts) and `https://www.timeforpickleball.com/Calendar.html` (Monday–Sunday drop-in play times; excludes the `Any Day` section).
-- **Distance from 98011:** Extracts coordinates from each court's Google Maps URL (with cached Nominatim fallback in `data/pickleball_geocache.json`) and computes straight-line Haversine miles from ZIP **98011** (Bothell, WA).
+- **Distance from 98011 & driving time from home:** Extracts coordinates from each court's Google Maps URL (with cached Nominatim fallback in `data/pickleball_geocache.json`), computes straight-line Haversine miles from ZIP **98011**, and fetches road-network driving time via OSRM Table API from the gitignored read-only `.home_location.json` config (falling back to ZIP `98011` if absent).
 - **Two tabs:** **Courts Directory** and **Play Times (Mon–Sun)**, sharing Indoor/Outdoor, multi-select Price Range (`Free`, `\$`, `\$\$`, `\$\$\$`, `Other`), Distance from 98011, and Search filters.
 
 ### Commands

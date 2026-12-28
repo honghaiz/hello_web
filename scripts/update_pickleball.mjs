@@ -11,6 +11,7 @@
 
 import fs from 'node:fs';
 import path from 'node:path';
+import crypto from 'node:crypto';
 import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import { getTodayIso } from './lib/agy_client.mjs';
@@ -22,6 +23,25 @@ export const CALENDAR_URL = 'https://www.timeforpickleball.com/Calendar.html';
 export const ORIGIN_ZIP = '98011';
 export const ORIGIN_LAT = 47.7623;
 export const ORIGIN_LNG = -122.2054;
+export const HOME_CONFIG_FILENAME = '.home_location.json';
+export const OSRM_TABLE_BASE = 'https://router.project-osrm.org/table/v1/driving';
+
+export function loadHomeCoords(rootDir = DEFAULT_ROOT) {
+  const cfgPath = path.join(rootDir, HOME_CONFIG_FILENAME);
+  if (fs.existsSync(cfgPath)) {
+    try {
+      const parsed = JSON.parse(fs.readFileSync(cfgPath, 'utf8'));
+      const lat = Number(parsed?.lat);
+      const lng = Number(parsed?.lng);
+      if (Number.isFinite(lat) && Number.isFinite(lng)) {
+        return { lat, lng, fromLocalConfig: true };
+      }
+    } catch {
+      // Ignore malformed local config and fall back to ZIP centroid
+    }
+  }
+  return { lat: ORIGIN_LAT, lng: ORIGIN_LNG, fromLocalConfig: false };
+}
 
 export const DAYS_OF_WEEK = [
   'Monday',
@@ -324,15 +344,31 @@ export function parseLocationsHtml(rawHtml) {
       phone,
       website,
       notes: extraNotes.join(' | '),
+      driveMinutes: null,
+      driveMiles: null,
     });
   }
 
   return courts;
 }
 
+function normCourtKey(str) {
+  return String(str || '')
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, ' ')
+    .trim();
+}
+
 export function parseCalendarHtml(rawHtml, courtsById = new Map()) {
   const html = stripHtmlComments(rawHtml);
   const sessions = [];
+  const courtsByName = new Map();
+  for (const c of courtsById.values()) {
+    if (c && c.name) {
+      const nk = normCourtKey(c.name);
+      if (nk && !courtsByName.has(nk)) courtsByName.set(nk, c);
+    }
+  }
 
   for (let i = 0; i < DAYS_OF_WEEK.length; i += 1) {
     const day = DAYS_OF_WEEK[i];
@@ -396,10 +432,11 @@ export function parseCalendarHtml(rawHtml, courtsById = new Map()) {
       }
       const notes = stripTags(notesHtml);
 
-      // Join with court metadata from Locations.html
+      // Join with court metadata from Locations.html (by ID, then by normalized name)
       const court =
         (courtId && courtsById.get(courtId)) ||
         (courtId && courtsById.get(courtId.toLowerCase())) ||
+        (courtName && courtsByName.get(normCourtKey(courtName))) ||
         null;
 
       if (!courtName && court) courtName = court.name;
@@ -432,6 +469,8 @@ export function parseCalendarHtml(rawHtml, courtsById = new Map()) {
         address: court?.address || '',
         mapsUrl: court?.mapsUrl || '',
         distanceMiles: court?.distanceMiles ?? null,
+        driveMinutes: court?.driveMinutes ?? null,
+        driveMiles: court?.driveMiles ?? null,
         priceTier,
         priceDetail: court?.priceDetail || '',
         notes,
@@ -551,6 +590,107 @@ export async function enrichMissingCoordinates(courts, geocachePath, { skipGeoco
   return { resolvedFromCache, resolvedFromRedirect, resolvedFromNominatim };
 }
 
+export async function enrichDrivingTimes(
+  courts,
+  geocachePath,
+  {
+    skipRouting = false,
+    fetchImpl = fetch,
+    homeLat = ORIGIN_LAT,
+    homeLng = ORIGIN_LNG,
+  } = {}
+) {
+  let cache = {};
+  if (geocachePath && fs.existsSync(geocachePath)) {
+    try {
+      cache = JSON.parse(fs.readFileSync(geocachePath, 'utf8')) || {};
+    } catch {
+      cache = {};
+    }
+  }
+  // Hash origin coordinates so exact home lat/lng are never stored in tracked geocache
+  const originHash = crypto
+    .createHash('sha256')
+    .update(`${homeLat.toFixed(5)},${homeLng.toFixed(5)}`)
+    .digest('hex')
+    .slice(0, 12);
+  const driveBucketKey = `_driving_${originHash}`;
+  // Clean up any older unhashed _driving_lat,lng keys
+  let cacheDirty = false;
+  for (const k of Object.keys(cache)) {
+    if (k.startsWith('_driving_') && k !== driveBucketKey) {
+      delete cache[k];
+      cacheDirty = true;
+    }
+  }
+  const driveCache =
+    cache[driveBucketKey] && typeof cache[driveBucketKey] === 'object' ? cache[driveBucketKey] : {};
+
+  let fromCache = 0;
+  let fromOsrm = 0;
+  const toQuery = [];
+
+  for (const c of courts) {
+    if (c.lat === null || c.lng === null) continue;
+    const destKey = `${Number(c.lat).toFixed(5)},${Number(c.lng).toFixed(5)}`;
+    const hit = driveCache[destKey];
+    if (hit && Number.isFinite(hit.driveMinutes)) {
+      c.driveMinutes = hit.driveMinutes;
+      c.driveMiles = hit.driveMiles ?? null;
+      fromCache += 1;
+    } else if (!skipRouting) {
+      toQuery.push({ court: c, destKey });
+    }
+  }
+
+  const BATCH_SIZE = 75;
+  for (let i = 0; i < toQuery.length; i += BATCH_SIZE) {
+    const chunk = toQuery.slice(i, i + BATCH_SIZE);
+    const coordsStr = [
+      `${homeLng},${homeLat}`,
+      ...chunk.map((item) => `${item.court.lng},${item.court.lat}`),
+    ].join(';');
+    const url = `${OSRM_TABLE_BASE}/${coordsStr}?sources=0&annotations=duration,distance`;
+    try {
+      const res = await fetchImpl(url, {
+        headers: { 'User-Agent': 'hello_web-pickleball-updater/1.0 (local personal app)' },
+      });
+      if (!res.ok) continue;
+      const json = await res.json();
+      const durations = json?.durations?.[0];
+      const distances = json?.distances?.[0];
+      if (!Array.isArray(durations)) continue;
+
+      for (let j = 0; j < chunk.length; j += 1) {
+        const durSec = durations[j + 1];
+        const distMeters = Array.isArray(distances) ? distances[j + 1] : null;
+        if (Number.isFinite(durSec) && durSec >= 0) {
+          const driveMinutes = Math.max(1, Math.round(durSec / 60));
+          const driveMiles =
+            Number.isFinite(distMeters) && distMeters >= 0
+              ? Math.round((distMeters / 1609.344) * 10) / 10
+              : null;
+          chunk[j].court.driveMinutes = driveMinutes;
+          chunk[j].court.driveMiles = driveMiles;
+          driveCache[chunk[j].destKey] = { driveMinutes, driveMiles };
+          fromOsrm += 1;
+          cacheDirty = true;
+        }
+      }
+    } catch {
+      // Ignore transient OSRM network failure; fallback to cached values on next run
+    }
+  }
+
+  if (cacheDirty && geocachePath) {
+    cache[driveBucketKey] = driveCache;
+    fs.mkdirSync(path.dirname(geocachePath), { recursive: true });
+    fs.writeFileSync(geocachePath, `${JSON.stringify(cache, null, 2)}\n`, 'utf8');
+  }
+
+  return { fromCache, fromOsrm };
+}
+
 // -------------------- Changelog & Serialization --------------------
 
 export function serializePickleballJs(payload) {
@@ -629,9 +769,16 @@ export async function main(argv = process.argv.slice(2), overrides = {}) {
 
   const [locHtml, calHtml] = await Promise.all([locRes.text(), calRes.text()]);
 
+  const homeCoords = loadHomeCoords(rootDir);
   const courts = parseLocationsHtml(locHtml);
   const geoStats = await enrichMissingCoordinates(courts, geocachePath, {
     skipGeocode: opts.skipGeocode,
+  });
+  const driveStats = await enrichDrivingTimes(courts, geocachePath, {
+    skipRouting: opts.skipGeocode,
+    fetchImpl,
+    homeLat: homeCoords.lat,
+    homeLng: homeCoords.lng,
   });
 
   // Sort courts by distance from 98011 ascending (nulls last), then name
@@ -663,9 +810,10 @@ export async function main(argv = process.argv.slice(2), overrides = {}) {
   }
 
   const withDistanceCount = courts.filter((c) => c.distanceMiles !== null).length;
+  const withDriveCount = courts.filter((c) => c.driveMinutes !== null).length;
   console.log(
-    `Parsed ${courts.length} courts (${withDistanceCount} with distance from ${ORIGIN_ZIP}; ` +
-      `cache=${geoStats.resolvedFromCache}, redirect=${geoStats.resolvedFromRedirect}, nominatim=${geoStats.resolvedFromNominatim}) ` +
+    `Parsed ${courts.length} courts (${withDistanceCount} with distance from ${ORIGIN_ZIP}, ${withDriveCount} with driving time from home [cache=${driveStats.fromCache}, osrm=${driveStats.fromOsrm}]; ` +
+      `geo cache=${geoStats.resolvedFromCache}, redirect=${geoStats.resolvedFromRedirect}, nominatim=${geoStats.resolvedFromNominatim}) ` +
       `and ${schedule.length} Mon–Sun play-time sessions.`
   );
 

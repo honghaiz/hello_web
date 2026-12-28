@@ -4,7 +4,7 @@
  * Auto-updated weekly (Wednesdays 5:00 PM) via scripts/update_pickleball.mjs.
  */
 window.PICKLEBALL_DATA = {
-  "lastUpdated": "2026-12-25",
+  "lastUpdated": "2026-12-27",
   "originZip": "98011",
   "sources": {
     "locations": "https://www.timeforpickleball.com/Locations.html",
@@ -30,6 +30,8 @@ window.PICKLEBALL_DATA = {
       "phone": "(425) 487-2441",
       "website": "https://www.northshoreseniorcenter.org",
       "notes": "https://www.facebook.com/Northshore-Senior-Center-348956115009/",
+      "driveMinutes": 7,
+      "driveMiles": 2.7,
       "scheduledDays": [
         "Monday",
         "Wednesday",
@@ -57,6 +59,8 @@ window.PICKLEBALL_DATA = {
       "phone": "",
       "website": "https://www.bothellwa.gov/1445/William-Penn-Park",
       "notes": "Bring your own net | No court lights | Water fountain was not functioning in August 2021 | No Bathroom | Off-street parking",
+      "driveMinutes": 10,
+      "driveMiles": 3.7,
       "scheduledDays": []
     },
     {
@@ -78,6 +82,8 @@ window.PICKLEBALL_DATA = {
       "phone": "",
       "website": "https://www.bothellwa.gov/1037/Conifer-View-Park",
       "notes": "One permanent net | No court lights | No water fountain | No Bathroom | Street parking only",
+      "driveMinutes": 11,
+      "driveMiles": 4.2,
       "scheduledDays": []
     },
     {
@@ -99,6 +105,8 @@ window.PICKLEBALL_DATA = {
       "phone": "",
       "website": "https://www.bothellwa.gov/1042/Royal-Oaks-Park",
       "notes": "One permanent net | No court lights | No Bathroom | No water fountain | Street parking only | This court is located in a neighborhood park, right next to houses. Please be considerate of the neighbors if you play there. In particular: Do not play early in the morning Do not play late in the evening Leave all your cuss words at home",
+      "driveMinutes": 10,
+      "driveMiles": 3.8,
       "scheduledDays": []
     },
     {
@@ -120,6 +128,8 @@ window.PICKLEBALL_DATA = {
       "phone": "(425) 485-9797",
       "website": "https://www.seattleymca.org/locations/northshore-ymca",
       "notes": "https://www.facebook.com/NorthshoreYMCA/",
+      "driveMinutes": 9,
+      "driveMiles": 3.9,
       "scheduledDays": []
     },
     {
@@ -141,6 +151,8 @@ window.PICKLEBALL_DATA = {
       "phone": "",
       "website": "https://www.bothellwa.gov/1024/Brickyard-Road-Park",
       "notes": "Pickleball nets are provided | No court lights | No water fountain | No Bathroom | Street parking only",
+      "driveMinutes": 3,
+      "driveMiles": 1.1,
       "scheduledDays": []
     },
     {
@@ -162,6 +174,8 @@ window.PICKLEBALL_DATA = {
       "phone": "(425) 286-6122",
       "website": "http://www.seattleymca.org/locations/northshore-ymca",
       "notes": "https://www.facebook.com/pages/Carol-Edwards-Center/159605117407138",
+      "driveMinutes": 6,
+      "driveMiles": 2.8,
       "scheduledDays": []
     },
     {
@@ -183,6 +197,8 @@ window.PICKLEBALL_DATA = {
       "phone": "",
       "website": "https://www.ci.woodinville.wa.us/facilities/facility/details/woodincreekpark-7",
       "notes": "https://www.facebook.com/pages/Woodin-Creek-Park/214996898711046 | As of July 2024, you have to bring your own pickleball net.",
+      "driveMinutes": 6,
+      "driveMiles": 2.8,
       "scheduledDays": []
     },
     {
@@ -204,6 +220,8 @@ window.PICKLEBALL_DATA = {
       "phone": "(425) 470-6500",
       "website": "https://www.thelodgeatstedward.com/",
       "notes": "The Lodge closed temporarily on October 28 th 2026 and no longer hosts pickleball. | The owners are converting the building into a Nordic spa and expect to reopen in the fall of 2027. Whether pickleball will come back is not known. | Saint Edward State Park itself remains open. | https://www.facebook.com/lodgeatstedwardpark | Hardwood | Since The Lodge is located in a state park, you'll need a Discovery Pass to park your car. There is a pay station at the park where you can buy a pass",
+      "driveMinutes": 14,
+      "driveMiles": 5.3,
       "scheduledDays": []
     },
     {
@@ -225,6 +243,8 @@ window.PICKLEBALL_DATA = {
       "phone": "(425) 487-1090",
       "website": "https://www.woodinvillesportsclub.com/",
       "notes": "https://www.facebook.com/WoodinvilleSportsClub | info@woodinvillesportsclub.com | Asphalt or concrete",
+      "driveMinutes": 9,
+      "driveMiles": 4.3,
       "scheduledDays": []
     },
     {
@@ -246,6 +266,8 @@ window.PICKLEBALL_DATA = {
       "phone": "",
       "website": "https://www.cityoflfp.gov/305/Horizon-View-Park",
       "notes": "https://www.facebook.com/pages/Horizon-View-Park/163068770408420 | No lights | Off-street parking | Two roll-away semi-permanent pickleball nets are available.",
+      "driveMinutes": 18,
+      "driveMiles": 7.7,
       "scheduledDays": []
     },
     {
@@ -267,6 +289,8 @@ window.PICKLEBALL_DATA = {
       "phone": "(425) 587-3350",
       "website": "https://www.kirklandwa.gov/depart/parks/Permits_and_Reservations/Community_Centers.htm",
       "notes": "https://www.facebook.com/pages/North-Kirkland-community-center/207459436044681 | eparks@kirklandwa.gov | Off-street parking",
+      "driveMinutes": 8,
+      "driveMiles": 3.7,
       "scheduledDays": []
     },
     {
@@ -288,6 +312,8 @@ window.PICKLEBALL_DATA = {
       "phone": "(425) 892-9821",
       "website": "https://www.theridge.fun",
       "notes": "https://www.facebook.com/ridgeactivitycenter | No net included - Rental additional | Lighted | Restroom available during business hours | Water available during business hours | Off-street parking",
+      "driveMinutes": 13,
+      "driveMiles": 7,
       "scheduledDays": []
     },
     {
@@ -309,6 +335,8 @@ window.PICKLEBALL_DATA = {
       "phone": "",
       "website": "https://lakeforestpark.ssd412.org/",
       "notes": "There are four roll-away semi-permanent pickleball nets . If you need help with those nets, email info@seattlemetropickleball.com . | This school is part of the Shoreline School District. | The campus and pickleball courts are closed to the general public until 4:30pm every school day. Please be kind and honor Shoreline Schools campus closure. | Note that the Shoreline School District has a different school calendar than the Seattle School District. | Lighted | Four roll-away semi-permanent pickleball nets are available.",
+      "driveMinutes": 18,
+      "driveMiles": 7.5,
       "scheduledDays": []
     },
     {
@@ -330,6 +358,8 @@ window.PICKLEBALL_DATA = {
       "phone": "(425) 658-4046",
       "website": "http://topskirkland.org/",
       "notes": "https://www.facebook.com/Outreach... | Asphalt or concrete | Off-street parking | A group of Redmond Ridge Trilogy residents play at the Eastside Tennis Center on weekday mornings.",
+      "driveMinutes": 10,
+      "driveMiles": 4.1,
       "scheduledDays": []
     },
     {
@@ -351,6 +381,8 @@ window.PICKLEBALL_DATA = {
       "phone": "(425) 827-0132",
       "website": "https://positiveplace.org/clubs/kirkland/",
       "notes": "https://www.facebook.com/KirkBoysGirlsClub | Hardwood | Off-street parking",
+      "driveMinutes": 9,
+      "driveMiles": 4.1,
       "scheduledDays": []
     },
     {
@@ -372,6 +404,8 @@ window.PICKLEBALL_DATA = {
       "phone": "",
       "website": "https://www.kirklandwa.gov/Government/Departments/Parks-and-Community-Services/Find-a-Park/Mark-Twain-Park",
       "notes": "https://www.facebook.com/kirklandparks | eparks@kirklandwa.gov | You will have to bring a pickleball net.",
+      "driveMinutes": 10,
+      "driveMiles": 4.6,
       "scheduledDays": []
     },
     {
@@ -393,6 +427,8 @@ window.PICKLEBALL_DATA = {
       "phone": "(425) 645-2650",
       "website": "https://pickleballkingdom.com/clubs/lynnwood-wa/",
       "notes": "https://www.facebook.com/profile.php?id=61561832656867 | info@pickleballkingdomlynnwood.com | Asphalt or Concrete | Off-street parking",
+      "driveMinutes": 17,
+      "driveMiles": 10.8,
       "scheduledDays": []
     },
     {
@@ -414,6 +450,8 @@ window.PICKLEBALL_DATA = {
       "phone": "",
       "website": "https://www.kirklandwa.gov/Government/Departments/Parks-and-Community-Services/Find-a-Park/Van-Aalst-Park",
       "notes": "https://www.facebook.com/kirklandparks | eparks@kirklandwa.gov | Net provided. | Street Parking.",
+      "driveMinutes": 12,
+      "driveMiles": 6.2,
       "scheduledDays": []
     },
     {
@@ -435,6 +473,8 @@ window.PICKLEBALL_DATA = {
       "phone": "",
       "website": "http://parkstrails.myparksandrecreation.com/Details.aspx?pid=352",
       "notes": "https://www.facebook.com/pages/Cottage-Lake-Park/202900713057678?fref=ts",
+      "driveMinutes": 13,
+      "driveMiles": 6.8,
       "scheduledDays": []
     },
     {
@@ -456,6 +496,8 @@ window.PICKLEBALL_DATA = {
       "phone": "(206) 684-7522",
       "website": "http://www.seattle.gov/parks/find/centers/meadowbrook-community-center",
       "notes": "https://www.facebook.com/Meadowbrook... | Hardwood | Hardwood | Off-street parking next to the community center",
+      "driveMinutes": 24,
+      "driveMiles": 10.1,
       "scheduledDays": [
         "Thursday"
       ]
@@ -479,6 +521,8 @@ window.PICKLEBALL_DATA = {
       "phone": "(206) 801-2600",
       "website": "http://www.shorelinewa.gov/government/departments/parks-recreation-cultural-services/recreation-facilities/spartan-recreation-center",
       "notes": "Hardwood | 3 | The pickleball courts in the Shoreline Spartan Recreation Center's gym are laid out in such a way that there is not enough space behind some of the baselines . This can make it difficult to serve and to return balls that bounce close to the baseline. | If you are going to use three courts, use the ones that are closest to the registration desk as they will have a little extra space behind the baseline closest to a wall. Bring down the curtains in the \"middle\" of the room so you don't have to chase balls through the whole gym. (Thanks to Pax for sharing this information.)",
+      "driveMinutes": 24,
+      "driveMiles": 14.9,
       "scheduledDays": [
         "Monday",
         "Tuesday",
@@ -504,6 +548,8 @@ window.PICKLEBALL_DATA = {
       "phone": "",
       "website": "https://www.kirklandwa.gov/Government/Departments/Parks-and-Community-Services/Find-a-Park/Peter-Kirk-Park",
       "notes": "https://www.facebook.com/kirklandparks | eparks@kirklandwa.gov | Free underground parking is available at the Peter Kirk Municipal Parking Garage .",
+      "driveMinutes": 10,
+      "driveMiles": 5.8,
       "scheduledDays": []
     },
     {
@@ -525,6 +571,8 @@ window.PICKLEBALL_DATA = {
       "phone": "",
       "website": "https://www.redmond.gov/Facilities/Facility/Details/Meadow-Park-41",
       "notes": "No lights | On street parking",
+      "driveMinutes": 13,
+      "driveMiles": 5.6,
       "scheduledDays": []
     },
     {
@@ -546,6 +594,8 @@ window.PICKLEBALL_DATA = {
       "phone": "",
       "website": "https://www.redmond.gov/Facilities/Facility/Details/Municipal-Campus-11",
       "notes": "No lights | On street parking",
+      "driveMinutes": 13,
+      "driveMiles": 5.6,
       "scheduledDays": []
     },
     {
@@ -567,6 +617,8 @@ window.PICKLEBALL_DATA = {
       "phone": "(206) 684-4946",
       "website": "https://www.seattle.gov/parks/find/parks/magnuson-park",
       "notes": "https://www.facebook.com/pages/Warren-G-Magnuson-Park/1940507726216697/ | Asphalt | These are very old tennis courts that probably date back to when this park was a military base. The court surface has numerous cracks and has not been maintained in ages. These courts don't seem to be part of the Seattle Parks and Recreation department official list of tennis courts . | As of mid-June 2018, pickleball players are marking some of those tennis courts for pickleball play. | Use the North Seattle Pickleball Players Facebook group to find other players at this location.",
+      "driveMinutes": 33,
+      "driveMiles": 18.4,
       "scheduledDays": []
     },
     {
@@ -588,6 +640,8 @@ window.PICKLEBALL_DATA = {
       "phone": "(425) 670-5732",
       "website": "https://www.lynnwoodwa.gov/Community/Play-Lynnwood/Parks-Trails-and-Open-Space/South-Lynnwood-Park",
       "notes": "https://www.facebook.com/pages/South Lynnwood Park/536782636408559/ | Two roll-away semi-permanent pickleball nets are available. | Bring your own net if you have one.",
+      "driveMinutes": 21,
+      "driveMiles": 12,
       "scheduledDays": []
     },
     {
@@ -609,6 +663,8 @@ window.PICKLEBALL_DATA = {
       "phone": "",
       "website": "https://www.cityofmillcreek.com/cms/One.aspx?portalId=9100937&pageId=10699327",
       "notes": "Asphalt or concrete | On street parking | You will have to bring a pickleball net. | As of 2022, you can borrow City of Mill Creek nets, paddles and balls from the Mill Creek Family YMCA for FREE. Call (425) 337-0123 for availability and hours.",
+      "driveMinutes": 19,
+      "driveMiles": 9.8,
       "scheduledDays": []
     },
     {
@@ -630,6 +686,8 @@ window.PICKLEBALL_DATA = {
       "phone": "(206) 684-4080, x3",
       "website": "https://www.seattle.gov/parks/reserve/indoor-event-rentals/magnuson-park-event-space-reservations",
       "notes": "https://www.facebook.com/pages/Magnuson Park Hangar 30/1421070217952918// | Court Surface: concrete | Lots of room around the courts but more distance to fetch balls.",
+      "driveMinutes": 31,
+      "driveMiles": 18.1,
       "scheduledDays": []
     },
     {
@@ -651,6 +709,8 @@ window.PICKLEBALL_DATA = {
       "phone": "(206) 801-2600",
       "website": "https://www.shorelinewa.gov/Home/Components/FacilityDirectory/FacilityDirectory/1061/135",
       "notes": "Asphalt or concrete | 1 public tennis court with lines for 2 pickleball courts | Restroom | No lights | Off-street parking | One roll-away semi-permanent pickleball net is available on the courts. | Bring your own net if you have one.",
+      "driveMinutes": 24,
+      "driveMiles": 10.2,
       "scheduledDays": []
     },
     {
@@ -672,6 +732,8 @@ window.PICKLEBALL_DATA = {
       "phone": "",
       "website": "https://www.kirklandwa.gov/Government/Departments/Parks-and-Community-Services/Find-a-Park/Everest-Park",
       "notes": "https://www.facebook.com/pages/Everest-Park/122258877823598 | https://www.facebook.com/kirklandparks | eparks@kirklandwa.gov | Please do not park across the street from the pickleball courts. Park in the Everest Park North Parking Lot instead.",
+      "driveMinutes": 11,
+      "driveMiles": 5.8,
       "scheduledDays": [
         "Monday",
         "Tuesday",
@@ -701,6 +763,8 @@ window.PICKLEBALL_DATA = {
       "phone": "(206) 684-7026",
       "website": "http://www.seattle.gov/parks/find/centers/magnuson-community-center",
       "notes": "https://www.facebook.com/Magnuson-Community-Center-413164202029354/ | Hardwood",
+      "driveMinutes": 30,
+      "driveMiles": 17.9,
       "scheduledDays": [
         "Thursday",
         "Saturday"
@@ -725,6 +789,8 @@ window.PICKLEBALL_DATA = {
       "phone": "",
       "website": "https://www.shorelineschools.org/meridianpark",
       "notes": "Asphalt or concrete | 2 public tennis courts with painted lines for 4 pickleball courts. | There is one roll-away semi-permanent pickleball net . If you need help with this net, email info@seattlemetropickleball.com . | You can also bring your own pickleball net. | No lights | You will have to bring your own portable pickleball nets. | These courts belong to Shoreline Public Schools. On school days, you can use the courts after school, unless there are after-school events. On weekends and other non-school days, the courts are free to use anytime.",
+      "driveMinutes": 23,
+      "driveMiles": 15.4,
       "scheduledDays": []
     },
     {
@@ -746,6 +812,8 @@ window.PICKLEBALL_DATA = {
       "phone": "",
       "website": "https://www.kirklandwa.gov/Government/Departments/Parks-and-Community-Services/Find-a-Park/Feriton-Spur-Park",
       "notes": "https://www.facebook.com/kirklandparks | eparks@kirklandwa.gov | Net provided.",
+      "driveMinutes": 11,
+      "driveMiles": 6.5,
       "scheduledDays": []
     },
     {
@@ -767,6 +835,8 @@ window.PICKLEBALL_DATA = {
       "phone": "",
       "website": "https://www.redmond.gov/1787/Pickleball",
       "notes": "The tennis net serves as the pickleball net | Priority of use is for Lake Washington School District and/or City of Redmond programs. Otherwise, courts are first come first serve.",
+      "driveMinutes": 15,
+      "driveMiles": 6.3,
       "scheduledDays": []
     },
     {
@@ -788,6 +858,8 @@ window.PICKLEBALL_DATA = {
       "phone": "(206) 363-0446",
       "website": "http://www.seattleymca.org/locations/dale-turner-family-ymca",
       "notes": "",
+      "driveMinutes": 23,
+      "driveMiles": 14.9,
       "scheduledDays": []
     },
     {
@@ -809,6 +881,8 @@ window.PICKLEBALL_DATA = {
       "phone": "206-525-6378",
       "website": "https://www.nestseattle.org/",
       "notes": "https://www.facebook.com/NorthEastSeattleTogether/",
+      "driveMinutes": 28,
+      "driveMiles": 11.4,
       "scheduledDays": [
         "Friday"
       ]
@@ -832,6 +906,8 @@ window.PICKLEBALL_DATA = {
       "phone": "",
       "website": "https://www.cityofmillcreek.com/cms/One.aspx?portalId=9100937&pageId=10699327",
       "notes": "Asphalt or concrete | On street parking | The current configuration allows people to play pickleball using the existing tennis net as the pickleball net.",
+      "driveMinutes": 18,
+      "driveMiles": 9.7,
       "scheduledDays": []
     },
     {
@@ -853,6 +929,8 @@ window.PICKLEBALL_DATA = {
       "phone": "",
       "website": "https://www.kirklandwa.gov/Government/Departments/Parks-and-Community-Services/Find-a-Park/Former-Houghton-Park-Ride",
       "notes": "eparks@kirklandwa.gov",
+      "driveMinutes": 11,
+      "driveMiles": 6.3,
       "scheduledDays": []
     },
     {
@@ -874,6 +952,8 @@ window.PICKLEBALL_DATA = {
       "phone": "",
       "website": "",
       "notes": "Concrete | Off-street parking is available. Enter through Ashworth Ave North. | Bring your own pickleball net. | These courts belong to Seattle Public Schools. They are available only outside of school hours when not in use by students. | If you would like to learn the process to follow to add pickleball lines to your Seattle school's tennis courts, please contact the Seattle Metro Pickleball Association",
+      "driveMinutes": 25,
+      "driveMiles": 10.7,
       "scheduledDays": []
     },
     {
@@ -895,6 +975,8 @@ window.PICKLEBALL_DATA = {
       "phone": "(425) 556-2314",
       "website": "https://www.redmond.gov/206/Redmond-Senior-Center",
       "notes": "https://www.facebook.com/RedmondWASeniors/ | Off-street parking",
+      "driveMinutes": 17,
+      "driveMiles": 6.9,
       "scheduledDays": [
         "Monday",
         "Tuesday",
@@ -923,6 +1005,8 @@ window.PICKLEBALL_DATA = {
       "phone": "",
       "website": "https://www.redmond.gov/facilities/facility/details/Reservoir-Park-45",
       "notes": "No lights | As of October 2026, there are no public pickleball nets. Bring your own. | Street parking",
+      "driveMinutes": 15,
+      "driveMiles": 6.4,
       "scheduledDays": []
     },
     {
@@ -944,6 +1028,8 @@ window.PICKLEBALL_DATA = {
       "phone": "",
       "website": "https://www.redmond.gov/Facilities/Facility/Details/Hartman-Park-63",
       "notes": "No lights | One of the two tennis courts has lines for two pickleball courts: one pickleball court on each side of the tennis net. You will have to bring your own portable pickleball net to play on that court. | The other tennis court can be used as one pickleball court. On that court, the tennis net is also used as the pickleball net.",
+      "driveMinutes": 17,
+      "driveMiles": 6.8,
       "scheduledDays": []
     },
     {
@@ -965,6 +1051,8 @@ window.PICKLEBALL_DATA = {
       "phone": "(206) 386-4283",
       "website": "http://www.seattle.gov/parks/find/centers/northgate-community-center",
       "notes": "https://www.facebook.com/Northgate-Community-Center-63872737623/ | Hardwood",
+      "driveMinutes": 27,
+      "driveMiles": 11.1,
       "scheduledDays": [
         "Monday",
         "Wednesday",
@@ -990,6 +1078,8 @@ window.PICKLEBALL_DATA = {
       "phone": "",
       "website": "https://www.redmond.gov/1787/Pickleball",
       "notes": "The tennis net serves as the pickleball net | Priority of use is for Lake Washington School District and/or City of Redmond programs. Otherwise, courts are first come first serve.",
+      "driveMinutes": 14,
+      "driveMiles": 6.9,
       "scheduledDays": []
     },
     {
@@ -1011,6 +1101,8 @@ window.PICKLEBALL_DATA = {
       "phone": "",
       "website": "https://www.redmond.gov/Facilities/Facility/Details/Nike-Park-42",
       "notes": "No lights | On Street Parking",
+      "driveMinutes": 17,
+      "driveMiles": 7.1,
       "scheduledDays": []
     },
     {
@@ -1032,6 +1124,8 @@ window.PICKLEBALL_DATA = {
       "phone": "(206) 684-4075",
       "website": "http://www.seattle.gov/parks/find/parks/maple-leaf-reservoir-park",
       "notes": "https://www.facebook.com/groups/1452... | Public outdoor unfenced pickleball courts. | East-West orientation instead of the recommended North-South orientation. | A pedestrian path passes right behind the West baselines. Beware of collision potential with toddlers, trikes, etc... | On street parking",
+      "driveMinutes": 27,
+      "driveMiles": 11.6,
       "scheduledDays": [
         "Saturday",
         "Sunday"
@@ -1056,6 +1150,8 @@ window.PICKLEBALL_DATA = {
       "phone": "(206) 684-7524",
       "website": "http://www.seattle.gov/parks/find/centers/bitter-lake-community-center",
       "notes": "https://www.facebook.com/Bitter-Lake-Community-Center-218180534886443/ | Hardwood | Off-street parking next to the community center | Most Community Center gyms are designed to host many different sports. As a result, the pickleball court line markings on the gym floors can be quite confusing. If that bothers you, you will be delighted to see that the Bitter Lake Community Center gym pickleball court lines are unambiguously marked.",
+      "driveMinutes": 27,
+      "driveMiles": 11.6,
       "scheduledDays": [
         "Tuesday",
         "Friday",
@@ -1081,6 +1177,8 @@ window.PICKLEBALL_DATA = {
       "phone": "(206) 684-7524",
       "website": "http://www.seattle.gov/parks/find/parks/bitter-lake-playfield",
       "notes": "https://www.facebook.com/pages/Bitter Lake Tennis Courts/938654012992778/ | Concrete | Lighted. The lights were upgraded in January 2023. | Off-street parking next to the community center | Eight roll-away semi-permanent pickleball nets are available on the courts. If you need help with these nets, email info@seattlemetropickleball.com . | You can also bring your own pickleball net.",
+      "driveMinutes": 27,
+      "driveMiles": 11.6,
       "scheduledDays": [
         "Saturday",
         "Sunday"
@@ -1105,6 +1203,8 @@ window.PICKLEBALL_DATA = {
       "phone": "",
       "website": "https://www.redmond.gov/1787/Pickleball",
       "notes": "Off-street parking",
+      "driveMinutes": 16,
+      "driveMiles": 8.4,
       "scheduledDays": []
     },
     {
@@ -1126,6 +1226,8 @@ window.PICKLEBALL_DATA = {
       "phone": "(206) 801-2600",
       "website": "https://www.shorelinewa.gov/Home/Components/FacilityDirectory/FacilityDirectory/32/135",
       "notes": "Asphalt or concrete | 2 public tennis courts with painted lines for 4 pickleball courts. | There are two roll-away semi-permanent pickleball nets . If you need help with those nets, email info@seattlemetropickleball.com . | You can also bring your own pickleball net. | Off-street parking | You will have to bring your own portable pickleball nets.",
+      "driveMinutes": 26,
+      "driveMiles": 15.7,
       "scheduledDays": []
     },
     {
@@ -1147,6 +1249,8 @@ window.PICKLEBALL_DATA = {
       "phone": "",
       "website": "https://www.redmond.gov/Facilities/Facility/Details/Spiritbrook-Park-51",
       "notes": "No lights | On street parking",
+      "driveMinutes": 15,
+      "driveMiles": 8.6,
       "scheduledDays": []
     },
     {
@@ -1168,6 +1272,8 @@ window.PICKLEBALL_DATA = {
       "phone": "(206) 684-7534",
       "website": "http://www.seattle.gov/parks/find/centers/ravenna-eckstein-community-center",
       "notes": "https://www.facebook.com/Ravenna-Eckstein-Community-Center-152847138113639/ | Hardwood | Limited off-street parking next to the community center",
+      "driveMinutes": 27,
+      "driveMiles": 16.5,
       "scheduledDays": [
         "Monday",
         "Wednesday",
@@ -1193,6 +1299,8 @@ window.PICKLEBALL_DATA = {
       "phone": "(206) 801-2600",
       "website": "http://www.shorelinewa.gov/Home/Components/FacilityDirectory/FacilityDirectory/1071/135",
       "notes": "Asphalt or concrete | 2 public tennis court with lines for 6 pickleball courts | Restroom | Water fountain | No lights | Off-street parking | There are 6 tennis courts. The ones on the Southeast have pickleball lines. | You can reserve the courts. This must be done 7+ days ahead of time otherwise it's first-come first-served. | You can check online to see if the courts have been reserved. | There are six roll-away semi-permanent pickleball nets . If you need help with those nets, email info@seattlemetropickleball.com . | You can also bring your own pickleball net.",
+      "driveMinutes": 29,
+      "driveMiles": 17.7,
       "scheduledDays": [
         "Monday",
         "Tuesday",
@@ -1222,6 +1330,8 @@ window.PICKLEBALL_DATA = {
       "phone": "",
       "website": "http://www.seattle.gov/parks/find/parks/laurelhurst-playfield",
       "notes": "https://www.facebook.com/LaurelhurstCC | Asphalt or concrete | A permanent net is provided. | Off street parking at the Laurelhurst Community Center | Renovated summer 2021 .",
+      "driveMinutes": 28,
+      "driveMiles": 16.5,
       "scheduledDays": []
     },
     {
@@ -1243,6 +1353,8 @@ window.PICKLEBALL_DATA = {
       "phone": "",
       "website": "https://www.redmond.gov/Facilities/Facility/Details/Westside-Park-57",
       "notes": "No lights | Off-street parking",
+      "driveMinutes": 17,
+      "driveMiles": 9.2,
       "scheduledDays": []
     },
     {
@@ -1264,6 +1376,8 @@ window.PICKLEBALL_DATA = {
       "phone": "",
       "website": "http://www.edmondswa.gov/visit-a-park-text-15/parks-map/yost-park.html",
       "notes": "https://www.facebook.com/pages/Yost-Park-Edmonds/589030701235593 | 8 pickleball nets are usually available from spring to fall. | In November 2023, the Edmonds Parks department announced that the current nets would stay on the courts through the winter as long as they are safe and playable. New nets will arrive in spring 2024. | 8 a.m. to dusk. | Please don't start before 8 a.m. so as to no disturb the neighbors. | Donald says \"a group of us play there Sundays at 1:30 all year.\" | Patrick says \"Nice weather brings out 'advanced' play on Saturdays with upwards of 20-30 players. Sunday is geared mostly towards 'beginner' or 'recreational' players. Parking on-site is free with additional street parking as needed. These courts have become the go to outdoor courts in the north end.\" | Several groups of players organize games at Yost Park. Some games are organized through private email lists while others are organized through the Edmonds Pickleball Facebook group .",
+      "driveMinutes": 25,
+      "driveMiles": 14.6,
       "scheduledDays": []
     },
     {
@@ -1285,6 +1399,8 @@ window.PICKLEBALL_DATA = {
       "phone": "(206) 684-4075",
       "website": "http://www.seattle.gov/parks/find/parks/green-lake-park",
       "notes": "https://www.facebook.com/pages/Green-Lake-Seattle/135915443108458/ | Asphalt or concrete | Limited off-street parking. | On street parking | There are eight roll-away semi-permanent pickleball nets . Most of those were bought with funds collected from pickleball players by the Seattle Metro Pickleball Association . Support them! | If you need help with the nets, email info@seattlemetropickleball.com . | The painted blue pickleball court lines you can barely see are courtesy of the Seattle Parks and Recreation Department. (#SeattleShines) | Rumor has it that the temporarily taped orange lines that you can clearly see have been installed by gremlins.",
+      "driveMinutes": 27,
+      "driveMiles": 17.8,
       "scheduledDays": [
         "Monday",
         "Tuesday",
@@ -1314,6 +1430,8 @@ window.PICKLEBALL_DATA = {
       "phone": "(425) 337-0123",
       "website": "https://ymca-snoco.org/our-locations/mill-creek-ymca/",
       "notes": "https://www.facebook.com/ymcamillcreek",
+      "driveMinutes": 24,
+      "driveMiles": 13.2,
       "scheduledDays": []
     },
     {
@@ -1335,6 +1453,8 @@ window.PICKLEBALL_DATA = {
       "phone": "",
       "website": "https://www.redmond.gov/Facilities/Facility/Details/Perrigo-Park-66",
       "notes": "Lighted | Mar - Oct until 11 p.m. | Nov - Feb until 10 p.m. | Off Street Parking | One of the three tennis courts has been converted into four dedicated pickleball courts. | Another tennis court can be used as one pickleball court. On that court, the tennis net is also used as the pickleball net. | Nets provided.",
+      "driveMinutes": 20,
+      "driveMiles": 8.8,
       "scheduledDays": [
         "Monday",
         "Tuesday",
@@ -1364,6 +1484,8 @@ window.PICKLEBALL_DATA = {
       "phone": "",
       "website": "http://www.edmondswa.gov/visit-a-park-text-15/parks-map/seaview-park.html",
       "notes": "8 portable nets are on site from March to October. | To ask questions about these courts, visit the Edmonds Pickleball Facebook group .",
+      "driveMinutes": 24,
+      "driveMiles": 13.3,
       "scheduledDays": []
     },
     {
@@ -1385,6 +1507,8 @@ window.PICKLEBALL_DATA = {
       "phone": "(206) 684-0780",
       "website": "http://www.seattle.gov/parks/find/centers/green-lake-community-center",
       "notes": "https://www.facebook.com/GreenLakeCC | Hardwood | If you have trouble seeing the ball, the lights might not be on all the way. Ask the front desk receptionists if they can give you more light.",
+      "driveMinutes": 27,
+      "driveMiles": 17.9,
       "scheduledDays": [
         "Tuesday",
         "Thursday",
@@ -1410,6 +1534,8 @@ window.PICKLEBALL_DATA = {
       "phone": "(206) 523-0846",
       "website": "https://local.churchofjesuschrist.org/en/us/wa/seattle/5701-8th-avenue-northeast",
       "notes": "https://www.facebook.com/groups/seattleindoorpickleball/ | Hardwood | There is a parking lot in back of the church where you can access the gym very easily. | Play session might start with a prayer.",
+      "driveMinutes": 25,
+      "driveMiles": 17.4,
       "scheduledDays": []
     },
     {
@@ -1431,6 +1557,8 @@ window.PICKLEBALL_DATA = {
       "phone": "(425) 771-0229 | (425) 771-0230",
       "website": "https://www.edmondswa.gov/government/departments/parks_and_recreation/frances_anderson_center",
       "notes": "https://www.facebook.com/pages/Frances-Anderson-Center/213815508652175 | Todd.Cort@edmondswa.gov",
+      "driveMinutes": 26,
+      "driveMiles": 15.1,
       "scheduledDays": []
     },
     {
@@ -1452,6 +1580,8 @@ window.PICKLEBALL_DATA = {
       "phone": "(425) 452-7681",
       "website": "https://parks.bellevuewa.gov/community-centers/north-bellevue-community-center/",
       "notes": "https://www.facebook.com/pages/North-Bellevue-Community-Center/111386052251994 | Off Street Parking | Low ceiling makes lobbing difficult",
+      "driveMinutes": 17,
+      "driveMiles": 9.5,
       "scheduledDays": [
         "Monday",
         "Tuesday",
@@ -1479,6 +1609,8 @@ window.PICKLEBALL_DATA = {
       "phone": "",
       "website": "https://bellevuewa.gov/city-government/departments/parks/parks-and-trails/parks/cherry-crest-mini-park",
       "notes": "Street Parking | Use the tennis net as a pickleball net",
+      "driveMinutes": 17,
+      "driveMiles": 10.1,
       "scheduledDays": []
     },
     {
@@ -1500,6 +1632,8 @@ window.PICKLEBALL_DATA = {
       "phone": "",
       "website": "https://bellevuewa.gov/city-government/departments/parks/parks-and-trails/parks/hidden-valley-park",
       "notes": "Off Street Parking. | Two semi-permanent pickleball nets as of mid-July 2023.",
+      "driveMinutes": 16,
+      "driveMiles": 9.6,
       "scheduledDays": []
     },
     {
@@ -1521,6 +1655,8 @@ window.PICKLEBALL_DATA = {
       "phone": "(206) 684-4075",
       "website": "http://www.seattle.gov/parks/find/parks/soundview-playfield",
       "notes": "https://www.facebook.com/pages/Soundview-Playfield/480937885334839/ | Asphalt or concrete | Off-street parking on 15th Ave NW and on NW 90th St. | There are two roll-away semi-permanent pickleball nets available. If you need help with those nets, email info@seattlemetropickleball.com . | You can also bring your own pickleball net.",
+      "driveMinutes": 35,
+      "driveMiles": 14.5,
       "scheduledDays": [
         "Monday",
         "Wednesday",
@@ -1546,6 +1682,8 @@ window.PICKLEBALL_DATA = {
       "phone": "(425) 452-7681",
       "website": "https://parks.bellevuewa.gov/parks-and-trails/parks/hidden-valley-park/",
       "notes": "dlassiter@bellevuewa.gov | A large window affects lighting",
+      "driveMinutes": 16,
+      "driveMiles": 9.8,
       "scheduledDays": [
         "Tuesday",
         "Wednesday",
@@ -1571,6 +1709,8 @@ window.PICKLEBALL_DATA = {
       "phone": "(425) 364-6896",
       "website": "https://www.gorintennis.com/pickleball/pickleball-redmond",
       "notes": "https://www.facebook.com/GorinTennisRedmond | RedmondTennisCenter@GorinTennis.com | Asphalt or concrete | Off-street parking",
+      "driveMinutes": 25,
+      "driveMiles": 11.3,
       "scheduledDays": []
     },
     {
@@ -1592,6 +1732,8 @@ window.PICKLEBALL_DATA = {
       "phone": "(206) 684-4736",
       "website": "http://www.<wbr>seattle.<wbr>gov/<wbr>parks/<wbr>find/<wbr>centers/<wbr>montlake-community-center",
       "notes": "https://www.facebook.com/Montlake-Community-Center-161602093891155/ | Players email list: Mid-town Pickle Ball | Hardwood | Hardwood | Off-street parking next to the community center. Entrance at the intersection of E Calhoun St and 16th Ave E.",
+      "driveMinutes": 23,
+      "driveMiles": 15.1,
       "scheduledDays": [
         "Wednesday",
         "Friday",
@@ -1617,6 +1759,8 @@ window.PICKLEBALL_DATA = {
       "phone": "",
       "website": "http://www.seattle.gov/parks/find/parks/montlake-playfield",
       "notes": "https://www.facebook.com/pages/Montlake-Playfield/135165053181980 | Players email list: Mid-town Pickle Ball | The Montlake Playfield has an unfenced sports court that is marked for pickleball amongst other sports. You will have to bring your own net or borrow one from the Montlake Community Center .",
+      "driveMinutes": 24,
+      "driveMiles": 15.2,
       "scheduledDays": []
     },
     {
@@ -1638,6 +1782,8 @@ window.PICKLEBALL_DATA = {
       "phone": "",
       "website": "https://bellevuewa.gov/city-government/departments/parks/parks-and-trails/parks/zumdieck-park",
       "notes": "Limited Off Street Parking",
+      "driveMinutes": 15,
+      "driveMiles": 10.1,
       "scheduledDays": []
     },
     {
@@ -1659,6 +1805,8 @@ window.PICKLEBALL_DATA = {
       "phone": "(425) 746-9900",
       "website": "http://www.seattleymca.org/locations/bellevue-family-ymca",
       "notes": "https://www.facebook.com/BellevueFamilyYMCA",
+      "driveMinutes": 18,
+      "driveMiles": 11.6,
       "scheduledDays": []
     },
     {
@@ -1680,6 +1828,8 @@ window.PICKLEBALL_DATA = {
       "phone": "(425) 274-2969",
       "website": "https://www.gorintennis.com/pickleball/pickleball-in-bellevue-washington",
       "notes": "https://www.facebook.com/gorintennis | bellevuecustomercare@gorintennis.com | Asphalt or concrete | Off-street parking",
+      "driveMinutes": 16,
+      "driveMiles": 10.1,
       "scheduledDays": []
     },
     {
@@ -1701,6 +1851,8 @@ window.PICKLEBALL_DATA = {
       "phone": "",
       "website": "https://bellevuewa.gov/city-government/departments/parks/parks-and-trails/parks/highland-park",
       "notes": "Off-Street Parking | Four roll-away semi-permanent pickleball nets are available. | Portable toilet by the parking lot, available only when the nearby indoor skate park is open.",
+      "driveMinutes": 18,
+      "driveMiles": 10.7,
       "scheduledDays": []
     },
     {
@@ -1722,6 +1874,8 @@ window.PICKLEBALL_DATA = {
       "phone": "(206) 684-4052",
       "website": "http://www.seattle.gov/parks/find/centers/loyal-heights-community-center",
       "notes": "https://www.facebook.com/LoyalHeightsCC | Hardwood | On street parking",
+      "driveMinutes": 35,
+      "driveMiles": 21.3,
       "scheduledDays": [
         "Friday"
       ]
@@ -1745,6 +1899,8 @@ window.PICKLEBALL_DATA = {
       "phone": "(206) 684-4075",
       "website": "https://www.seattle.gov/parks/find/parks/gilman-playground",
       "notes": "https://www.facebook.com/pages/Gilman Playground/... | Asphalt or Concrete | Two roll-away semi-permanent pickleball nets are available. | Bring your own pickleball net if you have one. | No lights | Street parking",
+      "driveMinutes": 32,
+      "driveMiles": 19,
       "scheduledDays": []
     },
     {
@@ -1766,6 +1922,8 @@ window.PICKLEBALL_DATA = {
       "phone": "",
       "website": "https://www.redmond.gov/Facilities/Facility/Details/Viewpoint-Park-53",
       "notes": "No lights | Off-street parking",
+      "driveMinutes": 22,
+      "driveMiles": 11.4,
       "scheduledDays": []
     },
     {
@@ -1787,6 +1945,8 @@ window.PICKLEBALL_DATA = {
       "phone": "(425) 866-7678",
       "website": "https://www.thebellevuepickleballclub.com/",
       "notes": "https://www.facebook.com/profile.php?id=61580236720569",
+      "driveMinutes": 16,
+      "driveMiles": 10.5,
       "scheduledDays": []
     },
     {
@@ -1808,6 +1968,8 @@ window.PICKLEBALL_DATA = {
       "phone": "(425) 452-4874",
       "website": "https://bellevuewa.gov/city-government/departments/parks/community-centers/crossroads",
       "notes": "https://www.facebook.com/pages/Crossroads-Community-Center/199758873373715 | ccc@bellevuewa.gov | Off Street Parking",
+      "driveMinutes": 22,
+      "driveMiles": 12.9,
       "scheduledDays": []
     },
     {
@@ -1829,6 +1991,8 @@ window.PICKLEBALL_DATA = {
       "phone": "",
       "website": "https://bellevuewa.gov/city-government/departments/parks/parks-and-trails/parks/crossroads-park",
       "notes": "Off-Street Parking | Three roll-away semi-permanent pickleball nets are available on the courts",
+      "driveMinutes": 21,
+      "driveMiles": 12.4,
       "scheduledDays": []
     },
     {
@@ -1850,6 +2014,8 @@ window.PICKLEBALL_DATA = {
       "phone": "(425) 493-9622",
       "website": "http://www.ymca-snoco.org/mukilteo",
       "notes": "https://www.facebook.com/ymcamukilteo/ | Off-street parking",
+      "driveMinutes": 21,
+      "driveMiles": 13.5,
       "scheduledDays": []
     },
     {
@@ -1871,6 +2037,8 @@ window.PICKLEBALL_DATA = {
       "phone": "(206) 684-4093",
       "website": "http://www.seattle.gov/parks/find/centers/ballard-community-center",
       "notes": "https://www.facebook.com/BallardCC | Hardwood | Limited off-street parking next to the community center. | On street parking.",
+      "driveMinutes": 37,
+      "driveMiles": 20.2,
       "scheduledDays": [
         "Tuesday",
         "Wednesday",
@@ -1896,6 +2064,8 @@ window.PICKLEBALL_DATA = {
       "phone": "",
       "website": "http://www.seattle.gov/parks/find/parks?filterTerm=Webster&searchType=Name&centerX=&centerY=",
       "notes": "https://www.facebook.com/pages/Webster-Park/118614788214135 | Asphalt | On street parking | You will have to bring your own pickleball net",
+      "driveMinutes": 38,
+      "driveMiles": 20.7,
       "scheduledDays": []
     },
     {
@@ -1917,6 +2087,8 @@ window.PICKLEBALL_DATA = {
       "phone": "",
       "website": "https://parks.bellevuewa.gov/parks-and-trails/parks/hillaire-park/",
       "notes": "Two semi-permanent pickleball nets on the tennis court. | One permanent pickleball net on the dedicated court.",
+      "driveMinutes": 21,
+      "driveMiles": 12.7,
       "scheduledDays": []
     },
     {
@@ -1938,6 +2110,8 @@ window.PICKLEBALL_DATA = {
       "phone": "(206) 684-4753",
       "website": "http://www.seattle.gov/parks/find/centers/miller-community-center",
       "notes": "https://www.facebook.com/Miller-Community-Center-214925651885164/ | Hardwood | Off-street parking next to the community center. Upper parking lot entrance on 19th Ave E. Lower parking lot entrance on 20th Ave E. | If you have trouble seeing the ball, the lights might not be on all the way. Ask the front desk receptionists if they can give you more light.",
+      "driveMinutes": 26,
+      "driveMiles": 16.1,
       "scheduledDays": [
         "Monday",
         "Wednesday"
@@ -1962,6 +2136,8 @@ window.PICKLEBALL_DATA = {
       "phone": "(206) 684-4753",
       "website": "https://www.seattle.gov/parks/find/parks/miller-playfield",
       "notes": "https://www.facebook.com/Miller-Community-Center-214925651885164/ | Players email list: Mid-town Pickle Ball | Asphalt or concrete | Restroom | Located to the left of the community center's lowest level entrance | We have heard several reports of this restroom being locked and unavailable. | Water fountain | Lighted | The lights were fixed during summer 2021, and a lot of tree branches that had grown in front of the lights have been cut back. | Off-street parking next to the community center. Upper parking lot entrance on 19th Ave E. Lower parking lot entrance on 20th Ave E. | Pickleball players gather here regularly all year. | There are four roll-away semi-permanent pickleball nets . | If you need help with these nets, email info@seattlemetropickleball.com .",
+      "driveMinutes": 26,
+      "driveMiles": 16.1,
       "scheduledDays": [
         "Monday",
         "Tuesday",
@@ -1989,6 +2165,8 @@ window.PICKLEBALL_DATA = {
       "phone": "",
       "website": "https://local.churchofjesuschrist.org/en/us/wa/bellevue/14536-main-street",
       "notes": "Hardwood | Off street Parking. | Play session might start with a prayer.",
+      "driveMinutes": 20,
+      "driveMiles": 12.5,
       "scheduledDays": [
         "Thursday"
       ]
@@ -2012,6 +2190,8 @@ window.PICKLEBALL_DATA = {
       "phone": "",
       "website": "http://www.bsd405.org/international/",
       "notes": "Use the school's upper parking lot. What looks like a lower parking lot is actually a receiving area and needs to be kept vacant at all times. | Check out Playtime Scheduler to join other players.",
+      "driveMinutes": 18,
+      "driveMiles": 11.4,
       "scheduledDays": [
         "Monday",
         "Tuesday",
@@ -2040,6 +2220,8 @@ window.PICKLEBALL_DATA = {
       "phone": "(360) 305-7105",
       "website": "http://www.monroewa.gov/Facilities/Facility/Details/Lake-Tye-Park-8",
       "notes": "https://www.facebook.com/pages/Lake-Tye-Park/147273415297674 | Asphalt or concrete | Off-street parking | The tennis courts have been striped for pickleball",
+      "driveMinutes": 23,
+      "driveMiles": 14.8,
       "scheduledDays": []
     },
     {
@@ -2061,6 +2243,8 @@ window.PICKLEBALL_DATA = {
       "phone": "(206) 386-4240",
       "website": "http://www.seattle.gov/parks/find/centers/queen-anne-community-center",
       "notes": "https://www.facebook.com/Queen-Anne-Community-Center-360536030690424/ | Hardwood | On street parking",
+      "driveMinutes": 31,
+      "driveMiles": 18.5,
       "scheduledDays": [
         "Monday",
         "Wednesday",
@@ -2087,6 +2271,8 @@ window.PICKLEBALL_DATA = {
       "phone": "(206) 684-4075",
       "website": "http://www.seattle.gov/parks/find/parks/observatory-courts",
       "notes": "https://www.facebook.com/pages/Observatory-Courts/109499202589647 | Asphalt or concrete | Public outdoor tennis courts each also lined as one pickleball court. | Beware of the sun: One of the two courts is oriented East-West instead of North-South. | On street parking",
+      "driveMinutes": 29,
+      "driveMiles": 17.8,
       "scheduledDays": []
     },
     {
@@ -2108,6 +2294,8 @@ window.PICKLEBALL_DATA = {
       "phone": "(206) 684-4788",
       "website": "http://www.seattle.gov/parks/find/centers/garfield-community-center",
       "notes": "https://www.facebook.com/GarfieldCommunityCenter | Hardwood",
+      "driveMinutes": 29,
+      "driveMiles": 16.9,
       "scheduledDays": [
         "Thursday",
         "Friday"
@@ -2132,6 +2320,8 @@ window.PICKLEBALL_DATA = {
       "phone": "",
       "website": "https://www.sammamish.us/parks-recreation/parks-trails/east-sammamish-park/",
       "notes": "https://www.facebook.com/pages/East-Sammamish-Park/676288845805305 | As of March 2023, three roll-away semi-permanent pickleball nets are available on the courts and one more has been ordered.",
+      "driveMinutes": 29,
+      "driveMiles": 14.6,
       "scheduledDays": []
     },
     {
@@ -2153,6 +2343,8 @@ window.PICKLEBALL_DATA = {
       "phone": "",
       "website": "http://www.ci.snohomish.wa.us/facilities/facility/details/pilchuck-park-6",
       "notes": "https://www.facebook.com/pages/Pilchuck-Park/108745445849607 | The tennis courts have been striped for pickleball | Off-street parking",
+      "driveMinutes": 28,
+      "driveMiles": 15.4,
       "scheduledDays": [
         "Monday",
         "Tuesday",
@@ -2182,6 +2374,8 @@ window.PICKLEBALL_DATA = {
       "phone": "(206) 684-4075",
       "website": "http://www.seattle.gov/parks/find/parks/discovery-park",
       "notes": "https://www.facebook.com/DiscoveryParkELC/ | Asphalt or concrete | Off-street parking | Bring your own pickleball net or borrow one from the Discovery Park Environmental Learning Center .",
+      "driveMinutes": 40,
+      "driveMiles": 20.4,
       "scheduledDays": []
     },
     {
@@ -2203,6 +2397,8 @@ window.PICKLEBALL_DATA = {
       "phone": "(360) 805-1879",
       "website": "http://ymca-snoco.org/locations/monroesky-valley-ymca/",
       "notes": "https://www.facebook.com/ymcamonroe/ | Contact Jim Johnson at (425) 308-5774",
+      "driveMinutes": 25,
+      "driveMiles": 15.6,
       "scheduledDays": []
     },
     {
@@ -2224,6 +2420,8 @@ window.PICKLEBALL_DATA = {
       "phone": "(360) 568-7760",
       "website": "",
       "notes": "Jim says: \"Sunny weather play is at Pilchuck Park , across the street\"[ish].",
+      "driveMinutes": 26,
+      "driveMiles": 15,
       "scheduledDays": []
     },
     {
@@ -2245,6 +2443,8 @@ window.PICKLEBALL_DATA = {
       "phone": "",
       "website": "",
       "notes": "Concrete | Permanent pickleball nets are provided | As of November 2023, 9am to 8pm . | Limited space behind the baselines",
+      "driveMinutes": 27,
+      "driveMiles": 17.5,
       "scheduledDays": []
     },
     {
@@ -2266,6 +2466,8 @@ window.PICKLEBALL_DATA = {
       "phone": "(206) 236-3545",
       "website": "https://www.mercerisland.gov/parksrec/page/luther-burbank-park",
       "notes": "https://www.facebook.com/pages/Luther Burbank Park/142511822447934/ | Players organize games on PlayTime Scheduler and WhatsApp. | Asphalt or concrete | Off-street parking",
+      "driveMinutes": 24,
+      "driveMiles": 15.2,
       "scheduledDays": [
         "Monday",
         "Tuesday",
@@ -2295,6 +2497,8 @@ window.PICKLEBALL_DATA = {
       "phone": "Community Center: (206) 275-7609 ; Gym Hotline: (206) 275-7892",
       "website": "https://www.mercerisland.gov/1047/Drop-In-Sports",
       "notes": "https://www.facebook.com/Mercer... | Hardwood | Off-street parking next to the community center",
+      "driveMinutes": 22,
+      "driveMiles": 15,
       "scheduledDays": [
         "Monday",
         "Tuesday",
@@ -2322,6 +2526,8 @@ window.PICKLEBALL_DATA = {
       "phone": "",
       "website": "https://parks.bellevuewa.gov/parks-and-trails/parks/enatai-neighborhood-park/",
       "notes": "Off Street Parking | Two semi-permanent pickleball nets as of mid-July 2023.",
+      "driveMinutes": 18,
+      "driveMiles": 11.8,
       "scheduledDays": []
     },
     {
@@ -2343,6 +2549,8 @@ window.PICKLEBALL_DATA = {
       "phone": "(206) 684-4075",
       "website": "http://www.seattle.gov/parks/find/parks/kinnear-park",
       "notes": "https://www.facebook.com/pages/Kinnear-Park/139871399385646 | Asphalt or concrete | Public outdoor tennis court, also lined as one pickleball court. | The pickleball baselines had not been painted the last time we checked. | On street parking",
+      "driveMinutes": 29,
+      "driveMiles": 17.9,
       "scheduledDays": []
     },
     {
@@ -2364,6 +2572,8 @@ window.PICKLEBALL_DATA = {
       "phone": "",
       "website": "https://bellevuewa.gov/city-government/departments/parks/parks-and-trails/parks/norwood-village-neighborhood-park",
       "notes": "Off-Street Parking | Use the tennis net as a pickleball net",
+      "driveMinutes": 19,
+      "driveMiles": 11.8,
       "scheduledDays": []
     },
     {
@@ -2385,6 +2595,8 @@ window.PICKLEBALL_DATA = {
       "phone": "",
       "website": "https://www.seapickleballclub.com/",
       "notes": "https://www.facebook.com/profile... | Asphalt or concrete | West: 5 parking spaces on the west side of the building reserved for play at the courts. There is also parking along the alley on the west side. North: A parking lot directly to the north of the building and a gravel parking lot with a EJ ( Elliott Junction) sign. East: Parking on Elliott Avenue in front of the building weekdays from 9-3pm and after 7pm, and then on weekends as well.",
+      "driveMinutes": 31,
+      "driveMiles": 18.5,
       "scheduledDays": []
     },
     {
@@ -2406,6 +2618,8 @@ window.PICKLEBALL_DATA = {
       "phone": "(360) 305-7105",
       "website": "https://www.monroewa.gov/Facilities/Facility/Details/Skykomish-River-Park-12",
       "notes": "https://www.facebook.com/pages/Skykomish River Park/133237703905235/ | Asphalt or concrete | Off-street parking | No fencing around the courts to contain the balls or cut the wind.",
+      "driveMinutes": 24,
+      "driveMiles": 15,
       "scheduledDays": []
     },
     {
@@ -2427,6 +2641,8 @@ window.PICKLEBALL_DATA = {
       "phone": "(360) 794-4775",
       "website": "https://bgcsc.org/clubs/monroe/",
       "notes": "https://www.facebook.com/profile.php?id=61583805721819 | monroe@bgcsc.org | Playtimes are organized on Playtime Scheduler . | Hardwood | Bring your own nets. | Off-street parking",
+      "driveMinutes": 24,
+      "driveMiles": 14.9,
       "scheduledDays": []
     },
     {
@@ -2448,6 +2664,8 @@ window.PICKLEBALL_DATA = {
       "phone": "(206) 386-4235",
       "website": "http://www.seattle.gov/parks/find/centers/magnolia-community-center",
       "notes": "https://www.facebook.com/magnoliacommunity/",
+      "driveMinutes": 36,
+      "driveMiles": 20.3,
       "scheduledDays": [
         "Monday",
         "Tuesday",
@@ -2473,6 +2691,8 @@ window.PICKLEBALL_DATA = {
       "phone": "",
       "website": "https://book.urbanpickleball.net/",
       "notes": "https://www.facebook.com/groups/1249436223043763 | Asphalt or concrete",
+      "driveMinutes": 25,
+      "driveMiles": 17.4,
       "scheduledDays": []
     },
     {
@@ -2494,6 +2714,8 @@ window.PICKLEBALL_DATA = {
       "phone": "",
       "website": "https://www.seattle.gov/parks/find/parks/magnolia-playfield",
       "notes": "https://www.facebook.com/pages/West-Magnolia-playfield/125402300843420 | Asphalt or concrete | Six roll-away semi-permanent pickleball nets are available. | Bring your own pickleball net if you have one.",
+      "driveMinutes": 36,
+      "driveMiles": 20.3,
       "scheduledDays": []
     },
     {
@@ -2515,6 +2737,8 @@ window.PICKLEBALL_DATA = {
       "phone": "(206) 386-1245",
       "website": "http://www.seattle.gov/parks/find/centers/yesler-community-center",
       "notes": "https://www.facebook.com/yeslercc/ | Hardwood | Off-street parking under and next to the community center. | Access to the parking lot is via 10th Avenue South.",
+      "driveMinutes": 27,
+      "driveMiles": 18.2,
       "scheduledDays": [
         "Tuesday",
         "Thursday"
@@ -2539,6 +2763,8 @@ window.PICKLEBALL_DATA = {
       "phone": "(425) 452-7690",
       "website": "https://bellevuewa.gov/city-government/departments/parks/sports-and-athletics/robinswood-tennis-center",
       "notes": "The tennis courts in the bubble have lines for pickleball . | The Bellevue Parks Department counts these two courts in its inventory of pickleball courts. | As of December 9 th 2022, the Robinswood Tennis Center front desk didn't want to rent those courts for pickleball. | robinswoodinfo@bellevuewa.gov | Off Street Parking",
+      "driveMinutes": 23,
+      "driveMiles": 13.7,
       "scheduledDays": []
     },
     {
@@ -2560,6 +2786,8 @@ window.PICKLEBALL_DATA = {
       "phone": "(206) 684-4075",
       "website": "https://www.seattle.gov/parks/find/parks/hing-hay-park",
       "notes": "https://www.facebook.com/Hing-Hay-Park-1369062383173572/ | Concrete | This public \"court\" is defined by lines etched in the concrete of a public plaza. There is no fence or barrier around the court, which means that passersby might wander on the court and your ball might end up under someone's table, in someone's lunch or on the street. | While pickleball courts measure only 22 feet wide by 44 feet long, they are supposed to be built on a minimum playing surface area measuring 30 feet wide and 60 feet long and a larger size of 40 feet by 64 feet is preferred . Unfortunately, the designers of the Hing Hay Park court don't seem to have been aware of the need to provide a playing area larger than the court itself. Click on the camera symbol above to see a picture of the court. | Two tall poles can be used to attach a badminton or pickleball net. No net was available when we visited, but you might be able to get one by contacting Seattle Parks and Recreation.",
+      "driveMinutes": 27,
+      "driveMiles": 18.2,
       "scheduledDays": []
     },
     {
@@ -2581,6 +2809,8 @@ window.PICKLEBALL_DATA = {
       "phone": "",
       "website": "https://local.churchofjesuschrist.org/en/us/wa/bellevue/15205-southeast-28th-street",
       "notes": "Hardwood | Off street Parking. | Play session might start with a prayer.",
+      "driveMinutes": 22,
+      "driveMiles": 14.3,
       "scheduledDays": []
     },
     {
@@ -2602,6 +2832,8 @@ window.PICKLEBALL_DATA = {
       "phone": "(206) 233-0042",
       "website": "http://www.seattle.gov/parks/find/centers/international-districtchinatown-community-center",
       "notes": "https://www.facebook.com/International-District-Community-Center-103675689707536/",
+      "driveMinutes": 27,
+      "driveMiles": 18.5,
       "scheduledDays": [
         "Monday",
         "Saturday"
@@ -2626,6 +2858,8 @@ window.PICKLEBALL_DATA = {
       "phone": "(206) 232-7115",
       "website": "https://sjcc.org/programs/fitness/sjcc-gymnasium/",
       "notes": "https://www.facebook.com/sjccseattle | Hardwood | Off-street parking next to the community center",
+      "driveMinutes": 21,
+      "driveMiles": 13.7,
       "scheduledDays": [
         "Monday",
         "Saturday",
@@ -2651,6 +2885,8 @@ window.PICKLEBALL_DATA = {
       "phone": "(206) 232-4548",
       "website": "https://positiveplace.org/clubs/mercer-island/",
       "notes": "https://www.facebook.com/MercerIslandBGC | Hardwood | Offers drop-in pickleball on Mondays, Wednesdays and Fridays on school days only. | To access pickleball, walk around the right side of the building and down the outside stairs; enter the double doors just off the kids' playing area. | Off-street parking",
+      "driveMinutes": 24,
+      "driveMiles": 14.7,
       "scheduledDays": [
         "Wednesday",
         "Friday"
@@ -2675,6 +2911,8 @@ window.PICKLEBALL_DATA = {
       "phone": "(206) 684-4075",
       "website": "https://www.seattle.gov/parks/find/parks/beacon-hill-playfield",
       "notes": "Asphalt or Concrete | No lights | Street parking. | Two roll-away semi-permanent pickleball nets are available. | Bring your own pickleball net if you have one.",
+      "driveMinutes": 31,
+      "driveMiles": 20,
       "scheduledDays": [
         "Monday",
         "Tuesday",
@@ -2702,6 +2940,8 @@ window.PICKLEBALL_DATA = {
       "phone": "",
       "website": "http://ims.lwsd.org/",
       "notes": "No lights | As of September 2024, there are no public pickleball nets yet. Bring your own. Four roll-away semi-permanent pickleball nets should be available by the end of the year. | Off street parking",
+      "driveMinutes": 31,
+      "driveMiles": 16.3,
       "scheduledDays": []
     },
     {
@@ -2723,6 +2963,8 @@ window.PICKLEBALL_DATA = {
       "phone": "(206) 684-4081",
       "website": "http://www.seattle.gov/parks/find/parks/mount-baker-park",
       "notes": "Asphalt or concrete | Restroom | Portable toilet located in the park, south of the courts. | Lighted from about March through October | Limited off-street parking directly east of the courts. | There are four semi-permanet nets available.",
+      "driveMinutes": 31,
+      "driveMiles": 20.3,
       "scheduledDays": [
         "Tuesday",
         "Thursday"
@@ -2747,6 +2989,8 @@ window.PICKLEBALL_DATA = {
       "phone": "",
       "website": "https://bellevuewa.gov/city-government/departments/parks/parks-and-trails/parks/eastgate-park",
       "notes": "No court lights | Off-Street Parking | Four roll-away semi-permanent pickleball nets are available on the courts | No restroom. You might be able to use the restrooms at the South Bellevue Community Center when it is open.",
+      "driveMinutes": 22,
+      "driveMiles": 14.4,
       "scheduledDays": [
         "Monday",
         "Tuesday",
@@ -2774,6 +3018,8 @@ window.PICKLEBALL_DATA = {
       "phone": "(425) 391-4840",
       "website": "http://www.seattleymca.org/locations/sammamish-community-ymca",
       "notes": "https://www.facebook.com/YMCAinSammamish",
+      "driveMinutes": 31,
+      "driveMiles": 16.2,
       "scheduledDays": []
     },
     {
@@ -2795,6 +3041,8 @@ window.PICKLEBALL_DATA = {
       "phone": "(425) 452-4240",
       "website": "https://parks.bellevuewa.gov/community-centers/sbcc/south-bellevue-community-center-fitness-center/",
       "notes": "https://www.facebook.com/southbellevuecommunitycenter/ | SBCC@BellevueWA.gov | Off Street Parking",
+      "driveMinutes": 22,
+      "driveMiles": 14.4,
       "scheduledDays": [
         "Monday",
         "Tuesday",
@@ -2823,6 +3071,8 @@ window.PICKLEBALL_DATA = {
       "phone": "",
       "website": "https://everettwa.gov/Facilities/Facility/Details/Forest-Park-23",
       "notes": "https://www.facebook.com/pages/Forest Park, Everett/442167922470472/ | Off-street parking | You will have to bring your own pickleball net",
+      "driveMinutes": 29,
+      "driveMiles": 19.4,
       "scheduledDays": [
         "Wednesday",
         "Thursday"
@@ -2847,6 +3097,8 @@ window.PICKLEBALL_DATA = {
       "phone": "(206) 684-7481",
       "website": "http://www.seattle.gov/parks/find/centers/jefferson-community-center",
       "notes": "https://www.facebook.com/Jefferson-Community-Center-453350118011001/ | Hardwood | Off-street parking next to the community center",
+      "driveMinutes": 31,
+      "driveMiles": 20.8,
       "scheduledDays": [
         "Monday"
       ]
@@ -2870,6 +3122,8 @@ window.PICKLEBALL_DATA = {
       "phone": "(206) 386-1919",
       "website": "http://www.seattle.gov/parks/find/centers/rainier-community-center",
       "notes": "https://www.facebook.com/RainierCommunityCenter/ | Hardwood | Off-street parking next to the community center. Entrance on 38th Ave S.",
+      "driveMinutes": 35,
+      "driveMiles": 21.2,
       "scheduledDays": [
         "Monday",
         "Tuesday",
@@ -2896,6 +3150,8 @@ window.PICKLEBALL_DATA = {
       "phone": "",
       "website": "",
       "notes": "parksrecreation@issaquahwa.gov | Tony says: \"An inch or two of grass is growing up between some of the concrete slabs. Also this is very close to some houses who may or may not like the sound of a pickleball being batted around. Doesn't look like it has been used much lately.\" (Aug 2018)",
+      "driveMinutes": 28,
+      "driveMiles": 17.7,
       "scheduledDays": []
     },
     {
@@ -2917,6 +3173,8 @@ window.PICKLEBALL_DATA = {
       "phone": "",
       "website": "https://bellevuewa.gov/city-government/departments/parks/parks-and-trails/parks/lakemont-community-park",
       "notes": "Water fountain | No court lights | Off-Street Parking | Use the tennis net as a pickleball net",
+      "driveMinutes": 27,
+      "driveMiles": 17.4,
       "scheduledDays": []
     },
     {
@@ -2938,6 +3196,8 @@ window.PICKLEBALL_DATA = {
       "phone": "(206) 684-7524",
       "website": "http://www.seattle.gov/parks/find/parks/dearborn-park",
       "notes": "https://www.facebook.com/pages/Dearborn Park/698784547185437/ | Asphalt or Concrete | No lights | Street parking | Two roll-away semi-permanent pickleball nets are available. | Bring your own pickleball net if you have one.",
+      "driveMinutes": 36,
+      "driveMiles": 22.5,
       "scheduledDays": []
     },
     {
@@ -2959,6 +3219,8 @@ window.PICKLEBALL_DATA = {
       "phone": "(425) 258-9211",
       "website": "https://ymca-snoco.org/our-locations/everett-ymca/",
       "notes": "https://www.facebook.com/YMCAEverett/",
+      "driveMinutes": 28,
+      "driveMiles": 19.5,
       "scheduledDays": []
     },
     {
@@ -2980,6 +3242,8 @@ window.PICKLEBALL_DATA = {
       "phone": "(206) 684-7524",
       "website": "https://www.seattle.gov/parks/find/parks/brighton-playfield",
       "notes": "https://www.facebook.com/pages/Brighton Playfields/149670815088623/ | Asphalt or Concrete | No lights | Street parking | Two roll-away semi-permanent pickleball nets are available. | Bring your own pickleball net if you have one. | The \"unofficial\" yellow pickleball court lines that had first spontaneously generated on these courts have been replaced by the Seattle Parks Department with much less visible blue pickleball lines.",
+      "driveMinutes": 36,
+      "driveMiles": 23.5,
       "scheduledDays": []
     },
     {
@@ -3001,6 +3265,8 @@ window.PICKLEBALL_DATA = {
       "phone": "(206) 684-7441",
       "website": "http://www.seattle.gov/parks/find/centers/hiawatha-community-center",
       "notes": "https://www.facebook.com/West-Seattle-Community-Centers-103150522160/ | Hardwood",
+      "driveMinutes": 37,
+      "driveMiles": 23.6,
       "scheduledDays": [
         "Tuesday",
         "Thursday"
@@ -3025,6 +3291,8 @@ window.PICKLEBALL_DATA = {
       "phone": "(425) 282-1500",
       "website": "http://www.seattleymca.org/locations/coal-creek-family-ymca",
       "notes": "https://www.facebook.com/CoalCreekFamilyYMCA/",
+      "driveMinutes": 26,
+      "driveMiles": 15.7,
       "scheduledDays": []
     },
     {
@@ -3046,6 +3314,8 @@ window.PICKLEBALL_DATA = {
       "phone": "",
       "website": "https://everettwa.gov/Facilities/Facility/Details/Garfield-Park-24",
       "notes": "https://www.facebook.com/pages/Garfield-Park/276452795699297 | Off-street parking: On the East side of State Street, between 23rd and 24th Street. On the North side of 24th Street, between Walnut Street and State Street | You will have to bring your own pickleball net",
+      "driveMinutes": 28,
+      "driveMiles": 19.9,
       "scheduledDays": []
     },
     {
@@ -3067,6 +3337,8 @@ window.PICKLEBALL_DATA = {
       "phone": "(206) 684-4075",
       "website": "http://www.seattle.gov/parks/find/parks/georgetown-playfield",
       "notes": "https://www.facebook.com/pages/Georgetown-Playfield/103293716400170/ | Asphalt or concrete | On street parking | You will have to bring your own pickleball net. | Beware of the sun : The Georgetown pickleball courts are oriented East-West.",
+      "driveMinutes": 33,
+      "driveMiles": 22.3,
       "scheduledDays": []
     },
     {
@@ -3088,6 +3360,8 @@ window.PICKLEBALL_DATA = {
       "phone": "",
       "website": "https://everettwa.gov/Facilities/Facility/Details/Lowell-Park-31",
       "notes": "https://www.facebook.com/pages/Lowell Park/1453286608288745/ | Off-street parking | You will have to bring your own pickleball net",
+      "driveMinutes": 28,
+      "driveMiles": 19.9,
       "scheduledDays": []
     },
     {
@@ -3109,6 +3383,8 @@ window.PICKLEBALL_DATA = {
       "phone": "(206) 684-7423",
       "website": "http://www.seattle.gov/parks/find/centers/delridge-community-center",
       "notes": "https://www.facebook.com/West-Seattle-Community-Centers-103150522160/ | Hardwood | Off-street parking",
+      "driveMinutes": 34,
+      "driveMiles": 22.6,
       "scheduledDays": [
         "Monday",
         "Wednesday",
@@ -3135,6 +3411,8 @@ window.PICKLEBALL_DATA = {
       "phone": "(206) 684-4075",
       "website": "http://www.seattle.gov/parks/find/parks/delridge-playfield",
       "notes": "https://www.facebook.com/pages/Delridge-Playfields/222576364425181/ | Asphalt or concrete | Off-street parking | Four roll-away semi-permanent pickleball nets are available on the courts. If you need help with these nets, email info@seattlemetropickleball.com .",
+      "driveMinutes": 34,
+      "driveMiles": 22.7,
       "scheduledDays": [
         "Monday",
         "Tuesday",
@@ -3162,6 +3440,8 @@ window.PICKLEBALL_DATA = {
       "phone": "",
       "website": "",
       "notes": "",
+      "driveMinutes": 33,
+      "driveMiles": 22.3,
       "scheduledDays": [
         "Wednesday",
         "Friday",
@@ -3188,6 +3468,8 @@ window.PICKLEBALL_DATA = {
       "phone": "(206) 684-4075",
       "website": "https://www.seattle.gov/parks/find/parks/alki-playground",
       "notes": "https://www.facebook.com/pages/Alki-Tennis-Courts/254175064686306 | Asphalt or Concrete | Lighted | Street parking. | Four roll-away semi-permanent pickleball nets are available. | The pickleball lines were painted in fall 2022, but the courts haven't been resurfaced in quite a while.",
+      "driveMinutes": 40,
+      "driveMiles": 24.7,
       "scheduledDays": []
     },
     {
@@ -3209,6 +3491,8 @@ window.PICKLEBALL_DATA = {
       "phone": "",
       "website": "https://www.4thavebeach.com/",
       "notes": "https://www.facebook.com/4thavebeach | Asphalt or Concrete | Lighted | Off-street parking",
+      "driveMinutes": 33,
+      "driveMiles": 22.3,
       "scheduledDays": []
     },
     {
@@ -3230,6 +3514,8 @@ window.PICKLEBALL_DATA = {
       "phone": "(206) 386-1921",
       "website": "http://www.seattle.gov/parks/find/centers/van-asselt-community-center",
       "notes": "https://www.facebook.com/VanAsseltCC | Hardwood | There is not enough space behind some of the baselines of the Van Asselt Community Center pickleball courts. This can make it difficult to serve and to return balls that bounce close to the baseline. | Off-street parking next to the community center. Access via South Frontenac Street.",
+      "driveMinutes": 34,
+      "driveMiles": 23,
       "scheduledDays": [
         "Monday",
         "Wednesday"
@@ -3254,6 +3540,8 @@ window.PICKLEBALL_DATA = {
       "phone": "(206) 935-6000",
       "website": "https://www.seattleymca.org/locations/west-seattle-fauntleroy-ymca",
       "notes": "https://www.facebook.com/WestSeattleYMCA/",
+      "driveMinutes": 35,
+      "driveMiles": 23.2,
       "scheduledDays": []
     },
     {
@@ -3275,6 +3563,8 @@ window.PICKLEBALL_DATA = {
       "phone": "(425) 649-4444",
       "website": "http://www.ci.newcastle.wa.us/parks/parks_list.htm",
       "notes": "https://www.facebook.com/pages/Lake-Boren/145762488785081 | Asphalt or concrete | Nets provided. | Off-street parking",
+      "driveMinutes": 26,
+      "driveMiles": 16.3,
       "scheduledDays": []
     },
     {
@@ -3296,6 +3586,8 @@ window.PICKLEBALL_DATA = {
       "phone": "(206) 386-1925",
       "website": "http://www.seattle.gov/parks/find/centers/rainier-beach-community-center",
       "notes": "https://www.facebook.com/thebeachatrb | Rainier Beach Pickleball Club | Hardwood | Off-street parking next to the community center.",
+      "driveMinutes": 39,
+      "driveMiles": 23.7,
       "scheduledDays": [
         "Sunday"
       ]
@@ -3319,6 +3611,8 @@ window.PICKLEBALL_DATA = {
       "phone": "",
       "website": "https://issaquahwa.gov/Facilities/Facility/Details/Tibbetts-Valley-Park-33",
       "notes": "https://www.facebook.com/pages/Tibbets Valley Park/120834847969023/ | Off-street parking | Nets provided",
+      "driveMinutes": 27,
+      "driveMiles": 18.6,
       "scheduledDays": []
     },
     {
@@ -3340,6 +3634,8 @@ window.PICKLEBALL_DATA = {
       "phone": "(206) 684-4075",
       "website": "https://www.seattle.gov/parks/find/parks/rainier-beach-playfield",
       "notes": "https://www.facebook.com/pages/Rainier-Beach-Playfield/... | Rainier Beach Pickleball Club Facebook group | Asphalt or Concrete | Eight roll-away semi-permanent pickleball nets are available. | Lighted",
+      "driveMinutes": 39,
+      "driveMiles": 23.9,
       "scheduledDays": [
         "Monday",
         "Wednesday",
@@ -3365,6 +3661,8 @@ window.PICKLEBALL_DATA = {
       "phone": "(206) 684-7451",
       "website": "http://www.seattle.gov/parks/find/centers/south-park-community-center",
       "notes": "https://www.facebook.com/pages/South-Park-Community-Center/199537956756115 | Hardwood | Limited off-street parking next to the community center.",
+      "driveMinutes": 38,
+      "driveMiles": 24.1,
       "scheduledDays": [
         "Monday",
         "Wednesday",
@@ -3391,6 +3689,8 @@ window.PICKLEBALL_DATA = {
       "phone": "(206) 684-4075",
       "website": "https://www.seattle.gov/parks/find/parks/south-park-playground",
       "notes": "https://www.facebook.com/pages/South-Park-Playground/267989583374595/ | Asphalt or concrete | Limited off-street parking next to the community center. | Bring your own pickleball net or borrow one from the South Park Community Center when it is open. | These courts are located right by a busy highway with a lot of truck traffic. If you enjoy the smell of diesel exhaust, you should definitely give this location a try. | There is a basketball hoop at one end of each pickleball court. Running into it could be dangerous.",
+      "driveMinutes": 39,
+      "driveMiles": 24.5,
       "scheduledDays": []
     },
     {
@@ -3412,6 +3712,8 @@ window.PICKLEBALL_DATA = {
       "phone": "(206) 684-7422",
       "website": "http://www.seattle.gov/parks/find/centers/high-point-community-center",
       "notes": "https://www.facebook.com/West-Seattle-Community-Centers-103150522160/ | Hardwood",
+      "driveMinutes": 39,
+      "driveMiles": 24.7,
       "scheduledDays": [
         "Wednesday",
         "Friday"
@@ -3436,6 +3738,8 @@ window.PICKLEBALL_DATA = {
       "phone": "",
       "website": "https://www.seattle.gov/parks/find/parks/walt-hundley-playfield",
       "notes": "https://www.facebook.com/pages/Walt-Hundley-Playfield/211753668892763 | Asphalt or concrete | Street Parking | Four roll-away semi-permanent pickleball nets are available on the courts. If you need help with these nets, email info@seattlemetropickleball.com .",
+      "driveMinutes": 40,
+      "driveMiles": 24.9,
       "scheduledDays": [
         "Monday",
         "Tuesday",
@@ -3465,6 +3769,8 @@ window.PICKLEBALL_DATA = {
       "phone": "",
       "website": "https://everettwa.gov/Facilities/Facility/Details/Legion-Memorial-Park-47",
       "notes": "www.facebook.com/pages/American Legion Memorial Park/146227712072697/ | Off-street parking | You will have to bring your own pickleball net",
+      "driveMinutes": 33,
+      "driveMiles": 22.1,
       "scheduledDays": []
     },
     {
@@ -3486,6 +3792,8 @@ window.PICKLEBALL_DATA = {
       "phone": "",
       "website": "https://www.seattle.gov/parks/find/parks/lakeridge-playfield",
       "notes": "Lakeridge Pickleball Club Facebook group | Asphalt or concrete | Permanent nets are provided. The net poles are taller than usual to allow the nets to be raised for badminton or lowered for pickleball. As of spring 2022, the mechanism to raise the nets was broken and the nets stuck in the pickleball position. | On street parking. Pay close attention to the parking signs! | As of summer 2022, pickleball players had taped a third court on the adjacent basketball court.",
+      "driveMinutes": 34,
+      "driveMiles": 22.2,
       "scheduledDays": []
     },
     {
@@ -3507,6 +3815,8 @@ window.PICKLEBALL_DATA = {
       "phone": "",
       "website": "",
       "notes": "The tennis net serves as the pickleball net",
+      "driveMinutes": 27,
+      "driveMiles": 18.4,
       "scheduledDays": []
     },
     {
@@ -3528,6 +3838,8 @@ window.PICKLEBALL_DATA = {
       "phone": "",
       "website": "https://www.issaquahwa.gov/3287/Pickleball-Tennis-Courts",
       "notes": "https://www.facebook.com/pages/Central-Park/288151354619287 | Off-street parking | 2 semi-permanent nets are available.",
+      "driveMinutes": 35,
+      "driveMiles": 22.6,
       "scheduledDays": []
     },
     {
@@ -3549,6 +3861,8 @@ window.PICKLEBALL_DATA = {
       "phone": "(206) 684-7438",
       "website": "http://www.seattle.gov/parks/find/teen-programs",
       "notes": "https://www.facebook.com/SouthwestTeenLifeCenter",
+      "driveMinutes": 43,
+      "driveMiles": 25.8,
       "scheduledDays": []
     },
     {
@@ -3570,6 +3884,8 @@ window.PICKLEBALL_DATA = {
       "phone": "",
       "website": "",
       "notes": "Concrete | Off-street parking is available. | Bring your own pickleball net. | These courts belong to Seattle Public Schools. They are reserved for Seattle Public School use only, Monday to Friday, 8:30am to 4:00pm during the school year. | If you would like to learn the process to follow to add pickleball lines to your Seattle school's tennis courts, please contact the Seattle Metro Pickleball Association",
+      "driveMinutes": 43,
+      "driveMiles": 25.9,
       "scheduledDays": []
     },
     {
@@ -3591,6 +3907,8 @@ window.PICKLEBALL_DATA = {
       "phone": "(206) 767-3150",
       "website": "https://tsawhitecenter.org/",
       "notes": "https://www.facebook.com/SalvationArmySeattleWhiteCenter/ | info@tsawhitecenter.org | Hardwood",
+      "driveMinutes": 40,
+      "driveMiles": 25.5,
       "scheduledDays": []
     },
     {
@@ -3612,6 +3930,8 @@ window.PICKLEBALL_DATA = {
       "phone": "(425) 837-3300",
       "website": "https://www.issaquahwa.gov/768/Community-Center",
       "notes": "https://www.facebook.com/pages/Issaquah-Community-Center/144930588874848 | parksrecreation@issaquahwa.gov | Carpet",
+      "driveMinutes": 30,
+      "driveMiles": 20.2,
       "scheduledDays": [
         "Monday",
         "Tuesday",
@@ -3638,6 +3958,8 @@ window.PICKLEBALL_DATA = {
       "phone": "(206) 772-1950",
       "website": "https://swimlsc.com/",
       "notes": "https://www.facebook.com/pages/Lakeridge-Swim-Club/151709951515264/ | Tennis court",
+      "driveMinutes": 33,
+      "driveMiles": 21.5,
       "scheduledDays": []
     },
     {
@@ -3659,6 +3981,8 @@ window.PICKLEBALL_DATA = {
       "phone": "(425) 430-6633",
       "website": "http://rentonwa.gov/senioractivitycenter/",
       "notes": "https://www.facebook.com/pages/Renton-Senior-Center/105382749537544 | Pickleball drop-in is open to all ages | Off-street parking | No permanent lines. Low Ceiling. | Jeff says: \"It is a pleasant rec room with hardwood floor but the compliments stop there. They have only one portable net set up and no permanent lines. Tonight they had this thin string taped to the floor at the corners. So even if you could see the lines, during play the lines would be disrupted with playing one game. The ceiling was also too low to lob. | This would be a very nice place for a senior player who was just learning to play; otherwise I would not recommend anyone going there. The program here had to have been set up by someone who heard pickleball was a great game for seniors but never actually played.",
+      "driveMinutes": 28,
+      "driveMiles": 19.2,
       "scheduledDays": []
     },
     {
@@ -3680,6 +4004,8 @@ window.PICKLEBALL_DATA = {
       "phone": "(206) 768-2822",
       "website": "http://www.tukwilawa.gov/departments/parks-and-recreation/",
       "notes": "https://www.facebook.com/pages/Tukwila-Community-Center/1117184055326317 | Off-street parking | A lot of room all around each court",
+      "driveMinutes": 36,
+      "driveMiles": 22.9,
       "scheduledDays": [
         "Tuesday",
         "Thursday"
@@ -3704,6 +4030,8 @@ window.PICKLEBALL_DATA = {
       "phone": "(206) 768-2822",
       "website": "http://www.tukwilawa.gov/departments/parks-and-recreation/",
       "notes": "https://www.facebook.com/groups/tukwilapickleball | Lighted | Off-street parking",
+      "driveMinutes": 36,
+      "driveMiles": 22.9,
       "scheduledDays": [
         "Monday",
         "Tuesday",
@@ -3731,6 +4059,8 @@ window.PICKLEBALL_DATA = {
       "phone": "",
       "website": "https://www.rentonwa.gov/city_hall/parks_and_recreation/parks_and_trails/find_a_park_or_trail/liberty_park",
       "notes": "https://www.facebook.com/pages/Liberty-Park-Renton/401802773173577\" | Renton Pickleball Group | Each pickleball court has a permanent pickleball net",
+      "driveMinutes": 27,
+      "driveMiles": 19.3,
       "scheduledDays": []
     },
     {
@@ -3752,6 +4082,8 @@ window.PICKLEBALL_DATA = {
       "phone": "(425) 430-6700",
       "website": "https://www.rentonwa.gov/Government/Departments-and-Offices/Parks-and-Recreation/Things-To-Do/Community-Centers/Renton-Community-Center",
       "notes": "https://www.facebook.com/pages/Renton-Community-Center/102782334762102 | recreation@rentonwa.gov | Off-street parking",
+      "driveMinutes": 28,
+      "driveMiles": 19.6,
       "scheduledDays": [
         "Monday",
         "Wednesday"
@@ -3776,6 +4108,8 @@ window.PICKLEBALL_DATA = {
       "phone": "",
       "website": "https://www.tukwilawa.gov/departments/parks-and-recreation/parks-and-trails/joseph-foster-memorial-park/",
       "notes": "There is not enough space behind some of the baselines . This can make it difficult to serve and to return balls that bounce close to the baseline.",
+      "driveMinutes": 34,
+      "driveMiles": 24.2,
       "scheduledDays": []
     },
     {
@@ -3797,6 +4131,8 @@ window.PICKLEBALL_DATA = {
       "phone": "(206) 973-4680",
       "website": "https://www.seatacwa.gov/Community-and-recreation/Community-Center",
       "notes": "https://www.facebook.com/seataccommunitycenter/ | Hardwood",
+      "driveMinutes": 37,
+      "driveMiles": 27.2,
       "scheduledDays": [
         "Monday",
         "Tuesday",
@@ -3824,6 +4160,8 @@ window.PICKLEBALL_DATA = {
       "phone": "",
       "website": "http://rentonwa.gov/living/default.aspx?id=10064",
       "notes": "https://www.facebook.com/groups/748178114276334/ | Players organize games on PlayTime Scheduler and WhatsApp. | No lights | Six roll-away semi-permanent pickleball nets are available on the tennis courts. | The dedicated pickleball courts have permanent nets. | Off-street parking entrance on Talbot Road S. 15 spots.",
+      "driveMinutes": 29,
+      "driveMiles": 20.8,
       "scheduledDays": []
     },
     {
@@ -3845,6 +4183,8 @@ window.PICKLEBALL_DATA = {
       "phone": "",
       "website": "https://www.tukwilawa.gov/departments/parks-and-recreation/parks-and-trails/tukwila-park/",
       "notes": "Use the tennis net as a pickleball net",
+      "driveMinutes": 31,
+      "driveMiles": 22.7,
       "scheduledDays": []
     },
     {
@@ -3866,6 +4206,8 @@ window.PICKLEBALL_DATA = {
       "phone": "",
       "website": "https://www.tukwilawa.gov/departments/parks-and-recreation/parks-and-trails/crystal-springs-park/",
       "notes": "Use the tennis net as a pickleball net",
+      "driveMinutes": 34,
+      "driveMiles": 24.2,
       "scheduledDays": []
     },
     {
@@ -3887,6 +4229,8 @@ window.PICKLEBALL_DATA = {
       "phone": "425-517-0810",
       "website": "https://www.familyfirstrenton.org",
       "notes": "https://familyfirstrenton.org/contact-us/ | Off-street parking",
+      "driveMinutes": 33,
+      "driveMiles": 22.3,
       "scheduledDays": [
         "Tuesday",
         "Wednesday",
@@ -3912,6 +4256,8 @@ window.PICKLEBALL_DATA = {
       "phone": "",
       "website": "https://www.highlineschools.org/departments/communications/news/new-posts/~board/district-news/post/new-hhs-tennis-courts-under-construction-at-sunnydale",
       "notes": "Use the tennis net as a pickleball net | Off-street parking | From https://www.highlineschools.org/departments/school-construction/get-informed/faq : | As of September 11, [2021,] the courts are open to the public during daylight hours, seven days per week, allowing for school district student practice or competition as a priority activity. | Thanks for your patience as we worked out a plan for unlocking and locking the gates. There may be some variability on the exact time they are unlocked in the morning.",
+      "driveMinutes": 36,
+      "driveMiles": 26.6,
       "scheduledDays": [
         "Monday",
         "Wednesday",
@@ -3937,6 +4283,8 @@ window.PICKLEBALL_DATA = {
       "phone": "",
       "website": "https://www.burienwa.gov/residents/parks_recreation_cultural_services/city_parks_and_trails/lake_burien_school_memorial_park",
       "notes": "https://www.facebook.com/pages/Lake-Burien-Park/128584477187905 | Use the tennis net as a pickleball net | Restroom | Water fountain | No court lights | Off-street parking",
+      "driveMinutes": 38,
+      "driveMiles": 27.7,
       "scheduledDays": []
     },
     {
@@ -3958,6 +4306,8 @@ window.PICKLEBALL_DATA = {
       "phone": "",
       "website": "http://www.seatacwa.gov/government/city-departments/parks-community-programs-services/parks-facilities",
       "notes": "1 Permanent net",
+      "driveMinutes": 36,
+      "driveMiles": 26.1,
       "scheduledDays": []
     },
     {
@@ -3979,6 +4329,8 @@ window.PICKLEBALL_DATA = {
       "phone": "",
       "website": "https://www.snoqualmiewa.gov/Facilities/Facility/Details/Crestview-Park-56",
       "notes": "Taped lines for 1 pickleball court on a basketball court. Bring your own pickleball net. | No lights | Street parking",
+      "driveMinutes": 44,
+      "driveMiles": 30.6,
       "scheduledDays": []
     },
     {
@@ -4000,6 +4352,8 @@ window.PICKLEBALL_DATA = {
       "phone": "",
       "website": "https://www.snoqualmiewa.gov/Facilities/Facility/Details/Snoqualmie-Community-Park-11",
       "notes": "Use the tennis net as a pickleball net | No lights | Off-street parking",
+      "driveMinutes": 42,
+      "driveMiles": 29.9,
       "scheduledDays": []
     },
     {
@@ -4021,6 +4375,8 @@ window.PICKLEBALL_DATA = {
       "phone": "(425) 256-3115",
       "website": "https://www.seattleymca.org/locations/snoqualmie-valley-ymca",
       "notes": "https://www.facebook.com/SnoqualmieValleyYMCA/",
+      "driveMinutes": 42,
+      "driveMiles": 29.9,
       "scheduledDays": []
     },
     {
@@ -4042,6 +4398,8 @@ window.PICKLEBALL_DATA = {
       "phone": "",
       "website": "https://www.snoqualmiewa.gov/Facilities/Facility/Details/Crestview-Park-63",
       "notes": "Painted lines for 2 pickleball courts on a basketball court. Bring your own pickleball net. | No lights | Off-Street Parking",
+      "driveMinutes": 41,
+      "driveMiles": 30.1,
       "scheduledDays": []
     },
     {
@@ -4063,6 +4421,8 @@ window.PICKLEBALL_DATA = {
       "phone": "(206) 248-7603",
       "website": "https://normandyparkwa.gov/recreation-community/recreation-facility-rentals/",
       "notes": "https://www.facebook.com/pages/Normandy-Park-Recreation-Center/425910074127708",
+      "driveMinutes": 40,
+      "driveMiles": 28.6,
       "scheduledDays": []
     },
     {
@@ -4084,6 +4444,8 @@ window.PICKLEBALL_DATA = {
       "phone": "",
       "website": "https://www.snoqualmiewa.gov/Facilities/Facility/Details/Crestview-Park-13",
       "notes": "Painted lines for 3 pickleball courts on a basketball court. Bring your own pickleball net. | No lights | Off-Street Parking",
+      "driveMinutes": 40,
+      "driveMiles": 28.9,
       "scheduledDays": []
     },
     {
@@ -4105,6 +4467,8 @@ window.PICKLEBALL_DATA = {
       "phone": "(206) 244-5880",
       "website": "http://www.seattleymca.org/locations/matt-griffin-ymca",
       "notes": "https://www.facebook.com/MattGriffinYMCA",
+      "driveMinutes": 36,
+      "driveMiles": 26.3,
       "scheduledDays": []
     },
     {
@@ -4126,6 +4490,8 @@ window.PICKLEBALL_DATA = {
       "phone": "",
       "website": "https://www.kentwa.gov/departments/kent-parks/parks-places/parks-trails/van-doren-s-landing-park",
       "notes": "https://www.facebook.com/pages/Van-Dorens-Landing-Park/198375596866544",
+      "driveMinutes": 40,
+      "driveMiles": 27.9,
       "scheduledDays": []
     },
     {
@@ -4147,6 +4513,8 @@ window.PICKLEBALL_DATA = {
       "phone": "(206) 870-6527",
       "website": "",
       "notes": "https://www.facebook.com/desmoines...",
+      "driveMinutes": 41,
+      "driveMiles": 29.3,
       "scheduledDays": []
     },
     {
@@ -4168,6 +4536,8 @@ window.PICKLEBALL_DATA = {
       "phone": "",
       "website": "https://www.kentwa.gov/departments/kent-parks/parks-places/parks-trails/kent-memorial-park",
       "notes": "https://www.facebook.com/pages/Kent-Memorial-Park/118768824847107 | You will have to bring your own pickleball net.",
+      "driveMinutes": 37,
+      "driveMiles": 26.6,
       "scheduledDays": []
     },
     {
@@ -4189,6 +4559,8 @@ window.PICKLEBALL_DATA = {
       "phone": "(253) 856-5000",
       "website": "http://kentwa.gov/kentcommons/",
       "notes": "https://www.facebook.com/pages/Kent-Commons/138157442892774",
+      "driveMinutes": 38,
+      "driveMiles": 27.2,
       "scheduledDays": [
         "Monday",
         "Tuesday",
@@ -4216,6 +4588,8 @@ window.PICKLEBALL_DATA = {
       "phone": "",
       "website": "https://www.kentwa.gov/departments/kent-parks/parks-places/parks-trails/canterbury-park",
       "notes": "https://www.facebook.com/pages/Canterbury-Park/133334853404632",
+      "driveMinutes": 40,
+      "driveMiles": 26.8,
       "scheduledDays": []
     },
     {
@@ -4237,6 +4611,8 @@ window.PICKLEBALL_DATA = {
       "phone": "(253) 246-8515",
       "website": "https://www.seattleymca.org/locations/kent-ymca",
       "notes": "https://www.facebook.com/KentYMCA/",
+      "driveMinutes": 41,
+      "driveMiles": 27,
       "scheduledDays": []
     },
     {
@@ -4258,6 +4634,8 @@ window.PICKLEBALL_DATA = {
       "phone": "",
       "website": "https://www.covingtonwa.gov/city_departments/parks/covingtoncommunitypark.php",
       "notes": "https://www.facebook.com/pages/Covington Community Park/112723102204842/ | Asphalt or concrete | No lights | Off-street parking | Restroom | You will have to bring your own pickleball net",
+      "driveMinutes": 48,
+      "driveMiles": 30.8,
       "scheduledDays": []
     },
     {
@@ -4279,6 +4657,8 @@ window.PICKLEBALL_DATA = {
       "phone": "(360) 836-0540",
       "website": "https://local.churchofjesuschrist.org/en/us/wa/kent/12817-southeast-256th-street/",
       "notes": "Off street parking | Enter through the east doors. | Play session might start with a prayer.",
+      "driveMinutes": 44,
+      "driveMiles": 28.5,
       "scheduledDays": [
         "Thursday"
       ]
@@ -4302,6 +4682,8 @@ window.PICKLEBALL_DATA = {
       "phone": "",
       "website": "https://www.kentwa.gov/departments/kent-parks/parks-places/parks-trails/scenic-hill-park",
       "notes": "https://www.facebook.com/pages/Scenic-Hill-Park/127366884017540 | You will have to bring your own pickleball net.",
+      "driveMinutes": 42,
+      "driveMiles": 28.7,
       "scheduledDays": []
     },
     {
@@ -4323,6 +4705,8 @@ window.PICKLEBALL_DATA = {
       "phone": "(253) 681-6510",
       "website": "https://positiveplace.org/clubs/federal-way-8th-ave/",
       "notes": "https://www.facebook.com/FedWayBGCKC | Hardwood | Off-street parking",
+      "driveMinutes": 49,
+      "driveMiles": 34.6,
       "scheduledDays": []
     },
     {
@@ -4344,6 +4728,8 @@ window.PICKLEBALL_DATA = {
       "phone": "",
       "website": "http://www.auburnwa.gov/things_to_do/parks_trails/scootie_brown.htm",
       "notes": "https://www.facebook.com/pages/Scootie-Brown-Park/122531214599949 | Off-street parking",
+      "driveMinutes": 47,
+      "driveMiles": 33.6,
       "scheduledDays": []
     },
     {
@@ -4365,6 +4751,8 @@ window.PICKLEBALL_DATA = {
       "phone": "",
       "website": "http://www.cityoffederalway.com/page/neighborhood-parks",
       "notes": "https://www.facebook.com/pages/SW-312th-Sports-Courts/1051306571554603 | On street parking",
+      "driveMinutes": 50,
+      "driveMiles": 35.7,
       "scheduledDays": []
     },
     {
@@ -4386,6 +4774,8 @@ window.PICKLEBALL_DATA = {
       "phone": "(253) 931-3043",
       "website": "http://www.auburnwa.gov/play",
       "notes": "",
+      "driveMinutes": 48,
+      "driveMiles": 35.3,
       "scheduledDays": []
     },
     {
@@ -4407,6 +4797,8 @@ window.PICKLEBALL_DATA = {
       "phone": "(253) 835-6900",
       "website": "http://itallhappenshere.org/",
       "notes": "https://www.facebook.com/fwcommunitycenter/ | Off Street Parking",
+      "driveMinutes": 51,
+      "driveMiles": 36.1,
       "scheduledDays": [
         "Monday",
         "Tuesday",
@@ -4434,6 +4826,8 @@ window.PICKLEBALL_DATA = {
       "phone": "(253) 833-2770",
       "website": "http://www.seattleymca.org/locations/auburn-valley-ymca",
       "notes": "https://www.facebook.com/AuburnValleyYMCA/",
+      "driveMinutes": 48,
+      "driveMiles": 34.7,
       "scheduledDays": []
     },
     {
@@ -4455,6 +4849,8 @@ window.PICKLEBALL_DATA = {
       "phone": "",
       "website": "http://www.auburnwa.gov/things_to_do/parks_trails/shaughnessy.htm",
       "notes": "https://www.facebook.com/pages/Shaugnessy-Park/163247250482884 | On street parking",
+      "driveMinutes": 53,
+      "driveMiles": 37.3,
       "scheduledDays": []
     },
     {
@@ -4476,6 +4872,8 @@ window.PICKLEBALL_DATA = {
       "phone": "(253) 424-2840",
       "website": "https://rallypickleballclub.net/",
       "notes": "https://www.facebook.com/profile.php?id=61575009406307 | rallypbc@gmail.com",
+      "driveMinutes": 51,
+      "driveMiles": 36.1,
       "scheduledDays": []
     },
     {
@@ -4497,6 +4895,8 @@ window.PICKLEBALL_DATA = {
       "phone": "",
       "website": "http://www.auburnwa.gov/things_to_do/parks_trails/game_farm.htm",
       "notes": "https://www.facebook.com/pages/Game-Farm-Park/125461140834682 | Bring your own net to play on the shared tennis and pickleball courts. | The dedicated pickleball courts have permanent nets. | The 8 pickleball courts shared with tennis do have lights. | The 4 dedicated pickleball courts do NOT have lights. | Off-street parking",
+      "driveMinutes": 53,
+      "driveMiles": 37,
       "scheduledDays": [
         "Tuesday",
         "Thursday",
@@ -4522,6 +4922,8 @@ window.PICKLEBALL_DATA = {
       "phone": "",
       "website": "http://www.kingcounty.gov/services/parks-recreation/parks/parks-and-natural-lands/parksatoz.aspx",
       "notes": "https://www.facebook.com/pages/5-Mile-Lake/165040780227460 | You will have to bring your own pickleball net",
+      "driveMinutes": 51,
+      "driveMiles": 36.3,
       "scheduledDays": []
     },
     {
@@ -4543,6 +4945,8 @@ window.PICKLEBALL_DATA = {
       "phone": "",
       "website": "",
       "notes": "",
+      "driveMinutes": null,
+      "driveMiles": null,
       "scheduledDays": []
     }
   ],
@@ -4559,6 +4963,8 @@ window.PICKLEBALL_DATA = {
       "address": "14509 SE Newport Way, Bellevue, WA 98009",
       "mapsUrl": "https://www.google.com/maps/place/South+Bellevue+Community+Center/@47.5690716,-122.1479091,17z/data=!3m1!4b1!4m5!3m4!1s0x54906eb72b2cfbcb:0xda169e08a9219b3c!8m2!3d47.5690716!4d-122.1457204",
       "distanceMiles": 13.6,
+      "driveMinutes": 22,
+      "driveMiles": 14.4,
       "priceTier": "$",
       "priceDetail": "$",
       "notes": "Max: 24 participants | Ends: Dec 20 | $"
@@ -4575,6 +4981,8 @@ window.PICKLEBALL_DATA = {
       "address": "876 S 333rd St, Federal Way, WA 98003",
       "mapsUrl": "https://www.google.com/maps/place/Federal+Way+Community+Center/@47.3246455,-122.232415,10.22z/data=!4m5!3m4!1s0x549057a1665af2ef:0x7dc0502109815c18!8m2!3d47.305591!4d-122.32274",
       "distanceMiles": 32,
+      "driveMinutes": 51,
+      "driveMiles": 36.1,
       "priceTier": "$",
       "priceDetail": "$",
       "notes": "Seniors | Recommended for advanced players | $: Free for members. $3 pickleball drop-in fee available for non-members"
@@ -4591,6 +4999,8 @@ window.PICKLEBALL_DATA = {
       "address": "14500 SE Newport Way, Bellevue, WA 98006",
       "mapsUrl": "https://goo.gl/maps/5kTdKgM2vCzHHBMs5",
       "distanceMiles": 13.6,
+      "driveMinutes": 22,
+      "driveMiles": 14.4,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Weather Permitting."
@@ -4607,6 +5017,8 @@ window.PICKLEBALL_DATA = {
       "address": "7201 East Green Lake Dr N, Seattle, WA 98115",
       "mapsUrl": "https://www.google.com/maps/place/Green+Lake+Park+Tennis+and+Pickleball+Courts/@47.673424,-122.3446899,15z/data=!4m8!1m2!2m1!1sGreen+Lake+Park+Tennis+and+Pickleball+Courts!3m4!1s0x54901413301f1f67:0xa9bda52ad0c3fb5d!8m2!3d47.6815308!4d-122.3283887",
       "distanceMiles": 8,
+      "driveMinutes": 27,
+      "driveMiles": 17.8,
       "priceTier": "$",
       "priceDetail": "Reservations : $10/hr as of April 2021 | Free if not reserved.",
       "notes": "Weather Permitting. | See today's reservations. | Maintenance issue? Too many leaves? Graffiti? Lights out? Cracks? Invisible lines? Report it with the Find it Fix it app. | Got a court usage issue? Call (206) 684-7250 to ask that a friendly Park Ranger come help everyone understand the court usage rules."
@@ -4623,6 +5035,8 @@ window.PICKLEBALL_DATA = {
       "address": "2040 84th Ave SE, Mercer Island, WA 98040",
       "mapsUrl": "https://goo.gl/maps/mWHEAKJcTe1QigiJ9",
       "distanceMiles": 11.9,
+      "driveMinutes": 24,
+      "driveMiles": 15.2,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Weather Permitting. | Maintenance issue? Report it."
@@ -4639,6 +5053,8 @@ window.PICKLEBALL_DATA = {
       "address": "9011 196th Ave NE, Redmond, WA 98053",
       "mapsUrl": "https://www.google.com/maps/place/Perrigo+Park+Tennis+and+Pickleball+Courts/@47.6838816,-122.0827214,195m/data=!3m2!1e3!4b1!4m12!1m6!3m5!1s0x549072d7a45996f3:0xf4db5d602a15f814!2sPerrigo+Park!8m2!3d47.6828086!4d-122.0800137!3m4!1s0x549072d7b2417699:0x344aa9fa5a4828c0!8m2!3d47.6838807!4d-122.0821742",
       "distanceMiles": 8,
+      "driveMinutes": 20,
+      "driveMiles": 8.8,
       "priceTier": "Free",
       "priceDetail": "free",
       "notes": "Weather Permitting. | Intermediate"
@@ -4655,6 +5071,8 @@ window.PICKLEBALL_DATA = {
       "address": "169 Cypress Ave, Snohomish, WA 98290",
       "mapsUrl": "https://www.google.com/maps/place/Pilchuck+Park/@47.9110345,-122.0858595,17.99z/data=!4m12!1m6!3m5!1s0x549aa84d2352c1b1:0x69eada38bffe253b!2sPilchuck+Park!8m2!3d47.9110309!4d-122.0836655!3m4!1s0x549aa84d2352c1b1:0x69eada38bffe253b!8m2!3d47.9110309!4d-122.0836655",
       "distanceMiles": 11.7,
+      "driveMinutes": 28,
+      "driveMiles": 15.4,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Weather Permitting. | Intermediate"
@@ -4671,6 +5089,8 @@ window.PICKLEBALL_DATA = {
       "address": "675 S 156th St, Burien, WA 98148",
       "mapsUrl": "https://goo.gl/maps/5hcHodeQobivXfXK7",
       "distanceMiles": 21.4,
+      "driveMinutes": 36,
+      "driveMiles": 26.6,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Weather permitting | Might start late on cold days. | Might start early on hot days."
@@ -4687,6 +5107,8 @@ window.PICKLEBALL_DATA = {
       "address": "4501 Delridge Way SW, Seattle, WA 98106",
       "mapsUrl": "https://www.google.com/maps/place/Delridge+Community+Center/@47.5632916,-122.3665837,17z/data=!3m1!4b1!4m5!3m4!1s0x549040528a494abb:0x162ba5bf593594cb!8m2!3d47.563288!4d-122.364395",
       "distanceMiles": 15.6,
+      "driveMinutes": 34,
+      "driveMiles": 22.6,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "No Play: Jan 18, Feb 15 | Ends: Mar 22 | Age 18 and older | Free"
@@ -4703,6 +5125,8 @@ window.PICKLEBALL_DATA = {
       "address": "4501 Delridge Way SW, Seattle, WA 98106",
       "mapsUrl": "https://www.google.com/maps/place/Delridge+Community+Center/@47.5632916,-122.3665837,17z/data=!3m1!4b1!4m5!3m4!1s0x549040528a494abb:0x162ba5bf593594cb!8m2!3d47.563288!4d-122.364395",
       "distanceMiles": 15.6,
+      "driveMinutes": 34,
+      "driveMiles": 22.6,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Ends: Dec 14 | Age 18 and older | Free"
@@ -4719,6 +5143,8 @@ window.PICKLEBALL_DATA = {
       "address": "500 8th St S, Kirkland, WA 98033",
       "mapsUrl": "https://www.google.com/maps/place/Everest+Park+Pickleball+Courts/@47.6727426,-122.1935874,17z/data=!3m1!4b1!4m5!3m4!1s0x5490134ca355f9ab:0x226c8e472307e71!8m2!3d47.672739!4d-122.1913987",
       "distanceMiles": 6.2,
+      "driveMinutes": 11,
+      "driveMiles": 5.8,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Weather Permitting. | The colder it gets, the later it starts."
@@ -4735,6 +5161,8 @@ window.PICKLEBALL_DATA = {
       "address": "525 Fourth Ave N Kent, WA 98032",
       "mapsUrl": "https://www.google.com/maps/place/Kent+Commons/@47.3855673,-122.2401051,17z/data=!3m1!4b1!4m5!3m4!1s0x54905bfec0e04b6d:0xb758707f8c9d2026!8m2!3d47.3855673!4d-122.2379164",
       "distanceMiles": 26.1,
+      "driveMinutes": 38,
+      "driveMiles": 27.2,
       "priceTier": "$",
       "priceDetail": "$",
       "notes": "50 yrs. and older | $"
@@ -4751,6 +5179,8 @@ window.PICKLEBALL_DATA = {
       "address": "",
       "mapsUrl": "",
       "distanceMiles": null,
+      "driveMinutes": null,
+      "driveMiles": null,
       "priceTier": "Other",
       "priceDetail": "",
       "notes": "Weather Permitting. | Hosted by Pax and Dorrena. Thank them! | All levels welcome"
@@ -4767,6 +5197,8 @@ window.PICKLEBALL_DATA = {
       "address": "8319 8th Ave S, Seattle, WA 98108",
       "mapsUrl": "https://www.google.com/maps/place/South+Park+Community+Center/@47.5284016,-122.3262137,17z/data=!3m1!4b1!4m5!3m4!1s0x54904229db949045:0x63992206588f67db!8m2!3d47.528398!4d-122.324025",
       "distanceMiles": 17.1,
+      "driveMinutes": 38,
+      "driveMiles": 24.1,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Ends: Dec 14 | Ages 18 and Older | Free"
@@ -4783,6 +5215,8 @@ window.PICKLEBALL_DATA = {
       "address": "8319 8th Ave S, Seattle, WA 98108",
       "mapsUrl": "https://www.google.com/maps/place/South+Park+Community+Center/@47.5284016,-122.3262137,17z/data=!3m1!4b1!4m5!3m4!1s0x54904229db949045:0x63992206588f67db!8m2!3d47.528398!4d-122.324025",
       "distanceMiles": 17.1,
+      "driveMinutes": 38,
+      "driveMiles": 24.1,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "No Play: Jan 18, Feb 15 | Ends: Mar 29 | Age 18 and older | Free"
@@ -4799,6 +5233,8 @@ window.PICKLEBALL_DATA = {
       "address": "12424 42nd Ave S, Tukwila, WA 98168",
       "mapsUrl": "https://maps.app.goo.gl/1L4zGad6X1EyRJLt8",
       "distanceMiles": 19.1,
+      "driveMinutes": 36,
+      "driveMiles": 22.9,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Weather Permitting."
@@ -4815,6 +5251,8 @@ window.PICKLEBALL_DATA = {
       "address": "10510 5th Ave NE, Seattle, WA 98125",
       "mapsUrl": "https://www.google.com/maps/place/Northgate+Community+Center/@47.7053645,-122.3245142,17z/data=!3m1!4b1!4m5!3m4!1s0x54901156198fab35:0xf58d77403c9b8d05!8m2!3d47.7053645!4d-122.3223255",
       "distanceMiles": 6.7,
+      "driveMinutes": 27,
+      "driveMiles": 11.1,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Ends: Dec 28 | Age 18 and older | Free"
@@ -4831,6 +5269,8 @@ window.PICKLEBALL_DATA = {
       "address": "10510 5th Ave NE, Seattle, WA 98125",
       "mapsUrl": "https://www.google.com/maps/place/Northgate+Community+Center/@47.7053645,-122.3245142,17z/data=!3m1!4b1!4m5!3m4!1s0x54901156198fab35:0xf58d77403c9b8d05!8m2!3d47.7053645!4d-122.3223255",
       "distanceMiles": 6.7,
+      "driveMinutes": 27,
+      "driveMiles": 11.1,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "No Play: Jan 18, Feb 15 | Ends: Mar 29 | Age 18 and older | Free"
@@ -4847,6 +5287,8 @@ window.PICKLEBALL_DATA = {
       "address": "700 NW Innis Arden Way, Seattle, WA 98177",
       "mapsUrl": "https://www.google.com/maps/place/Shoreview+Park/@47.7508168,-122.3693345,17z/data=!3m1!4b1!4m5!3m4!1s0x549010c5ccb79bf9:0xf1284cdf081c9745!8m2!3d47.7498813!4d-122.3666386",
       "distanceMiles": 7.5,
+      "driveMinutes": 29,
+      "driveMiles": 17.7,
       "priceTier": "$",
       "priceDetail": "Reservations : $9/hr as of October 2021 | Free if not reserved.",
       "notes": "Might start late (11:00 am) and end early on cold days. | Might start early (8:00 am) and pause from noon to 4:00 pm on hot days. | Weather Permitting. | Check Facebook for confirmation on bad weather days."
@@ -4863,6 +5305,8 @@ window.PICKLEBALL_DATA = {
       "address": "2820 S Myrtle St, Seattle, WA 98108",
       "mapsUrl": "https://www.google.com/maps/place/Van+Asselt+Community+Center/@47.5392956,-122.2977267,17z/data=!3m1!4b1!4m5!3m4!1s0x549041f7f449e297:0x57ec0de58c6c3b7a!8m2!3d47.539292!4d-122.295538",
       "distanceMiles": 16,
+      "driveMinutes": 34,
+      "driveMiles": 23,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Ends: Dec 28 | Senior: 50 and older | Free"
@@ -4879,6 +5323,8 @@ window.PICKLEBALL_DATA = {
       "address": "2820 S Myrtle St, Seattle, WA 98108",
       "mapsUrl": "https://www.google.com/maps/place/Van+Asselt+Community+Center/@47.5392956,-122.2977267,17z/data=!3m1!4b1!4m5!3m4!1s0x549041f7f449e297:0x57ec0de58c6c3b7a!8m2!3d47.539292!4d-122.295538",
       "distanceMiles": 16,
+      "driveMinutes": 34,
+      "driveMiles": 23,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "No Play: Jan 18, Feb 15 | Ends: Mar 29 | Senior: 50 and older | Free"
@@ -4895,6 +5341,8 @@ window.PICKLEBALL_DATA = {
       "address": "4501 Delridge Way SW, Seattle, WA 98106",
       "mapsUrl": "https://www.google.com/maps/place/Delridge+Playfield+Tennis+and+Pickleball+Courts/@47.5632819,-122.3671771,739m/data=!3m2!1e3!4b1!4m5!3m4!1s0x5490405244965f27:0xc4d45acf64d23665!8m2!3d47.5632819!4d-122.3649884",
       "distanceMiles": 15.6,
+      "driveMinutes": 34,
+      "driveMiles": 22.7,
       "priceTier": "$",
       "priceDetail": "Reservations : $10/hr as of April 2021 | Free if not reserved.",
       "notes": "Weather Permitting. | See today's reservations. | Maintenance issue? Too many leaves? Graffiti? Lights out? Cracks? Invisible lines? Report it with the Find it Fix it app. | Got a court usage issue? Call (206) 684-7250 to ask that a friendly Park Ranger come help everyone understand the court usage rules."
@@ -4911,6 +5359,8 @@ window.PICKLEBALL_DATA = {
       "address": "3801 Beacon Ave S, Seattle, WA 98108",
       "mapsUrl": "https://www.google.com/maps/place/Jefferson+Community+Center/@47.5697556,-122.3104747,17z/data=!3m1!4b1!4m5!3m4!1s0x54906a7865f01e59:0x804359f1f853c8d9!8m2!3d47.569752!4d-122.308286",
       "distanceMiles": 14.1,
+      "driveMinutes": 31,
+      "driveMiles": 20.8,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Ends: Dec 14 | Age 18 and older | Free"
@@ -4927,6 +5377,8 @@ window.PICKLEBALL_DATA = {
       "address": "3801 Beacon Ave S, Seattle, WA 98108",
       "mapsUrl": "https://www.google.com/maps/place/Jefferson+Community+Center/@47.5697556,-122.3104747,17z/data=!3m1!4b1!4m5!3m4!1s0x54906a7865f01e59:0x804359f1f853c8d9!8m2!3d47.569752!4d-122.308286",
       "distanceMiles": 14.1,
+      "driveMinutes": 31,
+      "driveMiles": 20.8,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "No Play: Jan 18, Feb 15 | Ends: Mar 29 | Age 18 and older | Free"
@@ -4943,6 +5395,8 @@ window.PICKLEBALL_DATA = {
       "address": "2550 34th Ave W, Seattle, WA 98199",
       "mapsUrl": "https://www.google.com/maps/place/Magnolia+Community+Center/@47.642262,-122.4012517,17z/data=!3m1!4b1!4m5!3m4!1s0x54901586c2262257:0xb9ad11d9264e938!8m2!3d47.642262!4d-122.399063",
       "distanceMiles": 12.2,
+      "driveMinutes": 36,
+      "driveMiles": 20.3,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Ends: Dec 28 | 18 and older | Free"
@@ -4959,6 +5413,8 @@ window.PICKLEBALL_DATA = {
       "address": "2550 34th Ave W, Seattle, WA 98199",
       "mapsUrl": "https://www.google.com/maps/place/Magnolia+Community+Center/@47.642262,-122.4012517,17z/data=!3m1!4b1!4m5!3m4!1s0x54901586c2262257:0xb9ad11d9264e938!8m2!3d47.642262!4d-122.399063",
       "distanceMiles": 12.2,
+      "driveMinutes": 36,
+      "driveMiles": 20.3,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "No Play: Jan 18, Feb 15 | Ends: Mar 29 | Age 18 and older | Free"
@@ -4975,6 +5431,8 @@ window.PICKLEBALL_DATA = {
       "address": "330 19th Ave E, Seattle, WA 98112",
       "mapsUrl": "https://www.google.com/maps/place/Miller+Community+Center/@47.621638,-122.3093024,17z/data=!3m1!4b1!4m5!3m4!1s0x54906ad5296f9a01:0x20920e6f1c188516!8m2!3d47.6216344!4d-122.3071137",
       "distanceMiles": 10.8,
+      "driveMinutes": 26,
+      "driveMiles": 16.1,
       "priceTier": "Free",
       "priceDetail": "",
       "notes": "Ends: Dec 28 | Age 18 and older | Free"
@@ -4991,6 +5449,8 @@ window.PICKLEBALL_DATA = {
       "address": "330 19th Ave E, Seattle, WA 98112",
       "mapsUrl": "https://www.google.com/maps/place/Miller+Community+Center/@47.621638,-122.3093024,17z/data=!3m1!4b1!4m5!3m4!1s0x54906ad5296f9a01:0x20920e6f1c188516!8m2!3d47.6216344!4d-122.3071137",
       "distanceMiles": 10.8,
+      "driveMinutes": 26,
+      "driveMiles": 16.1,
       "priceTier": "Free",
       "priceDetail": "",
       "notes": "No Play: Jan 18, Feb 15 | Ends: Mar 29 | Age 18 and older | Free"
@@ -5007,6 +5467,8 @@ window.PICKLEBALL_DATA = {
       "address": "330 19th Ave E, Seattle, WA 98112",
       "mapsUrl": "https://www.google.com/maps/place/Miller+Park+Tennis+and+Pickleball+Courts/@47.6207665,-122.3079123,18z/data=!3m1!4b1!4m12!1m6!3m5!1s0x54906ad5296f9a01:0x20920e6f1c188516!2sMiller+Community+Center!8m2!3d47.6216344!4d-122.3071137!3m4!1s0x54906ad4df5d0a63:0xa0347b9cf0751325!8m2!3d47.620765!4d-122.3069814",
       "distanceMiles": 10.8,
+      "driveMinutes": 26,
+      "driveMiles": 16.1,
       "priceTier": "$",
       "priceDetail": "Reservations : $10/hr as of April 2021 | Free if not reserved.",
       "notes": "Weather Permitting. | 4 courts | Sponsored by Lifelong Recreation . Lifelong ambassadors will be present from April to October. Please abide by their rules. | Maintenance issue? Too many leaves? Graffiti? Lights out? Cracks? Invisible lines? Report it with the Find it Fix it app. | Got a court usage issue? Call (206) 684-7250 to ask that a friendly Park Ranger come help everyone understand the court usage rules."
@@ -5023,6 +5485,8 @@ window.PICKLEBALL_DATA = {
       "address": "1590 NW 90th St., Seattle, WA 98117",
       "mapsUrl": "https://www.google.com/maps/place/Soundview+Playfield+Tennis+and+Pickleball+Courts/@47.695894,-122.3827764,737m/data=!3m2!1e3!4b1!4m5!3m4!1s0x549016853f259d61:0xd664d73916a7ef89!8m2!3d47.695894!4d-122.3805877",
       "distanceMiles": 9.3,
+      "driveMinutes": 35,
+      "driveMiles": 14.5,
       "priceTier": "$",
       "priceDetail": "Reservations : $10/hr as of April 2021 | Free if not reserved.",
       "notes": "Weather Permitting. | See today's reservations. | Maintenance issue? Too many leaves? Graffiti? Lights out? Cracks? Invisible lines? Report it with the Find it Fix it app. | Got a court usage issue? Call (206) 684-7250 to ask that a friendly Park Ranger come help everyone understand the court usage rules."
@@ -5039,6 +5503,8 @@ window.PICKLEBALL_DATA = {
       "address": "6920 34th Ave SW, Seattle, WA 98126",
       "mapsUrl": "https://www.google.com/maps/place/Walt+Hundley+Playfield/@47.5400331,-122.3749627,392m/data=!3m1!1e3!4m5!3m4!1s0x5490411223fa4ef3:0x4adae52bbaaedc8f!8m2!3d47.5398031!4d-122.3729404",
       "distanceMiles": 17.2,
+      "driveMinutes": 40,
+      "driveMiles": 24.9,
       "priceTier": "$",
       "priceDetail": "Reservations : $10/hr as of April 2021 | Free if not reserved.",
       "notes": "Weather Permitting. | Sponsored by Lifelong Recreation . Lifelong ambassadors will be present from April to October. Please abide by their rules. | Maintenance issue? Too many leaves? Graffiti? Lights out? Cracks? Invisible lines? Report it with the Find it Fix it app. | Got a court usage issue? Call (206) 684-7250 to ask that a friendly Park Ranger come help everyone understand the court usage rules."
@@ -5055,6 +5521,8 @@ window.PICKLEBALL_DATA = {
       "address": "1901 1st Ave W, Seattle, WA 98119",
       "mapsUrl": "https://www.google.com/maps/place/Queen+Anne+Community+Center/@47.636259,-122.361171,17z/data=!4m5!3m4!1s0x5490156d29f81ded:0xe5e553e662ccc0e7!8m2!3d47.636259!4d-122.3589823",
       "distanceMiles": 11.3,
+      "driveMinutes": 31,
+      "driveMiles": 18.5,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Ends: Dec 21 | Four courts | All Ages | Free"
@@ -5071,6 +5539,8 @@ window.PICKLEBALL_DATA = {
       "address": "1901 1st Ave W, Seattle, WA 98119",
       "mapsUrl": "https://www.google.com/maps/place/Queen+Anne+Community+Center/@47.636259,-122.361171,17z/data=!4m5!3m4!1s0x5490156d29f81ded:0xe5e553e662ccc0e7!8m2!3d47.636259!4d-122.3589823",
       "distanceMiles": 11.3,
+      "driveMinutes": 31,
+      "driveMiles": 18.5,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "No Play: Jan 18, Feb 15 | Ends: Mar 29 | All Ages | Free"
@@ -5087,6 +5557,8 @@ window.PICKLEBALL_DATA = {
       "address": "876 S 333rd St, Federal Way, WA 98003",
       "mapsUrl": "https://www.google.com/maps/place/Federal+Way+Community+Center/@47.3246455,-122.232415,10.22z/data=!4m5!3m4!1s0x549057a1665af2ef:0x7dc0502109815c18!8m2!3d47.305591!4d-122.32274",
       "distanceMiles": 32,
+      "driveMinutes": 51,
+      "driveMiles": 36.1,
       "priceTier": "$",
       "priceDetail": "$",
       "notes": "No Play: Dec 21, Dec 28, Jan 18, Feb 15, Apr 5, May 31, Jun 21, Jun 28, Jul 5, Jul 12, Jul 19, Jul 26 | Seniors | Recommended for beginners | $: Free for members. $3 pickleball drop-in fee available for non-members"
@@ -5103,6 +5575,8 @@ window.PICKLEBALL_DATA = {
       "address": "301 Rainier Blvd. S., Issaquah, WA 98027",
       "mapsUrl": "https://www.google.com/maps/place/Issaquah+Community+Center/@47.5273144,-122.0364896,17z/data=!4m5!3m4!1s0x5490657f9ca03551:0xe915aab8f37cbcc3!8m2!3d47.5273108!4d-122.0342956",
       "distanceMiles": 18.1,
+      "driveMinutes": 30,
+      "driveMiles": 20.2,
       "priceTier": "$",
       "priceDetail": "$",
       "notes": "No Play: Jan 18, Feb 15, May 31 | Ages 11 and Older | 7 courts | $"
@@ -5119,6 +5593,8 @@ window.PICKLEBALL_DATA = {
       "address": "330 19th Ave E, Seattle, WA 98112",
       "mapsUrl": "https://www.google.com/maps/place/Miller+Park+Tennis+and+Pickleball+Courts/@47.6207665,-122.3079123,18z/data=!3m1!4b1!4m12!1m6!3m5!1s0x54906ad5296f9a01:0x20920e6f1c188516!2sMiller+Community+Center!8m2!3d47.6216344!4d-122.3071137!3m4!1s0x54906ad4df5d0a63:0xa0347b9cf0751325!8m2!3d47.620765!4d-122.3069814",
       "distanceMiles": 10.8,
+      "driveMinutes": 26,
+      "driveMiles": 16.1,
       "priceTier": "$",
       "priceDetail": "Reservations : $10/hr as of April 2021 | Free if not reserved.",
       "notes": "Weather Permitting. | Up to 4 courts depending on reservations See today's reservations. | Maintenance issue? Too many leaves? Graffiti? Lights out? Cracks? Invisible lines? Report it with the Find it Fix it app. | Got a court usage issue? Call (206) 684-7250 to ask that a friendly Park Ranger come help everyone understand the court usage rules."
@@ -5135,6 +5611,8 @@ window.PICKLEBALL_DATA = {
       "address": "2820 S Myrtle St, Seattle, WA 98108",
       "mapsUrl": "https://www.google.com/maps/place/Van+Asselt+Community+Center/@47.5392956,-122.2977267,17z/data=!3m1!4b1!4m5!3m4!1s0x549041f7f449e297:0x57ec0de58c6c3b7a!8m2!3d47.539292!4d-122.295538",
       "distanceMiles": 16,
+      "driveMinutes": 34,
+      "driveMiles": 23,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Ends: Dec 28 | Senior: 50 and older | Not enough space behind some of the baselines | Free"
@@ -5151,6 +5629,8 @@ window.PICKLEBALL_DATA = {
       "address": "2820 S Myrtle St, Seattle, WA 98108",
       "mapsUrl": "https://www.google.com/maps/place/Van+Asselt+Community+Center/@47.5392956,-122.2977267,17z/data=!3m1!4b1!4m5!3m4!1s0x549041f7f449e297:0x57ec0de58c6c3b7a!8m2!3d47.539292!4d-122.295538",
       "distanceMiles": 16,
+      "driveMinutes": 34,
+      "driveMiles": 23,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "No Play: Jan 18, Feb 15 | Ends: Mar 29 | Senior: 50 and older | Free"
@@ -5167,6 +5647,8 @@ window.PICKLEBALL_DATA = {
       "address": "1715 SE Maple Valley Hwy, Renton, WA 98057-3900",
       "mapsUrl": "https://goo.gl/maps/YjrAWrr4Vg3kMUM3A",
       "distanceMiles": 19.4,
+      "driveMinutes": 28,
+      "driveMiles": 19.6,
       "priceTier": "$",
       "priceDetail": "$: As of January 2022, $5 for 1.5h",
       "notes": "No Play: Jan 18 | Ends: Apr 26 | Reservation recommended online or call (425) 430-6700. | $"
@@ -5183,6 +5665,8 @@ window.PICKLEBALL_DATA = {
       "address": "3801 East Mercer Way, Mercer Island, WA 98040",
       "mapsUrl": "https://goo.gl/maps/LFezjEDZjuL7uty2A",
       "distanceMiles": 12.9,
+      "driveMinutes": 21,
+      "driveMiles": 13.7,
       "priceTier": "$$",
       "priceDetail": "December 2026: Members: Free Non-Members: $18/day for full access to the facility ($35 family day pass)",
       "notes": "Age 13 and older | $0 - $18"
@@ -5199,6 +5683,8 @@ window.PICKLEBALL_DATA = {
       "address": "8236 SE 24th St., Mercer Island, WA 98040",
       "mapsUrl": "https://www.google.com/maps/place/Mercer+Island+Community+%26+Event+Center/@47.5901159,-122.2296021,17z/data=!3m1!4b1!4m5!3m4!1s0x54906bbda7d0161f:0x67df2451e251d6a2!8m2!3d47.5901159!4d-122.2274134",
       "distanceMiles": 11.9,
+      "driveMinutes": 22,
+      "driveMiles": 15,
       "priceTier": "$",
       "priceDetail": "$ ($5 Mercer Island residents, $8 non-residents, as of December 2026)",
       "notes": "Ends: Dec 19 | Closed: Dec 21 - Jan 3 | Age 11 and older | PLEASE READ the House Rules . | $"
@@ -5215,6 +5701,8 @@ window.PICKLEBALL_DATA = {
       "address": "13735 24th Ave S, SeaTac, WA 98168",
       "mapsUrl": "https://www.google.com/maps/place/SeaTac+Community+Center/@47.4804144,-122.3060965,17z/data=!3m1!4b1!4m5!3m4!1s0x54904311ff8466d3:0x595e56225b136c9d!8m2!3d47.4804144!4d-122.3039078",
       "distanceMiles": 20,
+      "driveMinutes": 37,
+      "driveMiles": 27.2,
       "priceTier": "$",
       "priceDetail": "$",
       "notes": "$ | Schedule subject to change without notice. Call ahead to check: (206) 973-4680"
@@ -5231,6 +5719,8 @@ window.PICKLEBALL_DATA = {
       "address": "8703 160th Ave NE, Redmond, WA 98052",
       "mapsUrl": "https://www.google.com/maps/place/Redmond+Senior+Center+Pickleball+Courts/@47.681093,-122.1323748,195m/data=!3m2!1e3!4b1!4m12!1m6!3m5!1s0x54900d4d11b9d803:0x86e64d7d4d6ce74a!2sSenior+Center!8m2!3d47.6806225!4d-122.1311355!3m4!1s0x54900ddd79d4206f:0x6209848728b4bf53!8m2!3d47.6810921!4d-122.1318276",
       "distanceMiles": 6.6,
+      "driveMinutes": 17,
+      "driveMiles": 6.9,
       "priceTier": "$",
       "priceDetail": "",
       "notes": "One court only until 2:00 p.m. | $"
@@ -5247,6 +5737,8 @@ window.PICKLEBALL_DATA = {
       "address": "10201 E Riverside Dr, Bothell, WA 98011",
       "mapsUrl": "https://www.google.com/maps/place/Northshore+Senior+Center/@47.7560275,-122.204825,17z/data=!4m5!3m4!1s0x54900e6cf762988f:0x643f8505f8a0f22f!8m2!3d47.7560275!4d-122.2026363",
       "distanceMiles": 0.5,
+      "driveMinutes": 7,
+      "driveMiles": 2.7,
       "priceTier": "$",
       "priceDetail": "$",
       "notes": "Seniors | All Skill Levels | $"
@@ -5263,6 +5755,8 @@ window.PICKLEBALL_DATA = {
       "address": "7201 East Green Lake Dr N, Seattle, WA 98115",
       "mapsUrl": "https://www.google.com/maps/place/Green+Lake+Park+Tennis+and+Pickleball+Courts/@47.673424,-122.3446899,15z/data=!4m8!1m2!2m1!1sGreen+Lake+Park+Tennis+and+Pickleball+Courts!3m4!1s0x54901413301f1f67:0xa9bda52ad0c3fb5d!8m2!3d47.6815308!4d-122.3283887",
       "distanceMiles": 8,
+      "driveMinutes": 27,
+      "driveMiles": 17.8,
       "priceTier": "$",
       "priceDetail": "Reservations : $10/hr as of April 2021 | Free if not reserved.",
       "notes": "Weather Permitting. | To play past sunset, go to Bitter Lake instead. | Hosted by Peter. Thank him! | Please chip in a few dollars if you can to help defray the cost of balls. Donate via Venmo. | See today's reservations. | Web site: https://www.greenlakepickleball.org . To get email updates, join Green Lake Pickleball . Maintenance issue? Too many leaves? Graffiti? Lights out? Cracks? Invisible lines? Report it with the Find it Fix it app. | Got a court usage issue? Call (206) 684-7250 to ask that a friendly Park Ranger come help everyone understand the court usage rules."
@@ -5279,6 +5773,8 @@ window.PICKLEBALL_DATA = {
       "address": "4063 148th Avenue NE, Bellevue, WA 98007",
       "mapsUrl": "https://www.google.com/maps/place/North+Bellevue+Community+Center/@47.650069,-122.153854,14.22z/data=!4m5!3m4!1s0x54906d6b12221735:0xd7bddc04aa296d4!8m2!3d47.647411!4d-122.1451324",
       "distanceMiles": 8.4,
+      "driveMinutes": 17,
+      "driveMiles": 9.5,
       "priceTier": "$",
       "priceDetail": "$",
       "notes": "Ages 18 and older | 18-player limit | $4 residents, $5 non-residents."
@@ -5295,6 +5791,8 @@ window.PICKLEBALL_DATA = {
       "address": "6920 34th Ave SW, Seattle, WA 98126",
       "mapsUrl": "https://www.google.com/maps/place/Walt+Hundley+Playfield/@47.5400331,-122.3749627,392m/data=!3m1!1e3!4m5!3m4!1s0x5490411223fa4ef3:0x4adae52bbaaedc8f!8m2!3d47.5398031!4d-122.3729404",
       "distanceMiles": 17.2,
+      "driveMinutes": 40,
+      "driveMiles": 24.9,
       "priceTier": "$",
       "priceDetail": "Reservations : $10/hr as of April 2021 | Free if not reserved.",
       "notes": "Weather Permitting. | Free | See today's reservations. | Maintenance issue? Too many leaves? Graffiti? Lights out? Cracks? Invisible lines? Report it with the Find it Fix it app. | Got a court usage issue? Call (206) 684-7250 to ask that a friendly Park Ranger come help everyone understand the court usage rules."
@@ -5311,6 +5809,8 @@ window.PICKLEBALL_DATA = {
       "address": "1902 13th Ave. S, Seattle, WA 98144",
       "mapsUrl": "https://www.google.com/maps/place/Beacon+Hill+Playfield+Pickleball+and+Tennis+Courts/@47.586749,-122.3166946,18z/data=!3m1!4b1!4m5!3m4!1s0x54906b8eada2e5f3:0x2e728109ac595091!8m2!3d47.5867472!4d-122.3156314",
       "distanceMiles": 13.2,
+      "driveMinutes": 31,
+      "driveMiles": 20,
       "priceTier": "Free",
       "priceDetail": "",
       "notes": "Weather permitting | Free | See today's reservations. | Maintenance issue? Too many leaves? Graffiti? Lights out? Cracks? Invisible lines? Report it with the Find it Fix it app. | Got a court usage issue? Call (206) 684-7250 to ask that a friendly Park Ranger come help everyone understand the court usage rules."
@@ -5327,6 +5827,8 @@ window.PICKLEBALL_DATA = {
       "address": "330 19th Ave E, Seattle, WA 98112",
       "mapsUrl": "https://www.google.com/maps/place/Miller+Community+Center/@47.621638,-122.3093024,17z/data=!3m1!4b1!4m5!3m4!1s0x54906ad5296f9a01:0x20920e6f1c188516!8m2!3d47.6216344!4d-122.3071137",
       "distanceMiles": 10.8,
+      "driveMinutes": 26,
+      "driveMiles": 16.1,
       "priceTier": "Free",
       "priceDetail": "",
       "notes": "Ends: Dec 14 | Drop-in Teen Pickleball Academy: Age at least 11 yrs but less than 16 yrs | Free"
@@ -5343,6 +5845,8 @@ window.PICKLEBALL_DATA = {
       "address": "",
       "mapsUrl": "",
       "distanceMiles": null,
+      "driveMinutes": null,
+      "driveMiles": null,
       "priceTier": "Other",
       "priceDetail": "",
       "notes": "Weather Permitting. | All levels welcome | Bring a pickleball net if you have one."
@@ -5359,6 +5863,8 @@ window.PICKLEBALL_DATA = {
       "address": "445 128th Ave SE, Bellevue, WA 98005",
       "mapsUrl": "https://www.google.com/maps/place/International+School+Pickleball+Courts/@47.6075862,-122.1832169,1554m/data=!3m1!1e3!4m8!1m2!2m1!1sInternational+School+Pickleball+Courts!3m4!1s0x54906d10b836243d:0x683a9c0d0042ac8f!8m2!3d47.6040743!4d-122.172436",
       "distanceMiles": 11,
+      "driveMinutes": 18,
+      "driveMiles": 11.4,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Everyone is welcome. | Rain cancels. | Check the school's calendar to confirm play times. Search for \"International School Pickleball Courts\". Click on the entry to get start and end times."
@@ -5375,6 +5881,8 @@ window.PICKLEBALL_DATA = {
       "address": "9011 196th Ave NE, Redmond, WA 98053",
       "mapsUrl": "https://www.google.com/maps/place/Perrigo+Park+Tennis+and+Pickleball+Courts/@47.6838816,-122.0827214,195m/data=!3m2!1e3!4b1!4m12!1m6!3m5!1s0x549072d7a45996f3:0xf4db5d602a15f814!2sPerrigo+Park!8m2!3d47.6828086!4d-122.0800137!3m4!1s0x549072d7b2417699:0x344aa9fa5a4828c0!8m2!3d47.6838807!4d-122.0821742",
       "distanceMiles": 8,
+      "driveMinutes": 20,
+      "driveMiles": 8.8,
       "priceTier": "Free",
       "priceDetail": "free",
       "notes": "Weather Permitting."
@@ -5391,6 +5899,8 @@ window.PICKLEBALL_DATA = {
       "address": "330 19th Ave E, Seattle, WA 98112",
       "mapsUrl": "https://www.google.com/maps/place/Miller+Park+Tennis+and+Pickleball+Courts/@47.6207665,-122.3079123,18z/data=!3m1!4b1!4m12!1m6!3m5!1s0x54906ad5296f9a01:0x20920e6f1c188516!2sMiller+Community+Center!8m2!3d47.6216344!4d-122.3071137!3m4!1s0x54906ad4df5d0a63:0xa0347b9cf0751325!8m2!3d47.620765!4d-122.3069814",
       "distanceMiles": 10.8,
+      "driveMinutes": 26,
+      "driveMiles": 16.1,
       "priceTier": "$",
       "priceDetail": "Reservations : $10/hr as of April 2021 | Free if not reserved.",
       "notes": "Weather Permitting. | See today's reservations. | Maintenance issue? Too many leaves? Graffiti? Lights out? Cracks? Invisible lines? Report it with the Find it Fix it app. | Got a court usage issue? Call (206) 684-7250 to ask that a friendly Park Ranger come help everyone understand the court usage rules."
@@ -5407,6 +5917,8 @@ window.PICKLEBALL_DATA = {
       "address": "719 8th Ave S, Seattle, WA 98104",
       "mapsUrl": "https://www.google.com/maps/place/International+District%2FChinatown+Community+Center/@47.5960666,-122.3250387,17z/data=!3m1!4b1!4m5!3m4!1s0x54906abd9dc93557:0x904357d1beda8067!8m2!3d47.596063!4d-122.32285",
       "distanceMiles": 12.7,
+      "driveMinutes": 27,
+      "driveMiles": 18.5,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "No Play: Jan 18, Feb 15 | Ends: Mar 29 | Age 18 and older | Free"
@@ -5423,6 +5935,8 @@ window.PICKLEBALL_DATA = {
       "address": "719 8th Ave S, Seattle, WA 98104",
       "mapsUrl": "https://www.google.com/maps/place/International+District%2FChinatown+Community+Center/@47.5960666,-122.3250387,17z/data=!3m1!4b1!4m5!3m4!1s0x54906abd9dc93557:0x904357d1beda8067!8m2!3d47.596063!4d-122.32285",
       "distanceMiles": 12.7,
+      "driveMinutes": 27,
+      "driveMiles": 18.5,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Ends: Dec 28 | Age 18 and older | Free"
@@ -5439,6 +5953,8 @@ window.PICKLEBALL_DATA = {
       "address": "4550 S Henderson St, Seattle, WA 98118",
       "mapsUrl": "https://goo.gl/maps/gVMiLQXgd8MVHuqq6",
       "distanceMiles": 16.8,
+      "driveMinutes": 39,
+      "driveMiles": 23.9,
       "priceTier": "$",
       "priceDetail": "",
       "notes": "Weather Permitting. | These outdoor courts have lights! | $ | See today's reservations. | Maintenance issue? Too many leaves? Graffiti? Lights out? Cracks? Invisible lines? Report it with the Find it Fix it app. | Got a court usage issue? Call (206) 684-7250 to ask that a friendly Park Ranger come help everyone understand the court usage rules."
@@ -5455,6 +5971,8 @@ window.PICKLEBALL_DATA = {
       "address": "4600 38th Ave S, Seattle, WA 98118",
       "mapsUrl": "https://www.google.com/maps/place/Rainier+Community+Center/@47.5614156,-122.2863477,17z/data=!3m1!4b1!4m5!3m4!1s0x54906a0d73c69701:0x4757ef151eab522f!8m2!3d47.561412!4d-122.284159",
       "distanceMiles": 14.4,
+      "driveMinutes": 35,
+      "driveMiles": 21.2,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Ends: Dec 21 | Family Pickleball: Age 10 and older | Free"
@@ -5471,6 +5989,8 @@ window.PICKLEBALL_DATA = {
       "address": "202 NE 185th Street, Shoreline, WA 98155",
       "mapsUrl": "https://www.google.com/maps/place/Spartan+Recreation+Center/@47.764412,-122.3296085,17z/data=!3m1!4b1!4m5!3m4!1s0x5490105ed9bc2f05:0x6b997dd4fca88881!8m2!3d47.7644084!4d-122.3274198",
       "distanceMiles": 5.7,
+      "driveMinutes": 24,
+      "driveMiles": 14.9,
       "priceTier": "$",
       "priceDetail": "$",
       "notes": "Ends: Dec 28 | 18 yrs. and older | Level: Recreational | Not enough space behind some of the baselines | $"
@@ -5487,6 +6007,8 @@ window.PICKLEBALL_DATA = {
       "address": "202 NE 185th Street, Shoreline, WA 98155",
       "mapsUrl": "https://www.google.com/maps/place/Spartan+Recreation+Center/@47.764412,-122.3296085,17z/data=!3m1!4b1!4m5!3m4!1s0x5490105ed9bc2f05:0x6b997dd4fca88881!8m2!3d47.7644084!4d-122.3274198",
       "distanceMiles": 5.7,
+      "driveMinutes": 24,
+      "driveMiles": 14.9,
       "priceTier": "$",
       "priceDetail": "$",
       "notes": "Ends: May 24 | 18 yrs. and older | Level: Recreational | Not enough space behind some of the baselines | $"
@@ -5503,6 +6025,8 @@ window.PICKLEBALL_DATA = {
       "address": "6535 Ravenna Ave NE, Seattle, WA 98115",
       "mapsUrl": "https://www.google.com/maps/place/Ravenna+Eckstein+Community+Center/@47.6767326,-122.3064817,17z/data=!3m1!4b1!4m5!3m4!1s0x54901479c4ec8647:0x124f3ae11df93ec1!8m2!3d47.676729!4d-122.304293",
       "distanceMiles": 7.5,
+      "driveMinutes": 27,
+      "driveMiles": 16.5,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Ends: Dec 14 | Level: Beginner/Intermediate | Age 16 and older | Free"
@@ -5519,6 +6043,8 @@ window.PICKLEBALL_DATA = {
       "address": "876 S 333rd St, Federal Way, WA 98003",
       "mapsUrl": "https://www.google.com/maps/place/Federal+Way+Community+Center/@47.3246455,-122.232415,10.22z/data=!4m5!3m4!1s0x549057a1665af2ef:0x7dc0502109815c18!8m2!3d47.305591!4d-122.32274",
       "distanceMiles": 32,
+      "driveMinutes": 51,
+      "driveMiles": 36.1,
       "priceTier": "$",
       "priceDetail": "$",
       "notes": "Seniors | Recommended for advanced players | $: Free for members. $3 pickleball drop-in fee available for non-members"
@@ -5535,6 +6061,8 @@ window.PICKLEBALL_DATA = {
       "address": "202 NE 185th Street, Shoreline, WA 98155",
       "mapsUrl": "https://www.google.com/maps/place/Spartan+Recreation+Center/@47.764412,-122.3296085,17z/data=!3m1!4b1!4m5!3m4!1s0x5490105ed9bc2f05:0x6b997dd4fca88881!8m2!3d47.7644084!4d-122.3274198",
       "distanceMiles": 5.7,
+      "driveMinutes": 24,
+      "driveMiles": 14.9,
       "priceTier": "$",
       "priceDetail": "$",
       "notes": "Ends: Dec 15 | 50 yrs. and older | Not enough space behind some of the baselines | $"
@@ -5551,6 +6079,8 @@ window.PICKLEBALL_DATA = {
       "address": "202 NE 185th Street, Shoreline, WA 98155",
       "mapsUrl": "https://www.google.com/maps/place/Spartan+Recreation+Center/@47.764412,-122.3296085,17z/data=!3m1!4b1!4m5!3m4!1s0x5490105ed9bc2f05:0x6b997dd4fca88881!8m2!3d47.7644084!4d-122.3274198",
       "distanceMiles": 5.7,
+      "driveMinutes": 24,
+      "driveMiles": 14.9,
       "priceTier": "$",
       "priceDetail": "$",
       "notes": "Ends: May 25 | 50 yrs. and older | Not enough space behind some of the baselines | $"
@@ -5567,6 +6097,8 @@ window.PICKLEBALL_DATA = {
       "address": "14500 SE Newport Way, Bellevue, WA 98006",
       "mapsUrl": "https://goo.gl/maps/5kTdKgM2vCzHHBMs5",
       "distanceMiles": 13.6,
+      "driveMinutes": 22,
+      "driveMiles": 14.4,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Weather Permitting."
@@ -5583,6 +6115,8 @@ window.PICKLEBALL_DATA = {
       "address": "7201 East Green Lake Dr N, Seattle, WA 98115",
       "mapsUrl": "https://www.google.com/maps/place/Green+Lake+Park+Tennis+and+Pickleball+Courts/@47.673424,-122.3446899,15z/data=!4m8!1m2!2m1!1sGreen+Lake+Park+Tennis+and+Pickleball+Courts!3m4!1s0x54901413301f1f67:0xa9bda52ad0c3fb5d!8m2!3d47.6815308!4d-122.3283887",
       "distanceMiles": 8,
+      "driveMinutes": 27,
+      "driveMiles": 17.8,
       "priceTier": "$",
       "priceDetail": "Reservations : $10/hr as of April 2021 | Free if not reserved.",
       "notes": "Weather Permitting. | See today's reservations. | Maintenance issue? Too many leaves? Graffiti? Lights out? Cracks? Invisible lines? Report it with the Find it Fix it app. | Got a court usage issue? Call (206) 684-7250 to ask that a friendly Park Ranger come help everyone understand the court usage rules."
@@ -5599,6 +6133,8 @@ window.PICKLEBALL_DATA = {
       "address": "2040 84th Ave SE, Mercer Island, WA 98040",
       "mapsUrl": "https://goo.gl/maps/mWHEAKJcTe1QigiJ9",
       "distanceMiles": 11.9,
+      "driveMinutes": 24,
+      "driveMiles": 15.2,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Weather Permitting. | Maintenance issue? Report it."
@@ -5615,6 +6151,8 @@ window.PICKLEBALL_DATA = {
       "address": "9011 196th Ave NE, Redmond, WA 98053",
       "mapsUrl": "https://www.google.com/maps/place/Perrigo+Park+Tennis+and+Pickleball+Courts/@47.6838816,-122.0827214,195m/data=!3m2!1e3!4b1!4m12!1m6!3m5!1s0x549072d7a45996f3:0xf4db5d602a15f814!2sPerrigo+Park!8m2!3d47.6828086!4d-122.0800137!3m4!1s0x549072d7b2417699:0x344aa9fa5a4828c0!8m2!3d47.6838807!4d-122.0821742",
       "distanceMiles": 8,
+      "driveMinutes": 20,
+      "driveMiles": 8.8,
       "priceTier": "Free",
       "priceDetail": "free",
       "notes": "Weather Permitting. | Intermediate"
@@ -5631,6 +6169,8 @@ window.PICKLEBALL_DATA = {
       "address": "8703 160th Ave NE, Redmond, WA 98052",
       "mapsUrl": "https://www.google.com/maps/place/Redmond+Senior+Center+Pickleball+Courts/@47.681093,-122.1323748,195m/data=!3m2!1e3!4b1!4m12!1m6!3m5!1s0x54900d4d11b9d803:0x86e64d7d4d6ce74a!2sSenior+Center!8m2!3d47.6806225!4d-122.1311355!3m4!1s0x54900ddd79d4206f:0x6209848728b4bf53!8m2!3d47.6810921!4d-122.1318276",
       "distanceMiles": 6.6,
+      "driveMinutes": 17,
+      "driveMiles": 6.9,
       "priceTier": "$",
       "priceDetail": "",
       "notes": "$"
@@ -5647,6 +6187,8 @@ window.PICKLEBALL_DATA = {
       "address": "169 Cypress Ave, Snohomish, WA 98290",
       "mapsUrl": "https://www.google.com/maps/place/Pilchuck+Park/@47.9110345,-122.0858595,17.99z/data=!4m12!1m6!3m5!1s0x549aa84d2352c1b1:0x69eada38bffe253b!2sPilchuck+Park!8m2!3d47.9110309!4d-122.0836655!3m4!1s0x549aa84d2352c1b1:0x69eada38bffe253b!8m2!3d47.9110309!4d-122.0836655",
       "distanceMiles": 11.7,
+      "driveMinutes": 28,
+      "driveMiles": 15.4,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Weather Permitting. | Intermediate"
@@ -5663,6 +6205,8 @@ window.PICKLEBALL_DATA = {
       "address": "500 8th St S, Kirkland, WA 98033",
       "mapsUrl": "https://www.google.com/maps/place/Everest+Park+Pickleball+Courts/@47.6727426,-122.1935874,17z/data=!3m1!4b1!4m5!3m4!1s0x5490134ca355f9ab:0x226c8e472307e71!8m2!3d47.672739!4d-122.1913987",
       "distanceMiles": 6.2,
+      "driveMinutes": 11,
+      "driveMiles": 5.8,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Weather Permitting. | The colder it gets, the later it starts."
@@ -5679,6 +6223,8 @@ window.PICKLEBALL_DATA = {
       "address": "16200 116th Ave SE, Renton, WA 98058",
       "mapsUrl": "https://maps.app.goo.gl/qcQ6NNiSmMoy9hraA",
       "distanceMiles": 21.1,
+      "driveMinutes": 33,
+      "driveMiles": 22.3,
       "priceTier": "$",
       "priceDetail": "$: As of Oct 2023, free for Seniors",
       "notes": "No Play: Dec 22, Dec 29, Jan 5, Feb 16, Mar 30, Apr 6 | Ends: Jun 8 | Age 50 and older"
@@ -5695,6 +6241,8 @@ window.PICKLEBALL_DATA = {
       "address": "525 Fourth Ave N Kent, WA 98032",
       "mapsUrl": "https://www.google.com/maps/place/Kent+Commons/@47.3855673,-122.2401051,17z/data=!3m1!4b1!4m5!3m4!1s0x54905bfec0e04b6d:0xb758707f8c9d2026!8m2!3d47.3855673!4d-122.2379164",
       "distanceMiles": 26.1,
+      "driveMinutes": 38,
+      "driveMiles": 27.2,
       "priceTier": "$",
       "priceDetail": "$",
       "notes": "17 yrs. and older | $"
@@ -5711,6 +6259,8 @@ window.PICKLEBALL_DATA = {
       "address": "12424 42nd Ave S, Tukwila, WA 98168",
       "mapsUrl": "https://maps.app.goo.gl/1L4zGad6X1EyRJLt8",
       "distanceMiles": 19.1,
+      "driveMinutes": 36,
+      "driveMiles": 22.9,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Weather Permitting."
@@ -5727,6 +6277,8 @@ window.PICKLEBALL_DATA = {
       "address": "202 NE 185th Street, Shoreline, WA 98155",
       "mapsUrl": "https://www.google.com/maps/place/Spartan+Recreation+Center/@47.764412,-122.3296085,17z/data=!3m1!4b1!4m5!3m4!1s0x5490105ed9bc2f05:0x6b997dd4fca88881!8m2!3d47.7644084!4d-122.3274198",
       "distanceMiles": 5.7,
+      "driveMinutes": 24,
+      "driveMiles": 14.9,
       "priceTier": "$",
       "priceDetail": "$",
       "notes": "Ends: Dec 29 | 18 yrs. and older | Level: Recreational | Not enough space behind some of the baselines | $"
@@ -5743,6 +6295,8 @@ window.PICKLEBALL_DATA = {
       "address": "202 NE 185th Street, Shoreline, WA 98155",
       "mapsUrl": "https://www.google.com/maps/place/Spartan+Recreation+Center/@47.764412,-122.3296085,17z/data=!3m1!4b1!4m5!3m4!1s0x5490105ed9bc2f05:0x6b997dd4fca88881!8m2!3d47.7644084!4d-122.3274198",
       "distanceMiles": 5.7,
+      "driveMinutes": 24,
+      "driveMiles": 14.9,
       "priceTier": "$",
       "priceDetail": "$",
       "notes": "No Play: Feb 16 | Ends: May 25 | 18 yrs. and older | Level: Recreational | Not enough space behind some of the baselines | $"
@@ -5759,6 +6313,8 @@ window.PICKLEBALL_DATA = {
       "address": "917 E Yesler Way, Seattle, WA 98122",
       "mapsUrl": "https://www.google.com/maps/place/Yesler+Community+Center/@47.6015136,-122.3224107,17z/data=!3m1!4b1!4m5!3m4!1s0x54906ab8d7c8b045:0x3af11edb1d481727!8m2!3d47.60151!4d-122.320222",
       "distanceMiles": 12.3,
+      "driveMinutes": 27,
+      "driveMiles": 18.2,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Ends: Dec 31 | Age 18 and older | Free"
@@ -5775,6 +6331,8 @@ window.PICKLEBALL_DATA = {
       "address": "917 E Yesler Way, Seattle, WA 98122",
       "mapsUrl": "https://www.google.com/maps/place/Yesler+Community+Center/@47.6015136,-122.3224107,17z/data=!3m1!4b1!4m5!3m4!1s0x54906ab8d7c8b045:0x3af11edb1d481727!8m2!3d47.60151!4d-122.320222",
       "distanceMiles": 12.3,
+      "driveMinutes": 27,
+      "driveMiles": 18.2,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Ends: Mar 30 | Age 18 and older | Free"
@@ -5791,6 +6349,8 @@ window.PICKLEBALL_DATA = {
       "address": "700 NW Innis Arden Way, Seattle, WA 98177",
       "mapsUrl": "https://www.google.com/maps/place/Shoreview+Park/@47.7508168,-122.3693345,17z/data=!3m1!4b1!4m5!3m4!1s0x549010c5ccb79bf9:0xf1284cdf081c9745!8m2!3d47.7498813!4d-122.3666386",
       "distanceMiles": 7.5,
+      "driveMinutes": 29,
+      "driveMiles": 17.7,
       "priceTier": "$",
       "priceDetail": "Reservations : $9/hr as of October 2021 | Free if not reserved.",
       "notes": "Might start late (11:00 am) and end early on cold days. | Might start early (8:00 am) and pause from noon to 4:00 pm on hot days. | Weather Permitting. | Check Facebook for confirmation on bad weather days."
@@ -5807,6 +6367,8 @@ window.PICKLEBALL_DATA = {
       "address": "6020 28th Ave NW, Seattle, WA 98107",
       "mapsUrl": "https://www.google.com/maps/place/Ballard+Community+Center/@47.6728221,-122.394383,17z/data=!4m5!3m4!1s0x549015db211ffc95:0x37fce071c317be79!8m2!3d47.6728185!4d-122.3921943",
       "distanceMiles": 10.7,
+      "driveMinutes": 37,
+      "driveMiles": 20.2,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Ends: Dec 15 | 15 yrs + | Free"
@@ -5823,6 +6385,8 @@ window.PICKLEBALL_DATA = {
       "address": "6020 28th Ave NW, Seattle, WA 98107",
       "mapsUrl": "https://www.google.com/maps/place/Ballard+Community+Center/@47.6728221,-122.394383,17z/data=!4m5!3m4!1s0x549015db211ffc95:0x37fce071c317be79!8m2!3d47.6728185!4d-122.3921943",
       "distanceMiles": 10.7,
+      "driveMinutes": 37,
+      "driveMiles": 20.2,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Ends: Mar 23 | 15 yrs + | Free"
@@ -5839,6 +6403,8 @@ window.PICKLEBALL_DATA = {
       "address": "13035 Linden Ave N, Seattle, WA 98133",
       "mapsUrl": "https://www.google.com/maps/place/Bitter+Lake+Community+Center/@47.7240391,-122.3508495,17z/data=!3m1!4b1!4m5!3m4!1s0x549011315b4cc967:0xb1b37a3e426e3847!8m2!3d47.7240391!4d-122.3486608",
       "distanceMiles": 7.2,
+      "driveMinutes": 27,
+      "driveMiles": 11.6,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Ends: Dec 29 | All Ages | Free"
@@ -5855,6 +6421,8 @@ window.PICKLEBALL_DATA = {
       "address": "1903 112th Ave NE, Bellevue, WA 98004",
       "mapsUrl": "https://www.google.com/maps/place/Hidden+Valley+Field+House/@47.6273284,-122.1924994,273m/data=!3m1!1e3!4m5!3m4!1s0x0:0x123074fbd187377c!8m2!3d47.6273004!4d-122.1913462",
       "distanceMiles": 9.4,
+      "driveMinutes": 16,
+      "driveMiles": 9.8,
       "priceTier": "$",
       "priceDetail": "",
       "notes": "No Play: Jan 5 | Ages 18 and older | 24-player limit | In case of inclement weather, on the morning of, you may call the front desk at NBCC to confirm play. That phone number to the front desk at NBCC is: 425-452-7681. $4 residents, $5 non-residents."
@@ -5871,6 +6439,8 @@ window.PICKLEBALL_DATA = {
       "address": "13035 Linden Ave N, Seattle, WA 98133",
       "mapsUrl": "https://www.google.com/maps/place/Bitter+Lake+Community+Center/@47.7240391,-122.3508495,17z/data=!3m1!4b1!4m5!3m4!1s0x549011315b4cc967:0xb1b37a3e426e3847!8m2!3d47.7240391!4d-122.3486608",
       "distanceMiles": 7.2,
+      "driveMinutes": 27,
+      "driveMiles": 11.6,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Ends: Mar 30 | All Ages | Free"
@@ -5887,6 +6457,8 @@ window.PICKLEBALL_DATA = {
       "address": "4501 Delridge Way SW, Seattle, WA 98106",
       "mapsUrl": "https://www.google.com/maps/place/Delridge+Playfield+Tennis+and+Pickleball+Courts/@47.5632819,-122.3671771,739m/data=!3m2!1e3!4b1!4m5!3m4!1s0x5490405244965f27:0xc4d45acf64d23665!8m2!3d47.5632819!4d-122.3649884",
       "distanceMiles": 15.6,
+      "driveMinutes": 34,
+      "driveMiles": 22.7,
       "priceTier": "$",
       "priceDetail": "Reservations : $10/hr as of April 2021 | Free if not reserved.",
       "notes": "Weather Permitting. | Sponsored by Lifelong Recreation . Lifelong ambassadors will be present from April to October. Please abide by their rules. | Maintenance issue? Too many leaves? Graffiti? Lights out? Cracks? Invisible lines? Report it with the Find it Fix it app. | Got a court usage issue? Call (206) 684-7250 to ask that a friendly Park Ranger come help everyone understand the court usage rules."
@@ -5903,6 +6475,8 @@ window.PICKLEBALL_DATA = {
       "address": "4600 38th Ave S, Seattle, WA 98118",
       "mapsUrl": "https://www.google.com/maps/place/Rainier+Community+Center/@47.5614156,-122.2863477,17z/data=!3m1!4b1!4m5!3m4!1s0x54906a0d73c69701:0x4757ef151eab522f!8m2!3d47.561412!4d-122.284159",
       "distanceMiles": 14.4,
+      "driveMinutes": 35,
+      "driveMiles": 21.2,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Ends: Dec 15 | Age 18 and older | Free"
@@ -5919,6 +6493,8 @@ window.PICKLEBALL_DATA = {
       "address": "2700 California Ave SW, Seattle, WA 98116",
       "mapsUrl": "https://www.google.com/maps/place/Hiawatha+Community+Center/@47.5781966,-122.3867237,17z/data=!3m1!4b1!4m5!3m4!1s0x549040666160c963:0xccf3dbe5646d39ae!8m2!3d47.578193!4d-122.384535",
       "distanceMiles": 15.2,
+      "driveMinutes": 37,
+      "driveMiles": 23.6,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Ends: Dec 8 | Age 18 and older | Free"
@@ -5935,6 +6511,8 @@ window.PICKLEBALL_DATA = {
       "address": "2700 California Ave SW, Seattle, WA 98116",
       "mapsUrl": "https://www.google.com/maps/place/Hiawatha+Community+Center/@47.5781966,-122.3867237,17z/data=!3m1!4b1!4m5!3m4!1s0x549040666160c963:0xccf3dbe5646d39ae!8m2!3d47.578193!4d-122.384535",
       "distanceMiles": 15.2,
+      "driveMinutes": 37,
+      "driveMiles": 23.6,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "No Play: Jan 19 | Ends: Mar 30 | Age 18 and older | Free"
@@ -5951,6 +6529,8 @@ window.PICKLEBALL_DATA = {
       "address": "2550 34th Ave W, Seattle, WA 98199",
       "mapsUrl": "https://www.google.com/maps/place/Magnolia+Community+Center/@47.642262,-122.4012517,17z/data=!3m1!4b1!4m5!3m4!1s0x54901586c2262257:0xb9ad11d9264e938!8m2!3d47.642262!4d-122.399063",
       "distanceMiles": 12.2,
+      "driveMinutes": 36,
+      "driveMiles": 20.3,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Ends: Dec 29 | 18 and older | Free"
@@ -5967,6 +6547,8 @@ window.PICKLEBALL_DATA = {
       "address": "2550 34th Ave W, Seattle, WA 98199",
       "mapsUrl": "https://www.google.com/maps/place/Magnolia+Community+Center/@47.642262,-122.4012517,17z/data=!3m1!4b1!4m5!3m4!1s0x54901586c2262257:0xb9ad11d9264e938!8m2!3d47.642262!4d-122.399063",
       "distanceMiles": 12.2,
+      "driveMinutes": 36,
+      "driveMiles": 20.3,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Ends: Mar 30 | Age 18 and older | Free"
@@ -5983,6 +6565,8 @@ window.PICKLEBALL_DATA = {
       "address": "330 19th Ave E, Seattle, WA 98112",
       "mapsUrl": "https://www.google.com/maps/place/Miller+Park+Tennis+and+Pickleball+Courts/@47.6207665,-122.3079123,18z/data=!3m1!4b1!4m12!1m6!3m5!1s0x54906ad5296f9a01:0x20920e6f1c188516!2sMiller+Community+Center!8m2!3d47.6216344!4d-122.3071137!3m4!1s0x54906ad4df5d0a63:0xa0347b9cf0751325!8m2!3d47.620765!4d-122.3069814",
       "distanceMiles": 10.8,
+      "driveMinutes": 26,
+      "driveMiles": 16.1,
       "priceTier": "$",
       "priceDetail": "Reservations : $10/hr as of April 2021 | Free if not reserved.",
       "notes": "Weather Permitting. | Up to 4 courts depending on reservations. | See today's reservations. | Maintenance issue? Too many leaves? Graffiti? Lights out? Cracks? Invisible lines? Report it with the Find it Fix it app. | Got a court usage issue? Call (206) 684-7250 to ask that a friendly Park Ranger come help everyone understand the court usage rules."
@@ -5999,6 +6583,8 @@ window.PICKLEBALL_DATA = {
       "address": "Lake Park Dr S, Seattle, WA 98144",
       "mapsUrl": "https://goo.gl/maps/vk1s4iqHZZqQDzgM7",
       "distanceMiles": 13.2,
+      "driveMinutes": 31,
+      "driveMiles": 20.3,
       "priceTier": "$",
       "priceDetail": "Reservations : $10/hr as of October 2021 | Free if not reserved.",
       "notes": "Weather Permitting. | Sponsored by Lifelong Recreation . Lifelong ambassadors will be present from April to October. Please abide by their rules. | Maintenance issue? Too many leaves? Graffiti? Lights out? Cracks? Invisible lines? Report it with the Find it Fix it app. | Got a court usage issue? Call (206) 684-7250 to ask that a friendly Park Ranger come help everyone understand the court usage rules."
@@ -6015,6 +6601,8 @@ window.PICKLEBALL_DATA = {
       "address": "6920 34th Ave SW, Seattle, WA 98126",
       "mapsUrl": "https://www.google.com/maps/place/Walt+Hundley+Playfield/@47.5400331,-122.3749627,392m/data=!3m1!1e3!4m5!3m4!1s0x5490411223fa4ef3:0x4adae52bbaaedc8f!8m2!3d47.5398031!4d-122.3729404",
       "distanceMiles": 17.2,
+      "driveMinutes": 40,
+      "driveMiles": 24.9,
       "priceTier": "$",
       "priceDetail": "Reservations : $10/hr as of April 2021 | Free if not reserved.",
       "notes": "Weather Permitting. | See today's reservations. | Maintenance issue? Too many leaves? Graffiti? Lights out? Cracks? Invisible lines? Report it with the Find it Fix it app. | Got a court usage issue? Call (206) 684-7250 to ask that a friendly Park Ranger come help everyone understand the court usage rules."
@@ -6031,6 +6619,8 @@ window.PICKLEBALL_DATA = {
       "address": "14509 SE Newport Way, Bellevue, WA 98009",
       "mapsUrl": "https://www.google.com/maps/place/South+Bellevue+Community+Center/@47.5690716,-122.1479091,17z/data=!3m1!4b1!4m5!3m4!1s0x54906eb72b2cfbcb:0xda169e08a9219b3c!8m2!3d47.5690716!4d-122.1457204",
       "distanceMiles": 13.6,
+      "driveMinutes": 22,
+      "driveMiles": 14.4,
       "priceTier": "$",
       "priceDetail": "$",
       "notes": "Pre-registration required | Ends: Dec 20 | Limited availability during school holidays. Call to confirm. | $"
@@ -6047,6 +6637,8 @@ window.PICKLEBALL_DATA = {
       "address": "9011 196th Ave NE, Redmond, WA 98053",
       "mapsUrl": "https://www.google.com/maps/place/Perrigo+Park+Tennis+and+Pickleball+Courts/@47.6838816,-122.0827214,195m/data=!3m2!1e3!4b1!4m12!1m6!3m5!1s0x549072d7a45996f3:0xf4db5d602a15f814!2sPerrigo+Park!8m2!3d47.6828086!4d-122.0800137!3m4!1s0x549072d7b2417699:0x344aa9fa5a4828c0!8m2!3d47.6838807!4d-122.0821742",
       "distanceMiles": 8,
+      "driveMinutes": 20,
+      "driveMiles": 8.8,
       "priceTier": "Free",
       "priceDetail": "free",
       "notes": "Weather Permitting. | Advanced"
@@ -6063,6 +6655,8 @@ window.PICKLEBALL_DATA = {
       "address": "7201 East Green Lake Dr. N, Seattle, WA 98115",
       "mapsUrl": "https://www.google.com/maps/place/Green+Lake+Community+Center/@47.680264,-122.330692,17z/data=!3m1!4b1!4m5!3m4!1s0x5490146b63198493:0x999c9fcb5344a2dd!8m2!3d47.6802604!4d-122.3285033",
       "distanceMiles": 8.1,
+      "driveMinutes": 27,
+      "driveMiles": 17.9,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Ends: Dec 15 | Age 18 and older | Free"
@@ -6079,6 +6673,8 @@ window.PICKLEBALL_DATA = {
       "address": "7201 East Green Lake Dr. N, Seattle, WA 98115",
       "mapsUrl": "https://www.google.com/maps/place/Green+Lake+Community+Center/@47.680264,-122.330692,17z/data=!3m1!4b1!4m5!3m4!1s0x5490146b63198493:0x999c9fcb5344a2dd!8m2!3d47.6802604!4d-122.3285033",
       "distanceMiles": 8.1,
+      "driveMinutes": 27,
+      "driveMiles": 17.9,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Ends: Mar 30 | Age 18 and older | Free"
@@ -6095,6 +6691,8 @@ window.PICKLEBALL_DATA = {
       "address": "876 S 333rd St, Federal Way, WA 98003",
       "mapsUrl": "https://www.google.com/maps/place/Federal+Way+Community+Center/@47.3246455,-122.232415,10.22z/data=!4m5!3m4!1s0x549057a1665af2ef:0x7dc0502109815c18!8m2!3d47.305591!4d-122.32274",
       "distanceMiles": 32,
+      "driveMinutes": 51,
+      "driveMiles": 36.1,
       "priceTier": "$",
       "priceDetail": "$",
       "notes": "No Play: Dec 22, Dec 29, Apr 6, Jun 22, Jun 29, Jul 6, Jul 13, Jul 20, Jul 27 | Seniors | Recommended for beginners | $: Free for members. $3 pickleball drop-in fee available for non-members"
@@ -6111,6 +6709,8 @@ window.PICKLEBALL_DATA = {
       "address": "301 Rainier Blvd. S., Issaquah, WA 98027",
       "mapsUrl": "https://www.google.com/maps/place/Issaquah+Community+Center/@47.5273144,-122.0364896,17z/data=!4m5!3m4!1s0x5490657f9ca03551:0xe915aab8f37cbcc3!8m2!3d47.5273108!4d-122.0342956",
       "distanceMiles": 18.1,
+      "driveMinutes": 30,
+      "driveMiles": 20.2,
       "priceTier": "$",
       "priceDetail": "$",
       "notes": "Ages 11 and Older | 7 courts | $"
@@ -6127,6 +6727,8 @@ window.PICKLEBALL_DATA = {
       "address": "330 19th Ave E, Seattle, WA 98112",
       "mapsUrl": "https://www.google.com/maps/place/Miller+Park+Tennis+and+Pickleball+Courts/@47.6207665,-122.3079123,18z/data=!3m1!4b1!4m12!1m6!3m5!1s0x54906ad5296f9a01:0x20920e6f1c188516!2sMiller+Community+Center!8m2!3d47.6216344!4d-122.3071137!3m4!1s0x54906ad4df5d0a63:0xa0347b9cf0751325!8m2!3d47.620765!4d-122.3069814",
       "distanceMiles": 10.8,
+      "driveMinutes": 26,
+      "driveMiles": 16.1,
       "priceTier": "$",
       "priceDetail": "Reservations : $10/hr as of April 2021 | Free if not reserved.",
       "notes": "Weather Permitting. | See today's reservations. | Maintenance issue? Too many leaves? Graffiti? Lights out? Cracks? Invisible lines? Report it with the Find it Fix it app. | Got a court usage issue? Call (206) 684-7250 to ask that a friendly Park Ranger come help everyone understand the court usage rules."
@@ -6143,6 +6745,8 @@ window.PICKLEBALL_DATA = {
       "address": "13735 24th Ave S, SeaTac, WA 98168",
       "mapsUrl": "https://www.google.com/maps/place/SeaTac+Community+Center/@47.4804144,-122.3060965,17z/data=!3m1!4b1!4m5!3m4!1s0x54904311ff8466d3:0x595e56225b136c9d!8m2!3d47.4804144!4d-122.3039078",
       "distanceMiles": 20,
+      "driveMinutes": 37,
+      "driveMiles": 27.2,
       "priceTier": "$",
       "priceDetail": "$",
       "notes": "$ | Schedule subject to change without notice. Call ahead to check: (206) 973-4680"
@@ -6159,6 +6763,8 @@ window.PICKLEBALL_DATA = {
       "address": "8236 SE 24th St., Mercer Island, WA 98040",
       "mapsUrl": "https://www.google.com/maps/place/Mercer+Island+Community+%26+Event+Center/@47.5901159,-122.2296021,17z/data=!3m1!4b1!4m5!3m4!1s0x54906bbda7d0161f:0x67df2451e251d6a2!8m2!3d47.5901159!4d-122.2274134",
       "distanceMiles": 11.9,
+      "driveMinutes": 22,
+      "driveMiles": 15,
       "priceTier": "$",
       "priceDetail": "$ ($5 Mercer Island residents, $8 non-residents, as of December 2026)",
       "notes": "Ends: Dec 19 | Closed: Dec 21 - Jan 3 | Age 11 and older | PLEASE READ the House Rules . | $"
@@ -6175,6 +6781,8 @@ window.PICKLEBALL_DATA = {
       "address": "8703 160th Ave NE, Redmond, WA 98052",
       "mapsUrl": "https://www.google.com/maps/place/Redmond+Senior+Center+Pickleball+Courts/@47.681093,-122.1323748,195m/data=!3m2!1e3!4b1!4m12!1m6!3m5!1s0x54900d4d11b9d803:0x86e64d7d4d6ce74a!2sSenior+Center!8m2!3d47.6806225!4d-122.1311355!3m4!1s0x54900ddd79d4206f:0x6209848728b4bf53!8m2!3d47.6810921!4d-122.1318276",
       "distanceMiles": 6.6,
+      "driveMinutes": 17,
+      "driveMiles": 6.9,
       "priceTier": "$",
       "priceDetail": "",
       "notes": "One court only | $"
@@ -6191,6 +6799,8 @@ window.PICKLEBALL_DATA = {
       "address": "12424 42nd Ave S, Tukwila, WA 98168",
       "mapsUrl": "https://maps.app.goo.gl/1L4zGad6X1EyRJLt8",
       "distanceMiles": 19.1,
+      "driveMinutes": 36,
+      "driveMiles": 22.9,
       "priceTier": "$",
       "priceDetail": "$5, free for Fitness Pass holders as of early 2019",
       "notes": "Beginner and intermediate players | 3 courts | $"
@@ -6207,6 +6817,8 @@ window.PICKLEBALL_DATA = {
       "address": "7201 East Green Lake Dr N, Seattle, WA 98115",
       "mapsUrl": "https://www.google.com/maps/place/Green+Lake+Park+Tennis+and+Pickleball+Courts/@47.673424,-122.3446899,15z/data=!4m8!1m2!2m1!1sGreen+Lake+Park+Tennis+and+Pickleball+Courts!3m4!1s0x54901413301f1f67:0xa9bda52ad0c3fb5d!8m2!3d47.6815308!4d-122.3283887",
       "distanceMiles": 8,
+      "driveMinutes": 27,
+      "driveMiles": 17.8,
       "priceTier": "$",
       "priceDetail": "Reservations : $10/hr as of April 2021 | Free if not reserved.",
       "notes": "Weather Permitting. | To play past sunset, go to Bitter Lake instead. | Hosted by Peter. Thank him! | Please chip in a few dollars if you can to help defray the cost of balls. Donate via Venmo. | See today's reservations. | Web site: https://www.greenlakepickleball.org . To get email updates, join Green Lake Pickleball . Maintenance issue? Too many leaves? Graffiti? Lights out? Cracks? Invisible lines? Report it with the Find it Fix it app. | Got a court usage issue? Call (206) 684-7250 to ask that a friendly Park Ranger come help everyone understand the court usage rules."
@@ -6223,6 +6835,8 @@ window.PICKLEBALL_DATA = {
       "address": "4063 148th Avenue NE, Bellevue, WA 98007",
       "mapsUrl": "https://www.google.com/maps/place/North+Bellevue+Community+Center/@47.650069,-122.153854,14.22z/data=!4m5!3m4!1s0x54906d6b12221735:0xd7bddc04aa296d4!8m2!3d47.647411!4d-122.1451324",
       "distanceMiles": 8.4,
+      "driveMinutes": 17,
+      "driveMiles": 9.5,
       "priceTier": "$",
       "priceDetail": "$",
       "notes": "Family Pickleball & PaddleSmash | Ages 6 and older | 12-player limit | $"
@@ -6239,6 +6853,8 @@ window.PICKLEBALL_DATA = {
       "address": "6920 34th Ave SW, Seattle, WA 98126",
       "mapsUrl": "https://www.google.com/maps/place/Walt+Hundley+Playfield/@47.5400331,-122.3749627,392m/data=!3m1!1e3!4m5!3m4!1s0x5490411223fa4ef3:0x4adae52bbaaedc8f!8m2!3d47.5398031!4d-122.3729404",
       "distanceMiles": 17.2,
+      "driveMinutes": 40,
+      "driveMiles": 24.9,
       "priceTier": "$",
       "priceDetail": "Reservations : $10/hr as of April 2021 | Free if not reserved.",
       "notes": "Weather Permitting. | See today's reservations. | Maintenance issue? Too many leaves? Graffiti? Lights out? Cracks? Invisible lines? Report it with the Find it Fix it app. | Got a court usage issue? Call (206) 684-7250 to ask that a friendly Park Ranger come help everyone understand the court usage rules."
@@ -6255,6 +6871,8 @@ window.PICKLEBALL_DATA = {
       "address": "1902 13th Ave. S, Seattle, WA 98144",
       "mapsUrl": "https://www.google.com/maps/place/Beacon+Hill+Playfield+Pickleball+and+Tennis+Courts/@47.586749,-122.3166946,18z/data=!3m1!4b1!4m5!3m4!1s0x54906b8eada2e5f3:0x2e728109ac595091!8m2!3d47.5867472!4d-122.3156314",
       "distanceMiles": 13.2,
+      "driveMinutes": 31,
+      "driveMiles": 20,
       "priceTier": "Free",
       "priceDetail": "",
       "notes": "Weather Permitting. | Free | See today's reservations. | Maintenance issue? Too many leaves? Graffiti? Lights out? Cracks? Invisible lines? Report it with the Find it Fix it app. | Got a court usage issue? Call (206) 684-7250 to ask that a friendly Park Ranger come help everyone understand the court usage rules."
@@ -6271,6 +6889,8 @@ window.PICKLEBALL_DATA = {
       "address": "Dedicated courts : 3030 R St SE, Auburn, Washington 98002 | Shared courts : 3030 R St SE, Auburn, Washington 98002",
       "mapsUrl": "https://goo.gl/maps/mGMRzYebA5FkVYHi7",
       "distanceMiles": 33.3,
+      "driveMinutes": 53,
+      "driveMiles": 37,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Check the Puget Sound Pickleball Club Facebook Group to confirm play times."
@@ -6287,6 +6907,8 @@ window.PICKLEBALL_DATA = {
       "address": "",
       "mapsUrl": "",
       "distanceMiles": null,
+      "driveMinutes": null,
+      "driveMiles": null,
       "priceTier": "Other",
       "priceDetail": "",
       "notes": "Weather Permitting. | All levels welcome | Bring a pickleball net if you have one."
@@ -6303,6 +6925,8 @@ window.PICKLEBALL_DATA = {
       "address": "8703 160th Ave NE, Redmond, WA 98052",
       "mapsUrl": "https://www.google.com/maps/place/Redmond+Senior+Center+Pickleball+Courts/@47.681093,-122.1323748,195m/data=!3m2!1e3!4b1!4m12!1m6!3m5!1s0x54900d4d11b9d803:0x86e64d7d4d6ce74a!2sSenior+Center!8m2!3d47.6806225!4d-122.1311355!3m4!1s0x54900ddd79d4206f:0x6209848728b4bf53!8m2!3d47.6810921!4d-122.1318276",
       "distanceMiles": 6.6,
+      "driveMinutes": 17,
+      "driveMiles": 6.9,
       "priceTier": "$",
       "priceDetail": "",
       "notes": "Two courts 4:30 - 7:00 p.m. | $"
@@ -6319,6 +6943,8 @@ window.PICKLEBALL_DATA = {
       "address": "445 128th Ave SE, Bellevue, WA 98005",
       "mapsUrl": "https://www.google.com/maps/place/International+School+Pickleball+Courts/@47.6075862,-122.1832169,1554m/data=!3m1!1e3!4m8!1m2!2m1!1sInternational+School+Pickleball+Courts!3m4!1s0x54906d10b836243d:0x683a9c0d0042ac8f!8m2!3d47.6040743!4d-122.172436",
       "distanceMiles": 11,
+      "driveMinutes": 18,
+      "driveMiles": 11.4,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Everyone is welcome. | Rain cancels. | Check the school's calendar to confirm play times. Search for \"International School Pickleball Courts\". Click on the entry to get start and end times."
@@ -6335,6 +6961,8 @@ window.PICKLEBALL_DATA = {
       "address": "9011 196th Ave NE, Redmond, WA 98053",
       "mapsUrl": "https://www.google.com/maps/place/Perrigo+Park+Tennis+and+Pickleball+Courts/@47.6838816,-122.0827214,195m/data=!3m2!1e3!4b1!4m12!1m6!3m5!1s0x549072d7a45996f3:0xf4db5d602a15f814!2sPerrigo+Park!8m2!3d47.6828086!4d-122.0800137!3m4!1s0x549072d7b2417699:0x344aa9fa5a4828c0!8m2!3d47.6838807!4d-122.0821742",
       "distanceMiles": 8,
+      "driveMinutes": 20,
+      "driveMiles": 8.8,
       "priceTier": "Free",
       "priceDetail": "free",
       "notes": "Weather Permitting."
@@ -6351,6 +6979,8 @@ window.PICKLEBALL_DATA = {
       "address": "7201 East Green Lake Dr N, Seattle, WA 98115",
       "mapsUrl": "https://www.google.com/maps/place/Green+Lake+Park+Tennis+and+Pickleball+Courts/@47.673424,-122.3446899,15z/data=!4m8!1m2!2m1!1sGreen+Lake+Park+Tennis+and+Pickleball+Courts!3m4!1s0x54901413301f1f67:0xa9bda52ad0c3fb5d!8m2!3d47.6815308!4d-122.3283887",
       "distanceMiles": 8,
+      "driveMinutes": 27,
+      "driveMiles": 17.8,
       "priceTier": "$",
       "priceDetail": "Reservations : $10/hr as of April 2021 | Free if not reserved.",
       "notes": "Weather Permitting. | See today's reservations. | Maintenance issue? Too many leaves? Graffiti? Lights out? Cracks? Invisible lines? Report it with the Find it Fix it app. | Got a court usage issue? Call (206) 684-7250 to ask that a friendly Park Ranger come help everyone understand the court usage rules."
@@ -6367,6 +6997,8 @@ window.PICKLEBALL_DATA = {
       "address": "330 19th Ave E, Seattle, WA 98112",
       "mapsUrl": "https://www.google.com/maps/place/Miller+Park+Tennis+and+Pickleball+Courts/@47.6207665,-122.3079123,18z/data=!3m1!4b1!4m12!1m6!3m5!1s0x54906ad5296f9a01:0x20920e6f1c188516!2sMiller+Community+Center!8m2!3d47.6216344!4d-122.3071137!3m4!1s0x54906ad4df5d0a63:0xa0347b9cf0751325!8m2!3d47.620765!4d-122.3069814",
       "distanceMiles": 10.8,
+      "driveMinutes": 26,
+      "driveMiles": 16.1,
       "priceTier": "$",
       "priceDetail": "Reservations : $10/hr as of April 2021 | Free if not reserved.",
       "notes": "Weather Permitting. | Up to 4 courts depending on reservations. | See today's reservations. | Maintenance issue? Too many leaves? Graffiti? Lights out? Cracks? Invisible lines? Report it with the Find it Fix it app. | Got a court usage issue? Call (206) 684-7250 to ask that a friendly Park Ranger come help everyone understand the court usage rules."
@@ -6383,6 +7015,8 @@ window.PICKLEBALL_DATA = {
       "address": "4063 148th Avenue NE, Bellevue, WA 98007",
       "mapsUrl": "https://www.google.com/maps/place/North+Bellevue+Community+Center/@47.650069,-122.153854,14.22z/data=!4m5!3m4!1s0x54906d6b12221735:0xd7bddc04aa296d4!8m2!3d47.647411!4d-122.1451324",
       "distanceMiles": 8.4,
+      "driveMinutes": 17,
+      "driveMiles": 9.5,
       "priceTier": "$",
       "priceDetail": "$",
       "notes": "Ages 18 and older | 18-player limit | $4 residents, $5 non-residents."
@@ -6399,6 +7033,8 @@ window.PICKLEBALL_DATA = {
       "address": "12424 42nd Ave S, Tukwila, WA 98168",
       "mapsUrl": "https://maps.app.goo.gl/1L4zGad6X1EyRJLt8",
       "distanceMiles": 19.1,
+      "driveMinutes": 36,
+      "driveMiles": 22.9,
       "priceTier": "$",
       "priceDetail": "$5, free for Fitness Pass holders as of early 2019",
       "notes": "Reservation required online or call (206) 768-2822. | 3 courts"
@@ -6415,6 +7051,8 @@ window.PICKLEBALL_DATA = {
       "address": "8703 160th Ave NE, Redmond, WA 98052",
       "mapsUrl": "https://www.google.com/maps/place/Redmond+Senior+Center+Pickleball+Courts/@47.681093,-122.1323748,195m/data=!3m2!1e3!4b1!4m12!1m6!3m5!1s0x54900d4d11b9d803:0x86e64d7d4d6ce74a!2sSenior+Center!8m2!3d47.6806225!4d-122.1311355!3m4!1s0x54900ddd79d4206f:0x6209848728b4bf53!8m2!3d47.6810921!4d-122.1318276",
       "distanceMiles": 6.6,
+      "driveMinutes": 17,
+      "driveMiles": 6.9,
       "priceTier": "$",
       "priceDetail": "",
       "notes": "One court only | $"
@@ -6431,6 +7069,8 @@ window.PICKLEBALL_DATA = {
       "address": "14509 SE Newport Way, Bellevue, WA 98009",
       "mapsUrl": "https://www.google.com/maps/place/South+Bellevue+Community+Center/@47.5690716,-122.1479091,17z/data=!3m1!4b1!4m5!3m4!1s0x54906eb72b2cfbcb:0xda169e08a9219b3c!8m2!3d47.5690716!4d-122.1457204",
       "distanceMiles": 13.6,
+      "driveMinutes": 22,
+      "driveMiles": 14.4,
       "priceTier": "$",
       "priceDetail": "$",
       "notes": "Max: 24 participants | Ends: Dec 20 | $"
@@ -6447,6 +7087,8 @@ window.PICKLEBALL_DATA = {
       "address": "876 S 333rd St, Federal Way, WA 98003",
       "mapsUrl": "https://www.google.com/maps/place/Federal+Way+Community+Center/@47.3246455,-122.232415,10.22z/data=!4m5!3m4!1s0x549057a1665af2ef:0x7dc0502109815c18!8m2!3d47.305591!4d-122.32274",
       "distanceMiles": 32,
+      "driveMinutes": 51,
+      "driveMiles": 36.1,
       "priceTier": "$",
       "priceDetail": "$",
       "notes": "Seniors | Recommended for advanced players | $: Free for members. $3 pickleball drop-in fee available for non-members"
@@ -6463,6 +7105,8 @@ window.PICKLEBALL_DATA = {
       "address": "14500 SE Newport Way, Bellevue, WA 98006",
       "mapsUrl": "https://goo.gl/maps/5kTdKgM2vCzHHBMs5",
       "distanceMiles": 13.6,
+      "driveMinutes": 22,
+      "driveMiles": 14.4,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Weather Permitting."
@@ -6479,6 +7123,8 @@ window.PICKLEBALL_DATA = {
       "address": "7201 East Green Lake Dr N, Seattle, WA 98115",
       "mapsUrl": "https://www.google.com/maps/place/Green+Lake+Park+Tennis+and+Pickleball+Courts/@47.673424,-122.3446899,15z/data=!4m8!1m2!2m1!1sGreen+Lake+Park+Tennis+and+Pickleball+Courts!3m4!1s0x54901413301f1f67:0xa9bda52ad0c3fb5d!8m2!3d47.6815308!4d-122.3283887",
       "distanceMiles": 8,
+      "driveMinutes": 27,
+      "driveMiles": 17.8,
       "priceTier": "$",
       "priceDetail": "Reservations : $10/hr as of April 2021 | Free if not reserved.",
       "notes": "Weather Permitting. | See today's reservations. | Maintenance issue? Too many leaves? Graffiti? Lights out? Cracks? Invisible lines? Report it with the Find it Fix it app. | Got a court usage issue? Call (206) 684-7250 to ask that a friendly Park Ranger come help everyone understand the court usage rules."
@@ -6495,6 +7141,8 @@ window.PICKLEBALL_DATA = {
       "address": "2040 84th Ave SE, Mercer Island, WA 98040",
       "mapsUrl": "https://goo.gl/maps/mWHEAKJcTe1QigiJ9",
       "distanceMiles": 11.9,
+      "driveMinutes": 24,
+      "driveMiles": 15.2,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Weather Permitting. | Maintenance issue? Report it."
@@ -6511,6 +7159,8 @@ window.PICKLEBALL_DATA = {
       "address": "4120 86th Ave SE, Mercer Island, WA 98040",
       "mapsUrl": "https://maps.app.goo.gl/YrpTJWsa73xRgsrL8",
       "distanceMiles": 13.1,
+      "driveMinutes": 24,
+      "driveMiles": 14.7,
       "priceTier": "$",
       "priceDetail": "$5 per player as of September 2025",
       "notes": "No Play: Dec 23, 30 | Ends: Jan 31 | Adults | 6 courts | $"
@@ -6527,6 +7177,8 @@ window.PICKLEBALL_DATA = {
       "address": "9011 196th Ave NE, Redmond, WA 98053",
       "mapsUrl": "https://www.google.com/maps/place/Perrigo+Park+Tennis+and+Pickleball+Courts/@47.6838816,-122.0827214,195m/data=!3m2!1e3!4b1!4m12!1m6!3m5!1s0x549072d7a45996f3:0xf4db5d602a15f814!2sPerrigo+Park!8m2!3d47.6828086!4d-122.0800137!3m4!1s0x549072d7b2417699:0x344aa9fa5a4828c0!8m2!3d47.6838807!4d-122.0821742",
       "distanceMiles": 8,
+      "driveMinutes": 20,
+      "driveMiles": 8.8,
       "priceTier": "Free",
       "priceDetail": "free",
       "notes": "Weather Permitting. | Intermediate"
@@ -6543,6 +7195,8 @@ window.PICKLEBALL_DATA = {
       "address": "169 Cypress Ave, Snohomish, WA 98290",
       "mapsUrl": "https://www.google.com/maps/place/Pilchuck+Park/@47.9110345,-122.0858595,17.99z/data=!4m12!1m6!3m5!1s0x549aa84d2352c1b1:0x69eada38bffe253b!2sPilchuck+Park!8m2!3d47.9110309!4d-122.0836655!3m4!1s0x549aa84d2352c1b1:0x69eada38bffe253b!8m2!3d47.9110309!4d-122.0836655",
       "distanceMiles": 11.7,
+      "driveMinutes": 28,
+      "driveMiles": 15.4,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Weather Permitting. | Intermediate"
@@ -6559,6 +7213,8 @@ window.PICKLEBALL_DATA = {
       "address": "675 S 156th St, Burien, WA 98148",
       "mapsUrl": "https://goo.gl/maps/5hcHodeQobivXfXK7",
       "distanceMiles": 21.4,
+      "driveMinutes": 36,
+      "driveMiles": 26.6,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Weather permitting | Might start late on cold days. | Might start early on hot days."
@@ -6575,6 +7231,8 @@ window.PICKLEBALL_DATA = {
       "address": "4501 Delridge Way SW, Seattle, WA 98106",
       "mapsUrl": "https://www.google.com/maps/place/Delridge+Community+Center/@47.5632916,-122.3665837,17z/data=!3m1!4b1!4m5!3m4!1s0x549040528a494abb:0x162ba5bf593594cb!8m2!3d47.563288!4d-122.364395",
       "distanceMiles": 15.6,
+      "driveMinutes": 34,
+      "driveMiles": 22.6,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Ends: Dec 16 | Age 18 and older | Free"
@@ -6591,6 +7249,8 @@ window.PICKLEBALL_DATA = {
       "address": "4501 Delridge Way SW, Seattle, WA 98106",
       "mapsUrl": "https://www.google.com/maps/place/Delridge+Community+Center/@47.5632916,-122.3665837,17z/data=!3m1!4b1!4m5!3m4!1s0x549040528a494abb:0x162ba5bf593594cb!8m2!3d47.563288!4d-122.364395",
       "distanceMiles": 15.6,
+      "driveMinutes": 34,
+      "driveMiles": 22.6,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "No Play: Jan 20, Feb 17 | Ends: Mar 24 | Age 18 and older | Free"
@@ -6607,6 +7267,8 @@ window.PICKLEBALL_DATA = {
       "address": "500 8th St S, Kirkland, WA 98033",
       "mapsUrl": "https://www.google.com/maps/place/Everest+Park+Pickleball+Courts/@47.6727426,-122.1935874,17z/data=!3m1!4b1!4m5!3m4!1s0x5490134ca355f9ab:0x226c8e472307e71!8m2!3d47.672739!4d-122.1913987",
       "distanceMiles": 6.2,
+      "driveMinutes": 11,
+      "driveMiles": 5.8,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Weather Permitting. | The colder it gets, the later it starts."
@@ -6623,6 +7285,8 @@ window.PICKLEBALL_DATA = {
       "address": "525 Fourth Ave N Kent, WA 98032",
       "mapsUrl": "https://www.google.com/maps/place/Kent+Commons/@47.3855673,-122.2401051,17z/data=!3m1!4b1!4m5!3m4!1s0x54905bfec0e04b6d:0xb758707f8c9d2026!8m2!3d47.3855673!4d-122.2379164",
       "distanceMiles": 26.1,
+      "driveMinutes": 38,
+      "driveMiles": 27.2,
       "priceTier": "$",
       "priceDetail": "$",
       "notes": "50 yrs. and older | $"
@@ -6639,6 +7303,8 @@ window.PICKLEBALL_DATA = {
       "address": "",
       "mapsUrl": "",
       "distanceMiles": null,
+      "driveMinutes": null,
+      "driveMiles": null,
       "priceTier": "Other",
       "priceDetail": "",
       "notes": "Weather Permitting. | Hosted by Pax and Dorrena. Thank them! | All levels welcome"
@@ -6655,6 +7321,8 @@ window.PICKLEBALL_DATA = {
       "address": "8319 8th Ave S, Seattle, WA 98108",
       "mapsUrl": "https://www.google.com/maps/place/South+Park+Community+Center/@47.5284016,-122.3262137,17z/data=!3m1!4b1!4m5!3m4!1s0x54904229db949045:0x63992206588f67db!8m2!3d47.528398!4d-122.324025",
       "distanceMiles": 17.1,
+      "driveMinutes": 38,
+      "driveMiles": 24.1,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Ends: Dec 16 | Ages 18 and Older | Free"
@@ -6671,6 +7339,8 @@ window.PICKLEBALL_DATA = {
       "address": "8319 8th Ave S, Seattle, WA 98108",
       "mapsUrl": "https://www.google.com/maps/place/South+Park+Community+Center/@47.5284016,-122.3262137,17z/data=!3m1!4b1!4m5!3m4!1s0x54904229db949045:0x63992206588f67db!8m2!3d47.528398!4d-122.324025",
       "distanceMiles": 17.1,
+      "driveMinutes": 38,
+      "driveMiles": 24.1,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Ends: Mar 31 | Age 18 and older | Free"
@@ -6687,6 +7357,8 @@ window.PICKLEBALL_DATA = {
       "address": "12424 42nd Ave S, Tukwila, WA 98168",
       "mapsUrl": "https://maps.app.goo.gl/1L4zGad6X1EyRJLt8",
       "distanceMiles": 19.1,
+      "driveMinutes": 36,
+      "driveMiles": 22.9,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Weather Permitting."
@@ -6703,6 +7375,8 @@ window.PICKLEBALL_DATA = {
       "address": "6920 34th Ave SW, Seattle, WA 98126",
       "mapsUrl": "https://www.google.com/maps/place/High+Point+Community+Center/@47.5405926,-122.3767407,17z/data=!3m1!4b1!4m5!3m4!1s0x5490411184c9b117:0xb545f9e4196944b3!8m2!3d47.540589!4d-122.374552",
       "distanceMiles": 17.2,
+      "driveMinutes": 39,
+      "driveMiles": 24.7,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Ends: Dec 16 | Age 18 and older | Free"
@@ -6719,6 +7393,8 @@ window.PICKLEBALL_DATA = {
       "address": "6920 34th Ave SW, Seattle, WA 98126",
       "mapsUrl": "https://www.google.com/maps/place/High+Point+Community+Center/@47.5405926,-122.3767407,17z/data=!3m1!4b1!4m5!3m4!1s0x5490411184c9b117:0xb545f9e4196944b3!8m2!3d47.540589!4d-122.374552",
       "distanceMiles": 17.2,
+      "driveMinutes": 39,
+      "driveMiles": 24.7,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "No Play: Feb 17 | Ends: Mar 24 | Age 18 and older | Free"
@@ -6735,6 +7411,8 @@ window.PICKLEBALL_DATA = {
       "address": "10510 5th Ave NE, Seattle, WA 98125",
       "mapsUrl": "https://www.google.com/maps/place/Northgate+Community+Center/@47.7053645,-122.3245142,17z/data=!3m1!4b1!4m5!3m4!1s0x54901156198fab35:0xf58d77403c9b8d05!8m2!3d47.7053645!4d-122.3223255",
       "distanceMiles": 6.7,
+      "driveMinutes": 27,
+      "driveMiles": 11.1,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Ends: Dec 30 | Age 18 and older | Free"
@@ -6751,6 +7429,8 @@ window.PICKLEBALL_DATA = {
       "address": "10510 5th Ave NE, Seattle, WA 98125",
       "mapsUrl": "https://www.google.com/maps/place/Northgate+Community+Center/@47.7053645,-122.3245142,17z/data=!3m1!4b1!4m5!3m4!1s0x54901156198fab35:0xf58d77403c9b8d05!8m2!3d47.7053645!4d-122.3223255",
       "distanceMiles": 6.7,
+      "driveMinutes": 27,
+      "driveMiles": 11.1,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Ends: Mar 31 | Age 18 and older | Free"
@@ -6767,6 +7447,8 @@ window.PICKLEBALL_DATA = {
       "address": "700 NW Innis Arden Way, Seattle, WA 98177",
       "mapsUrl": "https://www.google.com/maps/place/Shoreview+Park/@47.7508168,-122.3693345,17z/data=!3m1!4b1!4m5!3m4!1s0x549010c5ccb79bf9:0xf1284cdf081c9745!8m2!3d47.7498813!4d-122.3666386",
       "distanceMiles": 7.5,
+      "driveMinutes": 29,
+      "driveMiles": 17.7,
       "priceTier": "$",
       "priceDetail": "Reservations : $9/hr as of October 2021 | Free if not reserved.",
       "notes": "Weather Permitting. | Might start late (11:00 am) and end early on cold days. | Might start early (8:00 am) and pause from noon to 4:00 pm on hot days. | Check Facebook for confirmation on bad weather days."
@@ -6783,6 +7465,8 @@ window.PICKLEBALL_DATA = {
       "address": "2820 S Myrtle St, Seattle, WA 98108",
       "mapsUrl": "https://www.google.com/maps/place/Van+Asselt+Community+Center/@47.5392956,-122.2977267,17z/data=!3m1!4b1!4m5!3m4!1s0x549041f7f449e297:0x57ec0de58c6c3b7a!8m2!3d47.539292!4d-122.295538",
       "distanceMiles": 16,
+      "driveMinutes": 34,
+      "driveMiles": 23,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Ends: Dec 30 | Senior: 50 and older | Free"
@@ -6799,6 +7483,8 @@ window.PICKLEBALL_DATA = {
       "address": "2820 S Myrtle St, Seattle, WA 98108",
       "mapsUrl": "https://www.google.com/maps/place/Van+Asselt+Community+Center/@47.5392956,-122.2977267,17z/data=!3m1!4b1!4m5!3m4!1s0x549041f7f449e297:0x57ec0de58c6c3b7a!8m2!3d47.539292!4d-122.295538",
       "distanceMiles": 16,
+      "driveMinutes": 34,
+      "driveMiles": 23,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Ends: Mar 31 | Senior: 50 and older | Free"
@@ -6815,6 +7501,8 @@ window.PICKLEBALL_DATA = {
       "address": "1903 112th Ave NE, Bellevue, WA 98004",
       "mapsUrl": "https://www.google.com/maps/place/Hidden+Valley+Field+House/@47.6273284,-122.1924994,273m/data=!3m1!1e3!4m5!3m4!1s0x0:0x123074fbd187377c!8m2!3d47.6273004!4d-122.1913462",
       "distanceMiles": 9.4,
+      "driveMinutes": 16,
+      "driveMiles": 9.8,
       "priceTier": "$",
       "priceDetail": "",
       "notes": "Ages 18 and older | 24-player limit | In case of inclement weather, on the morning of, you may call the front desk at NBCC to confirm play. That phone number to the front desk at NBCC is: 425-452-7681. $4 residents, $5 non-residents."
@@ -6831,6 +7519,8 @@ window.PICKLEBALL_DATA = {
       "address": "4501 Delridge Way SW, Seattle, WA 98106",
       "mapsUrl": "https://www.google.com/maps/place/Delridge+Playfield+Tennis+and+Pickleball+Courts/@47.5632819,-122.3671771,739m/data=!3m2!1e3!4b1!4m5!3m4!1s0x5490405244965f27:0xc4d45acf64d23665!8m2!3d47.5632819!4d-122.3649884",
       "distanceMiles": 15.6,
+      "driveMinutes": 34,
+      "driveMiles": 22.7,
       "priceTier": "$",
       "priceDetail": "Reservations : $10/hr as of April 2021 | Free if not reserved.",
       "notes": "Weather Permitting. | See today's reservations. | Maintenance issue? Too many leaves? Graffiti? Lights out? Cracks? Invisible lines? Report it with the Find it Fix it app. | Got a court usage issue? Call (206) 684-7250 to ask that a friendly Park Ranger come help everyone understand the court usage rules."
@@ -6847,6 +7537,8 @@ window.PICKLEBALL_DATA = {
       "address": "330 19th Ave E, Seattle, WA 98112",
       "mapsUrl": "https://www.google.com/maps/place/Miller+Community+Center/@47.621638,-122.3093024,17z/data=!3m1!4b1!4m5!3m4!1s0x54906ad5296f9a01:0x20920e6f1c188516!8m2!3d47.6216344!4d-122.3071137",
       "distanceMiles": 10.8,
+      "driveMinutes": 26,
+      "driveMiles": 16.1,
       "priceTier": "Free",
       "priceDetail": "",
       "notes": "Ends: Dec 30 | Age 18 and older | Free"
@@ -6863,6 +7555,8 @@ window.PICKLEBALL_DATA = {
       "address": "330 19th Ave E, Seattle, WA 98112",
       "mapsUrl": "https://www.google.com/maps/place/Miller+Community+Center/@47.621638,-122.3093024,17z/data=!3m1!4b1!4m5!3m4!1s0x54906ad5296f9a01:0x20920e6f1c188516!8m2!3d47.6216344!4d-122.3071137",
       "distanceMiles": 10.8,
+      "driveMinutes": 26,
+      "driveMiles": 16.1,
       "priceTier": "Free",
       "priceDetail": "",
       "notes": "Ends: Feb 24 | Age 18 and older | Free"
@@ -6879,6 +7573,8 @@ window.PICKLEBALL_DATA = {
       "address": "330 19th Ave E, Seattle, WA 98112",
       "mapsUrl": "https://www.google.com/maps/place/Miller+Park+Tennis+and+Pickleball+Courts/@47.6207665,-122.3079123,18z/data=!3m1!4b1!4m12!1m6!3m5!1s0x54906ad5296f9a01:0x20920e6f1c188516!2sMiller+Community+Center!8m2!3d47.6216344!4d-122.3071137!3m4!1s0x54906ad4df5d0a63:0xa0347b9cf0751325!8m2!3d47.620765!4d-122.3069814",
       "distanceMiles": 10.8,
+      "driveMinutes": 26,
+      "driveMiles": 16.1,
       "priceTier": "$",
       "priceDetail": "Reservations : $10/hr as of April 2021 | Free if not reserved.",
       "notes": "Weather Permitting. | 4 courts | Sponsored by Lifelong Recreation . Lifelong ambassadors will be present from April to October. Please abide by their rules. | Maintenance issue? Too many leaves? Graffiti? Lights out? Cracks? Invisible lines? Report it with the Find it Fix it app. | Got a court usage issue? Call (206) 684-7250 to ask that a friendly Park Ranger come help everyone understand the court usage rules."
@@ -6895,6 +7591,8 @@ window.PICKLEBALL_DATA = {
       "address": "1590 NW 90th St., Seattle, WA 98117",
       "mapsUrl": "https://www.google.com/maps/place/Soundview+Playfield+Tennis+and+Pickleball+Courts/@47.695894,-122.3827764,737m/data=!3m2!1e3!4b1!4m5!3m4!1s0x549016853f259d61:0xd664d73916a7ef89!8m2!3d47.695894!4d-122.3805877",
       "distanceMiles": 9.3,
+      "driveMinutes": 35,
+      "driveMiles": 14.5,
       "priceTier": "$",
       "priceDetail": "Reservations : $10/hr as of April 2021 | Free if not reserved.",
       "notes": "Weather Permitting. | See today's reservations. | Maintenance issue? Too many leaves? Graffiti? Lights out? Cracks? Invisible lines? Report it with the Find it Fix it app. | Got a court usage issue? Call (206) 684-7250 to ask that a friendly Park Ranger come help everyone understand the court usage rules."
@@ -6911,6 +7609,8 @@ window.PICKLEBALL_DATA = {
       "address": "6920 34th Ave SW, Seattle, WA 98126",
       "mapsUrl": "https://www.google.com/maps/place/Walt+Hundley+Playfield/@47.5400331,-122.3749627,392m/data=!3m1!1e3!4m5!3m4!1s0x5490411223fa4ef3:0x4adae52bbaaedc8f!8m2!3d47.5398031!4d-122.3729404",
       "distanceMiles": 17.2,
+      "driveMinutes": 40,
+      "driveMiles": 24.9,
       "priceTier": "$",
       "priceDetail": "Reservations : $10/hr as of April 2021 | Free if not reserved.",
       "notes": "Sponsored by Lifelong Recreation . Lifelong ambassadors will be present from April to October. Please abide by their rules. | Weather Permitting. | See today's reservations. | Maintenance issue? Too many leaves? Graffiti? Lights out? Cracks? Invisible lines? Report it with the Find it Fix it app. | Got a court usage issue? Call (206) 684-7250 to ask that a friendly Park Ranger come help everyone understand the court usage rules."
@@ -6927,6 +7627,8 @@ window.PICKLEBALL_DATA = {
       "address": "13735 24th Ave S, SeaTac, WA 98168",
       "mapsUrl": "https://www.google.com/maps/place/SeaTac+Community+Center/@47.4804144,-122.3060965,17z/data=!3m1!4b1!4m5!3m4!1s0x54904311ff8466d3:0x595e56225b136c9d!8m2!3d47.4804144!4d-122.3039078",
       "distanceMiles": 20,
+      "driveMinutes": 37,
+      "driveMiles": 27.2,
       "priceTier": "$",
       "priceDetail": "$",
       "notes": "$ | Schedule subject to change without notice. Call ahead to check: (206) 973-4680"
@@ -6943,6 +7645,8 @@ window.PICKLEBALL_DATA = {
       "address": "1901 1st Ave W, Seattle, WA 98119",
       "mapsUrl": "https://www.google.com/maps/place/Queen+Anne+Community+Center/@47.636259,-122.361171,17z/data=!4m5!3m4!1s0x5490156d29f81ded:0xe5e553e662ccc0e7!8m2!3d47.636259!4d-122.3589823",
       "distanceMiles": 11.3,
+      "driveMinutes": 31,
+      "driveMiles": 18.5,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Ends: Dec 30 | Four courts | All Ages | Free"
@@ -6959,6 +7663,8 @@ window.PICKLEBALL_DATA = {
       "address": "1901 1st Ave W, Seattle, WA 98119",
       "mapsUrl": "https://www.google.com/maps/place/Queen+Anne+Community+Center/@47.636259,-122.361171,17z/data=!4m5!3m4!1s0x5490156d29f81ded:0xe5e553e662ccc0e7!8m2!3d47.636259!4d-122.3589823",
       "distanceMiles": 11.3,
+      "driveMinutes": 31,
+      "driveMiles": 18.5,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "No Play: Feb 17 | Ends: Mar 31 | All Ages | Free"
@@ -6975,6 +7681,8 @@ window.PICKLEBALL_DATA = {
       "address": "876 S 333rd St, Federal Way, WA 98003",
       "mapsUrl": "https://www.google.com/maps/place/Federal+Way+Community+Center/@47.3246455,-122.232415,10.22z/data=!4m5!3m4!1s0x549057a1665af2ef:0x7dc0502109815c18!8m2!3d47.305591!4d-122.32274",
       "distanceMiles": 32,
+      "driveMinutes": 51,
+      "driveMiles": 36.1,
       "priceTier": "$",
       "priceDetail": "$",
       "notes": "No Play: Dec 23, Dec 30, Apr 7, Jun 23, Jun 30, Jul 7, Jul 14, Jul 21, Jul 28 | Seniors | Recommended for beginners | $: Free for members. $3 pickleball drop-in fee available for non-members"
@@ -6991,6 +7699,8 @@ window.PICKLEBALL_DATA = {
       "address": "330 19th Ave E, Seattle, WA 98112",
       "mapsUrl": "https://www.google.com/maps/place/Miller+Park+Tennis+and+Pickleball+Courts/@47.6207665,-122.3079123,18z/data=!3m1!4b1!4m12!1m6!3m5!1s0x54906ad5296f9a01:0x20920e6f1c188516!2sMiller+Community+Center!8m2!3d47.6216344!4d-122.3071137!3m4!1s0x54906ad4df5d0a63:0xa0347b9cf0751325!8m2!3d47.620765!4d-122.3069814",
       "distanceMiles": 10.8,
+      "driveMinutes": 26,
+      "driveMiles": 16.1,
       "priceTier": "$",
       "priceDetail": "Reservations : $10/hr as of April 2021 | Free if not reserved.",
       "notes": "Weather Permitting. | Up to 4 courts depending on reservations | See today's reservations. | Maintenance issue? Too many leaves? Graffiti? Lights out? Cracks? Invisible lines? Report it with the Find it Fix it app. | Got a court usage issue? Call (206) 684-7250 to ask that a friendly Park Ranger come help everyone understand the court usage rules."
@@ -7007,6 +7717,8 @@ window.PICKLEBALL_DATA = {
       "address": "2820 S Myrtle St, Seattle, WA 98108",
       "mapsUrl": "https://www.google.com/maps/place/Van+Asselt+Community+Center/@47.5392956,-122.2977267,17z/data=!3m1!4b1!4m5!3m4!1s0x549041f7f449e297:0x57ec0de58c6c3b7a!8m2!3d47.539292!4d-122.295538",
       "distanceMiles": 16,
+      "driveMinutes": 34,
+      "driveMiles": 23,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Ends: Dec 30 | Senior: 50 and older | Not enough space behind some of the baselines | Free"
@@ -7023,6 +7735,8 @@ window.PICKLEBALL_DATA = {
       "address": "2820 S Myrtle St, Seattle, WA 98108",
       "mapsUrl": "https://www.google.com/maps/place/Van+Asselt+Community+Center/@47.5392956,-122.2977267,17z/data=!3m1!4b1!4m5!3m4!1s0x549041f7f449e297:0x57ec0de58c6c3b7a!8m2!3d47.539292!4d-122.295538",
       "distanceMiles": 16,
+      "driveMinutes": 34,
+      "driveMiles": 23,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Ends: Mar 31 | Senior: 50 and older | Free"
@@ -7039,6 +7753,8 @@ window.PICKLEBALL_DATA = {
       "address": "1715 SE Maple Valley Hwy, Renton, WA 98057-3900",
       "mapsUrl": "https://goo.gl/maps/YjrAWrr4Vg3kMUM3A",
       "distanceMiles": 19.4,
+      "driveMinutes": 28,
+      "driveMiles": 19.6,
       "priceTier": "$",
       "priceDetail": "$: As of January 2022, $5 for 1.5h",
       "notes": "Ends: Apr 28 | Reservation recommended online or call (425) 430-6700. | $"
@@ -7055,6 +7771,8 @@ window.PICKLEBALL_DATA = {
       "address": "8236 SE 24th St., Mercer Island, WA 98040",
       "mapsUrl": "https://www.google.com/maps/place/Mercer+Island+Community+%26+Event+Center/@47.5901159,-122.2296021,17z/data=!3m1!4b1!4m5!3m4!1s0x54906bbda7d0161f:0x67df2451e251d6a2!8m2!3d47.5901159!4d-122.2274134",
       "distanceMiles": 11.9,
+      "driveMinutes": 22,
+      "driveMiles": 15,
       "priceTier": "$",
       "priceDetail": "$ ($5 Mercer Island residents, $8 non-residents, as of December 2026)",
       "notes": "Ends: Dec 19 | Closed: Dec 21 - Jan 3 | Age 11 and older | PLEASE READ the House Rules . | $"
@@ -7071,6 +7789,8 @@ window.PICKLEBALL_DATA = {
       "address": "8703 160th Ave NE, Redmond, WA 98052",
       "mapsUrl": "https://www.google.com/maps/place/Redmond+Senior+Center+Pickleball+Courts/@47.681093,-122.1323748,195m/data=!3m2!1e3!4b1!4m12!1m6!3m5!1s0x54900d4d11b9d803:0x86e64d7d4d6ce74a!2sSenior+Center!8m2!3d47.6806225!4d-122.1311355!3m4!1s0x54900ddd79d4206f:0x6209848728b4bf53!8m2!3d47.6810921!4d-122.1318276",
       "distanceMiles": 6.6,
+      "driveMinutes": 17,
+      "driveMiles": 6.9,
       "priceTier": "$",
       "priceDetail": "",
       "notes": "$"
@@ -7087,6 +7807,8 @@ window.PICKLEBALL_DATA = {
       "address": "330 19th Ave E, Seattle, WA 98112",
       "mapsUrl": "https://www.google.com/maps/place/Miller+Community+Center/@47.621638,-122.3093024,17z/data=!3m1!4b1!4m5!3m4!1s0x54906ad5296f9a01:0x20920e6f1c188516!8m2!3d47.6216344!4d-122.3071137",
       "distanceMiles": 10.8,
+      "driveMinutes": 26,
+      "driveMiles": 16.1,
       "priceTier": "Free",
       "priceDetail": "",
       "notes": "Ends: Mar 31 | Age 18 and older | Free"
@@ -7103,6 +7825,8 @@ window.PICKLEBALL_DATA = {
       "address": "6535 Ravenna Ave NE, Seattle, WA 98115",
       "mapsUrl": "https://www.google.com/maps/place/Ravenna+Eckstein+Community+Center/@47.6767326,-122.3064817,17z/data=!3m1!4b1!4m5!3m4!1s0x54901479c4ec8647:0x124f3ae11df93ec1!8m2!3d47.676729!4d-122.304293",
       "distanceMiles": 7.5,
+      "driveMinutes": 27,
+      "driveMiles": 16.5,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "No Play: Feb 17 | Ends: Mar 31 | Level: Beginner/Intermediate | Age 16 and older | Free"
@@ -7119,6 +7843,8 @@ window.PICKLEBALL_DATA = {
       "address": "802 E Mukilteo Blvd Everett, WA 98203",
       "mapsUrl": "https://www.google.com/maps/place/Forest+Park,+802+E+Mukilteo+Blvd,+Everett,+WA+98203/@47.9602941,-122.2260882,16z/data=!3m1!4b1!4m5!3m4!1s0x5490006318456fbb:0xe4a52d840dbe819c!8m2!3d47.9598616!4d-122.2218129",
       "distanceMiles": 13.7,
+      "driveMinutes": 29,
+      "driveMiles": 19.4,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Weather Permitting."
@@ -7135,6 +7861,8 @@ window.PICKLEBALL_DATA = {
       "address": "1618 E Calhoun St, Seattle, WA 98112",
       "mapsUrl": "https://www.google.com/maps/place/Montlake+Community+Center/@47.6416836,-122.3121627,17z/data=!3m1!4b1!4m5!3m4!1s0x549014dd4a461943:0x410ea982607e9f87!8m2!3d47.64168!4d-122.309974",
       "distanceMiles": 9.6,
+      "driveMinutes": 23,
+      "driveMiles": 15.1,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Ends: Mar 31 | All Ages | Free"
@@ -7151,6 +7879,8 @@ window.PICKLEBALL_DATA = {
       "address": "7201 East Green Lake Dr N, Seattle, WA 98115",
       "mapsUrl": "https://www.google.com/maps/place/Green+Lake+Park+Tennis+and+Pickleball+Courts/@47.673424,-122.3446899,15z/data=!4m8!1m2!2m1!1sGreen+Lake+Park+Tennis+and+Pickleball+Courts!3m4!1s0x54901413301f1f67:0xa9bda52ad0c3fb5d!8m2!3d47.6815308!4d-122.3283887",
       "distanceMiles": 8,
+      "driveMinutes": 27,
+      "driveMiles": 17.8,
       "priceTier": "$",
       "priceDetail": "Reservations : $10/hr as of April 2021 | Free if not reserved.",
       "notes": "Weather Permitting. To play past sunset, go to Bitter Lake instead. Hosted by Peter. Thank him! Please chip in a few dollars if you can to help defray the cost of balls. Donate via Venmo. See today's reservations. | Web site: https://www.greenlakepickleball.org . To get email updates, join Green Lake Pickleball . Maintenance issue? Too many leaves? Graffiti? Lights out? Cracks? Invisible lines? Report it with the Find it Fix it app. | Got a court usage issue? Call (206) 684-7250 to ask that a friendly Park Ranger come help everyone understand the court usage rules."
@@ -7167,6 +7897,8 @@ window.PICKLEBALL_DATA = {
       "address": "4063 148th Avenue NE, Bellevue, WA 98007",
       "mapsUrl": "https://www.google.com/maps/place/North+Bellevue+Community+Center/@47.650069,-122.153854,14.22z/data=!4m5!3m4!1s0x54906d6b12221735:0xd7bddc04aa296d4!8m2!3d47.647411!4d-122.1451324",
       "distanceMiles": 8.4,
+      "driveMinutes": 17,
+      "driveMiles": 9.5,
       "priceTier": "$",
       "priceDetail": "$",
       "notes": "Ages 18 and older | 18-player limit | $4 residents, $5 non-residents."
@@ -7183,6 +7915,8 @@ window.PICKLEBALL_DATA = {
       "address": "6920 34th Ave SW, Seattle, WA 98126",
       "mapsUrl": "https://www.google.com/maps/place/Walt+Hundley+Playfield/@47.5400331,-122.3749627,392m/data=!3m1!1e3!4m5!3m4!1s0x5490411223fa4ef3:0x4adae52bbaaedc8f!8m2!3d47.5398031!4d-122.3729404",
       "distanceMiles": 17.2,
+      "driveMinutes": 40,
+      "driveMiles": 24.9,
       "priceTier": "$",
       "priceDetail": "Reservations : $10/hr as of April 2021 | Free if not reserved.",
       "notes": "Weather Permitting. | See today's reservations. | Maintenance issue? Too many leaves? Graffiti? Lights out? Cracks? Invisible lines? Report it with the Find it Fix it app. | Got a court usage issue? Call (206) 684-7250 to ask that a friendly Park Ranger come help everyone understand the court usage rules."
@@ -7199,6 +7933,8 @@ window.PICKLEBALL_DATA = {
       "address": "1902 13th Ave. S, Seattle, WA 98144",
       "mapsUrl": "https://www.google.com/maps/place/Beacon+Hill+Playfield+Pickleball+and+Tennis+Courts/@47.586749,-122.3166946,18z/data=!3m1!4b1!4m5!3m4!1s0x54906b8eada2e5f3:0x2e728109ac595091!8m2!3d47.5867472!4d-122.3156314",
       "distanceMiles": 13.2,
+      "driveMinutes": 31,
+      "driveMiles": 20,
       "priceTier": "Free",
       "priceDetail": "",
       "notes": "Weather permitting | Free | See today's reservations. | Maintenance issue? Too many leaves? Graffiti? Lights out? Cracks? Invisible lines? Report it with the Find it Fix it app. | Got a court usage issue? Call (206) 684-7250 to ask that a friendly Park Ranger come help everyone understand the court usage rules."
@@ -7215,6 +7951,8 @@ window.PICKLEBALL_DATA = {
       "address": "",
       "mapsUrl": "",
       "distanceMiles": null,
+      "driveMinutes": null,
+      "driveMiles": null,
       "priceTier": "Other",
       "priceDetail": "",
       "notes": "Weather Permitting. | All levels welcome | Bring a pickleball net if you have one."
@@ -7231,6 +7969,8 @@ window.PICKLEBALL_DATA = {
       "address": "445 128th Ave SE, Bellevue, WA 98005",
       "mapsUrl": "https://www.google.com/maps/place/International+School+Pickleball+Courts/@47.6075862,-122.1832169,1554m/data=!3m1!1e3!4m8!1m2!2m1!1sInternational+School+Pickleball+Courts!3m4!1s0x54906d10b836243d:0x683a9c0d0042ac8f!8m2!3d47.6040743!4d-122.172436",
       "distanceMiles": 11,
+      "driveMinutes": 18,
+      "driveMiles": 11.4,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Everyone is welcome. | Rain cancels. | Check the school's calendar to confirm play times. Search for \"International School Pickleball Courts\". Click on the entry to get start and end times."
@@ -7247,6 +7987,8 @@ window.PICKLEBALL_DATA = {
       "address": "9011 196th Ave NE, Redmond, WA 98053",
       "mapsUrl": "https://www.google.com/maps/place/Perrigo+Park+Tennis+and+Pickleball+Courts/@47.6838816,-122.0827214,195m/data=!3m2!1e3!4b1!4m12!1m6!3m5!1s0x549072d7a45996f3:0xf4db5d602a15f814!2sPerrigo+Park!8m2!3d47.6828086!4d-122.0800137!3m4!1s0x549072d7b2417699:0x344aa9fa5a4828c0!8m2!3d47.6838807!4d-122.0821742",
       "distanceMiles": 8,
+      "driveMinutes": 20,
+      "driveMiles": 8.8,
       "priceTier": "Free",
       "priceDetail": "free",
       "notes": "Weather Permitting."
@@ -7263,6 +8005,8 @@ window.PICKLEBALL_DATA = {
       "address": "330 19th Ave E, Seattle, WA 98112",
       "mapsUrl": "https://www.google.com/maps/place/Miller+Park+Tennis+and+Pickleball+Courts/@47.6207665,-122.3079123,18z/data=!3m1!4b1!4m12!1m6!3m5!1s0x54906ad5296f9a01:0x20920e6f1c188516!2sMiller+Community+Center!8m2!3d47.6216344!4d-122.3071137!3m4!1s0x54906ad4df5d0a63:0xa0347b9cf0751325!8m2!3d47.620765!4d-122.3069814",
       "distanceMiles": 10.8,
+      "driveMinutes": 26,
+      "driveMiles": 16.1,
       "priceTier": "$",
       "priceDetail": "Reservations : $10/hr as of April 2021 | Free if not reserved.",
       "notes": "Weather Permitting. | See today's reservations. | Maintenance issue? Too many leaves? Graffiti? Lights out? Cracks? Invisible lines? Report it with the Find it Fix it app. | Got a court usage issue? Call (206) 684-7250 to ask that a friendly Park Ranger come help everyone understand the court usage rules."
@@ -7279,6 +8023,8 @@ window.PICKLEBALL_DATA = {
       "address": "10201 E Riverside Dr, Bothell, WA 98011",
       "mapsUrl": "https://www.google.com/maps/place/Northshore+Senior+Center/@47.7560275,-122.204825,17z/data=!4m5!3m4!1s0x54900e6cf762988f:0x643f8505f8a0f22f!8m2!3d47.7560275!4d-122.2026363",
       "distanceMiles": 0.5,
+      "driveMinutes": 7,
+      "driveMiles": 2.7,
       "priceTier": "$",
       "priceDetail": "$",
       "notes": "Seniors | All Skill Levels | $"
@@ -7295,6 +8041,8 @@ window.PICKLEBALL_DATA = {
       "address": "16200 116th Ave SE, Renton, WA 98058",
       "mapsUrl": "https://maps.app.goo.gl/qcQ6NNiSmMoy9hraA",
       "distanceMiles": 21.1,
+      "driveMinutes": 33,
+      "driveMiles": 22.3,
       "priceTier": "$",
       "priceDetail": "$: As of Oct 2023, free for Seniors",
       "notes": "No Play: Dec 23, Dec 30, Jan 6, Feb 17, Mar 31, Apr 7 | Ends: Jun 9 | Adults"
@@ -7311,6 +8059,8 @@ window.PICKLEBALL_DATA = {
       "address": "4550 S Henderson St, Seattle, WA 98118",
       "mapsUrl": "https://goo.gl/maps/gVMiLQXgd8MVHuqq6",
       "distanceMiles": 16.8,
+      "driveMinutes": 39,
+      "driveMiles": 23.9,
       "priceTier": "$",
       "priceDetail": "",
       "notes": "Weather Permitting. | These outdoor courts have lights! | $ | See today's reservations. | Maintenance issue? Too many leaves? Graffiti? Lights out? Cracks? Invisible lines? Report it with the Find it Fix it app. | Got a court usage issue? Call (206) 684-7250 to ask that a friendly Park Ranger come help everyone understand the court usage rules."
@@ -7327,6 +8077,8 @@ window.PICKLEBALL_DATA = {
       "address": "6020 28th Ave NW, Seattle, WA 98107",
       "mapsUrl": "https://www.google.com/maps/place/Ballard+Community+Center/@47.6728221,-122.394383,17z/data=!4m5!3m4!1s0x549015db211ffc95:0x37fce071c317be79!8m2!3d47.6728185!4d-122.3921943",
       "distanceMiles": 10.7,
+      "driveMinutes": 37,
+      "driveMiles": 20.2,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "2 courts | Ends: Dec 16 | 15 yrs + | Free"
@@ -7343,6 +8095,8 @@ window.PICKLEBALL_DATA = {
       "address": "6020 28th Ave NW, Seattle, WA 98107",
       "mapsUrl": "https://www.google.com/maps/place/Ballard+Community+Center/@47.6728221,-122.394383,17z/data=!4m5!3m4!1s0x549015db211ffc95:0x37fce071c317be79!8m2!3d47.6728185!4d-122.3921943",
       "distanceMiles": 10.7,
+      "driveMinutes": 37,
+      "driveMiles": 20.2,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Ends: Mar 24 | 15 yrs + | Free"
@@ -7359,6 +8113,8 @@ window.PICKLEBALL_DATA = {
       "address": "",
       "mapsUrl": "",
       "distanceMiles": 15.8,
+      "driveMinutes": 33,
+      "driveMiles": 22.3,
       "priceTier": "$",
       "priceDetail": "",
       "notes": "Intermediate/Advanced | $"
@@ -7375,6 +8131,8 @@ window.PICKLEBALL_DATA = {
       "address": "876 S 333rd St, Federal Way, WA 98003",
       "mapsUrl": "https://www.google.com/maps/place/Federal+Way+Community+Center/@47.3246455,-122.232415,10.22z/data=!4m5!3m4!1s0x549057a1665af2ef:0x7dc0502109815c18!8m2!3d47.305591!4d-122.32274",
       "distanceMiles": 32,
+      "driveMinutes": 51,
+      "driveMiles": 36.1,
       "priceTier": "$",
       "priceDetail": "$",
       "notes": "Seniors | Recommended for advanced players | $: Free for members. $3 pickleball drop-in fee available for non-members"
@@ -7391,6 +8149,8 @@ window.PICKLEBALL_DATA = {
       "address": "202 NE 185th Street, Shoreline, WA 98155",
       "mapsUrl": "https://www.google.com/maps/place/Spartan+Recreation+Center/@47.764412,-122.3296085,17z/data=!3m1!4b1!4m5!3m4!1s0x5490105ed9bc2f05:0x6b997dd4fca88881!8m2!3d47.7644084!4d-122.3274198",
       "distanceMiles": 5.7,
+      "driveMinutes": 24,
+      "driveMiles": 14.9,
       "priceTier": "$",
       "priceDetail": "$",
       "notes": "Ends: Dec 17 | 50 yrs. and older | Not enough space behind some of the baselines | $"
@@ -7407,6 +8167,8 @@ window.PICKLEBALL_DATA = {
       "address": "202 NE 185th Street, Shoreline, WA 98155",
       "mapsUrl": "https://www.google.com/maps/place/Spartan+Recreation+Center/@47.764412,-122.3296085,17z/data=!3m1!4b1!4m5!3m4!1s0x5490105ed9bc2f05:0x6b997dd4fca88881!8m2!3d47.7644084!4d-122.3274198",
       "distanceMiles": 5.7,
+      "driveMinutes": 24,
+      "driveMiles": 14.9,
       "priceTier": "$",
       "priceDetail": "$",
       "notes": "Ends: May 27 | 50 yrs. and older | Not enough space behind some of the baselines | $"
@@ -7423,6 +8185,8 @@ window.PICKLEBALL_DATA = {
       "address": "14500 SE Newport Way, Bellevue, WA 98006",
       "mapsUrl": "https://goo.gl/maps/5kTdKgM2vCzHHBMs5",
       "distanceMiles": 13.6,
+      "driveMinutes": 22,
+      "driveMiles": 14.4,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Weather Permitting."
@@ -7439,6 +8203,8 @@ window.PICKLEBALL_DATA = {
       "address": "7201 East Green Lake Dr N, Seattle, WA 98115",
       "mapsUrl": "https://www.google.com/maps/place/Green+Lake+Park+Tennis+and+Pickleball+Courts/@47.673424,-122.3446899,15z/data=!4m8!1m2!2m1!1sGreen+Lake+Park+Tennis+and+Pickleball+Courts!3m4!1s0x54901413301f1f67:0xa9bda52ad0c3fb5d!8m2!3d47.6815308!4d-122.3283887",
       "distanceMiles": 8,
+      "driveMinutes": 27,
+      "driveMiles": 17.8,
       "priceTier": "$",
       "priceDetail": "Reservations : $10/hr as of April 2021 | Free if not reserved.",
       "notes": "Weather Permitting. | See today's reservations. | Maintenance issue? Too many leaves? Graffiti? Lights out? Cracks? Invisible lines? Report it with the Find it Fix it app. | Got a court usage issue? Call (206) 684-7250 to ask that a friendly Park Ranger come help everyone understand the court usage rules."
@@ -7455,6 +8221,8 @@ window.PICKLEBALL_DATA = {
       "address": "2040 84th Ave SE, Mercer Island, WA 98040",
       "mapsUrl": "https://goo.gl/maps/mWHEAKJcTe1QigiJ9",
       "distanceMiles": 11.9,
+      "driveMinutes": 24,
+      "driveMiles": 15.2,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Weather Permitting. | Maintenance issue? Report it."
@@ -7471,6 +8239,8 @@ window.PICKLEBALL_DATA = {
       "address": "9011 196th Ave NE, Redmond, WA 98053",
       "mapsUrl": "https://www.google.com/maps/place/Perrigo+Park+Tennis+and+Pickleball+Courts/@47.6838816,-122.0827214,195m/data=!3m2!1e3!4b1!4m12!1m6!3m5!1s0x549072d7a45996f3:0xf4db5d602a15f814!2sPerrigo+Park!8m2!3d47.6828086!4d-122.0800137!3m4!1s0x549072d7b2417699:0x344aa9fa5a4828c0!8m2!3d47.6838807!4d-122.0821742",
       "distanceMiles": 8,
+      "driveMinutes": 20,
+      "driveMiles": 8.8,
       "priceTier": "Free",
       "priceDetail": "free",
       "notes": "Weather Permitting. | Intermediate"
@@ -7487,6 +8257,8 @@ window.PICKLEBALL_DATA = {
       "address": "8703 160th Ave NE, Redmond, WA 98052",
       "mapsUrl": "https://www.google.com/maps/place/Redmond+Senior+Center+Pickleball+Courts/@47.681093,-122.1323748,195m/data=!3m2!1e3!4b1!4m12!1m6!3m5!1s0x54900d4d11b9d803:0x86e64d7d4d6ce74a!2sSenior+Center!8m2!3d47.6806225!4d-122.1311355!3m4!1s0x54900ddd79d4206f:0x6209848728b4bf53!8m2!3d47.6810921!4d-122.1318276",
       "distanceMiles": 6.6,
+      "driveMinutes": 17,
+      "driveMiles": 6.9,
       "priceTier": "$",
       "priceDetail": "",
       "notes": "$"
@@ -7503,6 +8275,8 @@ window.PICKLEBALL_DATA = {
       "address": "169 Cypress Ave, Snohomish, WA 98290",
       "mapsUrl": "https://www.google.com/maps/place/Pilchuck+Park/@47.9110345,-122.0858595,17.99z/data=!4m12!1m6!3m5!1s0x549aa84d2352c1b1:0x69eada38bffe253b!2sPilchuck+Park!8m2!3d47.9110309!4d-122.0836655!3m4!1s0x549aa84d2352c1b1:0x69eada38bffe253b!8m2!3d47.9110309!4d-122.0836655",
       "distanceMiles": 11.7,
+      "driveMinutes": 28,
+      "driveMiles": 15.4,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Weather Permitting. | Intermediate"
@@ -7519,6 +8293,8 @@ window.PICKLEBALL_DATA = {
       "address": "500 8th St S, Kirkland, WA 98033",
       "mapsUrl": "https://www.google.com/maps/place/Everest+Park+Pickleball+Courts/@47.6727426,-122.1935874,17z/data=!3m1!4b1!4m5!3m4!1s0x5490134ca355f9ab:0x226c8e472307e71!8m2!3d47.672739!4d-122.1913987",
       "distanceMiles": 6.2,
+      "driveMinutes": 11,
+      "driveMiles": 5.8,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Weather Permitting. | The colder it gets, the later it starts."
@@ -7535,6 +8311,8 @@ window.PICKLEBALL_DATA = {
       "address": "16200 116th Ave SE, Renton, WA 98058",
       "mapsUrl": "https://maps.app.goo.gl/qcQ6NNiSmMoy9hraA",
       "distanceMiles": 21.1,
+      "driveMinutes": 33,
+      "driveMiles": 22.3,
       "priceTier": "$",
       "priceDetail": "$: As of Oct 2023, free for Seniors",
       "notes": "No Play: Dec 24, Dec 31, Jan 7, Feb 18, Apr 1, Apr 8 | Ends: Jun 10 | Age 50 and older"
@@ -7551,6 +8329,8 @@ window.PICKLEBALL_DATA = {
       "address": "525 Fourth Ave N Kent, WA 98032",
       "mapsUrl": "https://www.google.com/maps/place/Kent+Commons/@47.3855673,-122.2401051,17z/data=!3m1!4b1!4m5!3m4!1s0x54905bfec0e04b6d:0xb758707f8c9d2026!8m2!3d47.3855673!4d-122.2379164",
       "distanceMiles": 26.1,
+      "driveMinutes": 38,
+      "driveMiles": 27.2,
       "priceTier": "$",
       "priceDetail": "$",
       "notes": "17 yrs. and older | $"
@@ -7567,6 +8347,8 @@ window.PICKLEBALL_DATA = {
       "address": "10517 35th Ave NE, Seattle, WA 98125",
       "mapsUrl": "https://www.google.com/maps/place/Meadowbrook+Community+Center/@47.7057022,-122.29372,17z/data=!3m1!4b1!4m5!3m4!1s0x549013dd02f0018b:0xcdbf784a3431d46b!8m2!3d47.7056986!4d-122.2915313",
       "distanceMiles": 5.6,
+      "driveMinutes": 24,
+      "driveMiles": 10.1,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "No Play: Dec 10 | Ends: Dec 17 | Age 18 and older | Free"
@@ -7583,6 +8365,8 @@ window.PICKLEBALL_DATA = {
       "address": "10517 35th Ave NE, Seattle, WA 98125",
       "mapsUrl": "https://www.google.com/maps/place/Meadowbrook+Community+Center/@47.7057022,-122.29372,17z/data=!3m1!4b1!4m5!3m4!1s0x549013dd02f0018b:0xcdbf784a3431d46b!8m2!3d47.7056986!4d-122.2915313",
       "distanceMiles": 5.6,
+      "driveMinutes": 24,
+      "driveMiles": 10.1,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "No Play: Mar 11 | Partial Play: Feb 18 - 9:00 a.m. - 1:00 p.m. | Ends: Mar 25 | Age 18 and older | Free"
@@ -7599,6 +8383,8 @@ window.PICKLEBALL_DATA = {
       "address": "12424 42nd Ave S, Tukwila, WA 98168",
       "mapsUrl": "https://maps.app.goo.gl/1L4zGad6X1EyRJLt8",
       "distanceMiles": 19.1,
+      "driveMinutes": 36,
+      "driveMiles": 22.9,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Weather Permitting."
@@ -7615,6 +8401,8 @@ window.PICKLEBALL_DATA = {
       "address": "202 NE 185th Street, Shoreline, WA 98155",
       "mapsUrl": "https://www.google.com/maps/place/Spartan+Recreation+Center/@47.764412,-122.3296085,17z/data=!3m1!4b1!4m5!3m4!1s0x5490105ed9bc2f05:0x6b997dd4fca88881!8m2!3d47.7644084!4d-122.3274198",
       "distanceMiles": 5.7,
+      "driveMinutes": 24,
+      "driveMiles": 14.9,
       "priceTier": "$",
       "priceDetail": "$",
       "notes": "Ends: Dec 31 | 18 yrs. and older | Level: Recreational | Not enough space behind some of the baselines | $"
@@ -7631,6 +8419,8 @@ window.PICKLEBALL_DATA = {
       "address": "202 NE 185th Street, Shoreline, WA 98155",
       "mapsUrl": "https://www.google.com/maps/place/Spartan+Recreation+Center/@47.764412,-122.3296085,17z/data=!3m1!4b1!4m5!3m4!1s0x5490105ed9bc2f05:0x6b997dd4fca88881!8m2!3d47.7644084!4d-122.3274198",
       "distanceMiles": 5.7,
+      "driveMinutes": 24,
+      "driveMiles": 14.9,
       "priceTier": "$",
       "priceDetail": "$",
       "notes": "No Play: Feb 18 | Ends: May 27 | 18 yrs. and older | Level: Recreational | Not enough space behind some of the baselines | $"
@@ -7647,6 +8437,8 @@ window.PICKLEBALL_DATA = {
       "address": "917 E Yesler Way, Seattle, WA 98122",
       "mapsUrl": "https://www.google.com/maps/place/Yesler+Community+Center/@47.6015136,-122.3224107,17z/data=!3m1!4b1!4m5!3m4!1s0x54906ab8d7c8b045:0x3af11edb1d481727!8m2!3d47.60151!4d-122.320222",
       "distanceMiles": 12.3,
+      "driveMinutes": 27,
+      "driveMiles": 18.2,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "No Play: Dec 10 | Ends: Dec 31 | Age 18 and older | Free"
@@ -7663,6 +8455,8 @@ window.PICKLEBALL_DATA = {
       "address": "917 E Yesler Way, Seattle, WA 98122",
       "mapsUrl": "https://www.google.com/maps/place/Yesler+Community+Center/@47.6015136,-122.3224107,17z/data=!3m1!4b1!4m5!3m4!1s0x54906ab8d7c8b045:0x3af11edb1d481727!8m2!3d47.60151!4d-122.320222",
       "distanceMiles": 12.3,
+      "driveMinutes": 27,
+      "driveMiles": 18.2,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "No Play: Mar 11 | Ends: Mar 25 | Age 18 and older | Free"
@@ -7679,6 +8473,8 @@ window.PICKLEBALL_DATA = {
       "address": "700 NW Innis Arden Way, Seattle, WA 98177",
       "mapsUrl": "https://www.google.com/maps/place/Shoreview+Park/@47.7508168,-122.3693345,17z/data=!3m1!4b1!4m5!3m4!1s0x549010c5ccb79bf9:0xf1284cdf081c9745!8m2!3d47.7498813!4d-122.3666386",
       "distanceMiles": 7.5,
+      "driveMinutes": 29,
+      "driveMiles": 17.7,
       "priceTier": "$",
       "priceDetail": "Reservations : $9/hr as of October 2021 | Free if not reserved.",
       "notes": "Weather Permitting. | Might start late (11:00 am) and end early on cold days. | Might start early (8:00 am) and pause from noon to 4:00 pm on hot days. | Check Facebook for confirmation on bad weather days."
@@ -7695,6 +8491,8 @@ window.PICKLEBALL_DATA = {
       "address": "12424 42nd Ave S, Tukwila, WA 98168",
       "mapsUrl": "https://maps.app.goo.gl/1L4zGad6X1EyRJLt8",
       "distanceMiles": 19.1,
+      "driveMinutes": 36,
+      "driveMiles": 22.9,
       "priceTier": "$",
       "priceDetail": "$5, free for Fitness Pass holders as of early 2019",
       "notes": "Beginner and intermediate players | 3 courts | $"
@@ -7711,6 +8509,8 @@ window.PICKLEBALL_DATA = {
       "address": "6020 28th Ave NW, Seattle, WA 98107",
       "mapsUrl": "https://www.google.com/maps/place/Ballard+Community+Center/@47.6728221,-122.394383,17z/data=!4m5!3m4!1s0x549015db211ffc95:0x37fce071c317be79!8m2!3d47.6728185!4d-122.3921943",
       "distanceMiles": 10.7,
+      "driveMinutes": 37,
+      "driveMiles": 20.2,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "No Play: Dec 10 | Ends: Dec 17 | 15 yrs + | Free"
@@ -7727,6 +8527,8 @@ window.PICKLEBALL_DATA = {
       "address": "6020 28th Ave NW, Seattle, WA 98107",
       "mapsUrl": "https://www.google.com/maps/place/Ballard+Community+Center/@47.6728221,-122.394383,17z/data=!4m5!3m4!1s0x549015db211ffc95:0x37fce071c317be79!8m2!3d47.6728185!4d-122.3921943",
       "distanceMiles": 10.7,
+      "driveMinutes": 37,
+      "driveMiles": 20.2,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "No Play: Mar 11 | Ends: Mar 25 | 15 yrs + | Free"
@@ -7743,6 +8545,8 @@ window.PICKLEBALL_DATA = {
       "address": "4501 Delridge Way SW, Seattle, WA 98106",
       "mapsUrl": "https://www.google.com/maps/place/Delridge+Playfield+Tennis+and+Pickleball+Courts/@47.5632819,-122.3671771,739m/data=!3m2!1e3!4b1!4m5!3m4!1s0x5490405244965f27:0xc4d45acf64d23665!8m2!3d47.5632819!4d-122.3649884",
       "distanceMiles": 15.6,
+      "driveMinutes": 34,
+      "driveMiles": 22.7,
       "priceTier": "$",
       "priceDetail": "Reservations : $10/hr as of April 2021 | Free if not reserved.",
       "notes": "Weather Permitting. | Sponsored by Lifelong Recreation . Lifelong ambassadors will be present from April to October. Please abide by their rules. | Maintenance issue? Too many leaves? Graffiti? Lights out? Cracks? Invisible lines? Report it with the Find it Fix it app. | Got a court usage issue? Call (206) 684-7250 to ask that a friendly Park Ranger come help everyone understand the court usage rules."
@@ -7759,6 +8563,8 @@ window.PICKLEBALL_DATA = {
       "address": "2700 California Ave SW, Seattle, WA 98116",
       "mapsUrl": "https://www.google.com/maps/place/Hiawatha+Community+Center/@47.5781966,-122.3867237,17z/data=!3m1!4b1!4m5!3m4!1s0x549040666160c963:0xccf3dbe5646d39ae!8m2!3d47.578193!4d-122.384535",
       "distanceMiles": 15.2,
+      "driveMinutes": 37,
+      "driveMiles": 23.6,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Ends: Dec 3 | Age 18 and older | Free"
@@ -7775,6 +8581,8 @@ window.PICKLEBALL_DATA = {
       "address": "2700 California Ave SW, Seattle, WA 98116",
       "mapsUrl": "https://www.google.com/maps/place/Hiawatha+Community+Center/@47.5781966,-122.3867237,17z/data=!3m1!4b1!4m5!3m4!1s0x549040666160c963:0xccf3dbe5646d39ae!8m2!3d47.578193!4d-122.384535",
       "distanceMiles": 15.2,
+      "driveMinutes": 37,
+      "driveMiles": 23.6,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "No Play: Mar 11 | Ends: Mar 25 | Age 18 and older | Free"
@@ -7791,6 +8599,8 @@ window.PICKLEBALL_DATA = {
       "address": "330 19th Ave E, Seattle, WA 98112",
       "mapsUrl": "https://www.google.com/maps/place/Miller+Park+Tennis+and+Pickleball+Courts/@47.6207665,-122.3079123,18z/data=!3m1!4b1!4m12!1m6!3m5!1s0x54906ad5296f9a01:0x20920e6f1c188516!2sMiller+Community+Center!8m2!3d47.6216344!4d-122.3071137!3m4!1s0x54906ad4df5d0a63:0xa0347b9cf0751325!8m2!3d47.620765!4d-122.3069814",
       "distanceMiles": 10.8,
+      "driveMinutes": 26,
+      "driveMiles": 16.1,
       "priceTier": "$",
       "priceDetail": "Reservations : $10/hr as of April 2021 | Free if not reserved.",
       "notes": "Weather Permitting. | Up to 4 courts depending on reservations. | See today's reservations. | Maintenance issue? Too many leaves? Graffiti? Lights out? Cracks? Invisible lines? Report it with the Find it Fix it app. | Got a court usage issue? Call (206) 684-7250 to ask that a friendly Park Ranger come help everyone understand the court usage rules."
@@ -7807,6 +8617,8 @@ window.PICKLEBALL_DATA = {
       "address": "Lake Park Dr S, Seattle, WA 98144",
       "mapsUrl": "https://goo.gl/maps/vk1s4iqHZZqQDzgM7",
       "distanceMiles": 13.2,
+      "driveMinutes": 31,
+      "driveMiles": 20.3,
       "priceTier": "$",
       "priceDetail": "Reservations : $10/hr as of October 2021 | Free if not reserved.",
       "notes": "Weather Permitting. | Sponsored by Lifelong Recreation . Lifelong ambassadors will be present from April to October. Please abide by their rules. | Maintenance issue? Too many leaves? Graffiti? Lights out? Cracks? Invisible lines? Report it with the Find it Fix it app. | Got a court usage issue? Call (206) 684-7250 to ask that a friendly Park Ranger come help everyone understand the court usage rules."
@@ -7823,6 +8635,8 @@ window.PICKLEBALL_DATA = {
       "address": "4600 38th Ave S, Seattle, WA 98118",
       "mapsUrl": "https://www.google.com/maps/place/Rainier+Community+Center/@47.5614156,-122.2863477,17z/data=!3m1!4b1!4m5!3m4!1s0x54906a0d73c69701:0x4757ef151eab522f!8m2!3d47.561412!4d-122.284159",
       "distanceMiles": 14.4,
+      "driveMinutes": 35,
+      "driveMiles": 21.2,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "No Play: Dec 10 | Ends: Dec 17 | Age 18 and older | Free"
@@ -7839,6 +8653,8 @@ window.PICKLEBALL_DATA = {
       "address": "6920 34th Ave SW, Seattle, WA 98126",
       "mapsUrl": "https://www.google.com/maps/place/Walt+Hundley+Playfield/@47.5400331,-122.3749627,392m/data=!3m1!1e3!4m5!3m4!1s0x5490411223fa4ef3:0x4adae52bbaaedc8f!8m2!3d47.5398031!4d-122.3729404",
       "distanceMiles": 17.2,
+      "driveMinutes": 40,
+      "driveMiles": 24.9,
       "priceTier": "$",
       "priceDetail": "Reservations : $10/hr as of April 2021 | Free if not reserved.",
       "notes": "Weather Permitting. | See today's reservations. | Maintenance issue? Too many leaves? Graffiti? Lights out? Cracks? Invisible lines? Report it with the Find it Fix it app. | Got a court usage issue? Call (206) 684-7250 to ask that a friendly Park Ranger come help everyone understand the court usage rules."
@@ -7855,6 +8671,8 @@ window.PICKLEBALL_DATA = {
       "address": "2323 E Cherry St, Seattle, WA 98122",
       "mapsUrl": "https://www.google.com/maps/place/Garfield+Community+Center/@47.6078338,-122.3043724,17z/data=!3m1!4b1!4m5!3m4!1s0x54906adb6a70af6f:0xab435fc3532a7c91!8m2!3d47.6078302!4d-122.3021837",
       "distanceMiles": 11.6,
+      "driveMinutes": 29,
+      "driveMiles": 16.9,
       "priceTier": "Free",
       "priceDetail": "",
       "notes": "No play: Dec 10 | Ends: Dec 31 | Age 18 and older | Free"
@@ -7871,6 +8689,8 @@ window.PICKLEBALL_DATA = {
       "address": "2323 E Cherry St, Seattle, WA 98122",
       "mapsUrl": "https://www.google.com/maps/place/Garfield+Community+Center/@47.6078338,-122.3043724,17z/data=!3m1!4b1!4m5!3m4!1s0x54906adb6a70af6f:0xab435fc3532a7c91!8m2!3d47.6078302!4d-122.3021837",
       "distanceMiles": 11.6,
+      "driveMinutes": 29,
+      "driveMiles": 16.9,
       "priceTier": "Free",
       "priceDetail": "",
       "notes": "No Play: Mar 11 | Ends: Mar 25 | Age 18 and older | Free"
@@ -7887,6 +8707,8 @@ window.PICKLEBALL_DATA = {
       "address": "14509 SE Newport Way, Bellevue, WA 98009",
       "mapsUrl": "https://www.google.com/maps/place/South+Bellevue+Community+Center/@47.5690716,-122.1479091,17z/data=!3m1!4b1!4m5!3m4!1s0x54906eb72b2cfbcb:0xda169e08a9219b3c!8m2!3d47.5690716!4d-122.1457204",
       "distanceMiles": 13.6,
+      "driveMinutes": 22,
+      "driveMiles": 14.4,
       "priceTier": "$",
       "priceDetail": "$",
       "notes": "Pre-registration required | Ends: Dec 20 | Limited availability during school holidays. Call to confirm. | $"
@@ -7903,6 +8725,8 @@ window.PICKLEBALL_DATA = {
       "address": "7201 East Green Lake Dr N, Seattle, WA 98115",
       "mapsUrl": "https://www.google.com/maps/place/Green+Lake+Park+Tennis+and+Pickleball+Courts/@47.673424,-122.3446899,15z/data=!4m8!1m2!2m1!1sGreen+Lake+Park+Tennis+and+Pickleball+Courts!3m4!1s0x54901413301f1f67:0xa9bda52ad0c3fb5d!8m2!3d47.6815308!4d-122.3283887",
       "distanceMiles": 8,
+      "driveMinutes": 27,
+      "driveMiles": 17.8,
       "priceTier": "$",
       "priceDetail": "Reservations : $10/hr as of April 2021 | Free if not reserved.",
       "notes": "Weather Permitting. | See today's reservations. | Maintenance issue? Too many leaves? Graffiti? Lights out? Cracks? Invisible lines? Report it with the Find it Fix it app. | Got a court usage issue? Call (206) 684-7250 to ask that a friendly Park Ranger come help everyone understand the court usage rules."
@@ -7919,6 +8743,8 @@ window.PICKLEBALL_DATA = {
       "address": "2550 34th Ave W, Seattle, WA 98199",
       "mapsUrl": "https://www.google.com/maps/place/Magnolia+Community+Center/@47.642262,-122.4012517,17z/data=!3m1!4b1!4m5!3m4!1s0x54901586c2262257:0xb9ad11d9264e938!8m2!3d47.642262!4d-122.399063",
       "distanceMiles": 12.2,
+      "driveMinutes": 36,
+      "driveMiles": 20.3,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "No Play: Dec 10 | Ends: Dec 31 | 18 and older | Free"
@@ -7935,6 +8761,8 @@ window.PICKLEBALL_DATA = {
       "address": "9011 196th Ave NE, Redmond, WA 98053",
       "mapsUrl": "https://www.google.com/maps/place/Perrigo+Park+Tennis+and+Pickleball+Courts/@47.6838816,-122.0827214,195m/data=!3m2!1e3!4b1!4m12!1m6!3m5!1s0x549072d7a45996f3:0xf4db5d602a15f814!2sPerrigo+Park!8m2!3d47.6828086!4d-122.0800137!3m4!1s0x549072d7b2417699:0x344aa9fa5a4828c0!8m2!3d47.6838807!4d-122.0821742",
       "distanceMiles": 8,
+      "driveMinutes": 20,
+      "driveMiles": 8.8,
       "priceTier": "Free",
       "priceDetail": "free",
       "notes": "Weather Permitting | Advanced"
@@ -7951,6 +8779,8 @@ window.PICKLEBALL_DATA = {
       "address": "7201 East Green Lake Dr. N, Seattle, WA 98115",
       "mapsUrl": "https://www.google.com/maps/place/Green+Lake+Community+Center/@47.680264,-122.330692,17z/data=!3m1!4b1!4m5!3m4!1s0x5490146b63198493:0x999c9fcb5344a2dd!8m2!3d47.6802604!4d-122.3285033",
       "distanceMiles": 8.1,
+      "driveMinutes": 27,
+      "driveMiles": 17.9,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "No Play: Dec 10 | Ends: Dec 17 | Age 18 and older | Free"
@@ -7967,6 +8797,8 @@ window.PICKLEBALL_DATA = {
       "address": "7201 East Green Lake Dr. N, Seattle, WA 98115",
       "mapsUrl": "https://www.google.com/maps/place/Green+Lake+Community+Center/@47.680264,-122.330692,17z/data=!3m1!4b1!4m5!3m4!1s0x5490146b63198493:0x999c9fcb5344a2dd!8m2!3d47.6802604!4d-122.3285033",
       "distanceMiles": 8.1,
+      "driveMinutes": 27,
+      "driveMiles": 17.9,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Ends: Mar 25 | Age 18 and older | Free"
@@ -7983,6 +8815,8 @@ window.PICKLEBALL_DATA = {
       "address": "876 S 333rd St, Federal Way, WA 98003",
       "mapsUrl": "https://www.google.com/maps/place/Federal+Way+Community+Center/@47.3246455,-122.232415,10.22z/data=!4m5!3m4!1s0x549057a1665af2ef:0x7dc0502109815c18!8m2!3d47.305591!4d-122.32274",
       "distanceMiles": 32,
+      "driveMinutes": 51,
+      "driveMiles": 36.1,
       "priceTier": "$",
       "priceDetail": "$",
       "notes": "No Play: Dec 24, Dec 31, Apr 1, Apr 8, Jun 24, Jul 8, Jul 15, Jul 22, Jul 29 | Seniors | Recommended for beginners | $: Free for members. $3 pickleball drop-in fee available for non-members"
@@ -7999,6 +8833,8 @@ window.PICKLEBALL_DATA = {
       "address": "301 Rainier Blvd. S., Issaquah, WA 98027",
       "mapsUrl": "https://www.google.com/maps/place/Issaquah+Community+Center/@47.5273144,-122.0364896,17z/data=!4m5!3m4!1s0x5490657f9ca03551:0xe915aab8f37cbcc3!8m2!3d47.5273108!4d-122.0342956",
       "distanceMiles": 18.1,
+      "driveMinutes": 30,
+      "driveMiles": 20.2,
       "priceTier": "$",
       "priceDetail": "$",
       "notes": "No Play: Dec 24 | Ages 11 and Older | 7 courts | $"
@@ -8015,6 +8851,8 @@ window.PICKLEBALL_DATA = {
       "address": "330 19th Ave E, Seattle, WA 98112",
       "mapsUrl": "https://www.google.com/maps/place/Miller+Park+Tennis+and+Pickleball+Courts/@47.6207665,-122.3079123,18z/data=!3m1!4b1!4m12!1m6!3m5!1s0x54906ad5296f9a01:0x20920e6f1c188516!2sMiller+Community+Center!8m2!3d47.6216344!4d-122.3071137!3m4!1s0x54906ad4df5d0a63:0xa0347b9cf0751325!8m2!3d47.620765!4d-122.3069814",
       "distanceMiles": 10.8,
+      "driveMinutes": 26,
+      "driveMiles": 16.1,
       "priceTier": "$",
       "priceDetail": "Reservations : $10/hr as of April 2021 | Free if not reserved.",
       "notes": "Weather Permitting. | Up to 4 courts depending on reservations | See today's reservations. | Maintenance issue? Too many leaves? Graffiti? Lights out? Cracks? Invisible lines? Report it with the Find it Fix it app. | Got a court usage issue? Call (206) 684-7250 to ask that a friendly Park Ranger come help everyone understand the court usage rules."
@@ -8031,6 +8869,8 @@ window.PICKLEBALL_DATA = {
       "address": "13735 24th Ave S, SeaTac, WA 98168",
       "mapsUrl": "https://www.google.com/maps/place/SeaTac+Community+Center/@47.4804144,-122.3060965,17z/data=!3m1!4b1!4m5!3m4!1s0x54904311ff8466d3:0x595e56225b136c9d!8m2!3d47.4804144!4d-122.3039078",
       "distanceMiles": 20,
+      "driveMinutes": 37,
+      "driveMiles": 27.2,
       "priceTier": "$",
       "priceDetail": "$",
       "notes": "$ | Schedule subject to change without notice. Call ahead to check: (206) 973-4680"
@@ -8047,6 +8887,8 @@ window.PICKLEBALL_DATA = {
       "address": "4501 Delridge Way SW, Seattle, WA 98106",
       "mapsUrl": "https://www.google.com/maps/place/Delridge+Community+Center/@47.5632916,-122.3665837,17z/data=!3m1!4b1!4m5!3m4!1s0x549040528a494abb:0x162ba5bf593594cb!8m2!3d47.563288!4d-122.364395",
       "distanceMiles": 15.6,
+      "driveMinutes": 34,
+      "driveMiles": 22.6,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "No Play: Dec 10 | Ends: Dec 17 | Age 18 and older | Free"
@@ -8063,6 +8905,8 @@ window.PICKLEBALL_DATA = {
       "address": "8236 SE 24th St., Mercer Island, WA 98040",
       "mapsUrl": "https://www.google.com/maps/place/Mercer+Island+Community+%26+Event+Center/@47.5901159,-122.2296021,17z/data=!3m1!4b1!4m5!3m4!1s0x54906bbda7d0161f:0x67df2451e251d6a2!8m2!3d47.5901159!4d-122.2274134",
       "distanceMiles": 11.9,
+      "driveMinutes": 22,
+      "driveMiles": 15,
       "priceTier": "$",
       "priceDetail": "$ ($5 Mercer Island residents, $8 non-residents, as of December 2026)",
       "notes": "Ends: Dec 19 | Closed: Dec 21 - Jan 3 | Age 11 and older | PLEASE READ the House Rules . | $"
@@ -8079,6 +8923,8 @@ window.PICKLEBALL_DATA = {
       "address": "802 E Mukilteo Blvd Everett, WA 98203",
       "mapsUrl": "https://www.google.com/maps/place/Forest+Park,+802+E+Mukilteo+Blvd,+Everett,+WA+98203/@47.9602941,-122.2260882,16z/data=!3m1!4b1!4m5!3m4!1s0x5490006318456fbb:0xe4a52d840dbe819c!8m2!3d47.9598616!4d-122.2218129",
       "distanceMiles": 13.7,
+      "driveMinutes": 29,
+      "driveMiles": 19.4,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Weather Permitting."
@@ -8095,6 +8941,8 @@ window.PICKLEBALL_DATA = {
       "address": "7110 62nd Ave NE, Seattle, WA 98115",
       "mapsUrl": "https://www.google.com/maps/place/Magnuson+Community+Center/@47.6806536,-122.2636937,17z/data=!3m1!4b1!4m5!3m4!1s0x549013a0136a802d:0x7d9ee3ba488da375!8m2!3d47.68065!4d-122.261505",
       "distanceMiles": 6.2,
+      "driveMinutes": 30,
+      "driveMiles": 17.9,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "No Play: Dec 10 | Ends: Dec 31 | Ages 18 and Older | Free"
@@ -8111,6 +8959,8 @@ window.PICKLEBALL_DATA = {
       "address": "7110 62nd Ave NE, Seattle, WA 98115",
       "mapsUrl": "https://www.google.com/maps/place/Magnuson+Community+Center/@47.6806536,-122.2636937,17z/data=!3m1!4b1!4m5!3m4!1s0x549013a0136a802d:0x7d9ee3ba488da375!8m2!3d47.68065!4d-122.261505",
       "distanceMiles": 6.2,
+      "driveMinutes": 30,
+      "driveMiles": 17.9,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "No Play: Feb 18, Mar 11 | Ends: Mar 25 | Age 18 and older | Free"
@@ -8127,6 +8977,8 @@ window.PICKLEBALL_DATA = {
       "address": "8703 160th Ave NE, Redmond, WA 98052",
       "mapsUrl": "https://www.google.com/maps/place/Redmond+Senior+Center+Pickleball+Courts/@47.681093,-122.1323748,195m/data=!3m2!1e3!4b1!4m12!1m6!3m5!1s0x54900d4d11b9d803:0x86e64d7d4d6ce74a!2sSenior+Center!8m2!3d47.6806225!4d-122.1311355!3m4!1s0x54900ddd79d4206f:0x6209848728b4bf53!8m2!3d47.6810921!4d-122.1318276",
       "distanceMiles": 6.6,
+      "driveMinutes": 17,
+      "driveMiles": 6.9,
       "priceTier": "$",
       "priceDetail": "",
       "notes": "One court only | $"
@@ -8143,6 +8995,8 @@ window.PICKLEBALL_DATA = {
       "address": "12424 42nd Ave S, Tukwila, WA 98168",
       "mapsUrl": "https://maps.app.goo.gl/1L4zGad6X1EyRJLt8",
       "distanceMiles": 19.1,
+      "driveMinutes": 36,
+      "driveMiles": 22.9,
       "priceTier": "$",
       "priceDetail": "$5, free for Fitness Pass holders as of early 2019",
       "notes": "Women's Play | 3 courts | $"
@@ -8159,6 +9013,8 @@ window.PICKLEBALL_DATA = {
       "address": "10201 E Riverside Dr, Bothell, WA 98011",
       "mapsUrl": "https://www.google.com/maps/place/Northshore+Senior+Center/@47.7560275,-122.204825,17z/data=!4m5!3m4!1s0x54900e6cf762988f:0x643f8505f8a0f22f!8m2!3d47.7560275!4d-122.2026363",
       "distanceMiles": 0.5,
+      "driveMinutes": 7,
+      "driveMiles": 2.7,
       "priceTier": "$",
       "priceDetail": "$",
       "notes": "No Play: Dec 24 | Seniors | Beginner Level | $"
@@ -8175,6 +9031,8 @@ window.PICKLEBALL_DATA = {
       "address": "12817 SE 256th St, Kent, WA 98030",
       "mapsUrl": "https://maps.app.goo.gl/Ey4QWx3HvBJnhhC8A",
       "distanceMiles": 27,
+      "driveMinutes": 44,
+      "driveMiles": 28.5,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "3 courts | Beginner friendly."
@@ -8191,6 +9049,8 @@ window.PICKLEBALL_DATA = {
       "address": "7201 East Green Lake Dr N, Seattle, WA 98115",
       "mapsUrl": "https://www.google.com/maps/place/Green+Lake+Park+Tennis+and+Pickleball+Courts/@47.673424,-122.3446899,15z/data=!4m8!1m2!2m1!1sGreen+Lake+Park+Tennis+and+Pickleball+Courts!3m4!1s0x54901413301f1f67:0xa9bda52ad0c3fb5d!8m2!3d47.6815308!4d-122.3283887",
       "distanceMiles": 8,
+      "driveMinutes": 27,
+      "driveMiles": 17.8,
       "priceTier": "$",
       "priceDetail": "Reservations : $10/hr as of April 2021 | Free if not reserved.",
       "notes": "Weather Permitting. | To play past sunset, go to Bitter Lake instead. | Hosted by Peter. Thank him! Please chip in a few dollars if you can to help defray the cost of balls. Donate via Venmo. | See today's reservations. | Web site: https://www.greenlakepickleball.org . To get email updates, join Green Lake Pickleball . Maintenance issue? Too many leaves? Graffiti? Lights out? Cracks? Invisible lines? Report it with the Find it Fix it app. | Got a court usage issue? Call (206) 684-7250 to ask that a friendly Park Ranger come help everyone understand the court usage rules."
@@ -8207,6 +9067,8 @@ window.PICKLEBALL_DATA = {
       "address": "14509 SE Newport Way, Bellevue, WA 98009",
       "mapsUrl": "https://www.google.com/maps/place/South+Bellevue+Community+Center/@47.5690716,-122.1479091,17z/data=!3m1!4b1!4m5!3m4!1s0x54906eb72b2cfbcb:0xda169e08a9219b3c!8m2!3d47.5690716!4d-122.1457204",
       "distanceMiles": 13.6,
+      "driveMinutes": 22,
+      "driveMiles": 14.4,
       "priceTier": "$",
       "priceDetail": "$",
       "notes": "Max: 24 participants | Ends: Dec 20 | Limited availability during school holidays. Call to confirm. | $"
@@ -8223,6 +9085,8 @@ window.PICKLEBALL_DATA = {
       "address": "6920 34th Ave SW, Seattle, WA 98126",
       "mapsUrl": "https://www.google.com/maps/place/Walt+Hundley+Playfield/@47.5400331,-122.3749627,392m/data=!3m1!1e3!4m5!3m4!1s0x5490411223fa4ef3:0x4adae52bbaaedc8f!8m2!3d47.5398031!4d-122.3729404",
       "distanceMiles": 17.2,
+      "driveMinutes": 40,
+      "driveMiles": 24.9,
       "priceTier": "$",
       "priceDetail": "Reservations : $10/hr as of April 2021 | Free if not reserved.",
       "notes": "Weather Permitting. | See today's reservations. | Maintenance issue? Too many leaves? Graffiti? Lights out? Cracks? Invisible lines? Report it with the Find it Fix it app. | Got a court usage issue? Call (206) 684-7250 to ask that a friendly Park Ranger come help everyone understand the court usage rules."
@@ -8239,6 +9103,8 @@ window.PICKLEBALL_DATA = {
       "address": "1902 13th Ave. S, Seattle, WA 98144",
       "mapsUrl": "https://www.google.com/maps/place/Beacon+Hill+Playfield+Pickleball+and+Tennis+Courts/@47.586749,-122.3166946,18z/data=!3m1!4b1!4m5!3m4!1s0x54906b8eada2e5f3:0x2e728109ac595091!8m2!3d47.5867472!4d-122.3156314",
       "distanceMiles": 13.2,
+      "driveMinutes": 31,
+      "driveMiles": 20,
       "priceTier": "Free",
       "priceDetail": "",
       "notes": "Weather permitting | Free | See today's reservations. | Maintenance issue? Too many leaves? Graffiti? Lights out? Cracks? Invisible lines? Report it with the Find it Fix it app. | Got a court usage issue? Call (206) 684-7250 to ask that a friendly Park Ranger come help everyone understand the court usage rules."
@@ -8255,6 +9121,8 @@ window.PICKLEBALL_DATA = {
       "address": "Dedicated courts : 3030 R St SE, Auburn, Washington 98002 | Shared courts : 3030 R St SE, Auburn, Washington 98002",
       "mapsUrl": "https://goo.gl/maps/mGMRzYebA5FkVYHi7",
       "distanceMiles": 33.3,
+      "driveMinutes": 53,
+      "driveMiles": 37,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Check the Puget Sound Pickleball Club Facebook Group to confirm play times."
@@ -8271,6 +9139,8 @@ window.PICKLEBALL_DATA = {
       "address": "",
       "mapsUrl": "",
       "distanceMiles": null,
+      "driveMinutes": null,
+      "driveMiles": null,
       "priceTier": "Other",
       "priceDetail": "",
       "notes": "Weather Permitting. | All levels welcome | Bring a pickleball net if you have one."
@@ -8287,6 +9157,8 @@ window.PICKLEBALL_DATA = {
       "address": "4063 148th Avenue NE, Bellevue, WA 98007",
       "mapsUrl": "https://www.google.com/maps/place/North+Bellevue+Community+Center/@47.650069,-122.153854,14.22z/data=!4m5!3m4!1s0x54906d6b12221735:0xd7bddc04aa296d4!8m2!3d47.647411!4d-122.1451324",
       "distanceMiles": 8.4,
+      "driveMinutes": 17,
+      "driveMiles": 9.5,
       "priceTier": "$",
       "priceDetail": "$",
       "notes": "Family Pickleball & PaddleSmash | Ages 6 and older | 12-player limit | $"
@@ -8303,6 +9175,8 @@ window.PICKLEBALL_DATA = {
       "address": "445 128th Ave SE, Bellevue, WA 98005",
       "mapsUrl": "https://www.google.com/maps/place/International+School+Pickleball+Courts/@47.6075862,-122.1832169,1554m/data=!3m1!1e3!4m8!1m2!2m1!1sInternational+School+Pickleball+Courts!3m4!1s0x54906d10b836243d:0x683a9c0d0042ac8f!8m2!3d47.6040743!4d-122.172436",
       "distanceMiles": 11,
+      "driveMinutes": 18,
+      "driveMiles": 11.4,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Everyone is welcome. | Rain cancels. | Check the school's calendar to confirm play times. Search for \"International School Pickleball Courts\". Click on the entry to get start and end times."
@@ -8319,6 +9193,8 @@ window.PICKLEBALL_DATA = {
       "address": "9011 196th Ave NE, Redmond, WA 98053",
       "mapsUrl": "https://www.google.com/maps/place/Perrigo+Park+Tennis+and+Pickleball+Courts/@47.6838816,-122.0827214,195m/data=!3m2!1e3!4b1!4m12!1m6!3m5!1s0x549072d7a45996f3:0xf4db5d602a15f814!2sPerrigo+Park!8m2!3d47.6828086!4d-122.0800137!3m4!1s0x549072d7b2417699:0x344aa9fa5a4828c0!8m2!3d47.6838807!4d-122.0821742",
       "distanceMiles": 8,
+      "driveMinutes": 20,
+      "driveMiles": 8.8,
       "priceTier": "Free",
       "priceDetail": "free",
       "notes": "Weather Permitting."
@@ -8335,6 +9211,8 @@ window.PICKLEBALL_DATA = {
       "address": "330 19th Ave E, Seattle, WA 98112",
       "mapsUrl": "https://www.google.com/maps/place/Miller+Park+Tennis+and+Pickleball+Courts/@47.6207665,-122.3079123,18z/data=!3m1!4b1!4m12!1m6!3m5!1s0x54906ad5296f9a01:0x20920e6f1c188516!2sMiller+Community+Center!8m2!3d47.6216344!4d-122.3071137!3m4!1s0x54906ad4df5d0a63:0xa0347b9cf0751325!8m2!3d47.620765!4d-122.3069814",
       "distanceMiles": 10.8,
+      "driveMinutes": 26,
+      "driveMiles": 16.1,
       "priceTier": "$",
       "priceDetail": "Reservations : $10/hr as of April 2021 | Free if not reserved.",
       "notes": "Weather Permitting. | Up to 4 courts depending on reservations. | See today's reservations. | Maintenance issue? Too many leaves? Graffiti? Lights out? Cracks? Invisible lines? Report it with the Find it Fix it app. | Got a court usage issue? Call (206) 684-7250 to ask that a friendly Park Ranger come help everyone understand the court usage rules."
@@ -8351,6 +9229,8 @@ window.PICKLEBALL_DATA = {
       "address": "14536 Main St, Bellevue, WA 98007, United States",
       "mapsUrl": "https://maps.app.goo.gl/HehZznub14qXyADCA",
       "distanceMiles": 10.9,
+      "driveMinutes": 20,
+      "driveMiles": 12.5,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "3 courts | Very friendly and gracious to beginners."
@@ -8367,6 +9247,8 @@ window.PICKLEBALL_DATA = {
       "address": "4063 148th Avenue NE, Bellevue, WA 98007",
       "mapsUrl": "https://www.google.com/maps/place/North+Bellevue+Community+Center/@47.650069,-122.153854,14.22z/data=!4m5!3m4!1s0x54906d6b12221735:0xd7bddc04aa296d4!8m2!3d47.647411!4d-122.1451324",
       "distanceMiles": 8.4,
+      "driveMinutes": 17,
+      "driveMiles": 9.5,
       "priceTier": "$",
       "priceDetail": "$",
       "notes": "Ages 18 and older | 18-player limit | $4 residents, $5 non-residents."
@@ -8383,6 +9265,8 @@ window.PICKLEBALL_DATA = {
       "address": "14509 SE Newport Way, Bellevue, WA 98009",
       "mapsUrl": "https://www.google.com/maps/place/South+Bellevue+Community+Center/@47.5690716,-122.1479091,17z/data=!3m1!4b1!4m5!3m4!1s0x54906eb72b2cfbcb:0xda169e08a9219b3c!8m2!3d47.5690716!4d-122.1457204",
       "distanceMiles": 13.6,
+      "driveMinutes": 22,
+      "driveMiles": 14.4,
       "priceTier": "$",
       "priceDetail": "$",
       "notes": "Max: 24 participants | Ends: Dec 20 | $"
@@ -8399,6 +9283,8 @@ window.PICKLEBALL_DATA = {
       "address": "876 S 333rd St, Federal Way, WA 98003",
       "mapsUrl": "https://www.google.com/maps/place/Federal+Way+Community+Center/@47.3246455,-122.232415,10.22z/data=!4m5!3m4!1s0x549057a1665af2ef:0x7dc0502109815c18!8m2!3d47.305591!4d-122.32274",
       "distanceMiles": 32,
+      "driveMinutes": 51,
+      "driveMiles": 36.1,
       "priceTier": "$",
       "priceDetail": "$",
       "notes": "No Play: Dec 25, Jan 1 | Seniors | Recommended for advanced players | $: Free for members. $3 pickleball drop-in fee available for non-members"
@@ -8415,6 +9301,8 @@ window.PICKLEBALL_DATA = {
       "address": "14500 SE Newport Way, Bellevue, WA 98006",
       "mapsUrl": "https://goo.gl/maps/5kTdKgM2vCzHHBMs5",
       "distanceMiles": 13.6,
+      "driveMinutes": 22,
+      "driveMiles": 14.4,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Weather Permitting."
@@ -8431,6 +9319,8 @@ window.PICKLEBALL_DATA = {
       "address": "7201 East Green Lake Dr N, Seattle, WA 98115",
       "mapsUrl": "https://www.google.com/maps/place/Green+Lake+Park+Tennis+and+Pickleball+Courts/@47.673424,-122.3446899,15z/data=!4m8!1m2!2m1!1sGreen+Lake+Park+Tennis+and+Pickleball+Courts!3m4!1s0x54901413301f1f67:0xa9bda52ad0c3fb5d!8m2!3d47.6815308!4d-122.3283887",
       "distanceMiles": 8,
+      "driveMinutes": 27,
+      "driveMiles": 17.8,
       "priceTier": "$",
       "priceDetail": "Reservations : $10/hr as of April 2021 | Free if not reserved.",
       "notes": "Weather Permitting. | See today's reservations. | Maintenance issue? Too many leaves? Graffiti? Lights out? Cracks? Invisible lines? Report it with the Find it Fix it app. | Got a court usage issue? Call (206) 684-7250 to ask that a friendly Park Ranger come help everyone understand the court usage rules."
@@ -8447,6 +9337,8 @@ window.PICKLEBALL_DATA = {
       "address": "2040 84th Ave SE, Mercer Island, WA 98040",
       "mapsUrl": "https://goo.gl/maps/mWHEAKJcTe1QigiJ9",
       "distanceMiles": 11.9,
+      "driveMinutes": 24,
+      "driveMiles": 15.2,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Weather Permitting. | Maintenance issue? Report it."
@@ -8463,6 +9355,8 @@ window.PICKLEBALL_DATA = {
       "address": "4120 86th Ave SE, Mercer Island, WA 98040",
       "mapsUrl": "https://maps.app.goo.gl/YrpTJWsa73xRgsrL8",
       "distanceMiles": 13.1,
+      "driveMinutes": 24,
+      "driveMiles": 14.7,
       "priceTier": "$",
       "priceDetail": "$5 per player as of September 2025",
       "notes": "No Play: Dec 25, Jan 1 | Ends: Jan 31 | Adults | 6 courts | $"
@@ -8479,6 +9373,8 @@ window.PICKLEBALL_DATA = {
       "address": "9011 196th Ave NE, Redmond, WA 98053",
       "mapsUrl": "https://www.google.com/maps/place/Perrigo+Park+Tennis+and+Pickleball+Courts/@47.6838816,-122.0827214,195m/data=!3m2!1e3!4b1!4m12!1m6!3m5!1s0x549072d7a45996f3:0xf4db5d602a15f814!2sPerrigo+Park!8m2!3d47.6828086!4d-122.0800137!3m4!1s0x549072d7b2417699:0x344aa9fa5a4828c0!8m2!3d47.6838807!4d-122.0821742",
       "distanceMiles": 8,
+      "driveMinutes": 20,
+      "driveMiles": 8.8,
       "priceTier": "Free",
       "priceDetail": "free",
       "notes": "Weather Permitting. | Intermediate"
@@ -8495,6 +9391,8 @@ window.PICKLEBALL_DATA = {
       "address": "169 Cypress Ave, Snohomish, WA 98290",
       "mapsUrl": "https://www.google.com/maps/place/Pilchuck+Park/@47.9110345,-122.0858595,17.99z/data=!4m12!1m6!3m5!1s0x549aa84d2352c1b1:0x69eada38bffe253b!2sPilchuck+Park!8m2!3d47.9110309!4d-122.0836655!3m4!1s0x549aa84d2352c1b1:0x69eada38bffe253b!8m2!3d47.9110309!4d-122.0836655",
       "distanceMiles": 11.7,
+      "driveMinutes": 28,
+      "driveMiles": 15.4,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Weather Permitting. | Intermediate"
@@ -8511,6 +9409,8 @@ window.PICKLEBALL_DATA = {
       "address": "675 S 156th St, Burien, WA 98148",
       "mapsUrl": "https://goo.gl/maps/5hcHodeQobivXfXK7",
       "distanceMiles": 21.4,
+      "driveMinutes": 36,
+      "driveMiles": 26.6,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Weather permitting | Might start late on cold days. | Might start early on hot days."
@@ -8527,6 +9427,8 @@ window.PICKLEBALL_DATA = {
       "address": "4501 Delridge Way SW, Seattle, WA 98106",
       "mapsUrl": "https://www.google.com/maps/place/Delridge+Community+Center/@47.5632916,-122.3665837,17z/data=!3m1!4b1!4m5!3m4!1s0x549040528a494abb:0x162ba5bf593594cb!8m2!3d47.563288!4d-122.364395",
       "distanceMiles": 15.6,
+      "driveMinutes": 34,
+      "driveMiles": 22.6,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Ends: Dec 18 | Age 18 and older | Free"
@@ -8543,6 +9445,8 @@ window.PICKLEBALL_DATA = {
       "address": "4501 Delridge Way SW, Seattle, WA 98106",
       "mapsUrl": "https://www.google.com/maps/place/Delridge+Community+Center/@47.5632916,-122.3665837,17z/data=!3m1!4b1!4m5!3m4!1s0x549040528a494abb:0x162ba5bf593594cb!8m2!3d47.563288!4d-122.364395",
       "distanceMiles": 15.6,
+      "driveMinutes": 34,
+      "driveMiles": 22.6,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "No Play: Jan 22, Feb 19, Mar 12 | Ends: Mar 26 | Age 18 and older | Free"
@@ -8559,6 +9463,8 @@ window.PICKLEBALL_DATA = {
       "address": "500 8th St S, Kirkland, WA 98033",
       "mapsUrl": "https://www.google.com/maps/place/Everest+Park+Pickleball+Courts/@47.6727426,-122.1935874,17z/data=!3m1!4b1!4m5!3m4!1s0x5490134ca355f9ab:0x226c8e472307e71!8m2!3d47.672739!4d-122.1913987",
       "distanceMiles": 6.2,
+      "driveMinutes": 11,
+      "driveMiles": 5.8,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Weather Permitting. | The colder it gets, the later it starts."
@@ -8575,6 +9481,8 @@ window.PICKLEBALL_DATA = {
       "address": "525 Fourth Ave N Kent, WA 98032",
       "mapsUrl": "https://www.google.com/maps/place/Kent+Commons/@47.3855673,-122.2401051,17z/data=!3m1!4b1!4m5!3m4!1s0x54905bfec0e04b6d:0xb758707f8c9d2026!8m2!3d47.3855673!4d-122.2379164",
       "distanceMiles": 26.1,
+      "driveMinutes": 38,
+      "driveMiles": 27.2,
       "priceTier": "$",
       "priceDetail": "$",
       "notes": "50 yrs. and older | $"
@@ -8591,6 +9499,8 @@ window.PICKLEBALL_DATA = {
       "address": "8319 8th Ave S, Seattle, WA 98108",
       "mapsUrl": "https://www.google.com/maps/place/South+Park+Community+Center/@47.5284016,-122.3262137,17z/data=!3m1!4b1!4m5!3m4!1s0x54904229db949045:0x63992206588f67db!8m2!3d47.528398!4d-122.324025",
       "distanceMiles": 17.1,
+      "driveMinutes": 38,
+      "driveMiles": 24.1,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Ends: Dec 18 | Ages 18 and Older | Free"
@@ -8607,6 +9517,8 @@ window.PICKLEBALL_DATA = {
       "address": "8319 8th Ave S, Seattle, WA 98108",
       "mapsUrl": "https://www.google.com/maps/place/South+Park+Community+Center/@47.5284016,-122.3262137,17z/data=!3m1!4b1!4m5!3m4!1s0x54904229db949045:0x63992206588f67db!8m2!3d47.528398!4d-122.324025",
       "distanceMiles": 17.1,
+      "driveMinutes": 38,
+      "driveMiles": 24.1,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Ends: Mar 26 | Age 18 and older | Free"
@@ -8623,6 +9535,8 @@ window.PICKLEBALL_DATA = {
       "address": "12424 42nd Ave S, Tukwila, WA 98168",
       "mapsUrl": "https://maps.app.goo.gl/1L4zGad6X1EyRJLt8",
       "distanceMiles": 19.1,
+      "driveMinutes": 36,
+      "driveMiles": 22.9,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Weather Permitting."
@@ -8639,6 +9553,8 @@ window.PICKLEBALL_DATA = {
       "address": "6920 34th Ave SW, Seattle, WA 98126",
       "mapsUrl": "https://www.google.com/maps/place/High+Point+Community+Center/@47.5405926,-122.3767407,17z/data=!3m1!4b1!4m5!3m4!1s0x5490411184c9b117:0xb545f9e4196944b3!8m2!3d47.540589!4d-122.374552",
       "distanceMiles": 17.2,
+      "driveMinutes": 39,
+      "driveMiles": 24.7,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Ends: Dec 18 | Age 18 and older | Free"
@@ -8655,6 +9571,8 @@ window.PICKLEBALL_DATA = {
       "address": "6920 34th Ave SW, Seattle, WA 98126",
       "mapsUrl": "https://www.google.com/maps/place/High+Point+Community+Center/@47.5405926,-122.3767407,17z/data=!3m1!4b1!4m5!3m4!1s0x5490411184c9b117:0xb545f9e4196944b3!8m2!3d47.540589!4d-122.374552",
       "distanceMiles": 17.2,
+      "driveMinutes": 39,
+      "driveMiles": 24.7,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "No Play: Feb 19 | Ends: Mar 26 | Age 18 and older | Free"
@@ -8671,6 +9589,8 @@ window.PICKLEBALL_DATA = {
       "address": "10510 5th Ave NE, Seattle, WA 98125",
       "mapsUrl": "https://www.google.com/maps/place/Northgate+Community+Center/@47.7053645,-122.3245142,17z/data=!3m1!4b1!4m5!3m4!1s0x54901156198fab35:0xf58d77403c9b8d05!8m2!3d47.7053645!4d-122.3223255",
       "distanceMiles": 6.7,
+      "driveMinutes": 27,
+      "driveMiles": 11.1,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Ends: Dec 18 | Age 18 and older | Free"
@@ -8687,6 +9607,8 @@ window.PICKLEBALL_DATA = {
       "address": "10510 5th Ave NE, Seattle, WA 98125",
       "mapsUrl": "https://www.google.com/maps/place/Northgate+Community+Center/@47.7053645,-122.3245142,17z/data=!3m1!4b1!4m5!3m4!1s0x54901156198fab35:0xf58d77403c9b8d05!8m2!3d47.7053645!4d-122.3223255",
       "distanceMiles": 6.7,
+      "driveMinutes": 27,
+      "driveMiles": 11.1,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Ends: Mar 26 | Age 18 and older | Free"
@@ -8703,6 +9625,8 @@ window.PICKLEBALL_DATA = {
       "address": "700 NW Innis Arden Way, Seattle, WA 98177",
       "mapsUrl": "https://www.google.com/maps/place/Shoreview+Park/@47.7508168,-122.3693345,17z/data=!3m1!4b1!4m5!3m4!1s0x549010c5ccb79bf9:0xf1284cdf081c9745!8m2!3d47.7498813!4d-122.3666386",
       "distanceMiles": 7.5,
+      "driveMinutes": 29,
+      "driveMiles": 17.7,
       "priceTier": "$",
       "priceDetail": "Reservations : $9/hr as of October 2021 | Free if not reserved.",
       "notes": "Might start late (11:00 am) and end early on cold days. | Might start early (8:00 am) and pause from noon to 4:00 pm on hot days. | Weather Permitting. | Check Facebook for confirmation on bad weather days."
@@ -8719,6 +9643,8 @@ window.PICKLEBALL_DATA = {
       "address": "13035 Linden Ave N, Seattle, WA 98133",
       "mapsUrl": "https://www.google.com/maps/place/Bitter+Lake+Community+Center/@47.7240391,-122.3508495,17z/data=!3m1!4b1!4m5!3m4!1s0x549011315b4cc967:0xb1b37a3e426e3847!8m2!3d47.7240391!4d-122.3486608",
       "distanceMiles": 7.2,
+      "driveMinutes": 27,
+      "driveMiles": 11.6,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Ends: Dec 18 | All Ages | Free"
@@ -8735,6 +9661,8 @@ window.PICKLEBALL_DATA = {
       "address": "13035 Linden Ave N, Seattle, WA 98133",
       "mapsUrl": "https://www.google.com/maps/place/Bitter+Lake+Community+Center/@47.7240391,-122.3508495,17z/data=!3m1!4b1!4m5!3m4!1s0x549011315b4cc967:0xb1b37a3e426e3847!8m2!3d47.7240391!4d-122.3486608",
       "distanceMiles": 7.2,
+      "driveMinutes": 27,
+      "driveMiles": 11.6,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Ends: Mar 26 | All Ages | Free"
@@ -8751,6 +9679,8 @@ window.PICKLEBALL_DATA = {
       "address": "4501 Delridge Way SW, Seattle, WA 98106",
       "mapsUrl": "https://www.google.com/maps/place/Delridge+Playfield+Tennis+and+Pickleball+Courts/@47.5632819,-122.3671771,739m/data=!3m2!1e3!4b1!4m5!3m4!1s0x5490405244965f27:0xc4d45acf64d23665!8m2!3d47.5632819!4d-122.3649884",
       "distanceMiles": 15.6,
+      "driveMinutes": 34,
+      "driveMiles": 22.7,
       "priceTier": "$",
       "priceDetail": "Reservations : $10/hr as of April 2021 | Free if not reserved.",
       "notes": "Weather Permitting. | See today's reservations. | Maintenance issue? Too many leaves? Graffiti? Lights out? Cracks? Invisible lines? Report it with the Find it Fix it app. | Got a court usage issue? Call (206) 684-7250 to ask that a friendly Park Ranger come help everyone understand the court usage rules."
@@ -8767,6 +9697,8 @@ window.PICKLEBALL_DATA = {
       "address": "330 19th Ave E, Seattle, WA 98112",
       "mapsUrl": "https://www.google.com/maps/place/Miller+Park+Tennis+and+Pickleball+Courts/@47.6207665,-122.3079123,18z/data=!3m1!4b1!4m12!1m6!3m5!1s0x54906ad5296f9a01:0x20920e6f1c188516!2sMiller+Community+Center!8m2!3d47.6216344!4d-122.3071137!3m4!1s0x54906ad4df5d0a63:0xa0347b9cf0751325!8m2!3d47.620765!4d-122.3069814",
       "distanceMiles": 10.8,
+      "driveMinutes": 26,
+      "driveMiles": 16.1,
       "priceTier": "$",
       "priceDetail": "Reservations : $10/hr as of April 2021 | Free if not reserved.",
       "notes": "Weather Permitting. | 4 courts | Sponsored by Lifelong Recreation . Lifelong ambassadors will be present from April to October. Please abide by their rules. | Maintenance issue? Too many leaves? Graffiti? Lights out? Cracks? Invisible lines? Report it with the Find it Fix it app. | Got a court usage issue? Call (206) 684-7250 to ask that a friendly Park Ranger come help everyone understand the court usage rules."
@@ -8783,6 +9715,8 @@ window.PICKLEBALL_DATA = {
       "address": "1590 NW 90th St., Seattle, WA 98117",
       "mapsUrl": "https://www.google.com/maps/place/Soundview+Playfield+Tennis+and+Pickleball+Courts/@47.695894,-122.3827764,737m/data=!3m2!1e3!4b1!4m5!3m4!1s0x549016853f259d61:0xd664d73916a7ef89!8m2!3d47.695894!4d-122.3805877",
       "distanceMiles": 9.3,
+      "driveMinutes": 35,
+      "driveMiles": 14.5,
       "priceTier": "$",
       "priceDetail": "Reservations : $10/hr as of April 2021 | Free if not reserved.",
       "notes": "Weather Permitting. | See today's reservations. | Maintenance issue? Too many leaves? Graffiti? Lights out? Cracks? Invisible lines? Report it with the Find it Fix it app. | Got a court usage issue? Call (206) 684-7250 to ask that a friendly Park Ranger come help everyone understand the court usage rules."
@@ -8799,6 +9733,8 @@ window.PICKLEBALL_DATA = {
       "address": "6920 34th Ave SW, Seattle, WA 98126",
       "mapsUrl": "https://www.google.com/maps/place/Walt+Hundley+Playfield/@47.5400331,-122.3749627,392m/data=!3m1!1e3!4m5!3m4!1s0x5490411223fa4ef3:0x4adae52bbaaedc8f!8m2!3d47.5398031!4d-122.3729404",
       "distanceMiles": 17.2,
+      "driveMinutes": 40,
+      "driveMiles": 24.9,
       "priceTier": "$",
       "priceDetail": "Reservations : $10/hr as of April 2021 | Free if not reserved.",
       "notes": "Weather Permitting. | Sponsored by Lifelong Recreation . Lifelong ambassadors will be present from April to October. Please abide by their rules. | Maintenance issue? Too many leaves? Graffiti? Lights out? Cracks? Invisible lines? Report it with the Find it Fix it app. | Got a court usage issue? Call (206) 684-7250 to ask that a friendly Park Ranger come help everyone understand the court usage rules."
@@ -8815,6 +9751,8 @@ window.PICKLEBALL_DATA = {
       "address": "8008 35th Ave NE, Seattle, WA 98115",
       "mapsUrl": "https://goo.gl/maps/C5EipvTiFNoYZ9cn6",
       "distanceMiles": 6.5,
+      "driveMinutes": 28,
+      "driveMiles": 11.4,
       "priceTier": "Other",
       "priceDetail": "",
       "notes": "Beginner/Novice | Ends: Dec 18 | Weather Permitting"
@@ -8831,6 +9769,8 @@ window.PICKLEBALL_DATA = {
       "address": "8703 160th Ave NE, Redmond, WA 98052",
       "mapsUrl": "https://www.google.com/maps/place/Redmond+Senior+Center+Pickleball+Courts/@47.681093,-122.1323748,195m/data=!3m2!1e3!4b1!4m12!1m6!3m5!1s0x54900d4d11b9d803:0x86e64d7d4d6ce74a!2sSenior+Center!8m2!3d47.6806225!4d-122.1311355!3m4!1s0x54900ddd79d4206f:0x6209848728b4bf53!8m2!3d47.6810921!4d-122.1318276",
       "distanceMiles": 6.6,
+      "driveMinutes": 17,
+      "driveMiles": 6.9,
       "priceTier": "$",
       "priceDetail": "",
       "notes": "$"
@@ -8847,6 +9787,8 @@ window.PICKLEBALL_DATA = {
       "address": "2101 NW 77th St, Seattle, WA 98117",
       "mapsUrl": "https://www.google.com/maps/place/Loyal+Heights+Community+Center/@47.6846834,-122.3849749,17z/data=!3m1!4b1!4m5!3m4!1s0x549015d535c4620d:0xbea4927379c228e7!8m2!3d47.6846798!4d-122.3827862",
       "distanceMiles": 9.8,
+      "driveMinutes": 35,
+      "driveMiles": 21.3,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Ends: Dec 18 | Age 18 and older | Free"
@@ -8863,6 +9805,8 @@ window.PICKLEBALL_DATA = {
       "address": "2101 NW 77th St, Seattle, WA 98117",
       "mapsUrl": "https://www.google.com/maps/place/Loyal+Heights+Community+Center/@47.6846834,-122.3849749,17z/data=!3m1!4b1!4m5!3m4!1s0x549015d535c4620d:0xbea4927379c228e7!8m2!3d47.6846798!4d-122.3827862",
       "distanceMiles": 9.8,
+      "driveMinutes": 35,
+      "driveMiles": 21.3,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Ends: Apr 2 | Age 18 and older | Free"
@@ -8879,6 +9823,8 @@ window.PICKLEBALL_DATA = {
       "address": "876 S 333rd St, Federal Way, WA 98003",
       "mapsUrl": "https://www.google.com/maps/place/Federal+Way+Community+Center/@47.3246455,-122.232415,10.22z/data=!4m5!3m4!1s0x549057a1665af2ef:0x7dc0502109815c18!8m2!3d47.305591!4d-122.32274",
       "distanceMiles": 32,
+      "driveMinutes": 51,
+      "driveMiles": 36.1,
       "priceTier": "$",
       "priceDetail": "$",
       "notes": "No Play: Dec 18, Dec 25, Jan 1, Jan 22, Jan 29, Feb 26, Mar 12, Mar 26, Apr 2, Apr 9, Apr 30, May 28, Jun 25, Jul 9, Jul 16, Jul 23, Jul 30 | Seniors | Recommended for beginners | $: Free for members. $3 pickleball drop-in fee available for non-members"
@@ -8895,6 +9841,8 @@ window.PICKLEBALL_DATA = {
       "address": "2323 E Cherry St, Seattle, WA 98122",
       "mapsUrl": "https://www.google.com/maps/place/Garfield+Community+Center/@47.6078338,-122.3043724,17z/data=!3m1!4b1!4m5!3m4!1s0x54906adb6a70af6f:0xab435fc3532a7c91!8m2!3d47.6078302!4d-122.3021837",
       "distanceMiles": 11.6,
+      "driveMinutes": 29,
+      "driveMiles": 16.9,
       "priceTier": "Free",
       "priceDetail": "",
       "notes": "Ends: Dec 18 | Age 18 and older | Free"
@@ -8911,6 +9859,8 @@ window.PICKLEBALL_DATA = {
       "address": "2323 E Cherry St, Seattle, WA 98122",
       "mapsUrl": "https://www.google.com/maps/place/Garfield+Community+Center/@47.6078338,-122.3043724,17z/data=!3m1!4b1!4m5!3m4!1s0x54906adb6a70af6f:0xab435fc3532a7c91!8m2!3d47.6078302!4d-122.3021837",
       "distanceMiles": 11.6,
+      "driveMinutes": 29,
+      "driveMiles": 16.9,
       "priceTier": "Free",
       "priceDetail": "",
       "notes": "Ends: Mar 26 | Age 18 and older | Free"
@@ -8927,6 +9877,8 @@ window.PICKLEBALL_DATA = {
       "address": "330 19th Ave E, Seattle, WA 98112",
       "mapsUrl": "https://www.google.com/maps/place/Miller+Park+Tennis+and+Pickleball+Courts/@47.6207665,-122.3079123,18z/data=!3m1!4b1!4m12!1m6!3m5!1s0x54906ad5296f9a01:0x20920e6f1c188516!2sMiller+Community+Center!8m2!3d47.6216344!4d-122.3071137!3m4!1s0x54906ad4df5d0a63:0xa0347b9cf0751325!8m2!3d47.620765!4d-122.3069814",
       "distanceMiles": 10.8,
+      "driveMinutes": 26,
+      "driveMiles": 16.1,
       "priceTier": "$",
       "priceDetail": "Reservations : $10/hr as of April 2021 | Free if not reserved.",
       "notes": "Weather Permitting. | Up to 4 courts depending on reservations | See today's reservations. | Maintenance issue? Too many leaves? Graffiti? Lights out? Cracks? Invisible lines? Report it with the Find it Fix it app. | Got a court usage issue? Call (206) 684-7250 to ask that a friendly Park Ranger come help everyone understand the court usage rules."
@@ -8943,6 +9895,8 @@ window.PICKLEBALL_DATA = {
       "address": "13735 24th Ave S, SeaTac, WA 98168",
       "mapsUrl": "https://www.google.com/maps/place/SeaTac+Community+Center/@47.4804144,-122.3060965,17z/data=!3m1!4b1!4m5!3m4!1s0x54904311ff8466d3:0x595e56225b136c9d!8m2!3d47.4804144!4d-122.3039078",
       "distanceMiles": 20,
+      "driveMinutes": 37,
+      "driveMiles": 27.2,
       "priceTier": "$",
       "priceDetail": "$",
       "notes": "$ | Schedule subject to change without notice. Call ahead to check: (206) 973-4680"
@@ -8959,6 +9913,8 @@ window.PICKLEBALL_DATA = {
       "address": "8236 SE 24th St., Mercer Island, WA 98040",
       "mapsUrl": "https://www.google.com/maps/place/Mercer+Island+Community+%26+Event+Center/@47.5901159,-122.2296021,17z/data=!3m1!4b1!4m5!3m4!1s0x54906bbda7d0161f:0x67df2451e251d6a2!8m2!3d47.5901159!4d-122.2274134",
       "distanceMiles": 11.9,
+      "driveMinutes": 22,
+      "driveMiles": 15,
       "priceTier": "$",
       "priceDetail": "$ ($5 Mercer Island residents, $8 non-residents, as of December 2026)",
       "notes": "Ends: Dec 19 | Closed: Dec 21 - Jan 3 | Age 11 and older | PLEASE READ the House Rules . | $"
@@ -8975,6 +9931,8 @@ window.PICKLEBALL_DATA = {
       "address": "1903 112th Ave NE, Bellevue, WA 98004",
       "mapsUrl": "https://www.google.com/maps/place/Hidden+Valley+Field+House/@47.6273284,-122.1924994,273m/data=!3m1!1e3!4m5!3m4!1s0x0:0x123074fbd187377c!8m2!3d47.6273004!4d-122.1913462",
       "distanceMiles": 9.4,
+      "driveMinutes": 16,
+      "driveMiles": 9.8,
       "priceTier": "$",
       "priceDetail": "",
       "notes": "No Play: Dec 25, Jan 1 | Ages 18 and older | 24-player limit | In case of inclement weather, on the morning of, you may call the front desk at NBCC to confirm play. That phone number to the front desk at NBCC is: 425-452-7681. $4 residents, $5 non-residents."
@@ -8991,6 +9949,8 @@ window.PICKLEBALL_DATA = {
       "address": "10201 E Riverside Dr, Bothell, WA 98011",
       "mapsUrl": "https://www.google.com/maps/place/Northshore+Senior+Center/@47.7560275,-122.204825,17z/data=!4m5!3m4!1s0x54900e6cf762988f:0x643f8505f8a0f22f!8m2!3d47.7560275!4d-122.2026363",
       "distanceMiles": 0.5,
+      "driveMinutes": 7,
+      "driveMiles": 2.7,
       "priceTier": "$",
       "priceDetail": "$",
       "notes": "No Play: Dec 25 | Seniors | All Skill Levels | $"
@@ -9007,6 +9967,8 @@ window.PICKLEBALL_DATA = {
       "address": "14509 SE Newport Way, Bellevue, WA 98009",
       "mapsUrl": "https://www.google.com/maps/place/South+Bellevue+Community+Center/@47.5690716,-122.1479091,17z/data=!3m1!4b1!4m5!3m4!1s0x54906eb72b2cfbcb:0xda169e08a9219b3c!8m2!3d47.5690716!4d-122.1457204",
       "distanceMiles": 13.6,
+      "driveMinutes": 22,
+      "driveMiles": 14.4,
       "priceTier": "$",
       "priceDetail": "$",
       "notes": "Max: 24 participants | Ends: Dec 20 | Limited availability during school holidays. Call to confirm. | $"
@@ -9023,6 +9985,8 @@ window.PICKLEBALL_DATA = {
       "address": "1618 E Calhoun St, Seattle, WA 98112",
       "mapsUrl": "https://www.google.com/maps/place/Montlake+Community+Center/@47.6416836,-122.3121627,17z/data=!3m1!4b1!4m5!3m4!1s0x549014dd4a461943:0x410ea982607e9f87!8m2!3d47.64168!4d-122.309974",
       "distanceMiles": 9.6,
+      "driveMinutes": 23,
+      "driveMiles": 15.1,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Ends: Mar 26 | Age 18 and older | Free"
@@ -9039,6 +10003,8 @@ window.PICKLEBALL_DATA = {
       "address": "7201 East Green Lake Dr N, Seattle, WA 98115",
       "mapsUrl": "https://www.google.com/maps/place/Green+Lake+Park+Tennis+and+Pickleball+Courts/@47.673424,-122.3446899,15z/data=!4m8!1m2!2m1!1sGreen+Lake+Park+Tennis+and+Pickleball+Courts!3m4!1s0x54901413301f1f67:0xa9bda52ad0c3fb5d!8m2!3d47.6815308!4d-122.3283887",
       "distanceMiles": 8,
+      "driveMinutes": 27,
+      "driveMiles": 17.8,
       "priceTier": "$",
       "priceDetail": "Reservations : $10/hr as of April 2021 | Free if not reserved.",
       "notes": "Weather Permitting. | To play past sunset, go to Bitter Lake instead. | Hosted by Peter. Thank him! | Please chip in a few dollars if you can to help defray the cost of balls. Donate via Venmo. | See today's reservations. | Web site: https://www.greenlakepickleball.org . To get email updates, join Green Lake Pickleball . Maintenance issue? Too many leaves? Graffiti? Lights out? Cracks? Invisible lines? Report it with the Find it Fix it app. | Got a court usage issue? Call (206) 684-7250 to ask that a friendly Park Ranger come help everyone understand the court usage rules."
@@ -9055,6 +10021,8 @@ window.PICKLEBALL_DATA = {
       "address": "4063 148th Avenue NE, Bellevue, WA 98007",
       "mapsUrl": "https://www.google.com/maps/place/North+Bellevue+Community+Center/@47.650069,-122.153854,14.22z/data=!4m5!3m4!1s0x54906d6b12221735:0xd7bddc04aa296d4!8m2!3d47.647411!4d-122.1451324",
       "distanceMiles": 8.4,
+      "driveMinutes": 17,
+      "driveMiles": 9.5,
       "priceTier": "$",
       "priceDetail": "$",
       "notes": "No Play: Dec 25, Jan 1 | Ages 18 and older | 18-player limit | $4 residents, $5 non-residents."
@@ -9071,6 +10039,8 @@ window.PICKLEBALL_DATA = {
       "address": "6920 34th Ave SW, Seattle, WA 98126",
       "mapsUrl": "https://www.google.com/maps/place/Walt+Hundley+Playfield/@47.5400331,-122.3749627,392m/data=!3m1!1e3!4m5!3m4!1s0x5490411223fa4ef3:0x4adae52bbaaedc8f!8m2!3d47.5398031!4d-122.3729404",
       "distanceMiles": 17.2,
+      "driveMinutes": 40,
+      "driveMiles": 24.9,
       "priceTier": "$",
       "priceDetail": "Reservations : $10/hr as of April 2021 | Free if not reserved.",
       "notes": "Weather Permitting. | See today's reservations. | Maintenance issue? Too many leaves? Graffiti? Lights out? Cracks? Invisible lines? Report it with the Find it Fix it app. | Got a court usage issue? Call (206) 684-7250 to ask that a friendly Park Ranger come help everyone understand the court usage rules."
@@ -9087,6 +10057,8 @@ window.PICKLEBALL_DATA = {
       "address": "1902 13th Ave. S, Seattle, WA 98144",
       "mapsUrl": "https://www.google.com/maps/place/Beacon+Hill+Playfield+Pickleball+and+Tennis+Courts/@47.586749,-122.3166946,18z/data=!3m1!4b1!4m5!3m4!1s0x54906b8eada2e5f3:0x2e728109ac595091!8m2!3d47.5867472!4d-122.3156314",
       "distanceMiles": 13.2,
+      "driveMinutes": 31,
+      "driveMiles": 20,
       "priceTier": "Free",
       "priceDetail": "",
       "notes": "Weather permitting | Free | See today's reservations. | Maintenance issue? Too many leaves? Graffiti? Lights out? Cracks? Invisible lines? Report it with the Find it Fix it app. | Got a court usage issue? Call (206) 684-7250 to ask that a friendly Park Ranger come help everyone understand the court usage rules."
@@ -9103,6 +10075,8 @@ window.PICKLEBALL_DATA = {
       "address": "301 Rainier Blvd. S., Issaquah, WA 98027",
       "mapsUrl": "https://www.google.com/maps/place/Issaquah+Community+Center/@47.5273144,-122.0364896,17z/data=!4m5!3m4!1s0x5490657f9ca03551:0xe915aab8f37cbcc3!8m2!3d47.5273108!4d-122.0342956",
       "distanceMiles": 18.1,
+      "driveMinutes": 30,
+      "driveMiles": 20.2,
       "priceTier": "$",
       "priceDetail": "$",
       "notes": "No Play: Dec 25, Jan 1 | Ages 11 and Older | 4 courts | $"
@@ -9119,6 +10093,8 @@ window.PICKLEBALL_DATA = {
       "address": "",
       "mapsUrl": "",
       "distanceMiles": null,
+      "driveMinutes": null,
+      "driveMiles": null,
       "priceTier": "Other",
       "priceDetail": "",
       "notes": "Weather Permitting. | All levels welcome | Bring a pickleball net if you have one."
@@ -9135,6 +10111,8 @@ window.PICKLEBALL_DATA = {
       "address": "9011 196th Ave NE, Redmond, WA 98053",
       "mapsUrl": "https://www.google.com/maps/place/Perrigo+Park+Tennis+and+Pickleball+Courts/@47.6838816,-122.0827214,195m/data=!3m2!1e3!4b1!4m12!1m6!3m5!1s0x549072d7a45996f3:0xf4db5d602a15f814!2sPerrigo+Park!8m2!3d47.6828086!4d-122.0800137!3m4!1s0x549072d7b2417699:0x344aa9fa5a4828c0!8m2!3d47.6838807!4d-122.0821742",
       "distanceMiles": 8,
+      "driveMinutes": 20,
+      "driveMiles": 8.8,
       "priceTier": "Free",
       "priceDetail": "free",
       "notes": "Weather Permitting."
@@ -9151,6 +10129,8 @@ window.PICKLEBALL_DATA = {
       "address": "330 19th Ave E, Seattle, WA 98112",
       "mapsUrl": "https://www.google.com/maps/place/Miller+Park+Tennis+and+Pickleball+Courts/@47.6207665,-122.3079123,18z/data=!3m1!4b1!4m12!1m6!3m5!1s0x54906ad5296f9a01:0x20920e6f1c188516!2sMiller+Community+Center!8m2!3d47.6216344!4d-122.3071137!3m4!1s0x54906ad4df5d0a63:0xa0347b9cf0751325!8m2!3d47.620765!4d-122.3069814",
       "distanceMiles": 10.8,
+      "driveMinutes": 26,
+      "driveMiles": 16.1,
       "priceTier": "$",
       "priceDetail": "Reservations : $10/hr as of April 2021 | Free if not reserved.",
       "notes": "Weather Permitting. | Up to 4 courts depending on reservations. | See today's reservations. | Maintenance issue? Too many leaves? Graffiti? Lights out? Cracks? Invisible lines? Report it with the Find it Fix it app. | Got a court usage issue? Call (206) 684-7250 to ask that a friendly Park Ranger come help everyone understand the court usage rules."
@@ -9167,6 +10147,8 @@ window.PICKLEBALL_DATA = {
       "address": "1901 1st Ave W, Seattle, WA 98119",
       "mapsUrl": "https://www.google.com/maps/place/Queen+Anne+Community+Center/@47.636259,-122.361171,17z/data=!4m5!3m4!1s0x5490156d29f81ded:0xe5e553e662ccc0e7!8m2!3d47.636259!4d-122.3589823",
       "distanceMiles": 11.3,
+      "driveMinutes": 31,
+      "driveMiles": 18.5,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Ends: Dec 18 | Four courts | All Ages | Free"
@@ -9183,6 +10165,8 @@ window.PICKLEBALL_DATA = {
       "address": "4550 S Henderson St, Seattle, WA 98118",
       "mapsUrl": "https://goo.gl/maps/gVMiLQXgd8MVHuqq6",
       "distanceMiles": 16.8,
+      "driveMinutes": 39,
+      "driveMiles": 23.9,
       "priceTier": "$",
       "priceDetail": "",
       "notes": "Weather Permitting. | These outdoor courts have lights! | $ | See today's reservations. | Maintenance issue? Too many leaves? Graffiti? Lights out? Cracks? Invisible lines? Report it with the Find it Fix it app. | Got a court usage issue? Call (206) 684-7250 to ask that a friendly Park Ranger come help everyone understand the court usage rules."
@@ -9199,6 +10183,8 @@ window.PICKLEBALL_DATA = {
       "address": "",
       "mapsUrl": "",
       "distanceMiles": 15.8,
+      "driveMinutes": 33,
+      "driveMiles": 22.3,
       "priceTier": "$",
       "priceDetail": "",
       "notes": "No Play: Dec 25 | All levels | $"
@@ -9215,6 +10201,8 @@ window.PICKLEBALL_DATA = {
       "address": "7201 East Green Lake Dr N, Seattle, WA 98115",
       "mapsUrl": "https://www.google.com/maps/place/Green+Lake+Park+Tennis+and+Pickleball+Courts/@47.673424,-122.3446899,15z/data=!4m8!1m2!2m1!1sGreen+Lake+Park+Tennis+and+Pickleball+Courts!3m4!1s0x54901413301f1f67:0xa9bda52ad0c3fb5d!8m2!3d47.6815308!4d-122.3283887",
       "distanceMiles": 8,
+      "driveMinutes": 27,
+      "driveMiles": 17.8,
       "priceTier": "$",
       "priceDetail": "Reservations : $10/hr as of April 2021 | Free if not reserved.",
       "notes": "Weather Permitting. To play past sunset, go to Bitter Lake instead. Hosted by Dave Kwok in the morning. Thank him and offer to help! Please chip in a few dollars if you can to help defray the cost of balls. Donate via Venmo. See today's reservations. | Web site: https://www.greenlakepickleball.org . To get email updates, join Green Lake Pickleball . Maintenance issue? Too many leaves? Graffiti? Lights out? Cracks? Invisible lines? Report it with the Find it Fix it app. | Got a court usage issue? Call (206) 684-7250 to ask that a friendly Park Ranger come help everyone understand the court usage rules."
@@ -9231,6 +10219,8 @@ window.PICKLEBALL_DATA = {
       "address": "13035 Linden Ave N, Seattle, WA 98133",
       "mapsUrl": "https://goo.gl/maps/ra8byFeGUzxEwX74A",
       "distanceMiles": 7.2,
+      "driveMinutes": 27,
+      "driveMiles": 11.6,
       "priceTier": "$",
       "priceDetail": "Reservations : $10/hr as of April 2021 | Free if not reserved.",
       "notes": "Advanced players | Please bring a net if you have one. | Maintenance issue? Too many leaves? Graffiti? Lights out? Cracks? Invisible lines? Report it with the Find it Fix it app. | Got a court usage issue? Call (206) 684-7250 to ask that a friendly Park Ranger come help everyone understand the court usage rules."
@@ -9247,6 +10237,8 @@ window.PICKLEBALL_DATA = {
       "address": "2040 84th Ave SE, Mercer Island, WA 98040",
       "mapsUrl": "https://goo.gl/maps/mWHEAKJcTe1QigiJ9",
       "distanceMiles": 11.9,
+      "driveMinutes": 24,
+      "driveMiles": 15.2,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Weather Permitting. | Maintenance issue? Report it."
@@ -9263,6 +10255,8 @@ window.PICKLEBALL_DATA = {
       "address": "9011 196th Ave NE, Redmond, WA 98053",
       "mapsUrl": "https://www.google.com/maps/place/Perrigo+Park+Tennis+and+Pickleball+Courts/@47.6838816,-122.0827214,195m/data=!3m2!1e3!4b1!4m12!1m6!3m5!1s0x549072d7a45996f3:0xf4db5d602a15f814!2sPerrigo+Park!8m2!3d47.6828086!4d-122.0800137!3m4!1s0x549072d7b2417699:0x344aa9fa5a4828c0!8m2!3d47.6838807!4d-122.0821742",
       "distanceMiles": 8,
+      "driveMinutes": 20,
+      "driveMiles": 8.8,
       "priceTier": "Free",
       "priceDetail": "free",
       "notes": "Weather Permitting. | Intermediate"
@@ -9279,6 +10273,8 @@ window.PICKLEBALL_DATA = {
       "address": "169 Cypress Ave, Snohomish, WA 98290",
       "mapsUrl": "https://www.google.com/maps/place/Pilchuck+Park/@47.9110345,-122.0858595,17.99z/data=!4m12!1m6!3m5!1s0x549aa84d2352c1b1:0x69eada38bffe253b!2sPilchuck+Park!8m2!3d47.9110309!4d-122.0836655!3m4!1s0x549aa84d2352c1b1:0x69eada38bffe253b!8m2!3d47.9110309!4d-122.0836655",
       "distanceMiles": 11.7,
+      "driveMinutes": 28,
+      "driveMiles": 15.4,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Weather Permitting. | Intermediate"
@@ -9295,6 +10291,8 @@ window.PICKLEBALL_DATA = {
       "address": "500 8th St S, Kirkland, WA 98033",
       "mapsUrl": "https://www.google.com/maps/place/Everest+Park+Pickleball+Courts/@47.6727426,-122.1935874,17z/data=!3m1!4b1!4m5!3m4!1s0x5490134ca355f9ab:0x226c8e472307e71!8m2!3d47.672739!4d-122.1913987",
       "distanceMiles": 6.2,
+      "driveMinutes": 11,
+      "driveMiles": 5.8,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Weather Permitting. | The colder it gets, the later it starts."
@@ -9311,6 +10309,8 @@ window.PICKLEBALL_DATA = {
       "address": "445 128th Ave SE, Bellevue, WA 98005",
       "mapsUrl": "https://www.google.com/maps/place/International+School+Pickleball+Courts/@47.6075862,-122.1832169,1554m/data=!3m1!1e3!4m8!1m2!2m1!1sInternational+School+Pickleball+Courts!3m4!1s0x54906d10b836243d:0x683a9c0d0042ac8f!8m2!3d47.6040743!4d-122.172436",
       "distanceMiles": 11,
+      "driveMinutes": 18,
+      "driveMiles": 11.4,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Everyone is welcome. | Rain cancels. | Check the school's calendar to confirm play times. Search for \"International School Pickleball Courts\". Click on the entry to get start and end times."
@@ -9327,6 +10327,8 @@ window.PICKLEBALL_DATA = {
       "address": "1020 NE 82nd St., Seattle, WA 98115",
       "mapsUrl": "https://www.google.com/maps/place/Maple+Leaf+Reservoir+Park+Pickleball+Courts/@47.6909375,-122.3183357,464m/data=!3m2!1e3!4b1!4m12!1m6!3m5!1s0x0:0x7a563c97d650c526!2sMaple+Leaf+Reservoir+Park!8m2!3d47.6898896!4d-122.3151961!3m4!1s0x54901409ee97b68d:0x25717b4d2ebb5c2e!8m2!3d47.6909354!4d-122.3170293",
       "distanceMiles": 7.1,
+      "driveMinutes": 27,
+      "driveMiles": 11.6,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Weather permitting as this is an outdoor location | Maintenance issue? Too many leaves? Graffiti? Lights out? Cracks? Invisible lines? Report it with the Find it Fix it app. | Got a court usage issue? Call (206) 684-7250 to ask that a friendly Park Ranger come help everyone understand the court usage rules."
@@ -9343,6 +10345,8 @@ window.PICKLEBALL_DATA = {
       "address": "1901 1st Ave W, Seattle, WA 98119",
       "mapsUrl": "https://www.google.com/maps/place/Queen+Anne+Community+Center/@47.636259,-122.361171,17z/data=!4m5!3m4!1s0x5490156d29f81ded:0xe5e553e662ccc0e7!8m2!3d47.636259!4d-122.3589823",
       "distanceMiles": 11.3,
+      "driveMinutes": 31,
+      "driveMiles": 18.5,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Call (206) 386-4240 ahead to make sure the gym hasn't been rented. | Ends: Maybe in the spring. | Four courts | Free"
@@ -9359,6 +10363,8 @@ window.PICKLEBALL_DATA = {
       "address": "",
       "mapsUrl": "",
       "distanceMiles": null,
+      "driveMinutes": null,
+      "driveMiles": null,
       "priceTier": "Other",
       "priceDetail": "",
       "notes": "Weather Permitting. | Hosted by Pax and Dorrena. Thank them! | Check Facebook for confirmation on bad weather days. | Please bring a net if you have one."
@@ -9375,6 +10381,8 @@ window.PICKLEBALL_DATA = {
       "address": "700 NW Innis Arden Way, Seattle, WA 98177",
       "mapsUrl": "https://www.google.com/maps/place/Shoreview+Park/@47.7508168,-122.3693345,17z/data=!3m1!4b1!4m5!3m4!1s0x549010c5ccb79bf9:0xf1284cdf081c9745!8m2!3d47.7498813!4d-122.3666386",
       "distanceMiles": 7.5,
+      "driveMinutes": 29,
+      "driveMiles": 17.7,
       "priceTier": "$",
       "priceDetail": "Reservations : $9/hr as of October 2021 | Free if not reserved.",
       "notes": "Weather Permitting. | Check Facebook for confirmation on bad weather days."
@@ -9391,6 +10399,8 @@ window.PICKLEBALL_DATA = {
       "address": "8319 8th Ave S, Seattle, WA 98108",
       "mapsUrl": "https://www.google.com/maps/place/South+Park+Community+Center/@47.5284016,-122.3262137,17z/data=!3m1!4b1!4m5!3m4!1s0x54904229db949045:0x63992206588f67db!8m2!3d47.528398!4d-122.324025",
       "distanceMiles": 17.1,
+      "driveMinutes": 38,
+      "driveMiles": 24.1,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Ends: Dec 19 | Ages 18 and Older | Free"
@@ -9407,6 +10417,8 @@ window.PICKLEBALL_DATA = {
       "address": "6920 34th Ave SW, Seattle, WA 98126",
       "mapsUrl": "https://www.google.com/maps/place/Walt+Hundley+Playfield/@47.5400331,-122.3749627,392m/data=!3m1!1e3!4m5!3m4!1s0x5490411223fa4ef3:0x4adae52bbaaedc8f!8m2!3d47.5398031!4d-122.3729404",
       "distanceMiles": 17.2,
+      "driveMinutes": 40,
+      "driveMiles": 24.9,
       "priceTier": "$",
       "priceDetail": "Reservations : $10/hr as of April 2021 | Free if not reserved.",
       "notes": "Weather Permitting. | See today's reservations. | Maintenance issue? Too many leaves? Graffiti? Lights out? Cracks? Invisible lines? Report it with the Find it Fix it app. | Got a court usage issue? Call (206) 684-7250 to ask that a friendly Park Ranger come help everyone understand the court usage rules."
@@ -9423,6 +10435,8 @@ window.PICKLEBALL_DATA = {
       "address": "6535 Ravenna Ave NE, Seattle, WA 98115",
       "mapsUrl": "https://www.google.com/maps/place/Ravenna+Eckstein+Community+Center/@47.6767326,-122.3064817,17z/data=!3m1!4b1!4m5!3m4!1s0x54901479c4ec8647:0x124f3ae11df93ec1!8m2!3d47.676729!4d-122.304293",
       "distanceMiles": 7.5,
+      "driveMinutes": 27,
+      "driveMiles": 16.5,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Ends: Jan 2 | Level: Beginner/Intermediate | Age 16 and older | Free"
@@ -9439,6 +10453,8 @@ window.PICKLEBALL_DATA = {
       "address": "10201 E Riverside Dr, Bothell, WA 98011",
       "mapsUrl": "https://www.google.com/maps/place/Northshore+Senior+Center/@47.7560275,-122.204825,17z/data=!4m5!3m4!1s0x54900e6cf762988f:0x643f8505f8a0f22f!8m2!3d47.7560275!4d-122.2026363",
       "distanceMiles": 0.5,
+      "driveMinutes": 7,
+      "driveMiles": 2.7,
       "priceTier": "$",
       "priceDetail": "$",
       "notes": "No Play: Dec 26 | Seniors | All Skill Levels | $"
@@ -9455,6 +10471,8 @@ window.PICKLEBALL_DATA = {
       "address": "1618 E Calhoun St, Seattle, WA 98112",
       "mapsUrl": "https://www.google.com/maps/place/Montlake+Community+Center/@47.6416836,-122.3121627,17z/data=!3m1!4b1!4m5!3m4!1s0x549014dd4a461943:0x410ea982607e9f87!8m2!3d47.64168!4d-122.309974",
       "distanceMiles": 9.6,
+      "driveMinutes": 23,
+      "driveMiles": 15.1,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Ends: Dec 26 | Age 18 and older | Free"
@@ -9471,6 +10489,8 @@ window.PICKLEBALL_DATA = {
       "address": "719 8th Ave S, Seattle, WA 98104",
       "mapsUrl": "https://www.google.com/maps/place/International+District%2FChinatown+Community+Center/@47.5960666,-122.3250387,17z/data=!3m1!4b1!4m5!3m4!1s0x54906abd9dc93557:0x904357d1beda8067!8m2!3d47.596063!4d-122.32285",
       "distanceMiles": 12.7,
+      "driveMinutes": 27,
+      "driveMiles": 18.5,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Ends: Dec 26 | Age 18 and older | Free"
@@ -9487,6 +10507,8 @@ window.PICKLEBALL_DATA = {
       "address": "719 8th Ave S, Seattle, WA 98104",
       "mapsUrl": "https://www.google.com/maps/place/International+District%2FChinatown+Community+Center/@47.5960666,-122.3250387,17z/data=!3m1!4b1!4m5!3m4!1s0x54906abd9dc93557:0x904357d1beda8067!8m2!3d47.596063!4d-122.32285",
       "distanceMiles": 12.7,
+      "driveMinutes": 27,
+      "driveMiles": 18.5,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Ends: Mar 27 | Age 18 and older | Free"
@@ -9503,6 +10525,8 @@ window.PICKLEBALL_DATA = {
       "address": "3801 East Mercer Way, Mercer Island, WA 98040",
       "mapsUrl": "https://goo.gl/maps/LFezjEDZjuL7uty2A",
       "distanceMiles": 12.9,
+      "driveMinutes": 21,
+      "driveMiles": 13.7,
       "priceTier": "$$",
       "priceDetail": "December 2026: Members: Free Non-Members: $18/day for full access to the facility ($35 family day pass)",
       "notes": "Age 13 and older | $0 - $18"
@@ -9519,6 +10543,8 @@ window.PICKLEBALL_DATA = {
       "address": "7201 East Green Lake Dr. N, Seattle, WA 98115",
       "mapsUrl": "https://www.google.com/maps/place/Green+Lake+Community+Center/@47.680264,-122.330692,17z/data=!3m1!4b1!4m5!3m4!1s0x5490146b63198493:0x999c9fcb5344a2dd!8m2!3d47.6802604!4d-122.3285033",
       "distanceMiles": 8.1,
+      "driveMinutes": 27,
+      "driveMiles": 17.9,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "No Play: Dec 12 | Ends: Dec 26 | Age 18 and older | Free"
@@ -9535,6 +10561,8 @@ window.PICKLEBALL_DATA = {
       "address": "7201 East Green Lake Dr. N, Seattle, WA 98115",
       "mapsUrl": "https://www.google.com/maps/place/Green+Lake+Community+Center/@47.680264,-122.330692,17z/data=!3m1!4b1!4m5!3m4!1s0x5490146b63198493:0x999c9fcb5344a2dd!8m2!3d47.6802604!4d-122.3285033",
       "distanceMiles": 8.1,
+      "driveMinutes": 27,
+      "driveMiles": 17.9,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Ends: Mar 20 | Age 18 and older | Free"
@@ -9551,6 +10579,8 @@ window.PICKLEBALL_DATA = {
       "address": "4600 38th Ave S, Seattle, WA 98118",
       "mapsUrl": "https://www.google.com/maps/place/Rainier+Community+Center/@47.5614156,-122.2863477,17z/data=!3m1!4b1!4m5!3m4!1s0x54906a0d73c69701:0x4757ef151eab522f!8m2!3d47.561412!4d-122.284159",
       "distanceMiles": 14.4,
+      "driveMinutes": 35,
+      "driveMiles": 21.2,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "No Play: Dec 19 | Ends: Dec 26 | Family Pickleball: Age 10 and older | Free"
@@ -9567,6 +10597,8 @@ window.PICKLEBALL_DATA = {
       "address": "7110 62nd Ave NE, Seattle, WA 98115",
       "mapsUrl": "https://www.google.com/maps/place/Magnuson+Community+Center/@47.6806536,-122.2636937,17z/data=!3m1!4b1!4m5!3m4!1s0x549013a0136a802d:0x7d9ee3ba488da375!8m2!3d47.68065!4d-122.261505",
       "distanceMiles": 6.2,
+      "driveMinutes": 30,
+      "driveMiles": 17.9,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Ends: Dec 26 | Ages 10 and Older | Free"
@@ -9583,6 +10615,8 @@ window.PICKLEBALL_DATA = {
       "address": "9011 196th Ave NE, Redmond, WA 98053",
       "mapsUrl": "https://www.google.com/maps/place/Perrigo+Park+Tennis+and+Pickleball+Courts/@47.6838816,-122.0827214,195m/data=!3m2!1e3!4b1!4m12!1m6!3m5!1s0x549072d7a45996f3:0xf4db5d602a15f814!2sPerrigo+Park!8m2!3d47.6828086!4d-122.0800137!3m4!1s0x549072d7b2417699:0x344aa9fa5a4828c0!8m2!3d47.6838807!4d-122.0821742",
       "distanceMiles": 8,
+      "driveMinutes": 20,
+      "driveMiles": 8.8,
       "priceTier": "Free",
       "priceDetail": "free",
       "notes": "Weather Permitting."
@@ -9599,6 +10633,8 @@ window.PICKLEBALL_DATA = {
       "address": "8703 160th Ave NE, Redmond, WA 98052",
       "mapsUrl": "https://www.google.com/maps/place/Redmond+Senior+Center+Pickleball+Courts/@47.681093,-122.1323748,195m/data=!3m2!1e3!4b1!4m12!1m6!3m5!1s0x54900d4d11b9d803:0x86e64d7d4d6ce74a!2sSenior+Center!8m2!3d47.6806225!4d-122.1311355!3m4!1s0x54900ddd79d4206f:0x6209848728b4bf53!8m2!3d47.6810921!4d-122.1318276",
       "distanceMiles": 6.6,
+      "driveMinutes": 17,
+      "driveMiles": 6.9,
       "priceTier": "$",
       "priceDetail": "",
       "notes": "$"
@@ -9615,6 +10651,8 @@ window.PICKLEBALL_DATA = {
       "address": "",
       "mapsUrl": "",
       "distanceMiles": 15.8,
+      "driveMinutes": 33,
+      "driveMiles": 22.3,
       "priceTier": "$",
       "priceDetail": "",
       "notes": "All levels | $"
@@ -9631,6 +10669,8 @@ window.PICKLEBALL_DATA = {
       "address": "7201 East Green Lake Dr N, Seattle, WA 98115",
       "mapsUrl": "https://www.google.com/maps/place/Green+Lake+Park+Tennis+and+Pickleball+Courts/@47.673424,-122.3446899,15z/data=!4m8!1m2!2m1!1sGreen+Lake+Park+Tennis+and+Pickleball+Courts!3m4!1s0x54901413301f1f67:0xa9bda52ad0c3fb5d!8m2!3d47.6815308!4d-122.3283887",
       "distanceMiles": 8,
+      "driveMinutes": 27,
+      "driveMiles": 17.8,
       "priceTier": "$",
       "priceDetail": "Reservations : $10/hr as of April 2021 | Free if not reserved.",
       "notes": "Weather Permitting. | Check Facebook for confirmation on bad weather days. | Hosted by Dave Kwok in the morning. Thank him and offer to help. | $: Please chip in a few dollars if you can to help defray the cost of balls. Donate via Venmo | See today's reservations. | Web site: https://www.greenlakepickleball.org . To get email updates, join Green Lake Pickleball . Maintenance issue? Too many leaves? Graffiti? Lights out? Cracks? Invisible lines? Report it with the Find it Fix it app. | Got a court usage issue? Call (206) 684-7250 to ask that a friendly Park Ranger come help everyone understand the court usage rules."
@@ -9647,6 +10687,8 @@ window.PICKLEBALL_DATA = {
       "address": "13035 Linden Ave N, Seattle, WA 98133",
       "mapsUrl": "https://goo.gl/maps/ra8byFeGUzxEwX74A",
       "distanceMiles": 7.2,
+      "driveMinutes": 27,
+      "driveMiles": 11.6,
       "priceTier": "$",
       "priceDetail": "Reservations : $10/hr as of April 2021 | Free if not reserved.",
       "notes": "Advanced players | Please bring a net if you have one. | Maintenance issue? Too many leaves? Graffiti? Lights out? Cracks? Invisible lines? Report it with the Find it Fix it app. | Got a court usage issue? Call (206) 684-7250 to ask that a friendly Park Ranger come help everyone understand the court usage rules."
@@ -9663,6 +10705,8 @@ window.PICKLEBALL_DATA = {
       "address": "2040 84th Ave SE, Mercer Island, WA 98040",
       "mapsUrl": "https://goo.gl/maps/mWHEAKJcTe1QigiJ9",
       "distanceMiles": 11.9,
+      "driveMinutes": 24,
+      "driveMiles": 15.2,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Weather Permitting. | Maintenance issue? Report it."
@@ -9679,6 +10723,8 @@ window.PICKLEBALL_DATA = {
       "address": "9011 196th Ave NE, Redmond, WA 98053",
       "mapsUrl": "https://www.google.com/maps/place/Perrigo+Park+Tennis+and+Pickleball+Courts/@47.6838816,-122.0827214,195m/data=!3m2!1e3!4b1!4m12!1m6!3m5!1s0x549072d7a45996f3:0xf4db5d602a15f814!2sPerrigo+Park!8m2!3d47.6828086!4d-122.0800137!3m4!1s0x549072d7b2417699:0x344aa9fa5a4828c0!8m2!3d47.6838807!4d-122.0821742",
       "distanceMiles": 8,
+      "driveMinutes": 20,
+      "driveMiles": 8.8,
       "priceTier": "Free",
       "priceDetail": "free",
       "notes": "Weather Permitting. | Intermediate"
@@ -9695,6 +10741,8 @@ window.PICKLEBALL_DATA = {
       "address": "169 Cypress Ave, Snohomish, WA 98290",
       "mapsUrl": "https://www.google.com/maps/place/Pilchuck+Park/@47.9110345,-122.0858595,17.99z/data=!4m12!1m6!3m5!1s0x549aa84d2352c1b1:0x69eada38bffe253b!2sPilchuck+Park!8m2!3d47.9110309!4d-122.0836655!3m4!1s0x549aa84d2352c1b1:0x69eada38bffe253b!8m2!3d47.9110309!4d-122.0836655",
       "distanceMiles": 11.7,
+      "driveMinutes": 28,
+      "driveMiles": 15.4,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Weather Permitting. | Intermediate"
@@ -9711,6 +10759,8 @@ window.PICKLEBALL_DATA = {
       "address": "500 8th St S, Kirkland, WA 98033",
       "mapsUrl": "https://www.google.com/maps/place/Everest+Park+Pickleball+Courts/@47.6727426,-122.1935874,17z/data=!3m1!4b1!4m5!3m4!1s0x5490134ca355f9ab:0x226c8e472307e71!8m2!3d47.672739!4d-122.1913987",
       "distanceMiles": 6.2,
+      "driveMinutes": 11,
+      "driveMiles": 5.8,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Weather Permitting. | The colder it gets, the later it starts."
@@ -9727,6 +10777,8 @@ window.PICKLEBALL_DATA = {
       "address": "445 128th Ave SE, Bellevue, WA 98005",
       "mapsUrl": "https://www.google.com/maps/place/International+School+Pickleball+Courts/@47.6075862,-122.1832169,1554m/data=!3m1!1e3!4m8!1m2!2m1!1sInternational+School+Pickleball+Courts!3m4!1s0x54906d10b836243d:0x683a9c0d0042ac8f!8m2!3d47.6040743!4d-122.172436",
       "distanceMiles": 11,
+      "driveMinutes": 18,
+      "driveMiles": 11.4,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Everyone is welcome. | Rain cancels. | Check the school's calendar to confirm play times. Search for \"International School Pickleball Courts\". Click on the entry to get start and end times."
@@ -9743,6 +10795,8 @@ window.PICKLEBALL_DATA = {
       "address": "1020 NE 82nd St., Seattle, WA 98115",
       "mapsUrl": "https://www.google.com/maps/place/Maple+Leaf+Reservoir+Park+Pickleball+Courts/@47.6909375,-122.3183357,464m/data=!3m2!1e3!4b1!4m12!1m6!3m5!1s0x0:0x7a563c97d650c526!2sMaple+Leaf+Reservoir+Park!8m2!3d47.6898896!4d-122.3151961!3m4!1s0x54901409ee97b68d:0x25717b4d2ebb5c2e!8m2!3d47.6909354!4d-122.3170293",
       "distanceMiles": 7.1,
+      "driveMinutes": 27,
+      "driveMiles": 11.6,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Weather permitting as this is an outdoor location | Maintenance issue? Too many leaves? Graffiti? Lights out? Cracks? Invisible lines? Report it with the Find it Fix it app. | Got a court usage issue? Call (206) 684-7250 to ask that a friendly Park Ranger come help everyone understand the court usage rules."
@@ -9759,6 +10813,8 @@ window.PICKLEBALL_DATA = {
       "address": "",
       "mapsUrl": "",
       "distanceMiles": null,
+      "driveMinutes": null,
+      "driveMiles": null,
       "priceTier": "Other",
       "priceDetail": "",
       "notes": "Hosted by Pax and Dorrena. Thank them! | Weather Permitting. | Check Facebook for confirmation on bad weather days. | Please bring a net if you have one."
@@ -9775,6 +10831,8 @@ window.PICKLEBALL_DATA = {
       "address": "700 NW Innis Arden Way, Seattle, WA 98177",
       "mapsUrl": "https://www.google.com/maps/place/Shoreview+Park/@47.7508168,-122.3693345,17z/data=!3m1!4b1!4m5!3m4!1s0x549010c5ccb79bf9:0xf1284cdf081c9745!8m2!3d47.7498813!4d-122.3666386",
       "distanceMiles": 7.5,
+      "driveMinutes": 29,
+      "driveMiles": 17.7,
       "priceTier": "$",
       "priceDetail": "Reservations : $9/hr as of October 2021 | Free if not reserved.",
       "notes": "Weather Permitting. | Check Facebook for confirmation on bad weather days."
@@ -9791,6 +10849,8 @@ window.PICKLEBALL_DATA = {
       "address": "6920 34th Ave SW, Seattle, WA 98126",
       "mapsUrl": "https://www.google.com/maps/place/Walt+Hundley+Playfield/@47.5400331,-122.3749627,392m/data=!3m1!1e3!4m5!3m4!1s0x5490411223fa4ef3:0x4adae52bbaaedc8f!8m2!3d47.5398031!4d-122.3729404",
       "distanceMiles": 17.2,
+      "driveMinutes": 40,
+      "driveMiles": 24.9,
       "priceTier": "$",
       "priceDetail": "Reservations : $10/hr as of April 2021 | Free if not reserved.",
       "notes": "Weather Permitting. | See today's reservations. | Maintenance issue? Too many leaves? Graffiti? Lights out? Cracks? Invisible lines? Report it with the Find it Fix it app. | Got a court usage issue? Call (206) 684-7250 to ask that a friendly Park Ranger come help everyone understand the court usage rules."
@@ -9807,6 +10867,8 @@ window.PICKLEBALL_DATA = {
       "address": "14509 SE Newport Way, Bellevue, WA 98009",
       "mapsUrl": "https://www.google.com/maps/place/South+Bellevue+Community+Center/@47.5690716,-122.1479091,17z/data=!3m1!4b1!4m5!3m4!1s0x54906eb72b2cfbcb:0xda169e08a9219b3c!8m2!3d47.5690716!4d-122.1457204",
       "distanceMiles": 13.6,
+      "driveMinutes": 22,
+      "driveMiles": 14.4,
       "priceTier": "$",
       "priceDetail": "$",
       "notes": "Family Pickleball : Family drop-in activities are an opportunity for families with children under the age of 18 to play together. At least one parent/guardian/caregiver of the same household must be participating on the court with children (under 18) at all times. No drop-offs or team practices are allowed. No adult-only play. Max: 24 participants | Ends: Dec 20 | Free"
@@ -9823,6 +10885,8 @@ window.PICKLEBALL_DATA = {
       "address": "3801 East Mercer Way, Mercer Island, WA 98040",
       "mapsUrl": "https://goo.gl/maps/LFezjEDZjuL7uty2A",
       "distanceMiles": 12.9,
+      "driveMinutes": 21,
+      "driveMiles": 13.7,
       "priceTier": "$$",
       "priceDetail": "December 2026: Members: Free Non-Members: $18/day for full access to the facility ($35 family day pass)",
       "notes": "Dec 13: Noon - 2:00 p.m. | Age 13 and older | $0 - $18"
@@ -9839,6 +10903,8 @@ window.PICKLEBALL_DATA = {
       "address": "Dedicated courts : 3030 R St SE, Auburn, Washington 98002 | Shared courts : 3030 R St SE, Auburn, Washington 98002",
       "mapsUrl": "https://goo.gl/maps/mGMRzYebA5FkVYHi7",
       "distanceMiles": 33.3,
+      "driveMinutes": 53,
+      "driveMiles": 37,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Check the Puget Sound Pickleball Club Facebook Group to confirm play times."
@@ -9855,6 +10921,8 @@ window.PICKLEBALL_DATA = {
       "address": "8825 Rainier Ave S, Seattle, WA 981188",
       "mapsUrl": "https://maps.app.goo.gl/XNXPuhmHANu4AEku6",
       "distanceMiles": 16.7,
+      "driveMinutes": 39,
+      "driveMiles": 23.7,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Ends: Dec 27 | Ages 18 and Older | Free"
@@ -9871,6 +10939,8 @@ window.PICKLEBALL_DATA = {
       "address": "13035 Linden Ave N, Seattle, WA 98133",
       "mapsUrl": "https://www.google.com/maps/place/Bitter+Lake+Community+Center/@47.7240391,-122.3508495,17z/data=!3m1!4b1!4m5!3m4!1s0x549011315b4cc967:0xb1b37a3e426e3847!8m2!3d47.7240391!4d-122.3486608",
       "distanceMiles": 7.2,
+      "driveMinutes": 27,
+      "driveMiles": 11.6,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Ends: Dec 27 | All Ages | Free"
@@ -9887,6 +10957,8 @@ window.PICKLEBALL_DATA = {
       "address": "13035 Linden Ave N, Seattle, WA 98133",
       "mapsUrl": "https://www.google.com/maps/place/Bitter+Lake+Community+Center/@47.7240391,-122.3508495,17z/data=!3m1!4b1!4m5!3m4!1s0x549011315b4cc967:0xb1b37a3e426e3847!8m2!3d47.7240391!4d-122.3486608",
       "distanceMiles": 7.2,
+      "driveMinutes": 27,
+      "driveMiles": 11.6,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Ends: Mar 28 | All Ages | Free"
@@ -9903,6 +10975,8 @@ window.PICKLEBALL_DATA = {
       "address": "9011 196th Ave NE, Redmond, WA 98053",
       "mapsUrl": "https://www.google.com/maps/place/Perrigo+Park+Tennis+and+Pickleball+Courts/@47.6838816,-122.0827214,195m/data=!3m2!1e3!4b1!4m12!1m6!3m5!1s0x549072d7a45996f3:0xf4db5d602a15f814!2sPerrigo+Park!8m2!3d47.6828086!4d-122.0800137!3m4!1s0x549072d7b2417699:0x344aa9fa5a4828c0!8m2!3d47.6838807!4d-122.0821742",
       "distanceMiles": 8,
+      "driveMinutes": 20,
+      "driveMiles": 8.8,
       "priceTier": "Free",
       "priceDetail": "free",
       "notes": "Weather Permitting"
@@ -9919,6 +10993,8 @@ window.PICKLEBALL_DATA = {
       "address": "",
       "mapsUrl": "",
       "distanceMiles": 15.8,
+      "driveMinutes": 33,
+      "driveMiles": 22.3,
       "priceTier": "$",
       "priceDetail": "",
       "notes": "All levels | $"

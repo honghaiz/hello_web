@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-25",
+  "lastUpdated": "2026-12-27",
   "sourceUrl": "https://www.timeforpickleball.com/Calendar.html",
   "originZip": "98011",
   "days": [
@@ -25,6 +25,8 @@
       "address": "14509 SE Newport Way, Bellevue, WA 98009",
       "mapsUrl": "https://www.google.com/maps/place/South+Bellevue+Community+Center/@47.5690716,-122.1479091,17z/data=!3m1!4b1!4m5!3m4!1s0x54906eb72b2cfbcb:0xda169e08a9219b3c!8m2!3d47.5690716!4d-122.1457204",
       "distanceMiles": 13.6,
+      "driveMinutes": 22,
+      "driveMiles": 14.4,
       "priceTier": "$",
       "priceDetail": "$",
       "notes": "Max: 24 participants | Ends: Dec 20 | $"
@@ -41,6 +43,8 @@
       "address": "876 S 333rd St, Federal Way, WA 98003",
       "mapsUrl": "https://www.google.com/maps/place/Federal+Way+Community+Center/@47.3246455,-122.232415,10.22z/data=!4m5!3m4!1s0x549057a1665af2ef:0x7dc0502109815c18!8m2!3d47.305591!4d-122.32274",
       "distanceMiles": 32,
+      "driveMinutes": 51,
+      "driveMiles": 36.1,
       "priceTier": "$",
       "priceDetail": "$",
       "notes": "Seniors | Recommended for advanced players | $: Free for members. $3 pickleball drop-in fee available for non-members"
@@ -57,6 +61,8 @@
       "address": "14500 SE Newport Way, Bellevue, WA 98006",
       "mapsUrl": "https://goo.gl/maps/5kTdKgM2vCzHHBMs5",
       "distanceMiles": 13.6,
+      "driveMinutes": 22,
+      "driveMiles": 14.4,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Weather Permitting."
@@ -73,6 +79,8 @@
       "address": "7201 East Green Lake Dr N, Seattle, WA 98115",
       "mapsUrl": "https://www.google.com/maps/place/Green+Lake+Park+Tennis+and+Pickleball+Courts/@47.673424,-122.3446899,15z/data=!4m8!1m2!2m1!1sGreen+Lake+Park+Tennis+and+Pickleball+Courts!3m4!1s0x54901413301f1f67:0xa9bda52ad0c3fb5d!8m2!3d47.6815308!4d-122.3283887",
       "distanceMiles": 8,
+      "driveMinutes": 27,
+      "driveMiles": 17.8,
       "priceTier": "$",
       "priceDetail": "Reservations : $10/hr as of April 2021 | Free if not reserved.",
       "notes": "Weather Permitting. | See today's reservations. | Maintenance issue? Too many leaves? Graffiti? Lights out? Cracks? Invisible lines? Report it with the Find it Fix it app. | Got a court usage issue? Call (206) 684-7250 to ask that a friendly Park Ranger come help everyone understand the court usage rules."
@@ -89,6 +97,8 @@
       "address": "2040 84th Ave SE, Mercer Island, WA 98040",
       "mapsUrl": "https://goo.gl/maps/mWHEAKJcTe1QigiJ9",
       "distanceMiles": 11.9,
+      "driveMinutes": 24,
+      "driveMiles": 15.2,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Weather Permitting. | Maintenance issue? Report it."
@@ -105,6 +115,8 @@
       "address": "9011 196th Ave NE, Redmond, WA 98053",
       "mapsUrl": "https://www.google.com/maps/place/Perrigo+Park+Tennis+and+Pickleball+Courts/@47.6838816,-122.0827214,195m/data=!3m2!1e3!4b1!4m12!1m6!3m5!1s0x549072d7a45996f3:0xf4db5d602a15f814!2sPerrigo+Park!8m2!3d47.6828086!4d-122.0800137!3m4!1s0x549072d7b2417699:0x344aa9fa5a4828c0!8m2!3d47.6838807!4d-122.0821742",
       "distanceMiles": 8,
+      "driveMinutes": 20,
+      "driveMiles": 8.8,
       "priceTier": "Free",
       "priceDetail": "free",
       "notes": "Weather Permitting. | Intermediate"
@@ -121,6 +133,8 @@
       "address": "169 Cypress Ave, Snohomish, WA 98290",
       "mapsUrl": "https://www.google.com/maps/place/Pilchuck+Park/@47.9110345,-122.0858595,17.99z/data=!4m12!1m6!3m5!1s0x549aa84d2352c1b1:0x69eada38bffe253b!2sPilchuck+Park!8m2!3d47.9110309!4d-122.0836655!3m4!1s0x549aa84d2352c1b1:0x69eada38bffe253b!8m2!3d47.9110309!4d-122.0836655",
       "distanceMiles": 11.7,
+      "driveMinutes": 28,
+      "driveMiles": 15.4,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Weather Permitting. | Intermediate"
@@ -137,6 +151,8 @@
       "address": "675 S 156th St, Burien, WA 98148",
       "mapsUrl": "https://goo.gl/maps/5hcHodeQobivXfXK7",
       "distanceMiles": 21.4,
+      "driveMinutes": 36,
+      "driveMiles": 26.6,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Weather permitting | Might start late on cold days. | Might start early on hot days."
@@ -153,6 +169,8 @@
       "address": "4501 Delridge Way SW, Seattle, WA 98106",
       "mapsUrl": "https://www.google.com/maps/place/Delridge+Community+Center/@47.5632916,-122.3665837,17z/data=!3m1!4b1!4m5!3m4!1s0x549040528a494abb:0x162ba5bf593594cb!8m2!3d47.563288!4d-122.364395",
       "distanceMiles": 15.6,
+      "driveMinutes": 34,
+      "driveMiles": 22.6,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "No Play: Jan 18, Feb 15 | Ends: Mar 22 | Age 18 and older | Free"
@@ -169,6 +187,8 @@
       "address": "4501 Delridge Way SW, Seattle, WA 98106",
       "mapsUrl": "https://www.google.com/maps/place/Delridge+Community+Center/@47.5632916,-122.3665837,17z/data=!3m1!4b1!4m5!3m4!1s0x549040528a494abb:0x162ba5bf593594cb!8m2!3d47.563288!4d-122.364395",
       "distanceMiles": 15.6,
+      "driveMinutes": 34,
+      "driveMiles": 22.6,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Ends: Dec 14 | Age 18 and older | Free"
@@ -185,6 +205,8 @@
       "address": "500 8th St S, Kirkland, WA 98033",
       "mapsUrl": "https://www.google.com/maps/place/Everest+Park+Pickleball+Courts/@47.6727426,-122.1935874,17z/data=!3m1!4b1!4m5!3m4!1s0x5490134ca355f9ab:0x226c8e472307e71!8m2!3d47.672739!4d-122.1913987",
       "distanceMiles": 6.2,
+      "driveMinutes": 11,
+      "driveMiles": 5.8,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Weather Permitting. | The colder it gets, the later it starts."
@@ -201,6 +223,8 @@
       "address": "525 Fourth Ave N Kent, WA 98032",
       "mapsUrl": "https://www.google.com/maps/place/Kent+Commons/@47.3855673,-122.2401051,17z/data=!3m1!4b1!4m5!3m4!1s0x54905bfec0e04b6d:0xb758707f8c9d2026!8m2!3d47.3855673!4d-122.2379164",
       "distanceMiles": 26.1,
+      "driveMinutes": 38,
+      "driveMiles": 27.2,
       "priceTier": "$",
       "priceDetail": "$",
       "notes": "50 yrs. and older | $"
@@ -217,6 +241,8 @@
       "address": "",
       "mapsUrl": "",
       "distanceMiles": null,
+      "driveMinutes": null,
+      "driveMiles": null,
       "priceTier": "Other",
       "priceDetail": "",
       "notes": "Weather Permitting. | Hosted by Pax and Dorrena. Thank them! | All levels welcome"
@@ -233,6 +259,8 @@
       "address": "8319 8th Ave S, Seattle, WA 98108",
       "mapsUrl": "https://www.google.com/maps/place/South+Park+Community+Center/@47.5284016,-122.3262137,17z/data=!3m1!4b1!4m5!3m4!1s0x54904229db949045:0x63992206588f67db!8m2!3d47.528398!4d-122.324025",
       "distanceMiles": 17.1,
+      "driveMinutes": 38,
+      "driveMiles": 24.1,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Ends: Dec 14 | Ages 18 and Older | Free"
@@ -249,6 +277,8 @@
       "address": "8319 8th Ave S, Seattle, WA 98108",
       "mapsUrl": "https://www.google.com/maps/place/South+Park+Community+Center/@47.5284016,-122.3262137,17z/data=!3m1!4b1!4m5!3m4!1s0x54904229db949045:0x63992206588f67db!8m2!3d47.528398!4d-122.324025",
       "distanceMiles": 17.1,
+      "driveMinutes": 38,
+      "driveMiles": 24.1,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "No Play: Jan 18, Feb 15 | Ends: Mar 29 | Age 18 and older | Free"
@@ -265,6 +295,8 @@
       "address": "12424 42nd Ave S, Tukwila, WA 98168",
       "mapsUrl": "https://maps.app.goo.gl/1L4zGad6X1EyRJLt8",
       "distanceMiles": 19.1,
+      "driveMinutes": 36,
+      "driveMiles": 22.9,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Weather Permitting."
@@ -281,6 +313,8 @@
       "address": "10510 5th Ave NE, Seattle, WA 98125",
       "mapsUrl": "https://www.google.com/maps/place/Northgate+Community+Center/@47.7053645,-122.3245142,17z/data=!3m1!4b1!4m5!3m4!1s0x54901156198fab35:0xf58d77403c9b8d05!8m2!3d47.7053645!4d-122.3223255",
       "distanceMiles": 6.7,
+      "driveMinutes": 27,
+      "driveMiles": 11.1,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Ends: Dec 28 | Age 18 and older | Free"
@@ -297,6 +331,8 @@
       "address": "10510 5th Ave NE, Seattle, WA 98125",
       "mapsUrl": "https://www.google.com/maps/place/Northgate+Community+Center/@47.7053645,-122.3245142,17z/data=!3m1!4b1!4m5!3m4!1s0x54901156198fab35:0xf58d77403c9b8d05!8m2!3d47.7053645!4d-122.3223255",
       "distanceMiles": 6.7,
+      "driveMinutes": 27,
+      "driveMiles": 11.1,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "No Play: Jan 18, Feb 15 | Ends: Mar 29 | Age 18 and older | Free"
@@ -313,6 +349,8 @@
       "address": "700 NW Innis Arden Way, Seattle, WA 98177",
       "mapsUrl": "https://www.google.com/maps/place/Shoreview+Park/@47.7508168,-122.3693345,17z/data=!3m1!4b1!4m5!3m4!1s0x549010c5ccb79bf9:0xf1284cdf081c9745!8m2!3d47.7498813!4d-122.3666386",
       "distanceMiles": 7.5,
+      "driveMinutes": 29,
+      "driveMiles": 17.7,
       "priceTier": "$",
       "priceDetail": "Reservations : $9/hr as of October 2021 | Free if not reserved.",
       "notes": "Might start late (11:00 am) and end early on cold days. | Might start early (8:00 am) and pause from noon to 4:00 pm on hot days. | Weather Permitting. | Check Facebook for confirmation on bad weather days."
@@ -329,6 +367,8 @@
       "address": "2820 S Myrtle St, Seattle, WA 98108",
       "mapsUrl": "https://www.google.com/maps/place/Van+Asselt+Community+Center/@47.5392956,-122.2977267,17z/data=!3m1!4b1!4m5!3m4!1s0x549041f7f449e297:0x57ec0de58c6c3b7a!8m2!3d47.539292!4d-122.295538",
       "distanceMiles": 16,
+      "driveMinutes": 34,
+      "driveMiles": 23,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Ends: Dec 28 | Senior: 50 and older | Free"
@@ -345,6 +385,8 @@
       "address": "2820 S Myrtle St, Seattle, WA 98108",
       "mapsUrl": "https://www.google.com/maps/place/Van+Asselt+Community+Center/@47.5392956,-122.2977267,17z/data=!3m1!4b1!4m5!3m4!1s0x549041f7f449e297:0x57ec0de58c6c3b7a!8m2!3d47.539292!4d-122.295538",
       "distanceMiles": 16,
+      "driveMinutes": 34,
+      "driveMiles": 23,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "No Play: Jan 18, Feb 15 | Ends: Mar 29 | Senior: 50 and older | Free"
@@ -361,6 +403,8 @@
       "address": "4501 Delridge Way SW, Seattle, WA 98106",
       "mapsUrl": "https://www.google.com/maps/place/Delridge+Playfield+Tennis+and+Pickleball+Courts/@47.5632819,-122.3671771,739m/data=!3m2!1e3!4b1!4m5!3m4!1s0x5490405244965f27:0xc4d45acf64d23665!8m2!3d47.5632819!4d-122.3649884",
       "distanceMiles": 15.6,
+      "driveMinutes": 34,
+      "driveMiles": 22.7,
       "priceTier": "$",
       "priceDetail": "Reservations : $10/hr as of April 2021 | Free if not reserved.",
       "notes": "Weather Permitting. | See today's reservations. | Maintenance issue? Too many leaves? Graffiti? Lights out? Cracks? Invisible lines? Report it with the Find it Fix it app. | Got a court usage issue? Call (206) 684-7250 to ask that a friendly Park Ranger come help everyone understand the court usage rules."
@@ -377,6 +421,8 @@
       "address": "3801 Beacon Ave S, Seattle, WA 98108",
       "mapsUrl": "https://www.google.com/maps/place/Jefferson+Community+Center/@47.5697556,-122.3104747,17z/data=!3m1!4b1!4m5!3m4!1s0x54906a7865f01e59:0x804359f1f853c8d9!8m2!3d47.569752!4d-122.308286",
       "distanceMiles": 14.1,
+      "driveMinutes": 31,
+      "driveMiles": 20.8,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Ends: Dec 14 | Age 18 and older | Free"
@@ -393,6 +439,8 @@
       "address": "3801 Beacon Ave S, Seattle, WA 98108",
       "mapsUrl": "https://www.google.com/maps/place/Jefferson+Community+Center/@47.5697556,-122.3104747,17z/data=!3m1!4b1!4m5!3m4!1s0x54906a7865f01e59:0x804359f1f853c8d9!8m2!3d47.569752!4d-122.308286",
       "distanceMiles": 14.1,
+      "driveMinutes": 31,
+      "driveMiles": 20.8,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "No Play: Jan 18, Feb 15 | Ends: Mar 29 | Age 18 and older | Free"
@@ -409,6 +457,8 @@
       "address": "2550 34th Ave W, Seattle, WA 98199",
       "mapsUrl": "https://www.google.com/maps/place/Magnolia+Community+Center/@47.642262,-122.4012517,17z/data=!3m1!4b1!4m5!3m4!1s0x54901586c2262257:0xb9ad11d9264e938!8m2!3d47.642262!4d-122.399063",
       "distanceMiles": 12.2,
+      "driveMinutes": 36,
+      "driveMiles": 20.3,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Ends: Dec 28 | 18 and older | Free"
@@ -425,6 +475,8 @@
       "address": "2550 34th Ave W, Seattle, WA 98199",
       "mapsUrl": "https://www.google.com/maps/place/Magnolia+Community+Center/@47.642262,-122.4012517,17z/data=!3m1!4b1!4m5!3m4!1s0x54901586c2262257:0xb9ad11d9264e938!8m2!3d47.642262!4d-122.399063",
       "distanceMiles": 12.2,
+      "driveMinutes": 36,
+      "driveMiles": 20.3,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "No Play: Jan 18, Feb 15 | Ends: Mar 29 | Age 18 and older | Free"
@@ -441,6 +493,8 @@
       "address": "330 19th Ave E, Seattle, WA 98112",
       "mapsUrl": "https://www.google.com/maps/place/Miller+Community+Center/@47.621638,-122.3093024,17z/data=!3m1!4b1!4m5!3m4!1s0x54906ad5296f9a01:0x20920e6f1c188516!8m2!3d47.6216344!4d-122.3071137",
       "distanceMiles": 10.8,
+      "driveMinutes": 26,
+      "driveMiles": 16.1,
       "priceTier": "Free",
       "priceDetail": "",
       "notes": "Ends: Dec 28 | Age 18 and older | Free"
@@ -457,6 +511,8 @@
       "address": "330 19th Ave E, Seattle, WA 98112",
       "mapsUrl": "https://www.google.com/maps/place/Miller+Community+Center/@47.621638,-122.3093024,17z/data=!3m1!4b1!4m5!3m4!1s0x54906ad5296f9a01:0x20920e6f1c188516!8m2!3d47.6216344!4d-122.3071137",
       "distanceMiles": 10.8,
+      "driveMinutes": 26,
+      "driveMiles": 16.1,
       "priceTier": "Free",
       "priceDetail": "",
       "notes": "No Play: Jan 18, Feb 15 | Ends: Mar 29 | Age 18 and older | Free"
@@ -473,6 +529,8 @@
       "address": "330 19th Ave E, Seattle, WA 98112",
       "mapsUrl": "https://www.google.com/maps/place/Miller+Park+Tennis+and+Pickleball+Courts/@47.6207665,-122.3079123,18z/data=!3m1!4b1!4m12!1m6!3m5!1s0x54906ad5296f9a01:0x20920e6f1c188516!2sMiller+Community+Center!8m2!3d47.6216344!4d-122.3071137!3m4!1s0x54906ad4df5d0a63:0xa0347b9cf0751325!8m2!3d47.620765!4d-122.3069814",
       "distanceMiles": 10.8,
+      "driveMinutes": 26,
+      "driveMiles": 16.1,
       "priceTier": "$",
       "priceDetail": "Reservations : $10/hr as of April 2021 | Free if not reserved.",
       "notes": "Weather Permitting. | 4 courts | Sponsored by Lifelong Recreation . Lifelong ambassadors will be present from April to October. Please abide by their rules. | Maintenance issue? Too many leaves? Graffiti? Lights out? Cracks? Invisible lines? Report it with the Find it Fix it app. | Got a court usage issue? Call (206) 684-7250 to ask that a friendly Park Ranger come help everyone understand the court usage rules."
@@ -489,6 +547,8 @@
       "address": "1590 NW 90th St., Seattle, WA 98117",
       "mapsUrl": "https://www.google.com/maps/place/Soundview+Playfield+Tennis+and+Pickleball+Courts/@47.695894,-122.3827764,737m/data=!3m2!1e3!4b1!4m5!3m4!1s0x549016853f259d61:0xd664d73916a7ef89!8m2!3d47.695894!4d-122.3805877",
       "distanceMiles": 9.3,
+      "driveMinutes": 35,
+      "driveMiles": 14.5,
       "priceTier": "$",
       "priceDetail": "Reservations : $10/hr as of April 2021 | Free if not reserved.",
       "notes": "Weather Permitting. | See today's reservations. | Maintenance issue? Too many leaves? Graffiti? Lights out? Cracks? Invisible lines? Report it with the Find it Fix it app. | Got a court usage issue? Call (206) 684-7250 to ask that a friendly Park Ranger come help everyone understand the court usage rules."
@@ -505,6 +565,8 @@
       "address": "6920 34th Ave SW, Seattle, WA 98126",
       "mapsUrl": "https://www.google.com/maps/place/Walt+Hundley+Playfield/@47.5400331,-122.3749627,392m/data=!3m1!1e3!4m5!3m4!1s0x5490411223fa4ef3:0x4adae52bbaaedc8f!8m2!3d47.5398031!4d-122.3729404",
       "distanceMiles": 17.2,
+      "driveMinutes": 40,
+      "driveMiles": 24.9,
       "priceTier": "$",
       "priceDetail": "Reservations : $10/hr as of April 2021 | Free if not reserved.",
       "notes": "Weather Permitting. | Sponsored by Lifelong Recreation . Lifelong ambassadors will be present from April to October. Please abide by their rules. | Maintenance issue? Too many leaves? Graffiti? Lights out? Cracks? Invisible lines? Report it with the Find it Fix it app. | Got a court usage issue? Call (206) 684-7250 to ask that a friendly Park Ranger come help everyone understand the court usage rules."
@@ -521,6 +583,8 @@
       "address": "1901 1st Ave W, Seattle, WA 98119",
       "mapsUrl": "https://www.google.com/maps/place/Queen+Anne+Community+Center/@47.636259,-122.361171,17z/data=!4m5!3m4!1s0x5490156d29f81ded:0xe5e553e662ccc0e7!8m2!3d47.636259!4d-122.3589823",
       "distanceMiles": 11.3,
+      "driveMinutes": 31,
+      "driveMiles": 18.5,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Ends: Dec 21 | Four courts | All Ages | Free"
@@ -537,6 +601,8 @@
       "address": "1901 1st Ave W, Seattle, WA 98119",
       "mapsUrl": "https://www.google.com/maps/place/Queen+Anne+Community+Center/@47.636259,-122.361171,17z/data=!4m5!3m4!1s0x5490156d29f81ded:0xe5e553e662ccc0e7!8m2!3d47.636259!4d-122.3589823",
       "distanceMiles": 11.3,
+      "driveMinutes": 31,
+      "driveMiles": 18.5,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "No Play: Jan 18, Feb 15 | Ends: Mar 29 | All Ages | Free"
@@ -553,6 +619,8 @@
       "address": "876 S 333rd St, Federal Way, WA 98003",
       "mapsUrl": "https://www.google.com/maps/place/Federal+Way+Community+Center/@47.3246455,-122.232415,10.22z/data=!4m5!3m4!1s0x549057a1665af2ef:0x7dc0502109815c18!8m2!3d47.305591!4d-122.32274",
       "distanceMiles": 32,
+      "driveMinutes": 51,
+      "driveMiles": 36.1,
       "priceTier": "$",
       "priceDetail": "$",
       "notes": "No Play: Dec 21, Dec 28, Jan 18, Feb 15, Apr 5, May 31, Jun 21, Jun 28, Jul 5, Jul 12, Jul 19, Jul 26 | Seniors | Recommended for beginners | $: Free for members. $3 pickleball drop-in fee available for non-members"
@@ -569,6 +637,8 @@
       "address": "301 Rainier Blvd. S., Issaquah, WA 98027",
       "mapsUrl": "https://www.google.com/maps/place/Issaquah+Community+Center/@47.5273144,-122.0364896,17z/data=!4m5!3m4!1s0x5490657f9ca03551:0xe915aab8f37cbcc3!8m2!3d47.5273108!4d-122.0342956",
       "distanceMiles": 18.1,
+      "driveMinutes": 30,
+      "driveMiles": 20.2,
       "priceTier": "$",
       "priceDetail": "$",
       "notes": "No Play: Jan 18, Feb 15, May 31 | Ages 11 and Older | 7 courts | $"
@@ -585,6 +655,8 @@
       "address": "330 19th Ave E, Seattle, WA 98112",
       "mapsUrl": "https://www.google.com/maps/place/Miller+Park+Tennis+and+Pickleball+Courts/@47.6207665,-122.3079123,18z/data=!3m1!4b1!4m12!1m6!3m5!1s0x54906ad5296f9a01:0x20920e6f1c188516!2sMiller+Community+Center!8m2!3d47.6216344!4d-122.3071137!3m4!1s0x54906ad4df5d0a63:0xa0347b9cf0751325!8m2!3d47.620765!4d-122.3069814",
       "distanceMiles": 10.8,
+      "driveMinutes": 26,
+      "driveMiles": 16.1,
       "priceTier": "$",
       "priceDetail": "Reservations : $10/hr as of April 2021 | Free if not reserved.",
       "notes": "Weather Permitting. | Up to 4 courts depending on reservations See today's reservations. | Maintenance issue? Too many leaves? Graffiti? Lights out? Cracks? Invisible lines? Report it with the Find it Fix it app. | Got a court usage issue? Call (206) 684-7250 to ask that a friendly Park Ranger come help everyone understand the court usage rules."
@@ -601,6 +673,8 @@
       "address": "2820 S Myrtle St, Seattle, WA 98108",
       "mapsUrl": "https://www.google.com/maps/place/Van+Asselt+Community+Center/@47.5392956,-122.2977267,17z/data=!3m1!4b1!4m5!3m4!1s0x549041f7f449e297:0x57ec0de58c6c3b7a!8m2!3d47.539292!4d-122.295538",
       "distanceMiles": 16,
+      "driveMinutes": 34,
+      "driveMiles": 23,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Ends: Dec 28 | Senior: 50 and older | Not enough space behind some of the baselines | Free"
@@ -617,6 +691,8 @@
       "address": "2820 S Myrtle St, Seattle, WA 98108",
       "mapsUrl": "https://www.google.com/maps/place/Van+Asselt+Community+Center/@47.5392956,-122.2977267,17z/data=!3m1!4b1!4m5!3m4!1s0x549041f7f449e297:0x57ec0de58c6c3b7a!8m2!3d47.539292!4d-122.295538",
       "distanceMiles": 16,
+      "driveMinutes": 34,
+      "driveMiles": 23,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "No Play: Jan 18, Feb 15 | Ends: Mar 29 | Senior: 50 and older | Free"
@@ -633,6 +709,8 @@
       "address": "1715 SE Maple Valley Hwy, Renton, WA 98057-3900",
       "mapsUrl": "https://goo.gl/maps/YjrAWrr4Vg3kMUM3A",
       "distanceMiles": 19.4,
+      "driveMinutes": 28,
+      "driveMiles": 19.6,
       "priceTier": "$",
       "priceDetail": "$: As of January 2022, $5 for 1.5h",
       "notes": "No Play: Jan 18 | Ends: Apr 26 | Reservation recommended online or call (425) 430-6700. | $"
@@ -649,6 +727,8 @@
       "address": "3801 East Mercer Way, Mercer Island, WA 98040",
       "mapsUrl": "https://goo.gl/maps/LFezjEDZjuL7uty2A",
       "distanceMiles": 12.9,
+      "driveMinutes": 21,
+      "driveMiles": 13.7,
       "priceTier": "$$",
       "priceDetail": "December 2026: Members: Free Non-Members: $18/day for full access to the facility ($35 family day pass)",
       "notes": "Age 13 and older | $0 - $18"
@@ -665,6 +745,8 @@
       "address": "8236 SE 24th St., Mercer Island, WA 98040",
       "mapsUrl": "https://www.google.com/maps/place/Mercer+Island+Community+%26+Event+Center/@47.5901159,-122.2296021,17z/data=!3m1!4b1!4m5!3m4!1s0x54906bbda7d0161f:0x67df2451e251d6a2!8m2!3d47.5901159!4d-122.2274134",
       "distanceMiles": 11.9,
+      "driveMinutes": 22,
+      "driveMiles": 15,
       "priceTier": "$",
       "priceDetail": "$ ($5 Mercer Island residents, $8 non-residents, as of December 2026)",
       "notes": "Ends: Dec 19 | Closed: Dec 21 - Jan 3 | Age 11 and older | PLEASE READ the House Rules . | $"
@@ -681,6 +763,8 @@
       "address": "13735 24th Ave S, SeaTac, WA 98168",
       "mapsUrl": "https://www.google.com/maps/place/SeaTac+Community+Center/@47.4804144,-122.3060965,17z/data=!3m1!4b1!4m5!3m4!1s0x54904311ff8466d3:0x595e56225b136c9d!8m2!3d47.4804144!4d-122.3039078",
       "distanceMiles": 20,
+      "driveMinutes": 37,
+      "driveMiles": 27.2,
       "priceTier": "$",
       "priceDetail": "$",
       "notes": "$ | Schedule subject to change without notice. Call ahead to check: (206) 973-4680"
@@ -697,6 +781,8 @@
       "address": "8703 160th Ave NE, Redmond, WA 98052",
       "mapsUrl": "https://www.google.com/maps/place/Redmond+Senior+Center+Pickleball+Courts/@47.681093,-122.1323748,195m/data=!3m2!1e3!4b1!4m12!1m6!3m5!1s0x54900d4d11b9d803:0x86e64d7d4d6ce74a!2sSenior+Center!8m2!3d47.6806225!4d-122.1311355!3m4!1s0x54900ddd79d4206f:0x6209848728b4bf53!8m2!3d47.6810921!4d-122.1318276",
       "distanceMiles": 6.6,
+      "driveMinutes": 17,
+      "driveMiles": 6.9,
       "priceTier": "$",
       "priceDetail": "",
       "notes": "One court only until 2:00 p.m. | $"
@@ -713,6 +799,8 @@
       "address": "10201 E Riverside Dr, Bothell, WA 98011",
       "mapsUrl": "https://www.google.com/maps/place/Northshore+Senior+Center/@47.7560275,-122.204825,17z/data=!4m5!3m4!1s0x54900e6cf762988f:0x643f8505f8a0f22f!8m2!3d47.7560275!4d-122.2026363",
       "distanceMiles": 0.5,
+      "driveMinutes": 7,
+      "driveMiles": 2.7,
       "priceTier": "$",
       "priceDetail": "$",
       "notes": "Seniors | All Skill Levels | $"
@@ -729,6 +817,8 @@
       "address": "7201 East Green Lake Dr N, Seattle, WA 98115",
       "mapsUrl": "https://www.google.com/maps/place/Green+Lake+Park+Tennis+and+Pickleball+Courts/@47.673424,-122.3446899,15z/data=!4m8!1m2!2m1!1sGreen+Lake+Park+Tennis+and+Pickleball+Courts!3m4!1s0x54901413301f1f67:0xa9bda52ad0c3fb5d!8m2!3d47.6815308!4d-122.3283887",
       "distanceMiles": 8,
+      "driveMinutes": 27,
+      "driveMiles": 17.8,
       "priceTier": "$",
       "priceDetail": "Reservations : $10/hr as of April 2021 | Free if not reserved.",
       "notes": "Weather Permitting. | To play past sunset, go to Bitter Lake instead. | Hosted by Peter. Thank him! | Please chip in a few dollars if you can to help defray the cost of balls. Donate via Venmo. | See today's reservations. | Web site: https://www.greenlakepickleball.org . To get email updates, join Green Lake Pickleball . Maintenance issue? Too many leaves? Graffiti? Lights out? Cracks? Invisible lines? Report it with the Find it Fix it app. | Got a court usage issue? Call (206) 684-7250 to ask that a friendly Park Ranger come help everyone understand the court usage rules."
@@ -745,6 +835,8 @@
       "address": "4063 148th Avenue NE, Bellevue, WA 98007",
       "mapsUrl": "https://www.google.com/maps/place/North+Bellevue+Community+Center/@47.650069,-122.153854,14.22z/data=!4m5!3m4!1s0x54906d6b12221735:0xd7bddc04aa296d4!8m2!3d47.647411!4d-122.1451324",
       "distanceMiles": 8.4,
+      "driveMinutes": 17,
+      "driveMiles": 9.5,
       "priceTier": "$",
       "priceDetail": "$",
       "notes": "Ages 18 and older | 18-player limit | $4 residents, $5 non-residents."
@@ -761,6 +853,8 @@
       "address": "6920 34th Ave SW, Seattle, WA 98126",
       "mapsUrl": "https://www.google.com/maps/place/Walt+Hundley+Playfield/@47.5400331,-122.3749627,392m/data=!3m1!1e3!4m5!3m4!1s0x5490411223fa4ef3:0x4adae52bbaaedc8f!8m2!3d47.5398031!4d-122.3729404",
       "distanceMiles": 17.2,
+      "driveMinutes": 40,
+      "driveMiles": 24.9,
       "priceTier": "$",
       "priceDetail": "Reservations : $10/hr as of April 2021 | Free if not reserved.",
       "notes": "Weather Permitting. | Free | See today's reservations. | Maintenance issue? Too many leaves? Graffiti? Lights out? Cracks? Invisible lines? Report it with the Find it Fix it app. | Got a court usage issue? Call (206) 684-7250 to ask that a friendly Park Ranger come help everyone understand the court usage rules."
@@ -777,6 +871,8 @@
       "address": "1902 13th Ave. S, Seattle, WA 98144",
       "mapsUrl": "https://www.google.com/maps/place/Beacon+Hill+Playfield+Pickleball+and+Tennis+Courts/@47.586749,-122.3166946,18z/data=!3m1!4b1!4m5!3m4!1s0x54906b8eada2e5f3:0x2e728109ac595091!8m2!3d47.5867472!4d-122.3156314",
       "distanceMiles": 13.2,
+      "driveMinutes": 31,
+      "driveMiles": 20,
       "priceTier": "Free",
       "priceDetail": "",
       "notes": "Weather permitting | Free | See today's reservations. | Maintenance issue? Too many leaves? Graffiti? Lights out? Cracks? Invisible lines? Report it with the Find it Fix it app. | Got a court usage issue? Call (206) 684-7250 to ask that a friendly Park Ranger come help everyone understand the court usage rules."
@@ -793,6 +889,8 @@
       "address": "330 19th Ave E, Seattle, WA 98112",
       "mapsUrl": "https://www.google.com/maps/place/Miller+Community+Center/@47.621638,-122.3093024,17z/data=!3m1!4b1!4m5!3m4!1s0x54906ad5296f9a01:0x20920e6f1c188516!8m2!3d47.6216344!4d-122.3071137",
       "distanceMiles": 10.8,
+      "driveMinutes": 26,
+      "driveMiles": 16.1,
       "priceTier": "Free",
       "priceDetail": "",
       "notes": "Ends: Dec 14 | Drop-in Teen Pickleball Academy: Age at least 11 yrs but less than 16 yrs | Free"
@@ -809,6 +907,8 @@
       "address": "",
       "mapsUrl": "",
       "distanceMiles": null,
+      "driveMinutes": null,
+      "driveMiles": null,
       "priceTier": "Other",
       "priceDetail": "",
       "notes": "Weather Permitting. | All levels welcome | Bring a pickleball net if you have one."
@@ -825,6 +925,8 @@
       "address": "445 128th Ave SE, Bellevue, WA 98005",
       "mapsUrl": "https://www.google.com/maps/place/International+School+Pickleball+Courts/@47.6075862,-122.1832169,1554m/data=!3m1!1e3!4m8!1m2!2m1!1sInternational+School+Pickleball+Courts!3m4!1s0x54906d10b836243d:0x683a9c0d0042ac8f!8m2!3d47.6040743!4d-122.172436",
       "distanceMiles": 11,
+      "driveMinutes": 18,
+      "driveMiles": 11.4,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Everyone is welcome. | Rain cancels. | Check the school's calendar to confirm play times. Search for \"International School Pickleball Courts\". Click on the entry to get start and end times."
@@ -841,6 +943,8 @@
       "address": "9011 196th Ave NE, Redmond, WA 98053",
       "mapsUrl": "https://www.google.com/maps/place/Perrigo+Park+Tennis+and+Pickleball+Courts/@47.6838816,-122.0827214,195m/data=!3m2!1e3!4b1!4m12!1m6!3m5!1s0x549072d7a45996f3:0xf4db5d602a15f814!2sPerrigo+Park!8m2!3d47.6828086!4d-122.0800137!3m4!1s0x549072d7b2417699:0x344aa9fa5a4828c0!8m2!3d47.6838807!4d-122.0821742",
       "distanceMiles": 8,
+      "driveMinutes": 20,
+      "driveMiles": 8.8,
       "priceTier": "Free",
       "priceDetail": "free",
       "notes": "Weather Permitting."
@@ -857,6 +961,8 @@
       "address": "330 19th Ave E, Seattle, WA 98112",
       "mapsUrl": "https://www.google.com/maps/place/Miller+Park+Tennis+and+Pickleball+Courts/@47.6207665,-122.3079123,18z/data=!3m1!4b1!4m12!1m6!3m5!1s0x54906ad5296f9a01:0x20920e6f1c188516!2sMiller+Community+Center!8m2!3d47.6216344!4d-122.3071137!3m4!1s0x54906ad4df5d0a63:0xa0347b9cf0751325!8m2!3d47.620765!4d-122.3069814",
       "distanceMiles": 10.8,
+      "driveMinutes": 26,
+      "driveMiles": 16.1,
       "priceTier": "$",
       "priceDetail": "Reservations : $10/hr as of April 2021 | Free if not reserved.",
       "notes": "Weather Permitting. | See today's reservations. | Maintenance issue? Too many leaves? Graffiti? Lights out? Cracks? Invisible lines? Report it with the Find it Fix it app. | Got a court usage issue? Call (206) 684-7250 to ask that a friendly Park Ranger come help everyone understand the court usage rules."
@@ -873,6 +979,8 @@
       "address": "719 8th Ave S, Seattle, WA 98104",
       "mapsUrl": "https://www.google.com/maps/place/International+District%2FChinatown+Community+Center/@47.5960666,-122.3250387,17z/data=!3m1!4b1!4m5!3m4!1s0x54906abd9dc93557:0x904357d1beda8067!8m2!3d47.596063!4d-122.32285",
       "distanceMiles": 12.7,
+      "driveMinutes": 27,
+      "driveMiles": 18.5,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "No Play: Jan 18, Feb 15 | Ends: Mar 29 | Age 18 and older | Free"
@@ -889,6 +997,8 @@
       "address": "719 8th Ave S, Seattle, WA 98104",
       "mapsUrl": "https://www.google.com/maps/place/International+District%2FChinatown+Community+Center/@47.5960666,-122.3250387,17z/data=!3m1!4b1!4m5!3m4!1s0x54906abd9dc93557:0x904357d1beda8067!8m2!3d47.596063!4d-122.32285",
       "distanceMiles": 12.7,
+      "driveMinutes": 27,
+      "driveMiles": 18.5,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Ends: Dec 28 | Age 18 and older | Free"
@@ -905,6 +1015,8 @@
       "address": "4550 S Henderson St, Seattle, WA 98118",
       "mapsUrl": "https://goo.gl/maps/gVMiLQXgd8MVHuqq6",
       "distanceMiles": 16.8,
+      "driveMinutes": 39,
+      "driveMiles": 23.9,
       "priceTier": "$",
       "priceDetail": "",
       "notes": "Weather Permitting. | These outdoor courts have lights! | $ | See today's reservations. | Maintenance issue? Too many leaves? Graffiti? Lights out? Cracks? Invisible lines? Report it with the Find it Fix it app. | Got a court usage issue? Call (206) 684-7250 to ask that a friendly Park Ranger come help everyone understand the court usage rules."
@@ -921,6 +1033,8 @@
       "address": "4600 38th Ave S, Seattle, WA 98118",
       "mapsUrl": "https://www.google.com/maps/place/Rainier+Community+Center/@47.5614156,-122.2863477,17z/data=!3m1!4b1!4m5!3m4!1s0x54906a0d73c69701:0x4757ef151eab522f!8m2!3d47.561412!4d-122.284159",
       "distanceMiles": 14.4,
+      "driveMinutes": 35,
+      "driveMiles": 21.2,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Ends: Dec 21 | Family Pickleball: Age 10 and older | Free"
@@ -937,6 +1051,8 @@
       "address": "202 NE 185th Street, Shoreline, WA 98155",
       "mapsUrl": "https://www.google.com/maps/place/Spartan+Recreation+Center/@47.764412,-122.3296085,17z/data=!3m1!4b1!4m5!3m4!1s0x5490105ed9bc2f05:0x6b997dd4fca88881!8m2!3d47.7644084!4d-122.3274198",
       "distanceMiles": 5.7,
+      "driveMinutes": 24,
+      "driveMiles": 14.9,
       "priceTier": "$",
       "priceDetail": "$",
       "notes": "Ends: Dec 28 | 18 yrs. and older | Level: Recreational | Not enough space behind some of the baselines | $"
@@ -953,6 +1069,8 @@
       "address": "202 NE 185th Street, Shoreline, WA 98155",
       "mapsUrl": "https://www.google.com/maps/place/Spartan+Recreation+Center/@47.764412,-122.3296085,17z/data=!3m1!4b1!4m5!3m4!1s0x5490105ed9bc2f05:0x6b997dd4fca88881!8m2!3d47.7644084!4d-122.3274198",
       "distanceMiles": 5.7,
+      "driveMinutes": 24,
+      "driveMiles": 14.9,
       "priceTier": "$",
       "priceDetail": "$",
       "notes": "Ends: May 24 | 18 yrs. and older | Level: Recreational | Not enough space behind some of the baselines | $"
@@ -969,6 +1087,8 @@
       "address": "6535 Ravenna Ave NE, Seattle, WA 98115",
       "mapsUrl": "https://www.google.com/maps/place/Ravenna+Eckstein+Community+Center/@47.6767326,-122.3064817,17z/data=!3m1!4b1!4m5!3m4!1s0x54901479c4ec8647:0x124f3ae11df93ec1!8m2!3d47.676729!4d-122.304293",
       "distanceMiles": 7.5,
+      "driveMinutes": 27,
+      "driveMiles": 16.5,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Ends: Dec 14 | Level: Beginner/Intermediate | Age 16 and older | Free"
@@ -985,6 +1105,8 @@
       "address": "876 S 333rd St, Federal Way, WA 98003",
       "mapsUrl": "https://www.google.com/maps/place/Federal+Way+Community+Center/@47.3246455,-122.232415,10.22z/data=!4m5!3m4!1s0x549057a1665af2ef:0x7dc0502109815c18!8m2!3d47.305591!4d-122.32274",
       "distanceMiles": 32,
+      "driveMinutes": 51,
+      "driveMiles": 36.1,
       "priceTier": "$",
       "priceDetail": "$",
       "notes": "Seniors | Recommended for advanced players | $: Free for members. $3 pickleball drop-in fee available for non-members"
@@ -1001,6 +1123,8 @@
       "address": "202 NE 185th Street, Shoreline, WA 98155",
       "mapsUrl": "https://www.google.com/maps/place/Spartan+Recreation+Center/@47.764412,-122.3296085,17z/data=!3m1!4b1!4m5!3m4!1s0x5490105ed9bc2f05:0x6b997dd4fca88881!8m2!3d47.7644084!4d-122.3274198",
       "distanceMiles": 5.7,
+      "driveMinutes": 24,
+      "driveMiles": 14.9,
       "priceTier": "$",
       "priceDetail": "$",
       "notes": "Ends: Dec 15 | 50 yrs. and older | Not enough space behind some of the baselines | $"
@@ -1017,6 +1141,8 @@
       "address": "202 NE 185th Street, Shoreline, WA 98155",
       "mapsUrl": "https://www.google.com/maps/place/Spartan+Recreation+Center/@47.764412,-122.3296085,17z/data=!3m1!4b1!4m5!3m4!1s0x5490105ed9bc2f05:0x6b997dd4fca88881!8m2!3d47.7644084!4d-122.3274198",
       "distanceMiles": 5.7,
+      "driveMinutes": 24,
+      "driveMiles": 14.9,
       "priceTier": "$",
       "priceDetail": "$",
       "notes": "Ends: May 25 | 50 yrs. and older | Not enough space behind some of the baselines | $"
@@ -1033,6 +1159,8 @@
       "address": "14500 SE Newport Way, Bellevue, WA 98006",
       "mapsUrl": "https://goo.gl/maps/5kTdKgM2vCzHHBMs5",
       "distanceMiles": 13.6,
+      "driveMinutes": 22,
+      "driveMiles": 14.4,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Weather Permitting."
@@ -1049,6 +1177,8 @@
       "address": "7201 East Green Lake Dr N, Seattle, WA 98115",
       "mapsUrl": "https://www.google.com/maps/place/Green+Lake+Park+Tennis+and+Pickleball+Courts/@47.673424,-122.3446899,15z/data=!4m8!1m2!2m1!1sGreen+Lake+Park+Tennis+and+Pickleball+Courts!3m4!1s0x54901413301f1f67:0xa9bda52ad0c3fb5d!8m2!3d47.6815308!4d-122.3283887",
       "distanceMiles": 8,
+      "driveMinutes": 27,
+      "driveMiles": 17.8,
       "priceTier": "$",
       "priceDetail": "Reservations : $10/hr as of April 2021 | Free if not reserved.",
       "notes": "Weather Permitting. | See today's reservations. | Maintenance issue? Too many leaves? Graffiti? Lights out? Cracks? Invisible lines? Report it with the Find it Fix it app. | Got a court usage issue? Call (206) 684-7250 to ask that a friendly Park Ranger come help everyone understand the court usage rules."
@@ -1065,6 +1195,8 @@
       "address": "2040 84th Ave SE, Mercer Island, WA 98040",
       "mapsUrl": "https://goo.gl/maps/mWHEAKJcTe1QigiJ9",
       "distanceMiles": 11.9,
+      "driveMinutes": 24,
+      "driveMiles": 15.2,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Weather Permitting. | Maintenance issue? Report it."
@@ -1081,6 +1213,8 @@
       "address": "9011 196th Ave NE, Redmond, WA 98053",
       "mapsUrl": "https://www.google.com/maps/place/Perrigo+Park+Tennis+and+Pickleball+Courts/@47.6838816,-122.0827214,195m/data=!3m2!1e3!4b1!4m12!1m6!3m5!1s0x549072d7a45996f3:0xf4db5d602a15f814!2sPerrigo+Park!8m2!3d47.6828086!4d-122.0800137!3m4!1s0x549072d7b2417699:0x344aa9fa5a4828c0!8m2!3d47.6838807!4d-122.0821742",
       "distanceMiles": 8,
+      "driveMinutes": 20,
+      "driveMiles": 8.8,
       "priceTier": "Free",
       "priceDetail": "free",
       "notes": "Weather Permitting. | Intermediate"
@@ -1097,6 +1231,8 @@
       "address": "8703 160th Ave NE, Redmond, WA 98052",
       "mapsUrl": "https://www.google.com/maps/place/Redmond+Senior+Center+Pickleball+Courts/@47.681093,-122.1323748,195m/data=!3m2!1e3!4b1!4m12!1m6!3m5!1s0x54900d4d11b9d803:0x86e64d7d4d6ce74a!2sSenior+Center!8m2!3d47.6806225!4d-122.1311355!3m4!1s0x54900ddd79d4206f:0x6209848728b4bf53!8m2!3d47.6810921!4d-122.1318276",
       "distanceMiles": 6.6,
+      "driveMinutes": 17,
+      "driveMiles": 6.9,
       "priceTier": "$",
       "priceDetail": "",
       "notes": "$"
@@ -1113,6 +1249,8 @@
       "address": "169 Cypress Ave, Snohomish, WA 98290",
       "mapsUrl": "https://www.google.com/maps/place/Pilchuck+Park/@47.9110345,-122.0858595,17.99z/data=!4m12!1m6!3m5!1s0x549aa84d2352c1b1:0x69eada38bffe253b!2sPilchuck+Park!8m2!3d47.9110309!4d-122.0836655!3m4!1s0x549aa84d2352c1b1:0x69eada38bffe253b!8m2!3d47.9110309!4d-122.0836655",
       "distanceMiles": 11.7,
+      "driveMinutes": 28,
+      "driveMiles": 15.4,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Weather Permitting. | Intermediate"
@@ -1129,6 +1267,8 @@
       "address": "500 8th St S, Kirkland, WA 98033",
       "mapsUrl": "https://www.google.com/maps/place/Everest+Park+Pickleball+Courts/@47.6727426,-122.1935874,17z/data=!3m1!4b1!4m5!3m4!1s0x5490134ca355f9ab:0x226c8e472307e71!8m2!3d47.672739!4d-122.1913987",
       "distanceMiles": 6.2,
+      "driveMinutes": 11,
+      "driveMiles": 5.8,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Weather Permitting. | The colder it gets, the later it starts."
@@ -1145,6 +1285,8 @@
       "address": "16200 116th Ave SE, Renton, WA 98058",
       "mapsUrl": "https://maps.app.goo.gl/qcQ6NNiSmMoy9hraA",
       "distanceMiles": 21.1,
+      "driveMinutes": 33,
+      "driveMiles": 22.3,
       "priceTier": "$",
       "priceDetail": "$: As of Oct 2023, free for Seniors",
       "notes": "No Play: Dec 22, Dec 29, Jan 5, Feb 16, Mar 30, Apr 6 | Ends: Jun 8 | Age 50 and older"
@@ -1161,6 +1303,8 @@
       "address": "525 Fourth Ave N Kent, WA 98032",
       "mapsUrl": "https://www.google.com/maps/place/Kent+Commons/@47.3855673,-122.2401051,17z/data=!3m1!4b1!4m5!3m4!1s0x54905bfec0e04b6d:0xb758707f8c9d2026!8m2!3d47.3855673!4d-122.2379164",
       "distanceMiles": 26.1,
+      "driveMinutes": 38,
+      "driveMiles": 27.2,
       "priceTier": "$",
       "priceDetail": "$",
       "notes": "17 yrs. and older | $"
@@ -1177,6 +1321,8 @@
       "address": "12424 42nd Ave S, Tukwila, WA 98168",
       "mapsUrl": "https://maps.app.goo.gl/1L4zGad6X1EyRJLt8",
       "distanceMiles": 19.1,
+      "driveMinutes": 36,
+      "driveMiles": 22.9,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Weather Permitting."
@@ -1193,6 +1339,8 @@
       "address": "202 NE 185th Street, Shoreline, WA 98155",
       "mapsUrl": "https://www.google.com/maps/place/Spartan+Recreation+Center/@47.764412,-122.3296085,17z/data=!3m1!4b1!4m5!3m4!1s0x5490105ed9bc2f05:0x6b997dd4fca88881!8m2!3d47.7644084!4d-122.3274198",
       "distanceMiles": 5.7,
+      "driveMinutes": 24,
+      "driveMiles": 14.9,
       "priceTier": "$",
       "priceDetail": "$",
       "notes": "Ends: Dec 29 | 18 yrs. and older | Level: Recreational | Not enough space behind some of the baselines | $"
@@ -1209,6 +1357,8 @@
       "address": "202 NE 185th Street, Shoreline, WA 98155",
       "mapsUrl": "https://www.google.com/maps/place/Spartan+Recreation+Center/@47.764412,-122.3296085,17z/data=!3m1!4b1!4m5!3m4!1s0x5490105ed9bc2f05:0x6b997dd4fca88881!8m2!3d47.7644084!4d-122.3274198",
       "distanceMiles": 5.7,
+      "driveMinutes": 24,
+      "driveMiles": 14.9,
       "priceTier": "$",
       "priceDetail": "$",
       "notes": "No Play: Feb 16 | Ends: May 25 | 18 yrs. and older | Level: Recreational | Not enough space behind some of the baselines | $"
@@ -1225,6 +1375,8 @@
       "address": "917 E Yesler Way, Seattle, WA 98122",
       "mapsUrl": "https://www.google.com/maps/place/Yesler+Community+Center/@47.6015136,-122.3224107,17z/data=!3m1!4b1!4m5!3m4!1s0x54906ab8d7c8b045:0x3af11edb1d481727!8m2!3d47.60151!4d-122.320222",
       "distanceMiles": 12.3,
+      "driveMinutes": 27,
+      "driveMiles": 18.2,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Ends: Dec 31 | Age 18 and older | Free"
@@ -1241,6 +1393,8 @@
       "address": "917 E Yesler Way, Seattle, WA 98122",
       "mapsUrl": "https://www.google.com/maps/place/Yesler+Community+Center/@47.6015136,-122.3224107,17z/data=!3m1!4b1!4m5!3m4!1s0x54906ab8d7c8b045:0x3af11edb1d481727!8m2!3d47.60151!4d-122.320222",
       "distanceMiles": 12.3,
+      "driveMinutes": 27,
+      "driveMiles": 18.2,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Ends: Mar 30 | Age 18 and older | Free"
@@ -1257,6 +1411,8 @@
       "address": "700 NW Innis Arden Way, Seattle, WA 98177",
       "mapsUrl": "https://www.google.com/maps/place/Shoreview+Park/@47.7508168,-122.3693345,17z/data=!3m1!4b1!4m5!3m4!1s0x549010c5ccb79bf9:0xf1284cdf081c9745!8m2!3d47.7498813!4d-122.3666386",
       "distanceMiles": 7.5,
+      "driveMinutes": 29,
+      "driveMiles": 17.7,
       "priceTier": "$",
       "priceDetail": "Reservations : $9/hr as of October 2021 | Free if not reserved.",
       "notes": "Might start late (11:00 am) and end early on cold days. | Might start early (8:00 am) and pause from noon to 4:00 pm on hot days. | Weather Permitting. | Check Facebook for confirmation on bad weather days."
@@ -1273,6 +1429,8 @@
       "address": "6020 28th Ave NW, Seattle, WA 98107",
       "mapsUrl": "https://www.google.com/maps/place/Ballard+Community+Center/@47.6728221,-122.394383,17z/data=!4m5!3m4!1s0x549015db211ffc95:0x37fce071c317be79!8m2!3d47.6728185!4d-122.3921943",
       "distanceMiles": 10.7,
+      "driveMinutes": 37,
+      "driveMiles": 20.2,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Ends: Dec 15 | 15 yrs + | Free"
@@ -1289,6 +1447,8 @@
       "address": "6020 28th Ave NW, Seattle, WA 98107",
       "mapsUrl": "https://www.google.com/maps/place/Ballard+Community+Center/@47.6728221,-122.394383,17z/data=!4m5!3m4!1s0x549015db211ffc95:0x37fce071c317be79!8m2!3d47.6728185!4d-122.3921943",
       "distanceMiles": 10.7,
+      "driveMinutes": 37,
+      "driveMiles": 20.2,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Ends: Mar 23 | 15 yrs + | Free"
@@ -1305,6 +1465,8 @@
       "address": "13035 Linden Ave N, Seattle, WA 98133",
       "mapsUrl": "https://www.google.com/maps/place/Bitter+Lake+Community+Center/@47.7240391,-122.3508495,17z/data=!3m1!4b1!4m5!3m4!1s0x549011315b4cc967:0xb1b37a3e426e3847!8m2!3d47.7240391!4d-122.3486608",
       "distanceMiles": 7.2,
+      "driveMinutes": 27,
+      "driveMiles": 11.6,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Ends: Dec 29 | All Ages | Free"
@@ -1321,6 +1483,8 @@
       "address": "1903 112th Ave NE, Bellevue, WA 98004",
       "mapsUrl": "https://www.google.com/maps/place/Hidden+Valley+Field+House/@47.6273284,-122.1924994,273m/data=!3m1!1e3!4m5!3m4!1s0x0:0x123074fbd187377c!8m2!3d47.6273004!4d-122.1913462",
       "distanceMiles": 9.4,
+      "driveMinutes": 16,
+      "driveMiles": 9.8,
       "priceTier": "$",
       "priceDetail": "",
       "notes": "No Play: Jan 5 | Ages 18 and older | 24-player limit | In case of inclement weather, on the morning of, you may call the front desk at NBCC to confirm play. That phone number to the front desk at NBCC is: 425-452-7681. $4 residents, $5 non-residents."
@@ -1337,6 +1501,8 @@
       "address": "13035 Linden Ave N, Seattle, WA 98133",
       "mapsUrl": "https://www.google.com/maps/place/Bitter+Lake+Community+Center/@47.7240391,-122.3508495,17z/data=!3m1!4b1!4m5!3m4!1s0x549011315b4cc967:0xb1b37a3e426e3847!8m2!3d47.7240391!4d-122.3486608",
       "distanceMiles": 7.2,
+      "driveMinutes": 27,
+      "driveMiles": 11.6,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Ends: Mar 30 | All Ages | Free"
@@ -1353,6 +1519,8 @@
       "address": "4501 Delridge Way SW, Seattle, WA 98106",
       "mapsUrl": "https://www.google.com/maps/place/Delridge+Playfield+Tennis+and+Pickleball+Courts/@47.5632819,-122.3671771,739m/data=!3m2!1e3!4b1!4m5!3m4!1s0x5490405244965f27:0xc4d45acf64d23665!8m2!3d47.5632819!4d-122.3649884",
       "distanceMiles": 15.6,
+      "driveMinutes": 34,
+      "driveMiles": 22.7,
       "priceTier": "$",
       "priceDetail": "Reservations : $10/hr as of April 2021 | Free if not reserved.",
       "notes": "Weather Permitting. | Sponsored by Lifelong Recreation . Lifelong ambassadors will be present from April to October. Please abide by their rules. | Maintenance issue? Too many leaves? Graffiti? Lights out? Cracks? Invisible lines? Report it with the Find it Fix it app. | Got a court usage issue? Call (206) 684-7250 to ask that a friendly Park Ranger come help everyone understand the court usage rules."
@@ -1369,6 +1537,8 @@
       "address": "4600 38th Ave S, Seattle, WA 98118",
       "mapsUrl": "https://www.google.com/maps/place/Rainier+Community+Center/@47.5614156,-122.2863477,17z/data=!3m1!4b1!4m5!3m4!1s0x54906a0d73c69701:0x4757ef151eab522f!8m2!3d47.561412!4d-122.284159",
       "distanceMiles": 14.4,
+      "driveMinutes": 35,
+      "driveMiles": 21.2,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Ends: Dec 15 | Age 18 and older | Free"
@@ -1385,6 +1555,8 @@
       "address": "2700 California Ave SW, Seattle, WA 98116",
       "mapsUrl": "https://www.google.com/maps/place/Hiawatha+Community+Center/@47.5781966,-122.3867237,17z/data=!3m1!4b1!4m5!3m4!1s0x549040666160c963:0xccf3dbe5646d39ae!8m2!3d47.578193!4d-122.384535",
       "distanceMiles": 15.2,
+      "driveMinutes": 37,
+      "driveMiles": 23.6,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Ends: Dec 8 | Age 18 and older | Free"
@@ -1401,6 +1573,8 @@
       "address": "2700 California Ave SW, Seattle, WA 98116",
       "mapsUrl": "https://www.google.com/maps/place/Hiawatha+Community+Center/@47.5781966,-122.3867237,17z/data=!3m1!4b1!4m5!3m4!1s0x549040666160c963:0xccf3dbe5646d39ae!8m2!3d47.578193!4d-122.384535",
       "distanceMiles": 15.2,
+      "driveMinutes": 37,
+      "driveMiles": 23.6,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "No Play: Jan 19 | Ends: Mar 30 | Age 18 and older | Free"
@@ -1417,6 +1591,8 @@
       "address": "2550 34th Ave W, Seattle, WA 98199",
       "mapsUrl": "https://www.google.com/maps/place/Magnolia+Community+Center/@47.642262,-122.4012517,17z/data=!3m1!4b1!4m5!3m4!1s0x54901586c2262257:0xb9ad11d9264e938!8m2!3d47.642262!4d-122.399063",
       "distanceMiles": 12.2,
+      "driveMinutes": 36,
+      "driveMiles": 20.3,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Ends: Dec 29 | 18 and older | Free"
@@ -1433,6 +1609,8 @@
       "address": "2550 34th Ave W, Seattle, WA 98199",
       "mapsUrl": "https://www.google.com/maps/place/Magnolia+Community+Center/@47.642262,-122.4012517,17z/data=!3m1!4b1!4m5!3m4!1s0x54901586c2262257:0xb9ad11d9264e938!8m2!3d47.642262!4d-122.399063",
       "distanceMiles": 12.2,
+      "driveMinutes": 36,
+      "driveMiles": 20.3,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Ends: Mar 30 | Age 18 and older | Free"
@@ -1449,6 +1627,8 @@
       "address": "330 19th Ave E, Seattle, WA 98112",
       "mapsUrl": "https://www.google.com/maps/place/Miller+Park+Tennis+and+Pickleball+Courts/@47.6207665,-122.3079123,18z/data=!3m1!4b1!4m12!1m6!3m5!1s0x54906ad5296f9a01:0x20920e6f1c188516!2sMiller+Community+Center!8m2!3d47.6216344!4d-122.3071137!3m4!1s0x54906ad4df5d0a63:0xa0347b9cf0751325!8m2!3d47.620765!4d-122.3069814",
       "distanceMiles": 10.8,
+      "driveMinutes": 26,
+      "driveMiles": 16.1,
       "priceTier": "$",
       "priceDetail": "Reservations : $10/hr as of April 2021 | Free if not reserved.",
       "notes": "Weather Permitting. | Up to 4 courts depending on reservations. | See today's reservations. | Maintenance issue? Too many leaves? Graffiti? Lights out? Cracks? Invisible lines? Report it with the Find it Fix it app. | Got a court usage issue? Call (206) 684-7250 to ask that a friendly Park Ranger come help everyone understand the court usage rules."
@@ -1465,6 +1645,8 @@
       "address": "Lake Park Dr S, Seattle, WA 98144",
       "mapsUrl": "https://goo.gl/maps/vk1s4iqHZZqQDzgM7",
       "distanceMiles": 13.2,
+      "driveMinutes": 31,
+      "driveMiles": 20.3,
       "priceTier": "$",
       "priceDetail": "Reservations : $10/hr as of October 2021 | Free if not reserved.",
       "notes": "Weather Permitting. | Sponsored by Lifelong Recreation . Lifelong ambassadors will be present from April to October. Please abide by their rules. | Maintenance issue? Too many leaves? Graffiti? Lights out? Cracks? Invisible lines? Report it with the Find it Fix it app. | Got a court usage issue? Call (206) 684-7250 to ask that a friendly Park Ranger come help everyone understand the court usage rules."
@@ -1481,6 +1663,8 @@
       "address": "6920 34th Ave SW, Seattle, WA 98126",
       "mapsUrl": "https://www.google.com/maps/place/Walt+Hundley+Playfield/@47.5400331,-122.3749627,392m/data=!3m1!1e3!4m5!3m4!1s0x5490411223fa4ef3:0x4adae52bbaaedc8f!8m2!3d47.5398031!4d-122.3729404",
       "distanceMiles": 17.2,
+      "driveMinutes": 40,
+      "driveMiles": 24.9,
       "priceTier": "$",
       "priceDetail": "Reservations : $10/hr as of April 2021 | Free if not reserved.",
       "notes": "Weather Permitting. | See today's reservations. | Maintenance issue? Too many leaves? Graffiti? Lights out? Cracks? Invisible lines? Report it with the Find it Fix it app. | Got a court usage issue? Call (206) 684-7250 to ask that a friendly Park Ranger come help everyone understand the court usage rules."
@@ -1497,6 +1681,8 @@
       "address": "14509 SE Newport Way, Bellevue, WA 98009",
       "mapsUrl": "https://www.google.com/maps/place/South+Bellevue+Community+Center/@47.5690716,-122.1479091,17z/data=!3m1!4b1!4m5!3m4!1s0x54906eb72b2cfbcb:0xda169e08a9219b3c!8m2!3d47.5690716!4d-122.1457204",
       "distanceMiles": 13.6,
+      "driveMinutes": 22,
+      "driveMiles": 14.4,
       "priceTier": "$",
       "priceDetail": "$",
       "notes": "Pre-registration required | Ends: Dec 20 | Limited availability during school holidays. Call to confirm. | $"
@@ -1513,6 +1699,8 @@
       "address": "9011 196th Ave NE, Redmond, WA 98053",
       "mapsUrl": "https://www.google.com/maps/place/Perrigo+Park+Tennis+and+Pickleball+Courts/@47.6838816,-122.0827214,195m/data=!3m2!1e3!4b1!4m12!1m6!3m5!1s0x549072d7a45996f3:0xf4db5d602a15f814!2sPerrigo+Park!8m2!3d47.6828086!4d-122.0800137!3m4!1s0x549072d7b2417699:0x344aa9fa5a4828c0!8m2!3d47.6838807!4d-122.0821742",
       "distanceMiles": 8,
+      "driveMinutes": 20,
+      "driveMiles": 8.8,
       "priceTier": "Free",
       "priceDetail": "free",
       "notes": "Weather Permitting. | Advanced"
@@ -1529,6 +1717,8 @@
       "address": "7201 East Green Lake Dr. N, Seattle, WA 98115",
       "mapsUrl": "https://www.google.com/maps/place/Green+Lake+Community+Center/@47.680264,-122.330692,17z/data=!3m1!4b1!4m5!3m4!1s0x5490146b63198493:0x999c9fcb5344a2dd!8m2!3d47.6802604!4d-122.3285033",
       "distanceMiles": 8.1,
+      "driveMinutes": 27,
+      "driveMiles": 17.9,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Ends: Dec 15 | Age 18 and older | Free"
@@ -1545,6 +1735,8 @@
       "address": "7201 East Green Lake Dr. N, Seattle, WA 98115",
       "mapsUrl": "https://www.google.com/maps/place/Green+Lake+Community+Center/@47.680264,-122.330692,17z/data=!3m1!4b1!4m5!3m4!1s0x5490146b63198493:0x999c9fcb5344a2dd!8m2!3d47.6802604!4d-122.3285033",
       "distanceMiles": 8.1,
+      "driveMinutes": 27,
+      "driveMiles": 17.9,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Ends: Mar 30 | Age 18 and older | Free"
@@ -1561,6 +1753,8 @@
       "address": "876 S 333rd St, Federal Way, WA 98003",
       "mapsUrl": "https://www.google.com/maps/place/Federal+Way+Community+Center/@47.3246455,-122.232415,10.22z/data=!4m5!3m4!1s0x549057a1665af2ef:0x7dc0502109815c18!8m2!3d47.305591!4d-122.32274",
       "distanceMiles": 32,
+      "driveMinutes": 51,
+      "driveMiles": 36.1,
       "priceTier": "$",
       "priceDetail": "$",
       "notes": "No Play: Dec 22, Dec 29, Apr 6, Jun 22, Jun 29, Jul 6, Jul 13, Jul 20, Jul 27 | Seniors | Recommended for beginners | $: Free for members. $3 pickleball drop-in fee available for non-members"
@@ -1577,6 +1771,8 @@
       "address": "301 Rainier Blvd. S., Issaquah, WA 98027",
       "mapsUrl": "https://www.google.com/maps/place/Issaquah+Community+Center/@47.5273144,-122.0364896,17z/data=!4m5!3m4!1s0x5490657f9ca03551:0xe915aab8f37cbcc3!8m2!3d47.5273108!4d-122.0342956",
       "distanceMiles": 18.1,
+      "driveMinutes": 30,
+      "driveMiles": 20.2,
       "priceTier": "$",
       "priceDetail": "$",
       "notes": "Ages 11 and Older | 7 courts | $"
@@ -1593,6 +1789,8 @@
       "address": "330 19th Ave E, Seattle, WA 98112",
       "mapsUrl": "https://www.google.com/maps/place/Miller+Park+Tennis+and+Pickleball+Courts/@47.6207665,-122.3079123,18z/data=!3m1!4b1!4m12!1m6!3m5!1s0x54906ad5296f9a01:0x20920e6f1c188516!2sMiller+Community+Center!8m2!3d47.6216344!4d-122.3071137!3m4!1s0x54906ad4df5d0a63:0xa0347b9cf0751325!8m2!3d47.620765!4d-122.3069814",
       "distanceMiles": 10.8,
+      "driveMinutes": 26,
+      "driveMiles": 16.1,
       "priceTier": "$",
       "priceDetail": "Reservations : $10/hr as of April 2021 | Free if not reserved.",
       "notes": "Weather Permitting. | See today's reservations. | Maintenance issue? Too many leaves? Graffiti? Lights out? Cracks? Invisible lines? Report it with the Find it Fix it app. | Got a court usage issue? Call (206) 684-7250 to ask that a friendly Park Ranger come help everyone understand the court usage rules."
@@ -1609,6 +1807,8 @@
       "address": "13735 24th Ave S, SeaTac, WA 98168",
       "mapsUrl": "https://www.google.com/maps/place/SeaTac+Community+Center/@47.4804144,-122.3060965,17z/data=!3m1!4b1!4m5!3m4!1s0x54904311ff8466d3:0x595e56225b136c9d!8m2!3d47.4804144!4d-122.3039078",
       "distanceMiles": 20,
+      "driveMinutes": 37,
+      "driveMiles": 27.2,
       "priceTier": "$",
       "priceDetail": "$",
       "notes": "$ | Schedule subject to change without notice. Call ahead to check: (206) 973-4680"
@@ -1625,6 +1825,8 @@
       "address": "8236 SE 24th St., Mercer Island, WA 98040",
       "mapsUrl": "https://www.google.com/maps/place/Mercer+Island+Community+%26+Event+Center/@47.5901159,-122.2296021,17z/data=!3m1!4b1!4m5!3m4!1s0x54906bbda7d0161f:0x67df2451e251d6a2!8m2!3d47.5901159!4d-122.2274134",
       "distanceMiles": 11.9,
+      "driveMinutes": 22,
+      "driveMiles": 15,
       "priceTier": "$",
       "priceDetail": "$ ($5 Mercer Island residents, $8 non-residents, as of December 2026)",
       "notes": "Ends: Dec 19 | Closed: Dec 21 - Jan 3 | Age 11 and older | PLEASE READ the House Rules . | $"
@@ -1641,6 +1843,8 @@
       "address": "8703 160th Ave NE, Redmond, WA 98052",
       "mapsUrl": "https://www.google.com/maps/place/Redmond+Senior+Center+Pickleball+Courts/@47.681093,-122.1323748,195m/data=!3m2!1e3!4b1!4m12!1m6!3m5!1s0x54900d4d11b9d803:0x86e64d7d4d6ce74a!2sSenior+Center!8m2!3d47.6806225!4d-122.1311355!3m4!1s0x54900ddd79d4206f:0x6209848728b4bf53!8m2!3d47.6810921!4d-122.1318276",
       "distanceMiles": 6.6,
+      "driveMinutes": 17,
+      "driveMiles": 6.9,
       "priceTier": "$",
       "priceDetail": "",
       "notes": "One court only | $"
@@ -1657,6 +1861,8 @@
       "address": "12424 42nd Ave S, Tukwila, WA 98168",
       "mapsUrl": "https://maps.app.goo.gl/1L4zGad6X1EyRJLt8",
       "distanceMiles": 19.1,
+      "driveMinutes": 36,
+      "driveMiles": 22.9,
       "priceTier": "$",
       "priceDetail": "$5, free for Fitness Pass holders as of early 2019",
       "notes": "Beginner and intermediate players | 3 courts | $"
@@ -1673,6 +1879,8 @@
       "address": "7201 East Green Lake Dr N, Seattle, WA 98115",
       "mapsUrl": "https://www.google.com/maps/place/Green+Lake+Park+Tennis+and+Pickleball+Courts/@47.673424,-122.3446899,15z/data=!4m8!1m2!2m1!1sGreen+Lake+Park+Tennis+and+Pickleball+Courts!3m4!1s0x54901413301f1f67:0xa9bda52ad0c3fb5d!8m2!3d47.6815308!4d-122.3283887",
       "distanceMiles": 8,
+      "driveMinutes": 27,
+      "driveMiles": 17.8,
       "priceTier": "$",
       "priceDetail": "Reservations : $10/hr as of April 2021 | Free if not reserved.",
       "notes": "Weather Permitting. | To play past sunset, go to Bitter Lake instead. | Hosted by Peter. Thank him! | Please chip in a few dollars if you can to help defray the cost of balls. Donate via Venmo. | See today's reservations. | Web site: https://www.greenlakepickleball.org . To get email updates, join Green Lake Pickleball . Maintenance issue? Too many leaves? Graffiti? Lights out? Cracks? Invisible lines? Report it with the Find it Fix it app. | Got a court usage issue? Call (206) 684-7250 to ask that a friendly Park Ranger come help everyone understand the court usage rules."
@@ -1689,6 +1897,8 @@
       "address": "4063 148th Avenue NE, Bellevue, WA 98007",
       "mapsUrl": "https://www.google.com/maps/place/North+Bellevue+Community+Center/@47.650069,-122.153854,14.22z/data=!4m5!3m4!1s0x54906d6b12221735:0xd7bddc04aa296d4!8m2!3d47.647411!4d-122.1451324",
       "distanceMiles": 8.4,
+      "driveMinutes": 17,
+      "driveMiles": 9.5,
       "priceTier": "$",
       "priceDetail": "$",
       "notes": "Family Pickleball & PaddleSmash | Ages 6 and older | 12-player limit | $"
@@ -1705,6 +1915,8 @@
       "address": "6920 34th Ave SW, Seattle, WA 98126",
       "mapsUrl": "https://www.google.com/maps/place/Walt+Hundley+Playfield/@47.5400331,-122.3749627,392m/data=!3m1!1e3!4m5!3m4!1s0x5490411223fa4ef3:0x4adae52bbaaedc8f!8m2!3d47.5398031!4d-122.3729404",
       "distanceMiles": 17.2,
+      "driveMinutes": 40,
+      "driveMiles": 24.9,
       "priceTier": "$",
       "priceDetail": "Reservations : $10/hr as of April 2021 | Free if not reserved.",
       "notes": "Weather Permitting. | See today's reservations. | Maintenance issue? Too many leaves? Graffiti? Lights out? Cracks? Invisible lines? Report it with the Find it Fix it app. | Got a court usage issue? Call (206) 684-7250 to ask that a friendly Park Ranger come help everyone understand the court usage rules."
@@ -1721,6 +1933,8 @@
       "address": "1902 13th Ave. S, Seattle, WA 98144",
       "mapsUrl": "https://www.google.com/maps/place/Beacon+Hill+Playfield+Pickleball+and+Tennis+Courts/@47.586749,-122.3166946,18z/data=!3m1!4b1!4m5!3m4!1s0x54906b8eada2e5f3:0x2e728109ac595091!8m2!3d47.5867472!4d-122.3156314",
       "distanceMiles": 13.2,
+      "driveMinutes": 31,
+      "driveMiles": 20,
       "priceTier": "Free",
       "priceDetail": "",
       "notes": "Weather Permitting. | Free | See today's reservations. | Maintenance issue? Too many leaves? Graffiti? Lights out? Cracks? Invisible lines? Report it with the Find it Fix it app. | Got a court usage issue? Call (206) 684-7250 to ask that a friendly Park Ranger come help everyone understand the court usage rules."
@@ -1737,6 +1951,8 @@
       "address": "Dedicated courts : 3030 R St SE, Auburn, Washington 98002 | Shared courts : 3030 R St SE, Auburn, Washington 98002",
       "mapsUrl": "https://goo.gl/maps/mGMRzYebA5FkVYHi7",
       "distanceMiles": 33.3,
+      "driveMinutes": 53,
+      "driveMiles": 37,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Check the Puget Sound Pickleball Club Facebook Group to confirm play times."
@@ -1753,6 +1969,8 @@
       "address": "",
       "mapsUrl": "",
       "distanceMiles": null,
+      "driveMinutes": null,
+      "driveMiles": null,
       "priceTier": "Other",
       "priceDetail": "",
       "notes": "Weather Permitting. | All levels welcome | Bring a pickleball net if you have one."
@@ -1769,6 +1987,8 @@
       "address": "8703 160th Ave NE, Redmond, WA 98052",
       "mapsUrl": "https://www.google.com/maps/place/Redmond+Senior+Center+Pickleball+Courts/@47.681093,-122.1323748,195m/data=!3m2!1e3!4b1!4m12!1m6!3m5!1s0x54900d4d11b9d803:0x86e64d7d4d6ce74a!2sSenior+Center!8m2!3d47.6806225!4d-122.1311355!3m4!1s0x54900ddd79d4206f:0x6209848728b4bf53!8m2!3d47.6810921!4d-122.1318276",
       "distanceMiles": 6.6,
+      "driveMinutes": 17,
+      "driveMiles": 6.9,
       "priceTier": "$",
       "priceDetail": "",
       "notes": "Two courts 4:30 - 7:00 p.m. | $"
@@ -1785,6 +2005,8 @@
       "address": "445 128th Ave SE, Bellevue, WA 98005",
       "mapsUrl": "https://www.google.com/maps/place/International+School+Pickleball+Courts/@47.6075862,-122.1832169,1554m/data=!3m1!1e3!4m8!1m2!2m1!1sInternational+School+Pickleball+Courts!3m4!1s0x54906d10b836243d:0x683a9c0d0042ac8f!8m2!3d47.6040743!4d-122.172436",
       "distanceMiles": 11,
+      "driveMinutes": 18,
+      "driveMiles": 11.4,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Everyone is welcome. | Rain cancels. | Check the school's calendar to confirm play times. Search for \"International School Pickleball Courts\". Click on the entry to get start and end times."
@@ -1801,6 +2023,8 @@
       "address": "9011 196th Ave NE, Redmond, WA 98053",
       "mapsUrl": "https://www.google.com/maps/place/Perrigo+Park+Tennis+and+Pickleball+Courts/@47.6838816,-122.0827214,195m/data=!3m2!1e3!4b1!4m12!1m6!3m5!1s0x549072d7a45996f3:0xf4db5d602a15f814!2sPerrigo+Park!8m2!3d47.6828086!4d-122.0800137!3m4!1s0x549072d7b2417699:0x344aa9fa5a4828c0!8m2!3d47.6838807!4d-122.0821742",
       "distanceMiles": 8,
+      "driveMinutes": 20,
+      "driveMiles": 8.8,
       "priceTier": "Free",
       "priceDetail": "free",
       "notes": "Weather Permitting."
@@ -1817,6 +2041,8 @@
       "address": "7201 East Green Lake Dr N, Seattle, WA 98115",
       "mapsUrl": "https://www.google.com/maps/place/Green+Lake+Park+Tennis+and+Pickleball+Courts/@47.673424,-122.3446899,15z/data=!4m8!1m2!2m1!1sGreen+Lake+Park+Tennis+and+Pickleball+Courts!3m4!1s0x54901413301f1f67:0xa9bda52ad0c3fb5d!8m2!3d47.6815308!4d-122.3283887",
       "distanceMiles": 8,
+      "driveMinutes": 27,
+      "driveMiles": 17.8,
       "priceTier": "$",
       "priceDetail": "Reservations : $10/hr as of April 2021 | Free if not reserved.",
       "notes": "Weather Permitting. | See today's reservations. | Maintenance issue? Too many leaves? Graffiti? Lights out? Cracks? Invisible lines? Report it with the Find it Fix it app. | Got a court usage issue? Call (206) 684-7250 to ask that a friendly Park Ranger come help everyone understand the court usage rules."
@@ -1833,6 +2059,8 @@
       "address": "330 19th Ave E, Seattle, WA 98112",
       "mapsUrl": "https://www.google.com/maps/place/Miller+Park+Tennis+and+Pickleball+Courts/@47.6207665,-122.3079123,18z/data=!3m1!4b1!4m12!1m6!3m5!1s0x54906ad5296f9a01:0x20920e6f1c188516!2sMiller+Community+Center!8m2!3d47.6216344!4d-122.3071137!3m4!1s0x54906ad4df5d0a63:0xa0347b9cf0751325!8m2!3d47.620765!4d-122.3069814",
       "distanceMiles": 10.8,
+      "driveMinutes": 26,
+      "driveMiles": 16.1,
       "priceTier": "$",
       "priceDetail": "Reservations : $10/hr as of April 2021 | Free if not reserved.",
       "notes": "Weather Permitting. | Up to 4 courts depending on reservations. | See today's reservations. | Maintenance issue? Too many leaves? Graffiti? Lights out? Cracks? Invisible lines? Report it with the Find it Fix it app. | Got a court usage issue? Call (206) 684-7250 to ask that a friendly Park Ranger come help everyone understand the court usage rules."
@@ -1849,6 +2077,8 @@
       "address": "4063 148th Avenue NE, Bellevue, WA 98007",
       "mapsUrl": "https://www.google.com/maps/place/North+Bellevue+Community+Center/@47.650069,-122.153854,14.22z/data=!4m5!3m4!1s0x54906d6b12221735:0xd7bddc04aa296d4!8m2!3d47.647411!4d-122.1451324",
       "distanceMiles": 8.4,
+      "driveMinutes": 17,
+      "driveMiles": 9.5,
       "priceTier": "$",
       "priceDetail": "$",
       "notes": "Ages 18 and older | 18-player limit | $4 residents, $5 non-residents."
@@ -1865,6 +2095,8 @@
       "address": "12424 42nd Ave S, Tukwila, WA 98168",
       "mapsUrl": "https://maps.app.goo.gl/1L4zGad6X1EyRJLt8",
       "distanceMiles": 19.1,
+      "driveMinutes": 36,
+      "driveMiles": 22.9,
       "priceTier": "$",
       "priceDetail": "$5, free for Fitness Pass holders as of early 2019",
       "notes": "Reservation required online or call (206) 768-2822. | 3 courts"
@@ -1881,6 +2113,8 @@
       "address": "8703 160th Ave NE, Redmond, WA 98052",
       "mapsUrl": "https://www.google.com/maps/place/Redmond+Senior+Center+Pickleball+Courts/@47.681093,-122.1323748,195m/data=!3m2!1e3!4b1!4m12!1m6!3m5!1s0x54900d4d11b9d803:0x86e64d7d4d6ce74a!2sSenior+Center!8m2!3d47.6806225!4d-122.1311355!3m4!1s0x54900ddd79d4206f:0x6209848728b4bf53!8m2!3d47.6810921!4d-122.1318276",
       "distanceMiles": 6.6,
+      "driveMinutes": 17,
+      "driveMiles": 6.9,
       "priceTier": "$",
       "priceDetail": "",
       "notes": "One court only | $"
@@ -1897,6 +2131,8 @@
       "address": "14509 SE Newport Way, Bellevue, WA 98009",
       "mapsUrl": "https://www.google.com/maps/place/South+Bellevue+Community+Center/@47.5690716,-122.1479091,17z/data=!3m1!4b1!4m5!3m4!1s0x54906eb72b2cfbcb:0xda169e08a9219b3c!8m2!3d47.5690716!4d-122.1457204",
       "distanceMiles": 13.6,
+      "driveMinutes": 22,
+      "driveMiles": 14.4,
       "priceTier": "$",
       "priceDetail": "$",
       "notes": "Max: 24 participants | Ends: Dec 20 | $"
@@ -1913,6 +2149,8 @@
       "address": "876 S 333rd St, Federal Way, WA 98003",
       "mapsUrl": "https://www.google.com/maps/place/Federal+Way+Community+Center/@47.3246455,-122.232415,10.22z/data=!4m5!3m4!1s0x549057a1665af2ef:0x7dc0502109815c18!8m2!3d47.305591!4d-122.32274",
       "distanceMiles": 32,
+      "driveMinutes": 51,
+      "driveMiles": 36.1,
       "priceTier": "$",
       "priceDetail": "$",
       "notes": "Seniors | Recommended for advanced players | $: Free for members. $3 pickleball drop-in fee available for non-members"
@@ -1929,6 +2167,8 @@
       "address": "14500 SE Newport Way, Bellevue, WA 98006",
       "mapsUrl": "https://goo.gl/maps/5kTdKgM2vCzHHBMs5",
       "distanceMiles": 13.6,
+      "driveMinutes": 22,
+      "driveMiles": 14.4,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Weather Permitting."
@@ -1945,6 +2185,8 @@
       "address": "7201 East Green Lake Dr N, Seattle, WA 98115",
       "mapsUrl": "https://www.google.com/maps/place/Green+Lake+Park+Tennis+and+Pickleball+Courts/@47.673424,-122.3446899,15z/data=!4m8!1m2!2m1!1sGreen+Lake+Park+Tennis+and+Pickleball+Courts!3m4!1s0x54901413301f1f67:0xa9bda52ad0c3fb5d!8m2!3d47.6815308!4d-122.3283887",
       "distanceMiles": 8,
+      "driveMinutes": 27,
+      "driveMiles": 17.8,
       "priceTier": "$",
       "priceDetail": "Reservations : $10/hr as of April 2021 | Free if not reserved.",
       "notes": "Weather Permitting. | See today's reservations. | Maintenance issue? Too many leaves? Graffiti? Lights out? Cracks? Invisible lines? Report it with the Find it Fix it app. | Got a court usage issue? Call (206) 684-7250 to ask that a friendly Park Ranger come help everyone understand the court usage rules."
@@ -1961,6 +2203,8 @@
       "address": "2040 84th Ave SE, Mercer Island, WA 98040",
       "mapsUrl": "https://goo.gl/maps/mWHEAKJcTe1QigiJ9",
       "distanceMiles": 11.9,
+      "driveMinutes": 24,
+      "driveMiles": 15.2,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Weather Permitting. | Maintenance issue? Report it."
@@ -1977,6 +2221,8 @@
       "address": "4120 86th Ave SE, Mercer Island, WA 98040",
       "mapsUrl": "https://maps.app.goo.gl/YrpTJWsa73xRgsrL8",
       "distanceMiles": 13.1,
+      "driveMinutes": 24,
+      "driveMiles": 14.7,
       "priceTier": "$",
       "priceDetail": "$5 per player as of September 2025",
       "notes": "No Play: Dec 23, 30 | Ends: Jan 31 | Adults | 6 courts | $"
@@ -1993,6 +2239,8 @@
       "address": "9011 196th Ave NE, Redmond, WA 98053",
       "mapsUrl": "https://www.google.com/maps/place/Perrigo+Park+Tennis+and+Pickleball+Courts/@47.6838816,-122.0827214,195m/data=!3m2!1e3!4b1!4m12!1m6!3m5!1s0x549072d7a45996f3:0xf4db5d602a15f814!2sPerrigo+Park!8m2!3d47.6828086!4d-122.0800137!3m4!1s0x549072d7b2417699:0x344aa9fa5a4828c0!8m2!3d47.6838807!4d-122.0821742",
       "distanceMiles": 8,
+      "driveMinutes": 20,
+      "driveMiles": 8.8,
       "priceTier": "Free",
       "priceDetail": "free",
       "notes": "Weather Permitting. | Intermediate"
@@ -2009,6 +2257,8 @@
       "address": "169 Cypress Ave, Snohomish, WA 98290",
       "mapsUrl": "https://www.google.com/maps/place/Pilchuck+Park/@47.9110345,-122.0858595,17.99z/data=!4m12!1m6!3m5!1s0x549aa84d2352c1b1:0x69eada38bffe253b!2sPilchuck+Park!8m2!3d47.9110309!4d-122.0836655!3m4!1s0x549aa84d2352c1b1:0x69eada38bffe253b!8m2!3d47.9110309!4d-122.0836655",
       "distanceMiles": 11.7,
+      "driveMinutes": 28,
+      "driveMiles": 15.4,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Weather Permitting. | Intermediate"
@@ -2025,6 +2275,8 @@
       "address": "675 S 156th St, Burien, WA 98148",
       "mapsUrl": "https://goo.gl/maps/5hcHodeQobivXfXK7",
       "distanceMiles": 21.4,
+      "driveMinutes": 36,
+      "driveMiles": 26.6,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Weather permitting | Might start late on cold days. | Might start early on hot days."
@@ -2041,6 +2293,8 @@
       "address": "4501 Delridge Way SW, Seattle, WA 98106",
       "mapsUrl": "https://www.google.com/maps/place/Delridge+Community+Center/@47.5632916,-122.3665837,17z/data=!3m1!4b1!4m5!3m4!1s0x549040528a494abb:0x162ba5bf593594cb!8m2!3d47.563288!4d-122.364395",
       "distanceMiles": 15.6,
+      "driveMinutes": 34,
+      "driveMiles": 22.6,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Ends: Dec 16 | Age 18 and older | Free"
@@ -2057,6 +2311,8 @@
       "address": "4501 Delridge Way SW, Seattle, WA 98106",
       "mapsUrl": "https://www.google.com/maps/place/Delridge+Community+Center/@47.5632916,-122.3665837,17z/data=!3m1!4b1!4m5!3m4!1s0x549040528a494abb:0x162ba5bf593594cb!8m2!3d47.563288!4d-122.364395",
       "distanceMiles": 15.6,
+      "driveMinutes": 34,
+      "driveMiles": 22.6,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "No Play: Jan 20, Feb 17 | Ends: Mar 24 | Age 18 and older | Free"
@@ -2073,6 +2329,8 @@
       "address": "500 8th St S, Kirkland, WA 98033",
       "mapsUrl": "https://www.google.com/maps/place/Everest+Park+Pickleball+Courts/@47.6727426,-122.1935874,17z/data=!3m1!4b1!4m5!3m4!1s0x5490134ca355f9ab:0x226c8e472307e71!8m2!3d47.672739!4d-122.1913987",
       "distanceMiles": 6.2,
+      "driveMinutes": 11,
+      "driveMiles": 5.8,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Weather Permitting. | The colder it gets, the later it starts."
@@ -2089,6 +2347,8 @@
       "address": "525 Fourth Ave N Kent, WA 98032",
       "mapsUrl": "https://www.google.com/maps/place/Kent+Commons/@47.3855673,-122.2401051,17z/data=!3m1!4b1!4m5!3m4!1s0x54905bfec0e04b6d:0xb758707f8c9d2026!8m2!3d47.3855673!4d-122.2379164",
       "distanceMiles": 26.1,
+      "driveMinutes": 38,
+      "driveMiles": 27.2,
       "priceTier": "$",
       "priceDetail": "$",
       "notes": "50 yrs. and older | $"
@@ -2105,6 +2365,8 @@
       "address": "",
       "mapsUrl": "",
       "distanceMiles": null,
+      "driveMinutes": null,
+      "driveMiles": null,
       "priceTier": "Other",
       "priceDetail": "",
       "notes": "Weather Permitting. | Hosted by Pax and Dorrena. Thank them! | All levels welcome"
@@ -2121,6 +2383,8 @@
       "address": "8319 8th Ave S, Seattle, WA 98108",
       "mapsUrl": "https://www.google.com/maps/place/South+Park+Community+Center/@47.5284016,-122.3262137,17z/data=!3m1!4b1!4m5!3m4!1s0x54904229db949045:0x63992206588f67db!8m2!3d47.528398!4d-122.324025",
       "distanceMiles": 17.1,
+      "driveMinutes": 38,
+      "driveMiles": 24.1,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Ends: Dec 16 | Ages 18 and Older | Free"
@@ -2137,6 +2401,8 @@
       "address": "8319 8th Ave S, Seattle, WA 98108",
       "mapsUrl": "https://www.google.com/maps/place/South+Park+Community+Center/@47.5284016,-122.3262137,17z/data=!3m1!4b1!4m5!3m4!1s0x54904229db949045:0x63992206588f67db!8m2!3d47.528398!4d-122.324025",
       "distanceMiles": 17.1,
+      "driveMinutes": 38,
+      "driveMiles": 24.1,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Ends: Mar 31 | Age 18 and older | Free"
@@ -2153,6 +2419,8 @@
       "address": "12424 42nd Ave S, Tukwila, WA 98168",
       "mapsUrl": "https://maps.app.goo.gl/1L4zGad6X1EyRJLt8",
       "distanceMiles": 19.1,
+      "driveMinutes": 36,
+      "driveMiles": 22.9,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Weather Permitting."
@@ -2169,6 +2437,8 @@
       "address": "6920 34th Ave SW, Seattle, WA 98126",
       "mapsUrl": "https://www.google.com/maps/place/High+Point+Community+Center/@47.5405926,-122.3767407,17z/data=!3m1!4b1!4m5!3m4!1s0x5490411184c9b117:0xb545f9e4196944b3!8m2!3d47.540589!4d-122.374552",
       "distanceMiles": 17.2,
+      "driveMinutes": 39,
+      "driveMiles": 24.7,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Ends: Dec 16 | Age 18 and older | Free"
@@ -2185,6 +2455,8 @@
       "address": "6920 34th Ave SW, Seattle, WA 98126",
       "mapsUrl": "https://www.google.com/maps/place/High+Point+Community+Center/@47.5405926,-122.3767407,17z/data=!3m1!4b1!4m5!3m4!1s0x5490411184c9b117:0xb545f9e4196944b3!8m2!3d47.540589!4d-122.374552",
       "distanceMiles": 17.2,
+      "driveMinutes": 39,
+      "driveMiles": 24.7,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "No Play: Feb 17 | Ends: Mar 24 | Age 18 and older | Free"
@@ -2201,6 +2473,8 @@
       "address": "10510 5th Ave NE, Seattle, WA 98125",
       "mapsUrl": "https://www.google.com/maps/place/Northgate+Community+Center/@47.7053645,-122.3245142,17z/data=!3m1!4b1!4m5!3m4!1s0x54901156198fab35:0xf58d77403c9b8d05!8m2!3d47.7053645!4d-122.3223255",
       "distanceMiles": 6.7,
+      "driveMinutes": 27,
+      "driveMiles": 11.1,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Ends: Dec 30 | Age 18 and older | Free"
@@ -2217,6 +2491,8 @@
       "address": "10510 5th Ave NE, Seattle, WA 98125",
       "mapsUrl": "https://www.google.com/maps/place/Northgate+Community+Center/@47.7053645,-122.3245142,17z/data=!3m1!4b1!4m5!3m4!1s0x54901156198fab35:0xf58d77403c9b8d05!8m2!3d47.7053645!4d-122.3223255",
       "distanceMiles": 6.7,
+      "driveMinutes": 27,
+      "driveMiles": 11.1,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Ends: Mar 31 | Age 18 and older | Free"
@@ -2233,6 +2509,8 @@
       "address": "700 NW Innis Arden Way, Seattle, WA 98177",
       "mapsUrl": "https://www.google.com/maps/place/Shoreview+Park/@47.7508168,-122.3693345,17z/data=!3m1!4b1!4m5!3m4!1s0x549010c5ccb79bf9:0xf1284cdf081c9745!8m2!3d47.7498813!4d-122.3666386",
       "distanceMiles": 7.5,
+      "driveMinutes": 29,
+      "driveMiles": 17.7,
       "priceTier": "$",
       "priceDetail": "Reservations : $9/hr as of October 2021 | Free if not reserved.",
       "notes": "Weather Permitting. | Might start late (11:00 am) and end early on cold days. | Might start early (8:00 am) and pause from noon to 4:00 pm on hot days. | Check Facebook for confirmation on bad weather days."
@@ -2249,6 +2527,8 @@
       "address": "2820 S Myrtle St, Seattle, WA 98108",
       "mapsUrl": "https://www.google.com/maps/place/Van+Asselt+Community+Center/@47.5392956,-122.2977267,17z/data=!3m1!4b1!4m5!3m4!1s0x549041f7f449e297:0x57ec0de58c6c3b7a!8m2!3d47.539292!4d-122.295538",
       "distanceMiles": 16,
+      "driveMinutes": 34,
+      "driveMiles": 23,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Ends: Dec 30 | Senior: 50 and older | Free"
@@ -2265,6 +2545,8 @@
       "address": "2820 S Myrtle St, Seattle, WA 98108",
       "mapsUrl": "https://www.google.com/maps/place/Van+Asselt+Community+Center/@47.5392956,-122.2977267,17z/data=!3m1!4b1!4m5!3m4!1s0x549041f7f449e297:0x57ec0de58c6c3b7a!8m2!3d47.539292!4d-122.295538",
       "distanceMiles": 16,
+      "driveMinutes": 34,
+      "driveMiles": 23,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Ends: Mar 31 | Senior: 50 and older | Free"
@@ -2281,6 +2563,8 @@
       "address": "1903 112th Ave NE, Bellevue, WA 98004",
       "mapsUrl": "https://www.google.com/maps/place/Hidden+Valley+Field+House/@47.6273284,-122.1924994,273m/data=!3m1!1e3!4m5!3m4!1s0x0:0x123074fbd187377c!8m2!3d47.6273004!4d-122.1913462",
       "distanceMiles": 9.4,
+      "driveMinutes": 16,
+      "driveMiles": 9.8,
       "priceTier": "$",
       "priceDetail": "",
       "notes": "Ages 18 and older | 24-player limit | In case of inclement weather, on the morning of, you may call the front desk at NBCC to confirm play. That phone number to the front desk at NBCC is: 425-452-7681. $4 residents, $5 non-residents."
@@ -2297,6 +2581,8 @@
       "address": "4501 Delridge Way SW, Seattle, WA 98106",
       "mapsUrl": "https://www.google.com/maps/place/Delridge+Playfield+Tennis+and+Pickleball+Courts/@47.5632819,-122.3671771,739m/data=!3m2!1e3!4b1!4m5!3m4!1s0x5490405244965f27:0xc4d45acf64d23665!8m2!3d47.5632819!4d-122.3649884",
       "distanceMiles": 15.6,
+      "driveMinutes": 34,
+      "driveMiles": 22.7,
       "priceTier": "$",
       "priceDetail": "Reservations : $10/hr as of April 2021 | Free if not reserved.",
       "notes": "Weather Permitting. | See today's reservations. | Maintenance issue? Too many leaves? Graffiti? Lights out? Cracks? Invisible lines? Report it with the Find it Fix it app. | Got a court usage issue? Call (206) 684-7250 to ask that a friendly Park Ranger come help everyone understand the court usage rules."
@@ -2313,6 +2599,8 @@
       "address": "330 19th Ave E, Seattle, WA 98112",
       "mapsUrl": "https://www.google.com/maps/place/Miller+Community+Center/@47.621638,-122.3093024,17z/data=!3m1!4b1!4m5!3m4!1s0x54906ad5296f9a01:0x20920e6f1c188516!8m2!3d47.6216344!4d-122.3071137",
       "distanceMiles": 10.8,
+      "driveMinutes": 26,
+      "driveMiles": 16.1,
       "priceTier": "Free",
       "priceDetail": "",
       "notes": "Ends: Dec 30 | Age 18 and older | Free"
@@ -2329,6 +2617,8 @@
       "address": "330 19th Ave E, Seattle, WA 98112",
       "mapsUrl": "https://www.google.com/maps/place/Miller+Community+Center/@47.621638,-122.3093024,17z/data=!3m1!4b1!4m5!3m4!1s0x54906ad5296f9a01:0x20920e6f1c188516!8m2!3d47.6216344!4d-122.3071137",
       "distanceMiles": 10.8,
+      "driveMinutes": 26,
+      "driveMiles": 16.1,
       "priceTier": "Free",
       "priceDetail": "",
       "notes": "Ends: Feb 24 | Age 18 and older | Free"
@@ -2345,6 +2635,8 @@
       "address": "330 19th Ave E, Seattle, WA 98112",
       "mapsUrl": "https://www.google.com/maps/place/Miller+Park+Tennis+and+Pickleball+Courts/@47.6207665,-122.3079123,18z/data=!3m1!4b1!4m12!1m6!3m5!1s0x54906ad5296f9a01:0x20920e6f1c188516!2sMiller+Community+Center!8m2!3d47.6216344!4d-122.3071137!3m4!1s0x54906ad4df5d0a63:0xa0347b9cf0751325!8m2!3d47.620765!4d-122.3069814",
       "distanceMiles": 10.8,
+      "driveMinutes": 26,
+      "driveMiles": 16.1,
       "priceTier": "$",
       "priceDetail": "Reservations : $10/hr as of April 2021 | Free if not reserved.",
       "notes": "Weather Permitting. | 4 courts | Sponsored by Lifelong Recreation . Lifelong ambassadors will be present from April to October. Please abide by their rules. | Maintenance issue? Too many leaves? Graffiti? Lights out? Cracks? Invisible lines? Report it with the Find it Fix it app. | Got a court usage issue? Call (206) 684-7250 to ask that a friendly Park Ranger come help everyone understand the court usage rules."
@@ -2361,6 +2653,8 @@
       "address": "1590 NW 90th St., Seattle, WA 98117",
       "mapsUrl": "https://www.google.com/maps/place/Soundview+Playfield+Tennis+and+Pickleball+Courts/@47.695894,-122.3827764,737m/data=!3m2!1e3!4b1!4m5!3m4!1s0x549016853f259d61:0xd664d73916a7ef89!8m2!3d47.695894!4d-122.3805877",
       "distanceMiles": 9.3,
+      "driveMinutes": 35,
+      "driveMiles": 14.5,
       "priceTier": "$",
       "priceDetail": "Reservations : $10/hr as of April 2021 | Free if not reserved.",
       "notes": "Weather Permitting. | See today's reservations. | Maintenance issue? Too many leaves? Graffiti? Lights out? Cracks? Invisible lines? Report it with the Find it Fix it app. | Got a court usage issue? Call (206) 684-7250 to ask that a friendly Park Ranger come help everyone understand the court usage rules."
@@ -2377,6 +2671,8 @@
       "address": "6920 34th Ave SW, Seattle, WA 98126",
       "mapsUrl": "https://www.google.com/maps/place/Walt+Hundley+Playfield/@47.5400331,-122.3749627,392m/data=!3m1!1e3!4m5!3m4!1s0x5490411223fa4ef3:0x4adae52bbaaedc8f!8m2!3d47.5398031!4d-122.3729404",
       "distanceMiles": 17.2,
+      "driveMinutes": 40,
+      "driveMiles": 24.9,
       "priceTier": "$",
       "priceDetail": "Reservations : $10/hr as of April 2021 | Free if not reserved.",
       "notes": "Sponsored by Lifelong Recreation . Lifelong ambassadors will be present from April to October. Please abide by their rules. | Weather Permitting. | See today's reservations. | Maintenance issue? Too many leaves? Graffiti? Lights out? Cracks? Invisible lines? Report it with the Find it Fix it app. | Got a court usage issue? Call (206) 684-7250 to ask that a friendly Park Ranger come help everyone understand the court usage rules."
@@ -2393,6 +2689,8 @@
       "address": "13735 24th Ave S, SeaTac, WA 98168",
       "mapsUrl": "https://www.google.com/maps/place/SeaTac+Community+Center/@47.4804144,-122.3060965,17z/data=!3m1!4b1!4m5!3m4!1s0x54904311ff8466d3:0x595e56225b136c9d!8m2!3d47.4804144!4d-122.3039078",
       "distanceMiles": 20,
+      "driveMinutes": 37,
+      "driveMiles": 27.2,
       "priceTier": "$",
       "priceDetail": "$",
       "notes": "$ | Schedule subject to change without notice. Call ahead to check: (206) 973-4680"
@@ -2409,6 +2707,8 @@
       "address": "1901 1st Ave W, Seattle, WA 98119",
       "mapsUrl": "https://www.google.com/maps/place/Queen+Anne+Community+Center/@47.636259,-122.361171,17z/data=!4m5!3m4!1s0x5490156d29f81ded:0xe5e553e662ccc0e7!8m2!3d47.636259!4d-122.3589823",
       "distanceMiles": 11.3,
+      "driveMinutes": 31,
+      "driveMiles": 18.5,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Ends: Dec 30 | Four courts | All Ages | Free"
@@ -2425,6 +2725,8 @@
       "address": "1901 1st Ave W, Seattle, WA 98119",
       "mapsUrl": "https://www.google.com/maps/place/Queen+Anne+Community+Center/@47.636259,-122.361171,17z/data=!4m5!3m4!1s0x5490156d29f81ded:0xe5e553e662ccc0e7!8m2!3d47.636259!4d-122.3589823",
       "distanceMiles": 11.3,
+      "driveMinutes": 31,
+      "driveMiles": 18.5,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "No Play: Feb 17 | Ends: Mar 31 | All Ages | Free"
@@ -2441,6 +2743,8 @@
       "address": "876 S 333rd St, Federal Way, WA 98003",
       "mapsUrl": "https://www.google.com/maps/place/Federal+Way+Community+Center/@47.3246455,-122.232415,10.22z/data=!4m5!3m4!1s0x549057a1665af2ef:0x7dc0502109815c18!8m2!3d47.305591!4d-122.32274",
       "distanceMiles": 32,
+      "driveMinutes": 51,
+      "driveMiles": 36.1,
       "priceTier": "$",
       "priceDetail": "$",
       "notes": "No Play: Dec 23, Dec 30, Apr 7, Jun 23, Jun 30, Jul 7, Jul 14, Jul 21, Jul 28 | Seniors | Recommended for beginners | $: Free for members. $3 pickleball drop-in fee available for non-members"
@@ -2457,6 +2761,8 @@
       "address": "330 19th Ave E, Seattle, WA 98112",
       "mapsUrl": "https://www.google.com/maps/place/Miller+Park+Tennis+and+Pickleball+Courts/@47.6207665,-122.3079123,18z/data=!3m1!4b1!4m12!1m6!3m5!1s0x54906ad5296f9a01:0x20920e6f1c188516!2sMiller+Community+Center!8m2!3d47.6216344!4d-122.3071137!3m4!1s0x54906ad4df5d0a63:0xa0347b9cf0751325!8m2!3d47.620765!4d-122.3069814",
       "distanceMiles": 10.8,
+      "driveMinutes": 26,
+      "driveMiles": 16.1,
       "priceTier": "$",
       "priceDetail": "Reservations : $10/hr as of April 2021 | Free if not reserved.",
       "notes": "Weather Permitting. | Up to 4 courts depending on reservations | See today's reservations. | Maintenance issue? Too many leaves? Graffiti? Lights out? Cracks? Invisible lines? Report it with the Find it Fix it app. | Got a court usage issue? Call (206) 684-7250 to ask that a friendly Park Ranger come help everyone understand the court usage rules."
@@ -2473,6 +2779,8 @@
       "address": "2820 S Myrtle St, Seattle, WA 98108",
       "mapsUrl": "https://www.google.com/maps/place/Van+Asselt+Community+Center/@47.5392956,-122.2977267,17z/data=!3m1!4b1!4m5!3m4!1s0x549041f7f449e297:0x57ec0de58c6c3b7a!8m2!3d47.539292!4d-122.295538",
       "distanceMiles": 16,
+      "driveMinutes": 34,
+      "driveMiles": 23,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Ends: Dec 30 | Senior: 50 and older | Not enough space behind some of the baselines | Free"
@@ -2489,6 +2797,8 @@
       "address": "2820 S Myrtle St, Seattle, WA 98108",
       "mapsUrl": "https://www.google.com/maps/place/Van+Asselt+Community+Center/@47.5392956,-122.2977267,17z/data=!3m1!4b1!4m5!3m4!1s0x549041f7f449e297:0x57ec0de58c6c3b7a!8m2!3d47.539292!4d-122.295538",
       "distanceMiles": 16,
+      "driveMinutes": 34,
+      "driveMiles": 23,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Ends: Mar 31 | Senior: 50 and older | Free"
@@ -2505,6 +2815,8 @@
       "address": "1715 SE Maple Valley Hwy, Renton, WA 98057-3900",
       "mapsUrl": "https://goo.gl/maps/YjrAWrr4Vg3kMUM3A",
       "distanceMiles": 19.4,
+      "driveMinutes": 28,
+      "driveMiles": 19.6,
       "priceTier": "$",
       "priceDetail": "$: As of January 2022, $5 for 1.5h",
       "notes": "Ends: Apr 28 | Reservation recommended online or call (425) 430-6700. | $"
@@ -2521,6 +2833,8 @@
       "address": "8236 SE 24th St., Mercer Island, WA 98040",
       "mapsUrl": "https://www.google.com/maps/place/Mercer+Island+Community+%26+Event+Center/@47.5901159,-122.2296021,17z/data=!3m1!4b1!4m5!3m4!1s0x54906bbda7d0161f:0x67df2451e251d6a2!8m2!3d47.5901159!4d-122.2274134",
       "distanceMiles": 11.9,
+      "driveMinutes": 22,
+      "driveMiles": 15,
       "priceTier": "$",
       "priceDetail": "$ ($5 Mercer Island residents, $8 non-residents, as of December 2026)",
       "notes": "Ends: Dec 19 | Closed: Dec 21 - Jan 3 | Age 11 and older | PLEASE READ the House Rules . | $"
@@ -2537,6 +2851,8 @@
       "address": "8703 160th Ave NE, Redmond, WA 98052",
       "mapsUrl": "https://www.google.com/maps/place/Redmond+Senior+Center+Pickleball+Courts/@47.681093,-122.1323748,195m/data=!3m2!1e3!4b1!4m12!1m6!3m5!1s0x54900d4d11b9d803:0x86e64d7d4d6ce74a!2sSenior+Center!8m2!3d47.6806225!4d-122.1311355!3m4!1s0x54900ddd79d4206f:0x6209848728b4bf53!8m2!3d47.6810921!4d-122.1318276",
       "distanceMiles": 6.6,
+      "driveMinutes": 17,
+      "driveMiles": 6.9,
       "priceTier": "$",
       "priceDetail": "",
       "notes": "$"
@@ -2553,6 +2869,8 @@
       "address": "330 19th Ave E, Seattle, WA 98112",
       "mapsUrl": "https://www.google.com/maps/place/Miller+Community+Center/@47.621638,-122.3093024,17z/data=!3m1!4b1!4m5!3m4!1s0x54906ad5296f9a01:0x20920e6f1c188516!8m2!3d47.6216344!4d-122.3071137",
       "distanceMiles": 10.8,
+      "driveMinutes": 26,
+      "driveMiles": 16.1,
       "priceTier": "Free",
       "priceDetail": "",
       "notes": "Ends: Mar 31 | Age 18 and older | Free"
@@ -2569,6 +2887,8 @@
       "address": "6535 Ravenna Ave NE, Seattle, WA 98115",
       "mapsUrl": "https://www.google.com/maps/place/Ravenna+Eckstein+Community+Center/@47.6767326,-122.3064817,17z/data=!3m1!4b1!4m5!3m4!1s0x54901479c4ec8647:0x124f3ae11df93ec1!8m2!3d47.676729!4d-122.304293",
       "distanceMiles": 7.5,
+      "driveMinutes": 27,
+      "driveMiles": 16.5,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "No Play: Feb 17 | Ends: Mar 31 | Level: Beginner/Intermediate | Age 16 and older | Free"
@@ -2585,6 +2905,8 @@
       "address": "802 E Mukilteo Blvd Everett, WA 98203",
       "mapsUrl": "https://www.google.com/maps/place/Forest+Park,+802+E+Mukilteo+Blvd,+Everett,+WA+98203/@47.9602941,-122.2260882,16z/data=!3m1!4b1!4m5!3m4!1s0x5490006318456fbb:0xe4a52d840dbe819c!8m2!3d47.9598616!4d-122.2218129",
       "distanceMiles": 13.7,
+      "driveMinutes": 29,
+      "driveMiles": 19.4,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Weather Permitting."
@@ -2601,6 +2923,8 @@
       "address": "1618 E Calhoun St, Seattle, WA 98112",
       "mapsUrl": "https://www.google.com/maps/place/Montlake+Community+Center/@47.6416836,-122.3121627,17z/data=!3m1!4b1!4m5!3m4!1s0x549014dd4a461943:0x410ea982607e9f87!8m2!3d47.64168!4d-122.309974",
       "distanceMiles": 9.6,
+      "driveMinutes": 23,
+      "driveMiles": 15.1,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Ends: Mar 31 | All Ages | Free"
@@ -2617,6 +2941,8 @@
       "address": "7201 East Green Lake Dr N, Seattle, WA 98115",
       "mapsUrl": "https://www.google.com/maps/place/Green+Lake+Park+Tennis+and+Pickleball+Courts/@47.673424,-122.3446899,15z/data=!4m8!1m2!2m1!1sGreen+Lake+Park+Tennis+and+Pickleball+Courts!3m4!1s0x54901413301f1f67:0xa9bda52ad0c3fb5d!8m2!3d47.6815308!4d-122.3283887",
       "distanceMiles": 8,
+      "driveMinutes": 27,
+      "driveMiles": 17.8,
       "priceTier": "$",
       "priceDetail": "Reservations : $10/hr as of April 2021 | Free if not reserved.",
       "notes": "Weather Permitting. To play past sunset, go to Bitter Lake instead. Hosted by Peter. Thank him! Please chip in a few dollars if you can to help defray the cost of balls. Donate via Venmo. See today's reservations. | Web site: https://www.greenlakepickleball.org . To get email updates, join Green Lake Pickleball . Maintenance issue? Too many leaves? Graffiti? Lights out? Cracks? Invisible lines? Report it with the Find it Fix it app. | Got a court usage issue? Call (206) 684-7250 to ask that a friendly Park Ranger come help everyone understand the court usage rules."
@@ -2633,6 +2959,8 @@
       "address": "4063 148th Avenue NE, Bellevue, WA 98007",
       "mapsUrl": "https://www.google.com/maps/place/North+Bellevue+Community+Center/@47.650069,-122.153854,14.22z/data=!4m5!3m4!1s0x54906d6b12221735:0xd7bddc04aa296d4!8m2!3d47.647411!4d-122.1451324",
       "distanceMiles": 8.4,
+      "driveMinutes": 17,
+      "driveMiles": 9.5,
       "priceTier": "$",
       "priceDetail": "$",
       "notes": "Ages 18 and older | 18-player limit | $4 residents, $5 non-residents."
@@ -2649,6 +2977,8 @@
       "address": "6920 34th Ave SW, Seattle, WA 98126",
       "mapsUrl": "https://www.google.com/maps/place/Walt+Hundley+Playfield/@47.5400331,-122.3749627,392m/data=!3m1!1e3!4m5!3m4!1s0x5490411223fa4ef3:0x4adae52bbaaedc8f!8m2!3d47.5398031!4d-122.3729404",
       "distanceMiles": 17.2,
+      "driveMinutes": 40,
+      "driveMiles": 24.9,
       "priceTier": "$",
       "priceDetail": "Reservations : $10/hr as of April 2021 | Free if not reserved.",
       "notes": "Weather Permitting. | See today's reservations. | Maintenance issue? Too many leaves? Graffiti? Lights out? Cracks? Invisible lines? Report it with the Find it Fix it app. | Got a court usage issue? Call (206) 684-7250 to ask that a friendly Park Ranger come help everyone understand the court usage rules."
@@ -2665,6 +2995,8 @@
       "address": "1902 13th Ave. S, Seattle, WA 98144",
       "mapsUrl": "https://www.google.com/maps/place/Beacon+Hill+Playfield+Pickleball+and+Tennis+Courts/@47.586749,-122.3166946,18z/data=!3m1!4b1!4m5!3m4!1s0x54906b8eada2e5f3:0x2e728109ac595091!8m2!3d47.5867472!4d-122.3156314",
       "distanceMiles": 13.2,
+      "driveMinutes": 31,
+      "driveMiles": 20,
       "priceTier": "Free",
       "priceDetail": "",
       "notes": "Weather permitting | Free | See today's reservations. | Maintenance issue? Too many leaves? Graffiti? Lights out? Cracks? Invisible lines? Report it with the Find it Fix it app. | Got a court usage issue? Call (206) 684-7250 to ask that a friendly Park Ranger come help everyone understand the court usage rules."
@@ -2681,6 +3013,8 @@
       "address": "",
       "mapsUrl": "",
       "distanceMiles": null,
+      "driveMinutes": null,
+      "driveMiles": null,
       "priceTier": "Other",
       "priceDetail": "",
       "notes": "Weather Permitting. | All levels welcome | Bring a pickleball net if you have one."
@@ -2697,6 +3031,8 @@
       "address": "445 128th Ave SE, Bellevue, WA 98005",
       "mapsUrl": "https://www.google.com/maps/place/International+School+Pickleball+Courts/@47.6075862,-122.1832169,1554m/data=!3m1!1e3!4m8!1m2!2m1!1sInternational+School+Pickleball+Courts!3m4!1s0x54906d10b836243d:0x683a9c0d0042ac8f!8m2!3d47.6040743!4d-122.172436",
       "distanceMiles": 11,
+      "driveMinutes": 18,
+      "driveMiles": 11.4,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Everyone is welcome. | Rain cancels. | Check the school's calendar to confirm play times. Search for \"International School Pickleball Courts\". Click on the entry to get start and end times."
@@ -2713,6 +3049,8 @@
       "address": "9011 196th Ave NE, Redmond, WA 98053",
       "mapsUrl": "https://www.google.com/maps/place/Perrigo+Park+Tennis+and+Pickleball+Courts/@47.6838816,-122.0827214,195m/data=!3m2!1e3!4b1!4m12!1m6!3m5!1s0x549072d7a45996f3:0xf4db5d602a15f814!2sPerrigo+Park!8m2!3d47.6828086!4d-122.0800137!3m4!1s0x549072d7b2417699:0x344aa9fa5a4828c0!8m2!3d47.6838807!4d-122.0821742",
       "distanceMiles": 8,
+      "driveMinutes": 20,
+      "driveMiles": 8.8,
       "priceTier": "Free",
       "priceDetail": "free",
       "notes": "Weather Permitting."
@@ -2729,6 +3067,8 @@
       "address": "330 19th Ave E, Seattle, WA 98112",
       "mapsUrl": "https://www.google.com/maps/place/Miller+Park+Tennis+and+Pickleball+Courts/@47.6207665,-122.3079123,18z/data=!3m1!4b1!4m12!1m6!3m5!1s0x54906ad5296f9a01:0x20920e6f1c188516!2sMiller+Community+Center!8m2!3d47.6216344!4d-122.3071137!3m4!1s0x54906ad4df5d0a63:0xa0347b9cf0751325!8m2!3d47.620765!4d-122.3069814",
       "distanceMiles": 10.8,
+      "driveMinutes": 26,
+      "driveMiles": 16.1,
       "priceTier": "$",
       "priceDetail": "Reservations : $10/hr as of April 2021 | Free if not reserved.",
       "notes": "Weather Permitting. | See today's reservations. | Maintenance issue? Too many leaves? Graffiti? Lights out? Cracks? Invisible lines? Report it with the Find it Fix it app. | Got a court usage issue? Call (206) 684-7250 to ask that a friendly Park Ranger come help everyone understand the court usage rules."
@@ -2745,6 +3085,8 @@
       "address": "10201 E Riverside Dr, Bothell, WA 98011",
       "mapsUrl": "https://www.google.com/maps/place/Northshore+Senior+Center/@47.7560275,-122.204825,17z/data=!4m5!3m4!1s0x54900e6cf762988f:0x643f8505f8a0f22f!8m2!3d47.7560275!4d-122.2026363",
       "distanceMiles": 0.5,
+      "driveMinutes": 7,
+      "driveMiles": 2.7,
       "priceTier": "$",
       "priceDetail": "$",
       "notes": "Seniors | All Skill Levels | $"
@@ -2761,6 +3103,8 @@
       "address": "16200 116th Ave SE, Renton, WA 98058",
       "mapsUrl": "https://maps.app.goo.gl/qcQ6NNiSmMoy9hraA",
       "distanceMiles": 21.1,
+      "driveMinutes": 33,
+      "driveMiles": 22.3,
       "priceTier": "$",
       "priceDetail": "$: As of Oct 2023, free for Seniors",
       "notes": "No Play: Dec 23, Dec 30, Jan 6, Feb 17, Mar 31, Apr 7 | Ends: Jun 9 | Adults"
@@ -2777,6 +3121,8 @@
       "address": "4550 S Henderson St, Seattle, WA 98118",
       "mapsUrl": "https://goo.gl/maps/gVMiLQXgd8MVHuqq6",
       "distanceMiles": 16.8,
+      "driveMinutes": 39,
+      "driveMiles": 23.9,
       "priceTier": "$",
       "priceDetail": "",
       "notes": "Weather Permitting. | These outdoor courts have lights! | $ | See today's reservations. | Maintenance issue? Too many leaves? Graffiti? Lights out? Cracks? Invisible lines? Report it with the Find it Fix it app. | Got a court usage issue? Call (206) 684-7250 to ask that a friendly Park Ranger come help everyone understand the court usage rules."
@@ -2793,6 +3139,8 @@
       "address": "6020 28th Ave NW, Seattle, WA 98107",
       "mapsUrl": "https://www.google.com/maps/place/Ballard+Community+Center/@47.6728221,-122.394383,17z/data=!4m5!3m4!1s0x549015db211ffc95:0x37fce071c317be79!8m2!3d47.6728185!4d-122.3921943",
       "distanceMiles": 10.7,
+      "driveMinutes": 37,
+      "driveMiles": 20.2,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "2 courts | Ends: Dec 16 | 15 yrs + | Free"
@@ -2809,6 +3157,8 @@
       "address": "6020 28th Ave NW, Seattle, WA 98107",
       "mapsUrl": "https://www.google.com/maps/place/Ballard+Community+Center/@47.6728221,-122.394383,17z/data=!4m5!3m4!1s0x549015db211ffc95:0x37fce071c317be79!8m2!3d47.6728185!4d-122.3921943",
       "distanceMiles": 10.7,
+      "driveMinutes": 37,
+      "driveMiles": 20.2,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Ends: Mar 24 | 15 yrs + | Free"
@@ -2825,6 +3175,8 @@
       "address": "",
       "mapsUrl": "",
       "distanceMiles": 15.8,
+      "driveMinutes": 33,
+      "driveMiles": 22.3,
       "priceTier": "$",
       "priceDetail": "",
       "notes": "Intermediate/Advanced | $"
@@ -2841,6 +3193,8 @@
       "address": "876 S 333rd St, Federal Way, WA 98003",
       "mapsUrl": "https://www.google.com/maps/place/Federal+Way+Community+Center/@47.3246455,-122.232415,10.22z/data=!4m5!3m4!1s0x549057a1665af2ef:0x7dc0502109815c18!8m2!3d47.305591!4d-122.32274",
       "distanceMiles": 32,
+      "driveMinutes": 51,
+      "driveMiles": 36.1,
       "priceTier": "$",
       "priceDetail": "$",
       "notes": "Seniors | Recommended for advanced players | $: Free for members. $3 pickleball drop-in fee available for non-members"
@@ -2857,6 +3211,8 @@
       "address": "202 NE 185th Street, Shoreline, WA 98155",
       "mapsUrl": "https://www.google.com/maps/place/Spartan+Recreation+Center/@47.764412,-122.3296085,17z/data=!3m1!4b1!4m5!3m4!1s0x5490105ed9bc2f05:0x6b997dd4fca88881!8m2!3d47.7644084!4d-122.3274198",
       "distanceMiles": 5.7,
+      "driveMinutes": 24,
+      "driveMiles": 14.9,
       "priceTier": "$",
       "priceDetail": "$",
       "notes": "Ends: Dec 17 | 50 yrs. and older | Not enough space behind some of the baselines | $"
@@ -2873,6 +3229,8 @@
       "address": "202 NE 185th Street, Shoreline, WA 98155",
       "mapsUrl": "https://www.google.com/maps/place/Spartan+Recreation+Center/@47.764412,-122.3296085,17z/data=!3m1!4b1!4m5!3m4!1s0x5490105ed9bc2f05:0x6b997dd4fca88881!8m2!3d47.7644084!4d-122.3274198",
       "distanceMiles": 5.7,
+      "driveMinutes": 24,
+      "driveMiles": 14.9,
       "priceTier": "$",
       "priceDetail": "$",
       "notes": "Ends: May 27 | 50 yrs. and older | Not enough space behind some of the baselines | $"
@@ -2889,6 +3247,8 @@
       "address": "14500 SE Newport Way, Bellevue, WA 98006",
       "mapsUrl": "https://goo.gl/maps/5kTdKgM2vCzHHBMs5",
       "distanceMiles": 13.6,
+      "driveMinutes": 22,
+      "driveMiles": 14.4,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Weather Permitting."
@@ -2905,6 +3265,8 @@
       "address": "7201 East Green Lake Dr N, Seattle, WA 98115",
       "mapsUrl": "https://www.google.com/maps/place/Green+Lake+Park+Tennis+and+Pickleball+Courts/@47.673424,-122.3446899,15z/data=!4m8!1m2!2m1!1sGreen+Lake+Park+Tennis+and+Pickleball+Courts!3m4!1s0x54901413301f1f67:0xa9bda52ad0c3fb5d!8m2!3d47.6815308!4d-122.3283887",
       "distanceMiles": 8,
+      "driveMinutes": 27,
+      "driveMiles": 17.8,
       "priceTier": "$",
       "priceDetail": "Reservations : $10/hr as of April 2021 | Free if not reserved.",
       "notes": "Weather Permitting. | See today's reservations. | Maintenance issue? Too many leaves? Graffiti? Lights out? Cracks? Invisible lines? Report it with the Find it Fix it app. | Got a court usage issue? Call (206) 684-7250 to ask that a friendly Park Ranger come help everyone understand the court usage rules."
@@ -2921,6 +3283,8 @@
       "address": "2040 84th Ave SE, Mercer Island, WA 98040",
       "mapsUrl": "https://goo.gl/maps/mWHEAKJcTe1QigiJ9",
       "distanceMiles": 11.9,
+      "driveMinutes": 24,
+      "driveMiles": 15.2,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Weather Permitting. | Maintenance issue? Report it."
@@ -2937,6 +3301,8 @@
       "address": "9011 196th Ave NE, Redmond, WA 98053",
       "mapsUrl": "https://www.google.com/maps/place/Perrigo+Park+Tennis+and+Pickleball+Courts/@47.6838816,-122.0827214,195m/data=!3m2!1e3!4b1!4m12!1m6!3m5!1s0x549072d7a45996f3:0xf4db5d602a15f814!2sPerrigo+Park!8m2!3d47.6828086!4d-122.0800137!3m4!1s0x549072d7b2417699:0x344aa9fa5a4828c0!8m2!3d47.6838807!4d-122.0821742",
       "distanceMiles": 8,
+      "driveMinutes": 20,
+      "driveMiles": 8.8,
       "priceTier": "Free",
       "priceDetail": "free",
       "notes": "Weather Permitting. | Intermediate"
@@ -2953,6 +3319,8 @@
       "address": "8703 160th Ave NE, Redmond, WA 98052",
       "mapsUrl": "https://www.google.com/maps/place/Redmond+Senior+Center+Pickleball+Courts/@47.681093,-122.1323748,195m/data=!3m2!1e3!4b1!4m12!1m6!3m5!1s0x54900d4d11b9d803:0x86e64d7d4d6ce74a!2sSenior+Center!8m2!3d47.6806225!4d-122.1311355!3m4!1s0x54900ddd79d4206f:0x6209848728b4bf53!8m2!3d47.6810921!4d-122.1318276",
       "distanceMiles": 6.6,
+      "driveMinutes": 17,
+      "driveMiles": 6.9,
       "priceTier": "$",
       "priceDetail": "",
       "notes": "$"
@@ -2969,6 +3337,8 @@
       "address": "169 Cypress Ave, Snohomish, WA 98290",
       "mapsUrl": "https://www.google.com/maps/place/Pilchuck+Park/@47.9110345,-122.0858595,17.99z/data=!4m12!1m6!3m5!1s0x549aa84d2352c1b1:0x69eada38bffe253b!2sPilchuck+Park!8m2!3d47.9110309!4d-122.0836655!3m4!1s0x549aa84d2352c1b1:0x69eada38bffe253b!8m2!3d47.9110309!4d-122.0836655",
       "distanceMiles": 11.7,
+      "driveMinutes": 28,
+      "driveMiles": 15.4,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Weather Permitting. | Intermediate"
@@ -2985,6 +3355,8 @@
       "address": "500 8th St S, Kirkland, WA 98033",
       "mapsUrl": "https://www.google.com/maps/place/Everest+Park+Pickleball+Courts/@47.6727426,-122.1935874,17z/data=!3m1!4b1!4m5!3m4!1s0x5490134ca355f9ab:0x226c8e472307e71!8m2!3d47.672739!4d-122.1913987",
       "distanceMiles": 6.2,
+      "driveMinutes": 11,
+      "driveMiles": 5.8,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Weather Permitting. | The colder it gets, the later it starts."
@@ -3001,6 +3373,8 @@
       "address": "16200 116th Ave SE, Renton, WA 98058",
       "mapsUrl": "https://maps.app.goo.gl/qcQ6NNiSmMoy9hraA",
       "distanceMiles": 21.1,
+      "driveMinutes": 33,
+      "driveMiles": 22.3,
       "priceTier": "$",
       "priceDetail": "$: As of Oct 2023, free for Seniors",
       "notes": "No Play: Dec 24, Dec 31, Jan 7, Feb 18, Apr 1, Apr 8 | Ends: Jun 10 | Age 50 and older"
@@ -3017,6 +3391,8 @@
       "address": "525 Fourth Ave N Kent, WA 98032",
       "mapsUrl": "https://www.google.com/maps/place/Kent+Commons/@47.3855673,-122.2401051,17z/data=!3m1!4b1!4m5!3m4!1s0x54905bfec0e04b6d:0xb758707f8c9d2026!8m2!3d47.3855673!4d-122.2379164",
       "distanceMiles": 26.1,
+      "driveMinutes": 38,
+      "driveMiles": 27.2,
       "priceTier": "$",
       "priceDetail": "$",
       "notes": "17 yrs. and older | $"
@@ -3033,6 +3409,8 @@
       "address": "10517 35th Ave NE, Seattle, WA 98125",
       "mapsUrl": "https://www.google.com/maps/place/Meadowbrook+Community+Center/@47.7057022,-122.29372,17z/data=!3m1!4b1!4m5!3m4!1s0x549013dd02f0018b:0xcdbf784a3431d46b!8m2!3d47.7056986!4d-122.2915313",
       "distanceMiles": 5.6,
+      "driveMinutes": 24,
+      "driveMiles": 10.1,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "No Play: Dec 10 | Ends: Dec 17 | Age 18 and older | Free"
@@ -3049,6 +3427,8 @@
       "address": "10517 35th Ave NE, Seattle, WA 98125",
       "mapsUrl": "https://www.google.com/maps/place/Meadowbrook+Community+Center/@47.7057022,-122.29372,17z/data=!3m1!4b1!4m5!3m4!1s0x549013dd02f0018b:0xcdbf784a3431d46b!8m2!3d47.7056986!4d-122.2915313",
       "distanceMiles": 5.6,
+      "driveMinutes": 24,
+      "driveMiles": 10.1,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "No Play: Mar 11 | Partial Play: Feb 18 - 9:00 a.m. - 1:00 p.m. | Ends: Mar 25 | Age 18 and older | Free"
@@ -3065,6 +3445,8 @@
       "address": "12424 42nd Ave S, Tukwila, WA 98168",
       "mapsUrl": "https://maps.app.goo.gl/1L4zGad6X1EyRJLt8",
       "distanceMiles": 19.1,
+      "driveMinutes": 36,
+      "driveMiles": 22.9,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Weather Permitting."
@@ -3081,6 +3463,8 @@
       "address": "202 NE 185th Street, Shoreline, WA 98155",
       "mapsUrl": "https://www.google.com/maps/place/Spartan+Recreation+Center/@47.764412,-122.3296085,17z/data=!3m1!4b1!4m5!3m4!1s0x5490105ed9bc2f05:0x6b997dd4fca88881!8m2!3d47.7644084!4d-122.3274198",
       "distanceMiles": 5.7,
+      "driveMinutes": 24,
+      "driveMiles": 14.9,
       "priceTier": "$",
       "priceDetail": "$",
       "notes": "Ends: Dec 31 | 18 yrs. and older | Level: Recreational | Not enough space behind some of the baselines | $"
@@ -3097,6 +3481,8 @@
       "address": "202 NE 185th Street, Shoreline, WA 98155",
       "mapsUrl": "https://www.google.com/maps/place/Spartan+Recreation+Center/@47.764412,-122.3296085,17z/data=!3m1!4b1!4m5!3m4!1s0x5490105ed9bc2f05:0x6b997dd4fca88881!8m2!3d47.7644084!4d-122.3274198",
       "distanceMiles": 5.7,
+      "driveMinutes": 24,
+      "driveMiles": 14.9,
       "priceTier": "$",
       "priceDetail": "$",
       "notes": "No Play: Feb 18 | Ends: May 27 | 18 yrs. and older | Level: Recreational | Not enough space behind some of the baselines | $"
@@ -3113,6 +3499,8 @@
       "address": "917 E Yesler Way, Seattle, WA 98122",
       "mapsUrl": "https://www.google.com/maps/place/Yesler+Community+Center/@47.6015136,-122.3224107,17z/data=!3m1!4b1!4m5!3m4!1s0x54906ab8d7c8b045:0x3af11edb1d481727!8m2!3d47.60151!4d-122.320222",
       "distanceMiles": 12.3,
+      "driveMinutes": 27,
+      "driveMiles": 18.2,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "No Play: Dec 10 | Ends: Dec 31 | Age 18 and older | Free"
@@ -3129,6 +3517,8 @@
       "address": "917 E Yesler Way, Seattle, WA 98122",
       "mapsUrl": "https://www.google.com/maps/place/Yesler+Community+Center/@47.6015136,-122.3224107,17z/data=!3m1!4b1!4m5!3m4!1s0x54906ab8d7c8b045:0x3af11edb1d481727!8m2!3d47.60151!4d-122.320222",
       "distanceMiles": 12.3,
+      "driveMinutes": 27,
+      "driveMiles": 18.2,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "No Play: Mar 11 | Ends: Mar 25 | Age 18 and older | Free"
@@ -3145,6 +3535,8 @@
       "address": "700 NW Innis Arden Way, Seattle, WA 98177",
       "mapsUrl": "https://www.google.com/maps/place/Shoreview+Park/@47.7508168,-122.3693345,17z/data=!3m1!4b1!4m5!3m4!1s0x549010c5ccb79bf9:0xf1284cdf081c9745!8m2!3d47.7498813!4d-122.3666386",
       "distanceMiles": 7.5,
+      "driveMinutes": 29,
+      "driveMiles": 17.7,
       "priceTier": "$",
       "priceDetail": "Reservations : $9/hr as of October 2021 | Free if not reserved.",
       "notes": "Weather Permitting. | Might start late (11:00 am) and end early on cold days. | Might start early (8:00 am) and pause from noon to 4:00 pm on hot days. | Check Facebook for confirmation on bad weather days."
@@ -3161,6 +3553,8 @@
       "address": "12424 42nd Ave S, Tukwila, WA 98168",
       "mapsUrl": "https://maps.app.goo.gl/1L4zGad6X1EyRJLt8",
       "distanceMiles": 19.1,
+      "driveMinutes": 36,
+      "driveMiles": 22.9,
       "priceTier": "$",
       "priceDetail": "$5, free for Fitness Pass holders as of early 2019",
       "notes": "Beginner and intermediate players | 3 courts | $"
@@ -3177,6 +3571,8 @@
       "address": "6020 28th Ave NW, Seattle, WA 98107",
       "mapsUrl": "https://www.google.com/maps/place/Ballard+Community+Center/@47.6728221,-122.394383,17z/data=!4m5!3m4!1s0x549015db211ffc95:0x37fce071c317be79!8m2!3d47.6728185!4d-122.3921943",
       "distanceMiles": 10.7,
+      "driveMinutes": 37,
+      "driveMiles": 20.2,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "No Play: Dec 10 | Ends: Dec 17 | 15 yrs + | Free"
@@ -3193,6 +3589,8 @@
       "address": "6020 28th Ave NW, Seattle, WA 98107",
       "mapsUrl": "https://www.google.com/maps/place/Ballard+Community+Center/@47.6728221,-122.394383,17z/data=!4m5!3m4!1s0x549015db211ffc95:0x37fce071c317be79!8m2!3d47.6728185!4d-122.3921943",
       "distanceMiles": 10.7,
+      "driveMinutes": 37,
+      "driveMiles": 20.2,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "No Play: Mar 11 | Ends: Mar 25 | 15 yrs + | Free"
@@ -3209,6 +3607,8 @@
       "address": "4501 Delridge Way SW, Seattle, WA 98106",
       "mapsUrl": "https://www.google.com/maps/place/Delridge+Playfield+Tennis+and+Pickleball+Courts/@47.5632819,-122.3671771,739m/data=!3m2!1e3!4b1!4m5!3m4!1s0x5490405244965f27:0xc4d45acf64d23665!8m2!3d47.5632819!4d-122.3649884",
       "distanceMiles": 15.6,
+      "driveMinutes": 34,
+      "driveMiles": 22.7,
       "priceTier": "$",
       "priceDetail": "Reservations : $10/hr as of April 2021 | Free if not reserved.",
       "notes": "Weather Permitting. | Sponsored by Lifelong Recreation . Lifelong ambassadors will be present from April to October. Please abide by their rules. | Maintenance issue? Too many leaves? Graffiti? Lights out? Cracks? Invisible lines? Report it with the Find it Fix it app. | Got a court usage issue? Call (206) 684-7250 to ask that a friendly Park Ranger come help everyone understand the court usage rules."
@@ -3225,6 +3625,8 @@
       "address": "2700 California Ave SW, Seattle, WA 98116",
       "mapsUrl": "https://www.google.com/maps/place/Hiawatha+Community+Center/@47.5781966,-122.3867237,17z/data=!3m1!4b1!4m5!3m4!1s0x549040666160c963:0xccf3dbe5646d39ae!8m2!3d47.578193!4d-122.384535",
       "distanceMiles": 15.2,
+      "driveMinutes": 37,
+      "driveMiles": 23.6,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Ends: Dec 3 | Age 18 and older | Free"
@@ -3241,6 +3643,8 @@
       "address": "2700 California Ave SW, Seattle, WA 98116",
       "mapsUrl": "https://www.google.com/maps/place/Hiawatha+Community+Center/@47.5781966,-122.3867237,17z/data=!3m1!4b1!4m5!3m4!1s0x549040666160c963:0xccf3dbe5646d39ae!8m2!3d47.578193!4d-122.384535",
       "distanceMiles": 15.2,
+      "driveMinutes": 37,
+      "driveMiles": 23.6,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "No Play: Mar 11 | Ends: Mar 25 | Age 18 and older | Free"
@@ -3257,6 +3661,8 @@
       "address": "330 19th Ave E, Seattle, WA 98112",
       "mapsUrl": "https://www.google.com/maps/place/Miller+Park+Tennis+and+Pickleball+Courts/@47.6207665,-122.3079123,18z/data=!3m1!4b1!4m12!1m6!3m5!1s0x54906ad5296f9a01:0x20920e6f1c188516!2sMiller+Community+Center!8m2!3d47.6216344!4d-122.3071137!3m4!1s0x54906ad4df5d0a63:0xa0347b9cf0751325!8m2!3d47.620765!4d-122.3069814",
       "distanceMiles": 10.8,
+      "driveMinutes": 26,
+      "driveMiles": 16.1,
       "priceTier": "$",
       "priceDetail": "Reservations : $10/hr as of April 2021 | Free if not reserved.",
       "notes": "Weather Permitting. | Up to 4 courts depending on reservations. | See today's reservations. | Maintenance issue? Too many leaves? Graffiti? Lights out? Cracks? Invisible lines? Report it with the Find it Fix it app. | Got a court usage issue? Call (206) 684-7250 to ask that a friendly Park Ranger come help everyone understand the court usage rules."
@@ -3273,6 +3679,8 @@
       "address": "Lake Park Dr S, Seattle, WA 98144",
       "mapsUrl": "https://goo.gl/maps/vk1s4iqHZZqQDzgM7",
       "distanceMiles": 13.2,
+      "driveMinutes": 31,
+      "driveMiles": 20.3,
       "priceTier": "$",
       "priceDetail": "Reservations : $10/hr as of October 2021 | Free if not reserved.",
       "notes": "Weather Permitting. | Sponsored by Lifelong Recreation . Lifelong ambassadors will be present from April to October. Please abide by their rules. | Maintenance issue? Too many leaves? Graffiti? Lights out? Cracks? Invisible lines? Report it with the Find it Fix it app. | Got a court usage issue? Call (206) 684-7250 to ask that a friendly Park Ranger come help everyone understand the court usage rules."
@@ -3289,6 +3697,8 @@
       "address": "4600 38th Ave S, Seattle, WA 98118",
       "mapsUrl": "https://www.google.com/maps/place/Rainier+Community+Center/@47.5614156,-122.2863477,17z/data=!3m1!4b1!4m5!3m4!1s0x54906a0d73c69701:0x4757ef151eab522f!8m2!3d47.561412!4d-122.284159",
       "distanceMiles": 14.4,
+      "driveMinutes": 35,
+      "driveMiles": 21.2,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "No Play: Dec 10 | Ends: Dec 17 | Age 18 and older | Free"
@@ -3305,6 +3715,8 @@
       "address": "6920 34th Ave SW, Seattle, WA 98126",
       "mapsUrl": "https://www.google.com/maps/place/Walt+Hundley+Playfield/@47.5400331,-122.3749627,392m/data=!3m1!1e3!4m5!3m4!1s0x5490411223fa4ef3:0x4adae52bbaaedc8f!8m2!3d47.5398031!4d-122.3729404",
       "distanceMiles": 17.2,
+      "driveMinutes": 40,
+      "driveMiles": 24.9,
       "priceTier": "$",
       "priceDetail": "Reservations : $10/hr as of April 2021 | Free if not reserved.",
       "notes": "Weather Permitting. | See today's reservations. | Maintenance issue? Too many leaves? Graffiti? Lights out? Cracks? Invisible lines? Report it with the Find it Fix it app. | Got a court usage issue? Call (206) 684-7250 to ask that a friendly Park Ranger come help everyone understand the court usage rules."
@@ -3321,6 +3733,8 @@
       "address": "2323 E Cherry St, Seattle, WA 98122",
       "mapsUrl": "https://www.google.com/maps/place/Garfield+Community+Center/@47.6078338,-122.3043724,17z/data=!3m1!4b1!4m5!3m4!1s0x54906adb6a70af6f:0xab435fc3532a7c91!8m2!3d47.6078302!4d-122.3021837",
       "distanceMiles": 11.6,
+      "driveMinutes": 29,
+      "driveMiles": 16.9,
       "priceTier": "Free",
       "priceDetail": "",
       "notes": "No play: Dec 10 | Ends: Dec 31 | Age 18 and older | Free"
@@ -3337,6 +3751,8 @@
       "address": "2323 E Cherry St, Seattle, WA 98122",
       "mapsUrl": "https://www.google.com/maps/place/Garfield+Community+Center/@47.6078338,-122.3043724,17z/data=!3m1!4b1!4m5!3m4!1s0x54906adb6a70af6f:0xab435fc3532a7c91!8m2!3d47.6078302!4d-122.3021837",
       "distanceMiles": 11.6,
+      "driveMinutes": 29,
+      "driveMiles": 16.9,
       "priceTier": "Free",
       "priceDetail": "",
       "notes": "No Play: Mar 11 | Ends: Mar 25 | Age 18 and older | Free"
@@ -3353,6 +3769,8 @@
       "address": "14509 SE Newport Way, Bellevue, WA 98009",
       "mapsUrl": "https://www.google.com/maps/place/South+Bellevue+Community+Center/@47.5690716,-122.1479091,17z/data=!3m1!4b1!4m5!3m4!1s0x54906eb72b2cfbcb:0xda169e08a9219b3c!8m2!3d47.5690716!4d-122.1457204",
       "distanceMiles": 13.6,
+      "driveMinutes": 22,
+      "driveMiles": 14.4,
       "priceTier": "$",
       "priceDetail": "$",
       "notes": "Pre-registration required | Ends: Dec 20 | Limited availability during school holidays. Call to confirm. | $"
@@ -3369,6 +3787,8 @@
       "address": "7201 East Green Lake Dr N, Seattle, WA 98115",
       "mapsUrl": "https://www.google.com/maps/place/Green+Lake+Park+Tennis+and+Pickleball+Courts/@47.673424,-122.3446899,15z/data=!4m8!1m2!2m1!1sGreen+Lake+Park+Tennis+and+Pickleball+Courts!3m4!1s0x54901413301f1f67:0xa9bda52ad0c3fb5d!8m2!3d47.6815308!4d-122.3283887",
       "distanceMiles": 8,
+      "driveMinutes": 27,
+      "driveMiles": 17.8,
       "priceTier": "$",
       "priceDetail": "Reservations : $10/hr as of April 2021 | Free if not reserved.",
       "notes": "Weather Permitting. | See today's reservations. | Maintenance issue? Too many leaves? Graffiti? Lights out? Cracks? Invisible lines? Report it with the Find it Fix it app. | Got a court usage issue? Call (206) 684-7250 to ask that a friendly Park Ranger come help everyone understand the court usage rules."
@@ -3385,6 +3805,8 @@
       "address": "2550 34th Ave W, Seattle, WA 98199",
       "mapsUrl": "https://www.google.com/maps/place/Magnolia+Community+Center/@47.642262,-122.4012517,17z/data=!3m1!4b1!4m5!3m4!1s0x54901586c2262257:0xb9ad11d9264e938!8m2!3d47.642262!4d-122.399063",
       "distanceMiles": 12.2,
+      "driveMinutes": 36,
+      "driveMiles": 20.3,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "No Play: Dec 10 | Ends: Dec 31 | 18 and older | Free"
@@ -3401,6 +3823,8 @@
       "address": "9011 196th Ave NE, Redmond, WA 98053",
       "mapsUrl": "https://www.google.com/maps/place/Perrigo+Park+Tennis+and+Pickleball+Courts/@47.6838816,-122.0827214,195m/data=!3m2!1e3!4b1!4m12!1m6!3m5!1s0x549072d7a45996f3:0xf4db5d602a15f814!2sPerrigo+Park!8m2!3d47.6828086!4d-122.0800137!3m4!1s0x549072d7b2417699:0x344aa9fa5a4828c0!8m2!3d47.6838807!4d-122.0821742",
       "distanceMiles": 8,
+      "driveMinutes": 20,
+      "driveMiles": 8.8,
       "priceTier": "Free",
       "priceDetail": "free",
       "notes": "Weather Permitting | Advanced"
@@ -3417,6 +3841,8 @@
       "address": "7201 East Green Lake Dr. N, Seattle, WA 98115",
       "mapsUrl": "https://www.google.com/maps/place/Green+Lake+Community+Center/@47.680264,-122.330692,17z/data=!3m1!4b1!4m5!3m4!1s0x5490146b63198493:0x999c9fcb5344a2dd!8m2!3d47.6802604!4d-122.3285033",
       "distanceMiles": 8.1,
+      "driveMinutes": 27,
+      "driveMiles": 17.9,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "No Play: Dec 10 | Ends: Dec 17 | Age 18 and older | Free"
@@ -3433,6 +3859,8 @@
       "address": "7201 East Green Lake Dr. N, Seattle, WA 98115",
       "mapsUrl": "https://www.google.com/maps/place/Green+Lake+Community+Center/@47.680264,-122.330692,17z/data=!3m1!4b1!4m5!3m4!1s0x5490146b63198493:0x999c9fcb5344a2dd!8m2!3d47.6802604!4d-122.3285033",
       "distanceMiles": 8.1,
+      "driveMinutes": 27,
+      "driveMiles": 17.9,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Ends: Mar 25 | Age 18 and older | Free"
@@ -3449,6 +3877,8 @@
       "address": "876 S 333rd St, Federal Way, WA 98003",
       "mapsUrl": "https://www.google.com/maps/place/Federal+Way+Community+Center/@47.3246455,-122.232415,10.22z/data=!4m5!3m4!1s0x549057a1665af2ef:0x7dc0502109815c18!8m2!3d47.305591!4d-122.32274",
       "distanceMiles": 32,
+      "driveMinutes": 51,
+      "driveMiles": 36.1,
       "priceTier": "$",
       "priceDetail": "$",
       "notes": "No Play: Dec 24, Dec 31, Apr 1, Apr 8, Jun 24, Jul 8, Jul 15, Jul 22, Jul 29 | Seniors | Recommended for beginners | $: Free for members. $3 pickleball drop-in fee available for non-members"
@@ -3465,6 +3895,8 @@
       "address": "301 Rainier Blvd. S., Issaquah, WA 98027",
       "mapsUrl": "https://www.google.com/maps/place/Issaquah+Community+Center/@47.5273144,-122.0364896,17z/data=!4m5!3m4!1s0x5490657f9ca03551:0xe915aab8f37cbcc3!8m2!3d47.5273108!4d-122.0342956",
       "distanceMiles": 18.1,
+      "driveMinutes": 30,
+      "driveMiles": 20.2,
       "priceTier": "$",
       "priceDetail": "$",
       "notes": "No Play: Dec 24 | Ages 11 and Older | 7 courts | $"
@@ -3481,6 +3913,8 @@
       "address": "330 19th Ave E, Seattle, WA 98112",
       "mapsUrl": "https://www.google.com/maps/place/Miller+Park+Tennis+and+Pickleball+Courts/@47.6207665,-122.3079123,18z/data=!3m1!4b1!4m12!1m6!3m5!1s0x54906ad5296f9a01:0x20920e6f1c188516!2sMiller+Community+Center!8m2!3d47.6216344!4d-122.3071137!3m4!1s0x54906ad4df5d0a63:0xa0347b9cf0751325!8m2!3d47.620765!4d-122.3069814",
       "distanceMiles": 10.8,
+      "driveMinutes": 26,
+      "driveMiles": 16.1,
       "priceTier": "$",
       "priceDetail": "Reservations : $10/hr as of April 2021 | Free if not reserved.",
       "notes": "Weather Permitting. | Up to 4 courts depending on reservations | See today's reservations. | Maintenance issue? Too many leaves? Graffiti? Lights out? Cracks? Invisible lines? Report it with the Find it Fix it app. | Got a court usage issue? Call (206) 684-7250 to ask that a friendly Park Ranger come help everyone understand the court usage rules."
@@ -3497,6 +3931,8 @@
       "address": "13735 24th Ave S, SeaTac, WA 98168",
       "mapsUrl": "https://www.google.com/maps/place/SeaTac+Community+Center/@47.4804144,-122.3060965,17z/data=!3m1!4b1!4m5!3m4!1s0x54904311ff8466d3:0x595e56225b136c9d!8m2!3d47.4804144!4d-122.3039078",
       "distanceMiles": 20,
+      "driveMinutes": 37,
+      "driveMiles": 27.2,
       "priceTier": "$",
       "priceDetail": "$",
       "notes": "$ | Schedule subject to change without notice. Call ahead to check: (206) 973-4680"
@@ -3513,6 +3949,8 @@
       "address": "4501 Delridge Way SW, Seattle, WA 98106",
       "mapsUrl": "https://www.google.com/maps/place/Delridge+Community+Center/@47.5632916,-122.3665837,17z/data=!3m1!4b1!4m5!3m4!1s0x549040528a494abb:0x162ba5bf593594cb!8m2!3d47.563288!4d-122.364395",
       "distanceMiles": 15.6,
+      "driveMinutes": 34,
+      "driveMiles": 22.6,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "No Play: Dec 10 | Ends: Dec 17 | Age 18 and older | Free"
@@ -3529,6 +3967,8 @@
       "address": "8236 SE 24th St., Mercer Island, WA 98040",
       "mapsUrl": "https://www.google.com/maps/place/Mercer+Island+Community+%26+Event+Center/@47.5901159,-122.2296021,17z/data=!3m1!4b1!4m5!3m4!1s0x54906bbda7d0161f:0x67df2451e251d6a2!8m2!3d47.5901159!4d-122.2274134",
       "distanceMiles": 11.9,
+      "driveMinutes": 22,
+      "driveMiles": 15,
       "priceTier": "$",
       "priceDetail": "$ ($5 Mercer Island residents, $8 non-residents, as of December 2026)",
       "notes": "Ends: Dec 19 | Closed: Dec 21 - Jan 3 | Age 11 and older | PLEASE READ the House Rules . | $"
@@ -3545,6 +3985,8 @@
       "address": "802 E Mukilteo Blvd Everett, WA 98203",
       "mapsUrl": "https://www.google.com/maps/place/Forest+Park,+802+E+Mukilteo+Blvd,+Everett,+WA+98203/@47.9602941,-122.2260882,16z/data=!3m1!4b1!4m5!3m4!1s0x5490006318456fbb:0xe4a52d840dbe819c!8m2!3d47.9598616!4d-122.2218129",
       "distanceMiles": 13.7,
+      "driveMinutes": 29,
+      "driveMiles": 19.4,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Weather Permitting."
@@ -3561,6 +4003,8 @@
       "address": "7110 62nd Ave NE, Seattle, WA 98115",
       "mapsUrl": "https://www.google.com/maps/place/Magnuson+Community+Center/@47.6806536,-122.2636937,17z/data=!3m1!4b1!4m5!3m4!1s0x549013a0136a802d:0x7d9ee3ba488da375!8m2!3d47.68065!4d-122.261505",
       "distanceMiles": 6.2,
+      "driveMinutes": 30,
+      "driveMiles": 17.9,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "No Play: Dec 10 | Ends: Dec 31 | Ages 18 and Older | Free"
@@ -3577,6 +4021,8 @@
       "address": "7110 62nd Ave NE, Seattle, WA 98115",
       "mapsUrl": "https://www.google.com/maps/place/Magnuson+Community+Center/@47.6806536,-122.2636937,17z/data=!3m1!4b1!4m5!3m4!1s0x549013a0136a802d:0x7d9ee3ba488da375!8m2!3d47.68065!4d-122.261505",
       "distanceMiles": 6.2,
+      "driveMinutes": 30,
+      "driveMiles": 17.9,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "No Play: Feb 18, Mar 11 | Ends: Mar 25 | Age 18 and older | Free"
@@ -3593,6 +4039,8 @@
       "address": "8703 160th Ave NE, Redmond, WA 98052",
       "mapsUrl": "https://www.google.com/maps/place/Redmond+Senior+Center+Pickleball+Courts/@47.681093,-122.1323748,195m/data=!3m2!1e3!4b1!4m12!1m6!3m5!1s0x54900d4d11b9d803:0x86e64d7d4d6ce74a!2sSenior+Center!8m2!3d47.6806225!4d-122.1311355!3m4!1s0x54900ddd79d4206f:0x6209848728b4bf53!8m2!3d47.6810921!4d-122.1318276",
       "distanceMiles": 6.6,
+      "driveMinutes": 17,
+      "driveMiles": 6.9,
       "priceTier": "$",
       "priceDetail": "",
       "notes": "One court only | $"
@@ -3609,6 +4057,8 @@
       "address": "12424 42nd Ave S, Tukwila, WA 98168",
       "mapsUrl": "https://maps.app.goo.gl/1L4zGad6X1EyRJLt8",
       "distanceMiles": 19.1,
+      "driveMinutes": 36,
+      "driveMiles": 22.9,
       "priceTier": "$",
       "priceDetail": "$5, free for Fitness Pass holders as of early 2019",
       "notes": "Women's Play | 3 courts | $"
@@ -3625,6 +4075,8 @@
       "address": "10201 E Riverside Dr, Bothell, WA 98011",
       "mapsUrl": "https://www.google.com/maps/place/Northshore+Senior+Center/@47.7560275,-122.204825,17z/data=!4m5!3m4!1s0x54900e6cf762988f:0x643f8505f8a0f22f!8m2!3d47.7560275!4d-122.2026363",
       "distanceMiles": 0.5,
+      "driveMinutes": 7,
+      "driveMiles": 2.7,
       "priceTier": "$",
       "priceDetail": "$",
       "notes": "No Play: Dec 24 | Seniors | Beginner Level | $"
@@ -3641,6 +4093,8 @@
       "address": "12817 SE 256th St, Kent, WA 98030",
       "mapsUrl": "https://maps.app.goo.gl/Ey4QWx3HvBJnhhC8A",
       "distanceMiles": 27,
+      "driveMinutes": 44,
+      "driveMiles": 28.5,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "3 courts | Beginner friendly."
@@ -3657,6 +4111,8 @@
       "address": "7201 East Green Lake Dr N, Seattle, WA 98115",
       "mapsUrl": "https://www.google.com/maps/place/Green+Lake+Park+Tennis+and+Pickleball+Courts/@47.673424,-122.3446899,15z/data=!4m8!1m2!2m1!1sGreen+Lake+Park+Tennis+and+Pickleball+Courts!3m4!1s0x54901413301f1f67:0xa9bda52ad0c3fb5d!8m2!3d47.6815308!4d-122.3283887",
       "distanceMiles": 8,
+      "driveMinutes": 27,
+      "driveMiles": 17.8,
       "priceTier": "$",
       "priceDetail": "Reservations : $10/hr as of April 2021 | Free if not reserved.",
       "notes": "Weather Permitting. | To play past sunset, go to Bitter Lake instead. | Hosted by Peter. Thank him! Please chip in a few dollars if you can to help defray the cost of balls. Donate via Venmo. | See today's reservations. | Web site: https://www.greenlakepickleball.org . To get email updates, join Green Lake Pickleball . Maintenance issue? Too many leaves? Graffiti? Lights out? Cracks? Invisible lines? Report it with the Find it Fix it app. | Got a court usage issue? Call (206) 684-7250 to ask that a friendly Park Ranger come help everyone understand the court usage rules."
@@ -3673,6 +4129,8 @@
       "address": "14509 SE Newport Way, Bellevue, WA 98009",
       "mapsUrl": "https://www.google.com/maps/place/South+Bellevue+Community+Center/@47.5690716,-122.1479091,17z/data=!3m1!4b1!4m5!3m4!1s0x54906eb72b2cfbcb:0xda169e08a9219b3c!8m2!3d47.5690716!4d-122.1457204",
       "distanceMiles": 13.6,
+      "driveMinutes": 22,
+      "driveMiles": 14.4,
       "priceTier": "$",
       "priceDetail": "$",
       "notes": "Max: 24 participants | Ends: Dec 20 | Limited availability during school holidays. Call to confirm. | $"
@@ -3689,6 +4147,8 @@
       "address": "6920 34th Ave SW, Seattle, WA 98126",
       "mapsUrl": "https://www.google.com/maps/place/Walt+Hundley+Playfield/@47.5400331,-122.3749627,392m/data=!3m1!1e3!4m5!3m4!1s0x5490411223fa4ef3:0x4adae52bbaaedc8f!8m2!3d47.5398031!4d-122.3729404",
       "distanceMiles": 17.2,
+      "driveMinutes": 40,
+      "driveMiles": 24.9,
       "priceTier": "$",
       "priceDetail": "Reservations : $10/hr as of April 2021 | Free if not reserved.",
       "notes": "Weather Permitting. | See today's reservations. | Maintenance issue? Too many leaves? Graffiti? Lights out? Cracks? Invisible lines? Report it with the Find it Fix it app. | Got a court usage issue? Call (206) 684-7250 to ask that a friendly Park Ranger come help everyone understand the court usage rules."
@@ -3705,6 +4165,8 @@
       "address": "1902 13th Ave. S, Seattle, WA 98144",
       "mapsUrl": "https://www.google.com/maps/place/Beacon+Hill+Playfield+Pickleball+and+Tennis+Courts/@47.586749,-122.3166946,18z/data=!3m1!4b1!4m5!3m4!1s0x54906b8eada2e5f3:0x2e728109ac595091!8m2!3d47.5867472!4d-122.3156314",
       "distanceMiles": 13.2,
+      "driveMinutes": 31,
+      "driveMiles": 20,
       "priceTier": "Free",
       "priceDetail": "",
       "notes": "Weather permitting | Free | See today's reservations. | Maintenance issue? Too many leaves? Graffiti? Lights out? Cracks? Invisible lines? Report it with the Find it Fix it app. | Got a court usage issue? Call (206) 684-7250 to ask that a friendly Park Ranger come help everyone understand the court usage rules."
@@ -3721,6 +4183,8 @@
       "address": "Dedicated courts : 3030 R St SE, Auburn, Washington 98002 | Shared courts : 3030 R St SE, Auburn, Washington 98002",
       "mapsUrl": "https://goo.gl/maps/mGMRzYebA5FkVYHi7",
       "distanceMiles": 33.3,
+      "driveMinutes": 53,
+      "driveMiles": 37,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Check the Puget Sound Pickleball Club Facebook Group to confirm play times."
@@ -3737,6 +4201,8 @@
       "address": "",
       "mapsUrl": "",
       "distanceMiles": null,
+      "driveMinutes": null,
+      "driveMiles": null,
       "priceTier": "Other",
       "priceDetail": "",
       "notes": "Weather Permitting. | All levels welcome | Bring a pickleball net if you have one."
@@ -3753,6 +4219,8 @@
       "address": "4063 148th Avenue NE, Bellevue, WA 98007",
       "mapsUrl": "https://www.google.com/maps/place/North+Bellevue+Community+Center/@47.650069,-122.153854,14.22z/data=!4m5!3m4!1s0x54906d6b12221735:0xd7bddc04aa296d4!8m2!3d47.647411!4d-122.1451324",
       "distanceMiles": 8.4,
+      "driveMinutes": 17,
+      "driveMiles": 9.5,
       "priceTier": "$",
       "priceDetail": "$",
       "notes": "Family Pickleball & PaddleSmash | Ages 6 and older | 12-player limit | $"
@@ -3769,6 +4237,8 @@
       "address": "445 128th Ave SE, Bellevue, WA 98005",
       "mapsUrl": "https://www.google.com/maps/place/International+School+Pickleball+Courts/@47.6075862,-122.1832169,1554m/data=!3m1!1e3!4m8!1m2!2m1!1sInternational+School+Pickleball+Courts!3m4!1s0x54906d10b836243d:0x683a9c0d0042ac8f!8m2!3d47.6040743!4d-122.172436",
       "distanceMiles": 11,
+      "driveMinutes": 18,
+      "driveMiles": 11.4,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Everyone is welcome. | Rain cancels. | Check the school's calendar to confirm play times. Search for \"International School Pickleball Courts\". Click on the entry to get start and end times."
@@ -3785,6 +4255,8 @@
       "address": "9011 196th Ave NE, Redmond, WA 98053",
       "mapsUrl": "https://www.google.com/maps/place/Perrigo+Park+Tennis+and+Pickleball+Courts/@47.6838816,-122.0827214,195m/data=!3m2!1e3!4b1!4m12!1m6!3m5!1s0x549072d7a45996f3:0xf4db5d602a15f814!2sPerrigo+Park!8m2!3d47.6828086!4d-122.0800137!3m4!1s0x549072d7b2417699:0x344aa9fa5a4828c0!8m2!3d47.6838807!4d-122.0821742",
       "distanceMiles": 8,
+      "driveMinutes": 20,
+      "driveMiles": 8.8,
       "priceTier": "Free",
       "priceDetail": "free",
       "notes": "Weather Permitting."
@@ -3801,6 +4273,8 @@
       "address": "330 19th Ave E, Seattle, WA 98112",
       "mapsUrl": "https://www.google.com/maps/place/Miller+Park+Tennis+and+Pickleball+Courts/@47.6207665,-122.3079123,18z/data=!3m1!4b1!4m12!1m6!3m5!1s0x54906ad5296f9a01:0x20920e6f1c188516!2sMiller+Community+Center!8m2!3d47.6216344!4d-122.3071137!3m4!1s0x54906ad4df5d0a63:0xa0347b9cf0751325!8m2!3d47.620765!4d-122.3069814",
       "distanceMiles": 10.8,
+      "driveMinutes": 26,
+      "driveMiles": 16.1,
       "priceTier": "$",
       "priceDetail": "Reservations : $10/hr as of April 2021 | Free if not reserved.",
       "notes": "Weather Permitting. | Up to 4 courts depending on reservations. | See today's reservations. | Maintenance issue? Too many leaves? Graffiti? Lights out? Cracks? Invisible lines? Report it with the Find it Fix it app. | Got a court usage issue? Call (206) 684-7250 to ask that a friendly Park Ranger come help everyone understand the court usage rules."
@@ -3817,6 +4291,8 @@
       "address": "14536 Main St, Bellevue, WA 98007, United States",
       "mapsUrl": "https://maps.app.goo.gl/HehZznub14qXyADCA",
       "distanceMiles": 10.9,
+      "driveMinutes": 20,
+      "driveMiles": 12.5,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "3 courts | Very friendly and gracious to beginners."
@@ -3833,6 +4309,8 @@
       "address": "4063 148th Avenue NE, Bellevue, WA 98007",
       "mapsUrl": "https://www.google.com/maps/place/North+Bellevue+Community+Center/@47.650069,-122.153854,14.22z/data=!4m5!3m4!1s0x54906d6b12221735:0xd7bddc04aa296d4!8m2!3d47.647411!4d-122.1451324",
       "distanceMiles": 8.4,
+      "driveMinutes": 17,
+      "driveMiles": 9.5,
       "priceTier": "$",
       "priceDetail": "$",
       "notes": "Ages 18 and older | 18-player limit | $4 residents, $5 non-residents."
@@ -3849,6 +4327,8 @@
       "address": "14509 SE Newport Way, Bellevue, WA 98009",
       "mapsUrl": "https://www.google.com/maps/place/South+Bellevue+Community+Center/@47.5690716,-122.1479091,17z/data=!3m1!4b1!4m5!3m4!1s0x54906eb72b2cfbcb:0xda169e08a9219b3c!8m2!3d47.5690716!4d-122.1457204",
       "distanceMiles": 13.6,
+      "driveMinutes": 22,
+      "driveMiles": 14.4,
       "priceTier": "$",
       "priceDetail": "$",
       "notes": "Max: 24 participants | Ends: Dec 20 | $"
@@ -3865,6 +4345,8 @@
       "address": "876 S 333rd St, Federal Way, WA 98003",
       "mapsUrl": "https://www.google.com/maps/place/Federal+Way+Community+Center/@47.3246455,-122.232415,10.22z/data=!4m5!3m4!1s0x549057a1665af2ef:0x7dc0502109815c18!8m2!3d47.305591!4d-122.32274",
       "distanceMiles": 32,
+      "driveMinutes": 51,
+      "driveMiles": 36.1,
       "priceTier": "$",
       "priceDetail": "$",
       "notes": "No Play: Dec 25, Jan 1 | Seniors | Recommended for advanced players | $: Free for members. $3 pickleball drop-in fee available for non-members"
@@ -3881,6 +4363,8 @@
       "address": "14500 SE Newport Way, Bellevue, WA 98006",
       "mapsUrl": "https://goo.gl/maps/5kTdKgM2vCzHHBMs5",
       "distanceMiles": 13.6,
+      "driveMinutes": 22,
+      "driveMiles": 14.4,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Weather Permitting."
@@ -3897,6 +4381,8 @@
       "address": "7201 East Green Lake Dr N, Seattle, WA 98115",
       "mapsUrl": "https://www.google.com/maps/place/Green+Lake+Park+Tennis+and+Pickleball+Courts/@47.673424,-122.3446899,15z/data=!4m8!1m2!2m1!1sGreen+Lake+Park+Tennis+and+Pickleball+Courts!3m4!1s0x54901413301f1f67:0xa9bda52ad0c3fb5d!8m2!3d47.6815308!4d-122.3283887",
       "distanceMiles": 8,
+      "driveMinutes": 27,
+      "driveMiles": 17.8,
       "priceTier": "$",
       "priceDetail": "Reservations : $10/hr as of April 2021 | Free if not reserved.",
       "notes": "Weather Permitting. | See today's reservations. | Maintenance issue? Too many leaves? Graffiti? Lights out? Cracks? Invisible lines? Report it with the Find it Fix it app. | Got a court usage issue? Call (206) 684-7250 to ask that a friendly Park Ranger come help everyone understand the court usage rules."
@@ -3913,6 +4399,8 @@
       "address": "2040 84th Ave SE, Mercer Island, WA 98040",
       "mapsUrl": "https://goo.gl/maps/mWHEAKJcTe1QigiJ9",
       "distanceMiles": 11.9,
+      "driveMinutes": 24,
+      "driveMiles": 15.2,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Weather Permitting. | Maintenance issue? Report it."
@@ -3929,6 +4417,8 @@
       "address": "4120 86th Ave SE, Mercer Island, WA 98040",
       "mapsUrl": "https://maps.app.goo.gl/YrpTJWsa73xRgsrL8",
       "distanceMiles": 13.1,
+      "driveMinutes": 24,
+      "driveMiles": 14.7,
       "priceTier": "$",
       "priceDetail": "$5 per player as of September 2025",
       "notes": "No Play: Dec 25, Jan 1 | Ends: Jan 31 | Adults | 6 courts | $"
@@ -3945,6 +4435,8 @@
       "address": "9011 196th Ave NE, Redmond, WA 98053",
       "mapsUrl": "https://www.google.com/maps/place/Perrigo+Park+Tennis+and+Pickleball+Courts/@47.6838816,-122.0827214,195m/data=!3m2!1e3!4b1!4m12!1m6!3m5!1s0x549072d7a45996f3:0xf4db5d602a15f814!2sPerrigo+Park!8m2!3d47.6828086!4d-122.0800137!3m4!1s0x549072d7b2417699:0x344aa9fa5a4828c0!8m2!3d47.6838807!4d-122.0821742",
       "distanceMiles": 8,
+      "driveMinutes": 20,
+      "driveMiles": 8.8,
       "priceTier": "Free",
       "priceDetail": "free",
       "notes": "Weather Permitting. | Intermediate"
@@ -3961,6 +4453,8 @@
       "address": "169 Cypress Ave, Snohomish, WA 98290",
       "mapsUrl": "https://www.google.com/maps/place/Pilchuck+Park/@47.9110345,-122.0858595,17.99z/data=!4m12!1m6!3m5!1s0x549aa84d2352c1b1:0x69eada38bffe253b!2sPilchuck+Park!8m2!3d47.9110309!4d-122.0836655!3m4!1s0x549aa84d2352c1b1:0x69eada38bffe253b!8m2!3d47.9110309!4d-122.0836655",
       "distanceMiles": 11.7,
+      "driveMinutes": 28,
+      "driveMiles": 15.4,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Weather Permitting. | Intermediate"
@@ -3977,6 +4471,8 @@
       "address": "675 S 156th St, Burien, WA 98148",
       "mapsUrl": "https://goo.gl/maps/5hcHodeQobivXfXK7",
       "distanceMiles": 21.4,
+      "driveMinutes": 36,
+      "driveMiles": 26.6,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Weather permitting | Might start late on cold days. | Might start early on hot days."
@@ -3993,6 +4489,8 @@
       "address": "4501 Delridge Way SW, Seattle, WA 98106",
       "mapsUrl": "https://www.google.com/maps/place/Delridge+Community+Center/@47.5632916,-122.3665837,17z/data=!3m1!4b1!4m5!3m4!1s0x549040528a494abb:0x162ba5bf593594cb!8m2!3d47.563288!4d-122.364395",
       "distanceMiles": 15.6,
+      "driveMinutes": 34,
+      "driveMiles": 22.6,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Ends: Dec 18 | Age 18 and older | Free"
@@ -4009,6 +4507,8 @@
       "address": "4501 Delridge Way SW, Seattle, WA 98106",
       "mapsUrl": "https://www.google.com/maps/place/Delridge+Community+Center/@47.5632916,-122.3665837,17z/data=!3m1!4b1!4m5!3m4!1s0x549040528a494abb:0x162ba5bf593594cb!8m2!3d47.563288!4d-122.364395",
       "distanceMiles": 15.6,
+      "driveMinutes": 34,
+      "driveMiles": 22.6,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "No Play: Jan 22, Feb 19, Mar 12 | Ends: Mar 26 | Age 18 and older | Free"
@@ -4025,6 +4525,8 @@
       "address": "500 8th St S, Kirkland, WA 98033",
       "mapsUrl": "https://www.google.com/maps/place/Everest+Park+Pickleball+Courts/@47.6727426,-122.1935874,17z/data=!3m1!4b1!4m5!3m4!1s0x5490134ca355f9ab:0x226c8e472307e71!8m2!3d47.672739!4d-122.1913987",
       "distanceMiles": 6.2,
+      "driveMinutes": 11,
+      "driveMiles": 5.8,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Weather Permitting. | The colder it gets, the later it starts."
@@ -4041,6 +4543,8 @@
       "address": "525 Fourth Ave N Kent, WA 98032",
       "mapsUrl": "https://www.google.com/maps/place/Kent+Commons/@47.3855673,-122.2401051,17z/data=!3m1!4b1!4m5!3m4!1s0x54905bfec0e04b6d:0xb758707f8c9d2026!8m2!3d47.3855673!4d-122.2379164",
       "distanceMiles": 26.1,
+      "driveMinutes": 38,
+      "driveMiles": 27.2,
       "priceTier": "$",
       "priceDetail": "$",
       "notes": "50 yrs. and older | $"
@@ -4057,6 +4561,8 @@
       "address": "8319 8th Ave S, Seattle, WA 98108",
       "mapsUrl": "https://www.google.com/maps/place/South+Park+Community+Center/@47.5284016,-122.3262137,17z/data=!3m1!4b1!4m5!3m4!1s0x54904229db949045:0x63992206588f67db!8m2!3d47.528398!4d-122.324025",
       "distanceMiles": 17.1,
+      "driveMinutes": 38,
+      "driveMiles": 24.1,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Ends: Dec 18 | Ages 18 and Older | Free"
@@ -4073,6 +4579,8 @@
       "address": "8319 8th Ave S, Seattle, WA 98108",
       "mapsUrl": "https://www.google.com/maps/place/South+Park+Community+Center/@47.5284016,-122.3262137,17z/data=!3m1!4b1!4m5!3m4!1s0x54904229db949045:0x63992206588f67db!8m2!3d47.528398!4d-122.324025",
       "distanceMiles": 17.1,
+      "driveMinutes": 38,
+      "driveMiles": 24.1,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Ends: Mar 26 | Age 18 and older | Free"
@@ -4089,6 +4597,8 @@
       "address": "12424 42nd Ave S, Tukwila, WA 98168",
       "mapsUrl": "https://maps.app.goo.gl/1L4zGad6X1EyRJLt8",
       "distanceMiles": 19.1,
+      "driveMinutes": 36,
+      "driveMiles": 22.9,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Weather Permitting."
@@ -4105,6 +4615,8 @@
       "address": "6920 34th Ave SW, Seattle, WA 98126",
       "mapsUrl": "https://www.google.com/maps/place/High+Point+Community+Center/@47.5405926,-122.3767407,17z/data=!3m1!4b1!4m5!3m4!1s0x5490411184c9b117:0xb545f9e4196944b3!8m2!3d47.540589!4d-122.374552",
       "distanceMiles": 17.2,
+      "driveMinutes": 39,
+      "driveMiles": 24.7,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Ends: Dec 18 | Age 18 and older | Free"
@@ -4121,6 +4633,8 @@
       "address": "6920 34th Ave SW, Seattle, WA 98126",
       "mapsUrl": "https://www.google.com/maps/place/High+Point+Community+Center/@47.5405926,-122.3767407,17z/data=!3m1!4b1!4m5!3m4!1s0x5490411184c9b117:0xb545f9e4196944b3!8m2!3d47.540589!4d-122.374552",
       "distanceMiles": 17.2,
+      "driveMinutes": 39,
+      "driveMiles": 24.7,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "No Play: Feb 19 | Ends: Mar 26 | Age 18 and older | Free"
@@ -4137,6 +4651,8 @@
       "address": "10510 5th Ave NE, Seattle, WA 98125",
       "mapsUrl": "https://www.google.com/maps/place/Northgate+Community+Center/@47.7053645,-122.3245142,17z/data=!3m1!4b1!4m5!3m4!1s0x54901156198fab35:0xf58d77403c9b8d05!8m2!3d47.7053645!4d-122.3223255",
       "distanceMiles": 6.7,
+      "driveMinutes": 27,
+      "driveMiles": 11.1,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Ends: Dec 18 | Age 18 and older | Free"
@@ -4153,6 +4669,8 @@
       "address": "10510 5th Ave NE, Seattle, WA 98125",
       "mapsUrl": "https://www.google.com/maps/place/Northgate+Community+Center/@47.7053645,-122.3245142,17z/data=!3m1!4b1!4m5!3m4!1s0x54901156198fab35:0xf58d77403c9b8d05!8m2!3d47.7053645!4d-122.3223255",
       "distanceMiles": 6.7,
+      "driveMinutes": 27,
+      "driveMiles": 11.1,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Ends: Mar 26 | Age 18 and older | Free"
@@ -4169,6 +4687,8 @@
       "address": "700 NW Innis Arden Way, Seattle, WA 98177",
       "mapsUrl": "https://www.google.com/maps/place/Shoreview+Park/@47.7508168,-122.3693345,17z/data=!3m1!4b1!4m5!3m4!1s0x549010c5ccb79bf9:0xf1284cdf081c9745!8m2!3d47.7498813!4d-122.3666386",
       "distanceMiles": 7.5,
+      "driveMinutes": 29,
+      "driveMiles": 17.7,
       "priceTier": "$",
       "priceDetail": "Reservations : $9/hr as of October 2021 | Free if not reserved.",
       "notes": "Might start late (11:00 am) and end early on cold days. | Might start early (8:00 am) and pause from noon to 4:00 pm on hot days. | Weather Permitting. | Check Facebook for confirmation on bad weather days."
@@ -4185,6 +4705,8 @@
       "address": "13035 Linden Ave N, Seattle, WA 98133",
       "mapsUrl": "https://www.google.com/maps/place/Bitter+Lake+Community+Center/@47.7240391,-122.3508495,17z/data=!3m1!4b1!4m5!3m4!1s0x549011315b4cc967:0xb1b37a3e426e3847!8m2!3d47.7240391!4d-122.3486608",
       "distanceMiles": 7.2,
+      "driveMinutes": 27,
+      "driveMiles": 11.6,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Ends: Dec 18 | All Ages | Free"
@@ -4201,6 +4723,8 @@
       "address": "13035 Linden Ave N, Seattle, WA 98133",
       "mapsUrl": "https://www.google.com/maps/place/Bitter+Lake+Community+Center/@47.7240391,-122.3508495,17z/data=!3m1!4b1!4m5!3m4!1s0x549011315b4cc967:0xb1b37a3e426e3847!8m2!3d47.7240391!4d-122.3486608",
       "distanceMiles": 7.2,
+      "driveMinutes": 27,
+      "driveMiles": 11.6,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Ends: Mar 26 | All Ages | Free"
@@ -4217,6 +4741,8 @@
       "address": "4501 Delridge Way SW, Seattle, WA 98106",
       "mapsUrl": "https://www.google.com/maps/place/Delridge+Playfield+Tennis+and+Pickleball+Courts/@47.5632819,-122.3671771,739m/data=!3m2!1e3!4b1!4m5!3m4!1s0x5490405244965f27:0xc4d45acf64d23665!8m2!3d47.5632819!4d-122.3649884",
       "distanceMiles": 15.6,
+      "driveMinutes": 34,
+      "driveMiles": 22.7,
       "priceTier": "$",
       "priceDetail": "Reservations : $10/hr as of April 2021 | Free if not reserved.",
       "notes": "Weather Permitting. | See today's reservations. | Maintenance issue? Too many leaves? Graffiti? Lights out? Cracks? Invisible lines? Report it with the Find it Fix it app. | Got a court usage issue? Call (206) 684-7250 to ask that a friendly Park Ranger come help everyone understand the court usage rules."
@@ -4233,6 +4759,8 @@
       "address": "330 19th Ave E, Seattle, WA 98112",
       "mapsUrl": "https://www.google.com/maps/place/Miller+Park+Tennis+and+Pickleball+Courts/@47.6207665,-122.3079123,18z/data=!3m1!4b1!4m12!1m6!3m5!1s0x54906ad5296f9a01:0x20920e6f1c188516!2sMiller+Community+Center!8m2!3d47.6216344!4d-122.3071137!3m4!1s0x54906ad4df5d0a63:0xa0347b9cf0751325!8m2!3d47.620765!4d-122.3069814",
       "distanceMiles": 10.8,
+      "driveMinutes": 26,
+      "driveMiles": 16.1,
       "priceTier": "$",
       "priceDetail": "Reservations : $10/hr as of April 2021 | Free if not reserved.",
       "notes": "Weather Permitting. | 4 courts | Sponsored by Lifelong Recreation . Lifelong ambassadors will be present from April to October. Please abide by their rules. | Maintenance issue? Too many leaves? Graffiti? Lights out? Cracks? Invisible lines? Report it with the Find it Fix it app. | Got a court usage issue? Call (206) 684-7250 to ask that a friendly Park Ranger come help everyone understand the court usage rules."
@@ -4249,6 +4777,8 @@
       "address": "1590 NW 90th St., Seattle, WA 98117",
       "mapsUrl": "https://www.google.com/maps/place/Soundview+Playfield+Tennis+and+Pickleball+Courts/@47.695894,-122.3827764,737m/data=!3m2!1e3!4b1!4m5!3m4!1s0x549016853f259d61:0xd664d73916a7ef89!8m2!3d47.695894!4d-122.3805877",
       "distanceMiles": 9.3,
+      "driveMinutes": 35,
+      "driveMiles": 14.5,
       "priceTier": "$",
       "priceDetail": "Reservations : $10/hr as of April 2021 | Free if not reserved.",
       "notes": "Weather Permitting. | See today's reservations. | Maintenance issue? Too many leaves? Graffiti? Lights out? Cracks? Invisible lines? Report it with the Find it Fix it app. | Got a court usage issue? Call (206) 684-7250 to ask that a friendly Park Ranger come help everyone understand the court usage rules."
@@ -4265,6 +4795,8 @@
       "address": "6920 34th Ave SW, Seattle, WA 98126",
       "mapsUrl": "https://www.google.com/maps/place/Walt+Hundley+Playfield/@47.5400331,-122.3749627,392m/data=!3m1!1e3!4m5!3m4!1s0x5490411223fa4ef3:0x4adae52bbaaedc8f!8m2!3d47.5398031!4d-122.3729404",
       "distanceMiles": 17.2,
+      "driveMinutes": 40,
+      "driveMiles": 24.9,
       "priceTier": "$",
       "priceDetail": "Reservations : $10/hr as of April 2021 | Free if not reserved.",
       "notes": "Weather Permitting. | Sponsored by Lifelong Recreation . Lifelong ambassadors will be present from April to October. Please abide by their rules. | Maintenance issue? Too many leaves? Graffiti? Lights out? Cracks? Invisible lines? Report it with the Find it Fix it app. | Got a court usage issue? Call (206) 684-7250 to ask that a friendly Park Ranger come help everyone understand the court usage rules."
@@ -4281,6 +4813,8 @@
       "address": "8008 35th Ave NE, Seattle, WA 98115",
       "mapsUrl": "https://goo.gl/maps/C5EipvTiFNoYZ9cn6",
       "distanceMiles": 6.5,
+      "driveMinutes": 28,
+      "driveMiles": 11.4,
       "priceTier": "Other",
       "priceDetail": "",
       "notes": "Beginner/Novice | Ends: Dec 18 | Weather Permitting"
@@ -4297,6 +4831,8 @@
       "address": "8703 160th Ave NE, Redmond, WA 98052",
       "mapsUrl": "https://www.google.com/maps/place/Redmond+Senior+Center+Pickleball+Courts/@47.681093,-122.1323748,195m/data=!3m2!1e3!4b1!4m12!1m6!3m5!1s0x54900d4d11b9d803:0x86e64d7d4d6ce74a!2sSenior+Center!8m2!3d47.6806225!4d-122.1311355!3m4!1s0x54900ddd79d4206f:0x6209848728b4bf53!8m2!3d47.6810921!4d-122.1318276",
       "distanceMiles": 6.6,
+      "driveMinutes": 17,
+      "driveMiles": 6.9,
       "priceTier": "$",
       "priceDetail": "",
       "notes": "$"
@@ -4313,6 +4849,8 @@
       "address": "2101 NW 77th St, Seattle, WA 98117",
       "mapsUrl": "https://www.google.com/maps/place/Loyal+Heights+Community+Center/@47.6846834,-122.3849749,17z/data=!3m1!4b1!4m5!3m4!1s0x549015d535c4620d:0xbea4927379c228e7!8m2!3d47.6846798!4d-122.3827862",
       "distanceMiles": 9.8,
+      "driveMinutes": 35,
+      "driveMiles": 21.3,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Ends: Dec 18 | Age 18 and older | Free"
@@ -4329,6 +4867,8 @@
       "address": "2101 NW 77th St, Seattle, WA 98117",
       "mapsUrl": "https://www.google.com/maps/place/Loyal+Heights+Community+Center/@47.6846834,-122.3849749,17z/data=!3m1!4b1!4m5!3m4!1s0x549015d535c4620d:0xbea4927379c228e7!8m2!3d47.6846798!4d-122.3827862",
       "distanceMiles": 9.8,
+      "driveMinutes": 35,
+      "driveMiles": 21.3,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Ends: Apr 2 | Age 18 and older | Free"
@@ -4345,6 +4885,8 @@
       "address": "876 S 333rd St, Federal Way, WA 98003",
       "mapsUrl": "https://www.google.com/maps/place/Federal+Way+Community+Center/@47.3246455,-122.232415,10.22z/data=!4m5!3m4!1s0x549057a1665af2ef:0x7dc0502109815c18!8m2!3d47.305591!4d-122.32274",
       "distanceMiles": 32,
+      "driveMinutes": 51,
+      "driveMiles": 36.1,
       "priceTier": "$",
       "priceDetail": "$",
       "notes": "No Play: Dec 18, Dec 25, Jan 1, Jan 22, Jan 29, Feb 26, Mar 12, Mar 26, Apr 2, Apr 9, Apr 30, May 28, Jun 25, Jul 9, Jul 16, Jul 23, Jul 30 | Seniors | Recommended for beginners | $: Free for members. $3 pickleball drop-in fee available for non-members"
@@ -4361,6 +4903,8 @@
       "address": "2323 E Cherry St, Seattle, WA 98122",
       "mapsUrl": "https://www.google.com/maps/place/Garfield+Community+Center/@47.6078338,-122.3043724,17z/data=!3m1!4b1!4m5!3m4!1s0x54906adb6a70af6f:0xab435fc3532a7c91!8m2!3d47.6078302!4d-122.3021837",
       "distanceMiles": 11.6,
+      "driveMinutes": 29,
+      "driveMiles": 16.9,
       "priceTier": "Free",
       "priceDetail": "",
       "notes": "Ends: Dec 18 | Age 18 and older | Free"
@@ -4377,6 +4921,8 @@
       "address": "2323 E Cherry St, Seattle, WA 98122",
       "mapsUrl": "https://www.google.com/maps/place/Garfield+Community+Center/@47.6078338,-122.3043724,17z/data=!3m1!4b1!4m5!3m4!1s0x54906adb6a70af6f:0xab435fc3532a7c91!8m2!3d47.6078302!4d-122.3021837",
       "distanceMiles": 11.6,
+      "driveMinutes": 29,
+      "driveMiles": 16.9,
       "priceTier": "Free",
       "priceDetail": "",
       "notes": "Ends: Mar 26 | Age 18 and older | Free"
@@ -4393,6 +4939,8 @@
       "address": "330 19th Ave E, Seattle, WA 98112",
       "mapsUrl": "https://www.google.com/maps/place/Miller+Park+Tennis+and+Pickleball+Courts/@47.6207665,-122.3079123,18z/data=!3m1!4b1!4m12!1m6!3m5!1s0x54906ad5296f9a01:0x20920e6f1c188516!2sMiller+Community+Center!8m2!3d47.6216344!4d-122.3071137!3m4!1s0x54906ad4df5d0a63:0xa0347b9cf0751325!8m2!3d47.620765!4d-122.3069814",
       "distanceMiles": 10.8,
+      "driveMinutes": 26,
+      "driveMiles": 16.1,
       "priceTier": "$",
       "priceDetail": "Reservations : $10/hr as of April 2021 | Free if not reserved.",
       "notes": "Weather Permitting. | Up to 4 courts depending on reservations | See today's reservations. | Maintenance issue? Too many leaves? Graffiti? Lights out? Cracks? Invisible lines? Report it with the Find it Fix it app. | Got a court usage issue? Call (206) 684-7250 to ask that a friendly Park Ranger come help everyone understand the court usage rules."
@@ -4409,6 +4957,8 @@
       "address": "13735 24th Ave S, SeaTac, WA 98168",
       "mapsUrl": "https://www.google.com/maps/place/SeaTac+Community+Center/@47.4804144,-122.3060965,17z/data=!3m1!4b1!4m5!3m4!1s0x54904311ff8466d3:0x595e56225b136c9d!8m2!3d47.4804144!4d-122.3039078",
       "distanceMiles": 20,
+      "driveMinutes": 37,
+      "driveMiles": 27.2,
       "priceTier": "$",
       "priceDetail": "$",
       "notes": "$ | Schedule subject to change without notice. Call ahead to check: (206) 973-4680"
@@ -4425,6 +4975,8 @@
       "address": "8236 SE 24th St., Mercer Island, WA 98040",
       "mapsUrl": "https://www.google.com/maps/place/Mercer+Island+Community+%26+Event+Center/@47.5901159,-122.2296021,17z/data=!3m1!4b1!4m5!3m4!1s0x54906bbda7d0161f:0x67df2451e251d6a2!8m2!3d47.5901159!4d-122.2274134",
       "distanceMiles": 11.9,
+      "driveMinutes": 22,
+      "driveMiles": 15,
       "priceTier": "$",
       "priceDetail": "$ ($5 Mercer Island residents, $8 non-residents, as of December 2026)",
       "notes": "Ends: Dec 19 | Closed: Dec 21 - Jan 3 | Age 11 and older | PLEASE READ the House Rules . | $"
@@ -4441,6 +4993,8 @@
       "address": "1903 112th Ave NE, Bellevue, WA 98004",
       "mapsUrl": "https://www.google.com/maps/place/Hidden+Valley+Field+House/@47.6273284,-122.1924994,273m/data=!3m1!1e3!4m5!3m4!1s0x0:0x123074fbd187377c!8m2!3d47.6273004!4d-122.1913462",
       "distanceMiles": 9.4,
+      "driveMinutes": 16,
+      "driveMiles": 9.8,
       "priceTier": "$",
       "priceDetail": "",
       "notes": "No Play: Dec 25, Jan 1 | Ages 18 and older | 24-player limit | In case of inclement weather, on the morning of, you may call the front desk at NBCC to confirm play. That phone number to the front desk at NBCC is: 425-452-7681. $4 residents, $5 non-residents."
@@ -4457,6 +5011,8 @@
       "address": "10201 E Riverside Dr, Bothell, WA 98011",
       "mapsUrl": "https://www.google.com/maps/place/Northshore+Senior+Center/@47.7560275,-122.204825,17z/data=!4m5!3m4!1s0x54900e6cf762988f:0x643f8505f8a0f22f!8m2!3d47.7560275!4d-122.2026363",
       "distanceMiles": 0.5,
+      "driveMinutes": 7,
+      "driveMiles": 2.7,
       "priceTier": "$",
       "priceDetail": "$",
       "notes": "No Play: Dec 25 | Seniors | All Skill Levels | $"
@@ -4473,6 +5029,8 @@
       "address": "14509 SE Newport Way, Bellevue, WA 98009",
       "mapsUrl": "https://www.google.com/maps/place/South+Bellevue+Community+Center/@47.5690716,-122.1479091,17z/data=!3m1!4b1!4m5!3m4!1s0x54906eb72b2cfbcb:0xda169e08a9219b3c!8m2!3d47.5690716!4d-122.1457204",
       "distanceMiles": 13.6,
+      "driveMinutes": 22,
+      "driveMiles": 14.4,
       "priceTier": "$",
       "priceDetail": "$",
       "notes": "Max: 24 participants | Ends: Dec 20 | Limited availability during school holidays. Call to confirm. | $"
@@ -4489,6 +5047,8 @@
       "address": "1618 E Calhoun St, Seattle, WA 98112",
       "mapsUrl": "https://www.google.com/maps/place/Montlake+Community+Center/@47.6416836,-122.3121627,17z/data=!3m1!4b1!4m5!3m4!1s0x549014dd4a461943:0x410ea982607e9f87!8m2!3d47.64168!4d-122.309974",
       "distanceMiles": 9.6,
+      "driveMinutes": 23,
+      "driveMiles": 15.1,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Ends: Mar 26 | Age 18 and older | Free"
@@ -4505,6 +5065,8 @@
       "address": "7201 East Green Lake Dr N, Seattle, WA 98115",
       "mapsUrl": "https://www.google.com/maps/place/Green+Lake+Park+Tennis+and+Pickleball+Courts/@47.673424,-122.3446899,15z/data=!4m8!1m2!2m1!1sGreen+Lake+Park+Tennis+and+Pickleball+Courts!3m4!1s0x54901413301f1f67:0xa9bda52ad0c3fb5d!8m2!3d47.6815308!4d-122.3283887",
       "distanceMiles": 8,
+      "driveMinutes": 27,
+      "driveMiles": 17.8,
       "priceTier": "$",
       "priceDetail": "Reservations : $10/hr as of April 2021 | Free if not reserved.",
       "notes": "Weather Permitting. | To play past sunset, go to Bitter Lake instead. | Hosted by Peter. Thank him! | Please chip in a few dollars if you can to help defray the cost of balls. Donate via Venmo. | See today's reservations. | Web site: https://www.greenlakepickleball.org . To get email updates, join Green Lake Pickleball . Maintenance issue? Too many leaves? Graffiti? Lights out? Cracks? Invisible lines? Report it with the Find it Fix it app. | Got a court usage issue? Call (206) 684-7250 to ask that a friendly Park Ranger come help everyone understand the court usage rules."
@@ -4521,6 +5083,8 @@
       "address": "4063 148th Avenue NE, Bellevue, WA 98007",
       "mapsUrl": "https://www.google.com/maps/place/North+Bellevue+Community+Center/@47.650069,-122.153854,14.22z/data=!4m5!3m4!1s0x54906d6b12221735:0xd7bddc04aa296d4!8m2!3d47.647411!4d-122.1451324",
       "distanceMiles": 8.4,
+      "driveMinutes": 17,
+      "driveMiles": 9.5,
       "priceTier": "$",
       "priceDetail": "$",
       "notes": "No Play: Dec 25, Jan 1 | Ages 18 and older | 18-player limit | $4 residents, $5 non-residents."
@@ -4537,6 +5101,8 @@
       "address": "6920 34th Ave SW, Seattle, WA 98126",
       "mapsUrl": "https://www.google.com/maps/place/Walt+Hundley+Playfield/@47.5400331,-122.3749627,392m/data=!3m1!1e3!4m5!3m4!1s0x5490411223fa4ef3:0x4adae52bbaaedc8f!8m2!3d47.5398031!4d-122.3729404",
       "distanceMiles": 17.2,
+      "driveMinutes": 40,
+      "driveMiles": 24.9,
       "priceTier": "$",
       "priceDetail": "Reservations : $10/hr as of April 2021 | Free if not reserved.",
       "notes": "Weather Permitting. | See today's reservations. | Maintenance issue? Too many leaves? Graffiti? Lights out? Cracks? Invisible lines? Report it with the Find it Fix it app. | Got a court usage issue? Call (206) 684-7250 to ask that a friendly Park Ranger come help everyone understand the court usage rules."
@@ -4553,6 +5119,8 @@
       "address": "1902 13th Ave. S, Seattle, WA 98144",
       "mapsUrl": "https://www.google.com/maps/place/Beacon+Hill+Playfield+Pickleball+and+Tennis+Courts/@47.586749,-122.3166946,18z/data=!3m1!4b1!4m5!3m4!1s0x54906b8eada2e5f3:0x2e728109ac595091!8m2!3d47.5867472!4d-122.3156314",
       "distanceMiles": 13.2,
+      "driveMinutes": 31,
+      "driveMiles": 20,
       "priceTier": "Free",
       "priceDetail": "",
       "notes": "Weather permitting | Free | See today's reservations. | Maintenance issue? Too many leaves? Graffiti? Lights out? Cracks? Invisible lines? Report it with the Find it Fix it app. | Got a court usage issue? Call (206) 684-7250 to ask that a friendly Park Ranger come help everyone understand the court usage rules."
@@ -4569,6 +5137,8 @@
       "address": "301 Rainier Blvd. S., Issaquah, WA 98027",
       "mapsUrl": "https://www.google.com/maps/place/Issaquah+Community+Center/@47.5273144,-122.0364896,17z/data=!4m5!3m4!1s0x5490657f9ca03551:0xe915aab8f37cbcc3!8m2!3d47.5273108!4d-122.0342956",
       "distanceMiles": 18.1,
+      "driveMinutes": 30,
+      "driveMiles": 20.2,
       "priceTier": "$",
       "priceDetail": "$",
       "notes": "No Play: Dec 25, Jan 1 | Ages 11 and Older | 4 courts | $"
@@ -4585,6 +5155,8 @@
       "address": "",
       "mapsUrl": "",
       "distanceMiles": null,
+      "driveMinutes": null,
+      "driveMiles": null,
       "priceTier": "Other",
       "priceDetail": "",
       "notes": "Weather Permitting. | All levels welcome | Bring a pickleball net if you have one."
@@ -4601,6 +5173,8 @@
       "address": "9011 196th Ave NE, Redmond, WA 98053",
       "mapsUrl": "https://www.google.com/maps/place/Perrigo+Park+Tennis+and+Pickleball+Courts/@47.6838816,-122.0827214,195m/data=!3m2!1e3!4b1!4m12!1m6!3m5!1s0x549072d7a45996f3:0xf4db5d602a15f814!2sPerrigo+Park!8m2!3d47.6828086!4d-122.0800137!3m4!1s0x549072d7b2417699:0x344aa9fa5a4828c0!8m2!3d47.6838807!4d-122.0821742",
       "distanceMiles": 8,
+      "driveMinutes": 20,
+      "driveMiles": 8.8,
       "priceTier": "Free",
       "priceDetail": "free",
       "notes": "Weather Permitting."
@@ -4617,6 +5191,8 @@
       "address": "330 19th Ave E, Seattle, WA 98112",
       "mapsUrl": "https://www.google.com/maps/place/Miller+Park+Tennis+and+Pickleball+Courts/@47.6207665,-122.3079123,18z/data=!3m1!4b1!4m12!1m6!3m5!1s0x54906ad5296f9a01:0x20920e6f1c188516!2sMiller+Community+Center!8m2!3d47.6216344!4d-122.3071137!3m4!1s0x54906ad4df5d0a63:0xa0347b9cf0751325!8m2!3d47.620765!4d-122.3069814",
       "distanceMiles": 10.8,
+      "driveMinutes": 26,
+      "driveMiles": 16.1,
       "priceTier": "$",
       "priceDetail": "Reservations : $10/hr as of April 2021 | Free if not reserved.",
       "notes": "Weather Permitting. | Up to 4 courts depending on reservations. | See today's reservations. | Maintenance issue? Too many leaves? Graffiti? Lights out? Cracks? Invisible lines? Report it with the Find it Fix it app. | Got a court usage issue? Call (206) 684-7250 to ask that a friendly Park Ranger come help everyone understand the court usage rules."
@@ -4633,6 +5209,8 @@
       "address": "1901 1st Ave W, Seattle, WA 98119",
       "mapsUrl": "https://www.google.com/maps/place/Queen+Anne+Community+Center/@47.636259,-122.361171,17z/data=!4m5!3m4!1s0x5490156d29f81ded:0xe5e553e662ccc0e7!8m2!3d47.636259!4d-122.3589823",
       "distanceMiles": 11.3,
+      "driveMinutes": 31,
+      "driveMiles": 18.5,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Ends: Dec 18 | Four courts | All Ages | Free"
@@ -4649,6 +5227,8 @@
       "address": "4550 S Henderson St, Seattle, WA 98118",
       "mapsUrl": "https://goo.gl/maps/gVMiLQXgd8MVHuqq6",
       "distanceMiles": 16.8,
+      "driveMinutes": 39,
+      "driveMiles": 23.9,
       "priceTier": "$",
       "priceDetail": "",
       "notes": "Weather Permitting. | These outdoor courts have lights! | $ | See today's reservations. | Maintenance issue? Too many leaves? Graffiti? Lights out? Cracks? Invisible lines? Report it with the Find it Fix it app. | Got a court usage issue? Call (206) 684-7250 to ask that a friendly Park Ranger come help everyone understand the court usage rules."
@@ -4665,6 +5245,8 @@
       "address": "",
       "mapsUrl": "",
       "distanceMiles": 15.8,
+      "driveMinutes": 33,
+      "driveMiles": 22.3,
       "priceTier": "$",
       "priceDetail": "",
       "notes": "No Play: Dec 25 | All levels | $"
@@ -4681,6 +5263,8 @@
       "address": "7201 East Green Lake Dr N, Seattle, WA 98115",
       "mapsUrl": "https://www.google.com/maps/place/Green+Lake+Park+Tennis+and+Pickleball+Courts/@47.673424,-122.3446899,15z/data=!4m8!1m2!2m1!1sGreen+Lake+Park+Tennis+and+Pickleball+Courts!3m4!1s0x54901413301f1f67:0xa9bda52ad0c3fb5d!8m2!3d47.6815308!4d-122.3283887",
       "distanceMiles": 8,
+      "driveMinutes": 27,
+      "driveMiles": 17.8,
       "priceTier": "$",
       "priceDetail": "Reservations : $10/hr as of April 2021 | Free if not reserved.",
       "notes": "Weather Permitting. To play past sunset, go to Bitter Lake instead. Hosted by Dave Kwok in the morning. Thank him and offer to help! Please chip in a few dollars if you can to help defray the cost of balls. Donate via Venmo. See today's reservations. | Web site: https://www.greenlakepickleball.org . To get email updates, join Green Lake Pickleball . Maintenance issue? Too many leaves? Graffiti? Lights out? Cracks? Invisible lines? Report it with the Find it Fix it app. | Got a court usage issue? Call (206) 684-7250 to ask that a friendly Park Ranger come help everyone understand the court usage rules."
@@ -4697,6 +5281,8 @@
       "address": "13035 Linden Ave N, Seattle, WA 98133",
       "mapsUrl": "https://goo.gl/maps/ra8byFeGUzxEwX74A",
       "distanceMiles": 7.2,
+      "driveMinutes": 27,
+      "driveMiles": 11.6,
       "priceTier": "$",
       "priceDetail": "Reservations : $10/hr as of April 2021 | Free if not reserved.",
       "notes": "Advanced players | Please bring a net if you have one. | Maintenance issue? Too many leaves? Graffiti? Lights out? Cracks? Invisible lines? Report it with the Find it Fix it app. | Got a court usage issue? Call (206) 684-7250 to ask that a friendly Park Ranger come help everyone understand the court usage rules."
@@ -4713,6 +5299,8 @@
       "address": "2040 84th Ave SE, Mercer Island, WA 98040",
       "mapsUrl": "https://goo.gl/maps/mWHEAKJcTe1QigiJ9",
       "distanceMiles": 11.9,
+      "driveMinutes": 24,
+      "driveMiles": 15.2,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Weather Permitting. | Maintenance issue? Report it."
@@ -4729,6 +5317,8 @@
       "address": "9011 196th Ave NE, Redmond, WA 98053",
       "mapsUrl": "https://www.google.com/maps/place/Perrigo+Park+Tennis+and+Pickleball+Courts/@47.6838816,-122.0827214,195m/data=!3m2!1e3!4b1!4m12!1m6!3m5!1s0x549072d7a45996f3:0xf4db5d602a15f814!2sPerrigo+Park!8m2!3d47.6828086!4d-122.0800137!3m4!1s0x549072d7b2417699:0x344aa9fa5a4828c0!8m2!3d47.6838807!4d-122.0821742",
       "distanceMiles": 8,
+      "driveMinutes": 20,
+      "driveMiles": 8.8,
       "priceTier": "Free",
       "priceDetail": "free",
       "notes": "Weather Permitting. | Intermediate"
@@ -4745,6 +5335,8 @@
       "address": "169 Cypress Ave, Snohomish, WA 98290",
       "mapsUrl": "https://www.google.com/maps/place/Pilchuck+Park/@47.9110345,-122.0858595,17.99z/data=!4m12!1m6!3m5!1s0x549aa84d2352c1b1:0x69eada38bffe253b!2sPilchuck+Park!8m2!3d47.9110309!4d-122.0836655!3m4!1s0x549aa84d2352c1b1:0x69eada38bffe253b!8m2!3d47.9110309!4d-122.0836655",
       "distanceMiles": 11.7,
+      "driveMinutes": 28,
+      "driveMiles": 15.4,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Weather Permitting. | Intermediate"
@@ -4761,6 +5353,8 @@
       "address": "500 8th St S, Kirkland, WA 98033",
       "mapsUrl": "https://www.google.com/maps/place/Everest+Park+Pickleball+Courts/@47.6727426,-122.1935874,17z/data=!3m1!4b1!4m5!3m4!1s0x5490134ca355f9ab:0x226c8e472307e71!8m2!3d47.672739!4d-122.1913987",
       "distanceMiles": 6.2,
+      "driveMinutes": 11,
+      "driveMiles": 5.8,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Weather Permitting. | The colder it gets, the later it starts."
@@ -4777,6 +5371,8 @@
       "address": "445 128th Ave SE, Bellevue, WA 98005",
       "mapsUrl": "https://www.google.com/maps/place/International+School+Pickleball+Courts/@47.6075862,-122.1832169,1554m/data=!3m1!1e3!4m8!1m2!2m1!1sInternational+School+Pickleball+Courts!3m4!1s0x54906d10b836243d:0x683a9c0d0042ac8f!8m2!3d47.6040743!4d-122.172436",
       "distanceMiles": 11,
+      "driveMinutes": 18,
+      "driveMiles": 11.4,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Everyone is welcome. | Rain cancels. | Check the school's calendar to confirm play times. Search for \"International School Pickleball Courts\". Click on the entry to get start and end times."
@@ -4793,6 +5389,8 @@
       "address": "1020 NE 82nd St., Seattle, WA 98115",
       "mapsUrl": "https://www.google.com/maps/place/Maple+Leaf+Reservoir+Park+Pickleball+Courts/@47.6909375,-122.3183357,464m/data=!3m2!1e3!4b1!4m12!1m6!3m5!1s0x0:0x7a563c97d650c526!2sMaple+Leaf+Reservoir+Park!8m2!3d47.6898896!4d-122.3151961!3m4!1s0x54901409ee97b68d:0x25717b4d2ebb5c2e!8m2!3d47.6909354!4d-122.3170293",
       "distanceMiles": 7.1,
+      "driveMinutes": 27,
+      "driveMiles": 11.6,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Weather permitting as this is an outdoor location | Maintenance issue? Too many leaves? Graffiti? Lights out? Cracks? Invisible lines? Report it with the Find it Fix it app. | Got a court usage issue? Call (206) 684-7250 to ask that a friendly Park Ranger come help everyone understand the court usage rules."
@@ -4809,6 +5407,8 @@
       "address": "1901 1st Ave W, Seattle, WA 98119",
       "mapsUrl": "https://www.google.com/maps/place/Queen+Anne+Community+Center/@47.636259,-122.361171,17z/data=!4m5!3m4!1s0x5490156d29f81ded:0xe5e553e662ccc0e7!8m2!3d47.636259!4d-122.3589823",
       "distanceMiles": 11.3,
+      "driveMinutes": 31,
+      "driveMiles": 18.5,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Call (206) 386-4240 ahead to make sure the gym hasn't been rented. | Ends: Maybe in the spring. | Four courts | Free"
@@ -4825,6 +5425,8 @@
       "address": "",
       "mapsUrl": "",
       "distanceMiles": null,
+      "driveMinutes": null,
+      "driveMiles": null,
       "priceTier": "Other",
       "priceDetail": "",
       "notes": "Weather Permitting. | Hosted by Pax and Dorrena. Thank them! | Check Facebook for confirmation on bad weather days. | Please bring a net if you have one."
@@ -4841,6 +5443,8 @@
       "address": "700 NW Innis Arden Way, Seattle, WA 98177",
       "mapsUrl": "https://www.google.com/maps/place/Shoreview+Park/@47.7508168,-122.3693345,17z/data=!3m1!4b1!4m5!3m4!1s0x549010c5ccb79bf9:0xf1284cdf081c9745!8m2!3d47.7498813!4d-122.3666386",
       "distanceMiles": 7.5,
+      "driveMinutes": 29,
+      "driveMiles": 17.7,
       "priceTier": "$",
       "priceDetail": "Reservations : $9/hr as of October 2021 | Free if not reserved.",
       "notes": "Weather Permitting. | Check Facebook for confirmation on bad weather days."
@@ -4857,6 +5461,8 @@
       "address": "8319 8th Ave S, Seattle, WA 98108",
       "mapsUrl": "https://www.google.com/maps/place/South+Park+Community+Center/@47.5284016,-122.3262137,17z/data=!3m1!4b1!4m5!3m4!1s0x54904229db949045:0x63992206588f67db!8m2!3d47.528398!4d-122.324025",
       "distanceMiles": 17.1,
+      "driveMinutes": 38,
+      "driveMiles": 24.1,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Ends: Dec 19 | Ages 18 and Older | Free"
@@ -4873,6 +5479,8 @@
       "address": "6920 34th Ave SW, Seattle, WA 98126",
       "mapsUrl": "https://www.google.com/maps/place/Walt+Hundley+Playfield/@47.5400331,-122.3749627,392m/data=!3m1!1e3!4m5!3m4!1s0x5490411223fa4ef3:0x4adae52bbaaedc8f!8m2!3d47.5398031!4d-122.3729404",
       "distanceMiles": 17.2,
+      "driveMinutes": 40,
+      "driveMiles": 24.9,
       "priceTier": "$",
       "priceDetail": "Reservations : $10/hr as of April 2021 | Free if not reserved.",
       "notes": "Weather Permitting. | See today's reservations. | Maintenance issue? Too many leaves? Graffiti? Lights out? Cracks? Invisible lines? Report it with the Find it Fix it app. | Got a court usage issue? Call (206) 684-7250 to ask that a friendly Park Ranger come help everyone understand the court usage rules."
@@ -4889,6 +5497,8 @@
       "address": "6535 Ravenna Ave NE, Seattle, WA 98115",
       "mapsUrl": "https://www.google.com/maps/place/Ravenna+Eckstein+Community+Center/@47.6767326,-122.3064817,17z/data=!3m1!4b1!4m5!3m4!1s0x54901479c4ec8647:0x124f3ae11df93ec1!8m2!3d47.676729!4d-122.304293",
       "distanceMiles": 7.5,
+      "driveMinutes": 27,
+      "driveMiles": 16.5,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Ends: Jan 2 | Level: Beginner/Intermediate | Age 16 and older | Free"
@@ -4905,6 +5515,8 @@
       "address": "10201 E Riverside Dr, Bothell, WA 98011",
       "mapsUrl": "https://www.google.com/maps/place/Northshore+Senior+Center/@47.7560275,-122.204825,17z/data=!4m5!3m4!1s0x54900e6cf762988f:0x643f8505f8a0f22f!8m2!3d47.7560275!4d-122.2026363",
       "distanceMiles": 0.5,
+      "driveMinutes": 7,
+      "driveMiles": 2.7,
       "priceTier": "$",
       "priceDetail": "$",
       "notes": "No Play: Dec 26 | Seniors | All Skill Levels | $"
@@ -4921,6 +5533,8 @@
       "address": "1618 E Calhoun St, Seattle, WA 98112",
       "mapsUrl": "https://www.google.com/maps/place/Montlake+Community+Center/@47.6416836,-122.3121627,17z/data=!3m1!4b1!4m5!3m4!1s0x549014dd4a461943:0x410ea982607e9f87!8m2!3d47.64168!4d-122.309974",
       "distanceMiles": 9.6,
+      "driveMinutes": 23,
+      "driveMiles": 15.1,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Ends: Dec 26 | Age 18 and older | Free"
@@ -4937,6 +5551,8 @@
       "address": "719 8th Ave S, Seattle, WA 98104",
       "mapsUrl": "https://www.google.com/maps/place/International+District%2FChinatown+Community+Center/@47.5960666,-122.3250387,17z/data=!3m1!4b1!4m5!3m4!1s0x54906abd9dc93557:0x904357d1beda8067!8m2!3d47.596063!4d-122.32285",
       "distanceMiles": 12.7,
+      "driveMinutes": 27,
+      "driveMiles": 18.5,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Ends: Dec 26 | Age 18 and older | Free"
@@ -4953,6 +5569,8 @@
       "address": "719 8th Ave S, Seattle, WA 98104",
       "mapsUrl": "https://www.google.com/maps/place/International+District%2FChinatown+Community+Center/@47.5960666,-122.3250387,17z/data=!3m1!4b1!4m5!3m4!1s0x54906abd9dc93557:0x904357d1beda8067!8m2!3d47.596063!4d-122.32285",
       "distanceMiles": 12.7,
+      "driveMinutes": 27,
+      "driveMiles": 18.5,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Ends: Mar 27 | Age 18 and older | Free"
@@ -4969,6 +5587,8 @@
       "address": "3801 East Mercer Way, Mercer Island, WA 98040",
       "mapsUrl": "https://goo.gl/maps/LFezjEDZjuL7uty2A",
       "distanceMiles": 12.9,
+      "driveMinutes": 21,
+      "driveMiles": 13.7,
       "priceTier": "$$",
       "priceDetail": "December 2026: Members: Free Non-Members: $18/day for full access to the facility ($35 family day pass)",
       "notes": "Age 13 and older | $0 - $18"
@@ -4985,6 +5605,8 @@
       "address": "7201 East Green Lake Dr. N, Seattle, WA 98115",
       "mapsUrl": "https://www.google.com/maps/place/Green+Lake+Community+Center/@47.680264,-122.330692,17z/data=!3m1!4b1!4m5!3m4!1s0x5490146b63198493:0x999c9fcb5344a2dd!8m2!3d47.6802604!4d-122.3285033",
       "distanceMiles": 8.1,
+      "driveMinutes": 27,
+      "driveMiles": 17.9,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "No Play: Dec 12 | Ends: Dec 26 | Age 18 and older | Free"
@@ -5001,6 +5623,8 @@
       "address": "7201 East Green Lake Dr. N, Seattle, WA 98115",
       "mapsUrl": "https://www.google.com/maps/place/Green+Lake+Community+Center/@47.680264,-122.330692,17z/data=!3m1!4b1!4m5!3m4!1s0x5490146b63198493:0x999c9fcb5344a2dd!8m2!3d47.6802604!4d-122.3285033",
       "distanceMiles": 8.1,
+      "driveMinutes": 27,
+      "driveMiles": 17.9,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Ends: Mar 20 | Age 18 and older | Free"
@@ -5017,6 +5641,8 @@
       "address": "4600 38th Ave S, Seattle, WA 98118",
       "mapsUrl": "https://www.google.com/maps/place/Rainier+Community+Center/@47.5614156,-122.2863477,17z/data=!3m1!4b1!4m5!3m4!1s0x54906a0d73c69701:0x4757ef151eab522f!8m2!3d47.561412!4d-122.284159",
       "distanceMiles": 14.4,
+      "driveMinutes": 35,
+      "driveMiles": 21.2,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "No Play: Dec 19 | Ends: Dec 26 | Family Pickleball: Age 10 and older | Free"
@@ -5033,6 +5659,8 @@
       "address": "7110 62nd Ave NE, Seattle, WA 98115",
       "mapsUrl": "https://www.google.com/maps/place/Magnuson+Community+Center/@47.6806536,-122.2636937,17z/data=!3m1!4b1!4m5!3m4!1s0x549013a0136a802d:0x7d9ee3ba488da375!8m2!3d47.68065!4d-122.261505",
       "distanceMiles": 6.2,
+      "driveMinutes": 30,
+      "driveMiles": 17.9,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Ends: Dec 26 | Ages 10 and Older | Free"
@@ -5049,6 +5677,8 @@
       "address": "9011 196th Ave NE, Redmond, WA 98053",
       "mapsUrl": "https://www.google.com/maps/place/Perrigo+Park+Tennis+and+Pickleball+Courts/@47.6838816,-122.0827214,195m/data=!3m2!1e3!4b1!4m12!1m6!3m5!1s0x549072d7a45996f3:0xf4db5d602a15f814!2sPerrigo+Park!8m2!3d47.6828086!4d-122.0800137!3m4!1s0x549072d7b2417699:0x344aa9fa5a4828c0!8m2!3d47.6838807!4d-122.0821742",
       "distanceMiles": 8,
+      "driveMinutes": 20,
+      "driveMiles": 8.8,
       "priceTier": "Free",
       "priceDetail": "free",
       "notes": "Weather Permitting."
@@ -5065,6 +5695,8 @@
       "address": "8703 160th Ave NE, Redmond, WA 98052",
       "mapsUrl": "https://www.google.com/maps/place/Redmond+Senior+Center+Pickleball+Courts/@47.681093,-122.1323748,195m/data=!3m2!1e3!4b1!4m12!1m6!3m5!1s0x54900d4d11b9d803:0x86e64d7d4d6ce74a!2sSenior+Center!8m2!3d47.6806225!4d-122.1311355!3m4!1s0x54900ddd79d4206f:0x6209848728b4bf53!8m2!3d47.6810921!4d-122.1318276",
       "distanceMiles": 6.6,
+      "driveMinutes": 17,
+      "driveMiles": 6.9,
       "priceTier": "$",
       "priceDetail": "",
       "notes": "$"
@@ -5081,6 +5713,8 @@
       "address": "",
       "mapsUrl": "",
       "distanceMiles": 15.8,
+      "driveMinutes": 33,
+      "driveMiles": 22.3,
       "priceTier": "$",
       "priceDetail": "",
       "notes": "All levels | $"
@@ -5097,6 +5731,8 @@
       "address": "7201 East Green Lake Dr N, Seattle, WA 98115",
       "mapsUrl": "https://www.google.com/maps/place/Green+Lake+Park+Tennis+and+Pickleball+Courts/@47.673424,-122.3446899,15z/data=!4m8!1m2!2m1!1sGreen+Lake+Park+Tennis+and+Pickleball+Courts!3m4!1s0x54901413301f1f67:0xa9bda52ad0c3fb5d!8m2!3d47.6815308!4d-122.3283887",
       "distanceMiles": 8,
+      "driveMinutes": 27,
+      "driveMiles": 17.8,
       "priceTier": "$",
       "priceDetail": "Reservations : $10/hr as of April 2021 | Free if not reserved.",
       "notes": "Weather Permitting. | Check Facebook for confirmation on bad weather days. | Hosted by Dave Kwok in the morning. Thank him and offer to help. | $: Please chip in a few dollars if you can to help defray the cost of balls. Donate via Venmo | See today's reservations. | Web site: https://www.greenlakepickleball.org . To get email updates, join Green Lake Pickleball . Maintenance issue? Too many leaves? Graffiti? Lights out? Cracks? Invisible lines? Report it with the Find it Fix it app. | Got a court usage issue? Call (206) 684-7250 to ask that a friendly Park Ranger come help everyone understand the court usage rules."
@@ -5113,6 +5749,8 @@
       "address": "13035 Linden Ave N, Seattle, WA 98133",
       "mapsUrl": "https://goo.gl/maps/ra8byFeGUzxEwX74A",
       "distanceMiles": 7.2,
+      "driveMinutes": 27,
+      "driveMiles": 11.6,
       "priceTier": "$",
       "priceDetail": "Reservations : $10/hr as of April 2021 | Free if not reserved.",
       "notes": "Advanced players | Please bring a net if you have one. | Maintenance issue? Too many leaves? Graffiti? Lights out? Cracks? Invisible lines? Report it with the Find it Fix it app. | Got a court usage issue? Call (206) 684-7250 to ask that a friendly Park Ranger come help everyone understand the court usage rules."
@@ -5129,6 +5767,8 @@
       "address": "2040 84th Ave SE, Mercer Island, WA 98040",
       "mapsUrl": "https://goo.gl/maps/mWHEAKJcTe1QigiJ9",
       "distanceMiles": 11.9,
+      "driveMinutes": 24,
+      "driveMiles": 15.2,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Weather Permitting. | Maintenance issue? Report it."
@@ -5145,6 +5785,8 @@
       "address": "9011 196th Ave NE, Redmond, WA 98053",
       "mapsUrl": "https://www.google.com/maps/place/Perrigo+Park+Tennis+and+Pickleball+Courts/@47.6838816,-122.0827214,195m/data=!3m2!1e3!4b1!4m12!1m6!3m5!1s0x549072d7a45996f3:0xf4db5d602a15f814!2sPerrigo+Park!8m2!3d47.6828086!4d-122.0800137!3m4!1s0x549072d7b2417699:0x344aa9fa5a4828c0!8m2!3d47.6838807!4d-122.0821742",
       "distanceMiles": 8,
+      "driveMinutes": 20,
+      "driveMiles": 8.8,
       "priceTier": "Free",
       "priceDetail": "free",
       "notes": "Weather Permitting. | Intermediate"
@@ -5161,6 +5803,8 @@
       "address": "169 Cypress Ave, Snohomish, WA 98290",
       "mapsUrl": "https://www.google.com/maps/place/Pilchuck+Park/@47.9110345,-122.0858595,17.99z/data=!4m12!1m6!3m5!1s0x549aa84d2352c1b1:0x69eada38bffe253b!2sPilchuck+Park!8m2!3d47.9110309!4d-122.0836655!3m4!1s0x549aa84d2352c1b1:0x69eada38bffe253b!8m2!3d47.9110309!4d-122.0836655",
       "distanceMiles": 11.7,
+      "driveMinutes": 28,
+      "driveMiles": 15.4,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Weather Permitting. | Intermediate"
@@ -5177,6 +5821,8 @@
       "address": "500 8th St S, Kirkland, WA 98033",
       "mapsUrl": "https://www.google.com/maps/place/Everest+Park+Pickleball+Courts/@47.6727426,-122.1935874,17z/data=!3m1!4b1!4m5!3m4!1s0x5490134ca355f9ab:0x226c8e472307e71!8m2!3d47.672739!4d-122.1913987",
       "distanceMiles": 6.2,
+      "driveMinutes": 11,
+      "driveMiles": 5.8,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Weather Permitting. | The colder it gets, the later it starts."
@@ -5193,6 +5839,8 @@
       "address": "445 128th Ave SE, Bellevue, WA 98005",
       "mapsUrl": "https://www.google.com/maps/place/International+School+Pickleball+Courts/@47.6075862,-122.1832169,1554m/data=!3m1!1e3!4m8!1m2!2m1!1sInternational+School+Pickleball+Courts!3m4!1s0x54906d10b836243d:0x683a9c0d0042ac8f!8m2!3d47.6040743!4d-122.172436",
       "distanceMiles": 11,
+      "driveMinutes": 18,
+      "driveMiles": 11.4,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Everyone is welcome. | Rain cancels. | Check the school's calendar to confirm play times. Search for \"International School Pickleball Courts\". Click on the entry to get start and end times."
@@ -5209,6 +5857,8 @@
       "address": "1020 NE 82nd St., Seattle, WA 98115",
       "mapsUrl": "https://www.google.com/maps/place/Maple+Leaf+Reservoir+Park+Pickleball+Courts/@47.6909375,-122.3183357,464m/data=!3m2!1e3!4b1!4m12!1m6!3m5!1s0x0:0x7a563c97d650c526!2sMaple+Leaf+Reservoir+Park!8m2!3d47.6898896!4d-122.3151961!3m4!1s0x54901409ee97b68d:0x25717b4d2ebb5c2e!8m2!3d47.6909354!4d-122.3170293",
       "distanceMiles": 7.1,
+      "driveMinutes": 27,
+      "driveMiles": 11.6,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Weather permitting as this is an outdoor location | Maintenance issue? Too many leaves? Graffiti? Lights out? Cracks? Invisible lines? Report it with the Find it Fix it app. | Got a court usage issue? Call (206) 684-7250 to ask that a friendly Park Ranger come help everyone understand the court usage rules."
@@ -5225,6 +5875,8 @@
       "address": "",
       "mapsUrl": "",
       "distanceMiles": null,
+      "driveMinutes": null,
+      "driveMiles": null,
       "priceTier": "Other",
       "priceDetail": "",
       "notes": "Hosted by Pax and Dorrena. Thank them! | Weather Permitting. | Check Facebook for confirmation on bad weather days. | Please bring a net if you have one."
@@ -5241,6 +5893,8 @@
       "address": "700 NW Innis Arden Way, Seattle, WA 98177",
       "mapsUrl": "https://www.google.com/maps/place/Shoreview+Park/@47.7508168,-122.3693345,17z/data=!3m1!4b1!4m5!3m4!1s0x549010c5ccb79bf9:0xf1284cdf081c9745!8m2!3d47.7498813!4d-122.3666386",
       "distanceMiles": 7.5,
+      "driveMinutes": 29,
+      "driveMiles": 17.7,
       "priceTier": "$",
       "priceDetail": "Reservations : $9/hr as of October 2021 | Free if not reserved.",
       "notes": "Weather Permitting. | Check Facebook for confirmation on bad weather days."
@@ -5257,6 +5911,8 @@
       "address": "6920 34th Ave SW, Seattle, WA 98126",
       "mapsUrl": "https://www.google.com/maps/place/Walt+Hundley+Playfield/@47.5400331,-122.3749627,392m/data=!3m1!1e3!4m5!3m4!1s0x5490411223fa4ef3:0x4adae52bbaaedc8f!8m2!3d47.5398031!4d-122.3729404",
       "distanceMiles": 17.2,
+      "driveMinutes": 40,
+      "driveMiles": 24.9,
       "priceTier": "$",
       "priceDetail": "Reservations : $10/hr as of April 2021 | Free if not reserved.",
       "notes": "Weather Permitting. | See today's reservations. | Maintenance issue? Too many leaves? Graffiti? Lights out? Cracks? Invisible lines? Report it with the Find it Fix it app. | Got a court usage issue? Call (206) 684-7250 to ask that a friendly Park Ranger come help everyone understand the court usage rules."
@@ -5273,6 +5929,8 @@
       "address": "14509 SE Newport Way, Bellevue, WA 98009",
       "mapsUrl": "https://www.google.com/maps/place/South+Bellevue+Community+Center/@47.5690716,-122.1479091,17z/data=!3m1!4b1!4m5!3m4!1s0x54906eb72b2cfbcb:0xda169e08a9219b3c!8m2!3d47.5690716!4d-122.1457204",
       "distanceMiles": 13.6,
+      "driveMinutes": 22,
+      "driveMiles": 14.4,
       "priceTier": "$",
       "priceDetail": "$",
       "notes": "Family Pickleball : Family drop-in activities are an opportunity for families with children under the age of 18 to play together. At least one parent/guardian/caregiver of the same household must be participating on the court with children (under 18) at all times. No drop-offs or team practices are allowed. No adult-only play. Max: 24 participants | Ends: Dec 20 | Free"
@@ -5289,6 +5947,8 @@
       "address": "3801 East Mercer Way, Mercer Island, WA 98040",
       "mapsUrl": "https://goo.gl/maps/LFezjEDZjuL7uty2A",
       "distanceMiles": 12.9,
+      "driveMinutes": 21,
+      "driveMiles": 13.7,
       "priceTier": "$$",
       "priceDetail": "December 2026: Members: Free Non-Members: $18/day for full access to the facility ($35 family day pass)",
       "notes": "Dec 13: Noon - 2:00 p.m. | Age 13 and older | $0 - $18"
@@ -5305,6 +5965,8 @@
       "address": "Dedicated courts : 3030 R St SE, Auburn, Washington 98002 | Shared courts : 3030 R St SE, Auburn, Washington 98002",
       "mapsUrl": "https://goo.gl/maps/mGMRzYebA5FkVYHi7",
       "distanceMiles": 33.3,
+      "driveMinutes": 53,
+      "driveMiles": 37,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Check the Puget Sound Pickleball Club Facebook Group to confirm play times."
@@ -5321,6 +5983,8 @@
       "address": "8825 Rainier Ave S, Seattle, WA 981188",
       "mapsUrl": "https://maps.app.goo.gl/XNXPuhmHANu4AEku6",
       "distanceMiles": 16.7,
+      "driveMinutes": 39,
+      "driveMiles": 23.7,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Ends: Dec 27 | Ages 18 and Older | Free"
@@ -5337,6 +6001,8 @@
       "address": "13035 Linden Ave N, Seattle, WA 98133",
       "mapsUrl": "https://www.google.com/maps/place/Bitter+Lake+Community+Center/@47.7240391,-122.3508495,17z/data=!3m1!4b1!4m5!3m4!1s0x549011315b4cc967:0xb1b37a3e426e3847!8m2!3d47.7240391!4d-122.3486608",
       "distanceMiles": 7.2,
+      "driveMinutes": 27,
+      "driveMiles": 11.6,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Ends: Dec 27 | All Ages | Free"
@@ -5353,6 +6019,8 @@
       "address": "13035 Linden Ave N, Seattle, WA 98133",
       "mapsUrl": "https://www.google.com/maps/place/Bitter+Lake+Community+Center/@47.7240391,-122.3508495,17z/data=!3m1!4b1!4m5!3m4!1s0x549011315b4cc967:0xb1b37a3e426e3847!8m2!3d47.7240391!4d-122.3486608",
       "distanceMiles": 7.2,
+      "driveMinutes": 27,
+      "driveMiles": 11.6,
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Ends: Mar 28 | All Ages | Free"
@@ -5369,6 +6037,8 @@
       "address": "9011 196th Ave NE, Redmond, WA 98053",
       "mapsUrl": "https://www.google.com/maps/place/Perrigo+Park+Tennis+and+Pickleball+Courts/@47.6838816,-122.0827214,195m/data=!3m2!1e3!4b1!4m12!1m6!3m5!1s0x549072d7a45996f3:0xf4db5d602a15f814!2sPerrigo+Park!8m2!3d47.6828086!4d-122.0800137!3m4!1s0x549072d7b2417699:0x344aa9fa5a4828c0!8m2!3d47.6838807!4d-122.0821742",
       "distanceMiles": 8,
+      "driveMinutes": 20,
+      "driveMiles": 8.8,
       "priceTier": "Free",
       "priceDetail": "free",
       "notes": "Weather Permitting"
@@ -5385,6 +6055,8 @@
       "address": "",
       "mapsUrl": "",
       "distanceMiles": 15.8,
+      "driveMinutes": 33,
+      "driveMiles": 22.3,
       "priceTier": "$",
       "priceDetail": "",
       "notes": "All levels | $"

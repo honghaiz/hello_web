@@ -2,6 +2,14 @@
 
 All notable changes to the hello_web data pages. Newest first.
 
+## 2026-12-27
+
+### Pickleball
+- **Synced from Time for Pickleball:** 202 courts (201 with distance from 98011), 336 Mon–Sun play-time sessions.
+
+### Pickleball
+- **Synced from Time for Pickleball:** 202 courts (201 with distance from 98011), 336 Mon–Sun play-time sessions.
+
 ## 2026-12-25
 
 ### Pickleball

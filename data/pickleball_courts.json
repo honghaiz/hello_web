@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-25",
+  "lastUpdated": "2026-12-27",
   "sourceUrl": "https://www.timeforpickleball.com/Locations.html",
   "originZip": "98011",
   "originCoords": {
@@ -27,6 +27,8 @@
       "phone": "(425) 487-2441",
       "website": "https://www.northshoreseniorcenter.org",
       "notes": "https://www.facebook.com/Northshore-Senior-Center-348956115009/",
+      "driveMinutes": 7,
+      "driveMiles": 2.7,
       "scheduledDays": [
         "Monday",
         "Wednesday",
@@ -54,6 +56,8 @@
       "phone": "",
       "website": "https://www.bothellwa.gov/1445/William-Penn-Park",
       "notes": "Bring your own net | No court lights | Water fountain was not functioning in August 2021 | No Bathroom | Off-street parking",
+      "driveMinutes": 10,
+      "driveMiles": 3.7,
       "scheduledDays": []
     },
     {
@@ -75,6 +79,8 @@
       "phone": "",
       "website": "https://www.bothellwa.gov/1037/Conifer-View-Park",
       "notes": "One permanent net | No court lights | No water fountain | No Bathroom | Street parking only",
+      "driveMinutes": 11,
+      "driveMiles": 4.2,
       "scheduledDays": []
     },
     {
@@ -96,6 +102,8 @@
       "phone": "",
       "website": "https://www.bothellwa.gov/1042/Royal-Oaks-Park",
       "notes": "One permanent net | No court lights | No Bathroom | No water fountain | Street parking only | This court is located in a neighborhood park, right next to houses. Please be considerate of the neighbors if you play there. In particular: Do not play early in the morning Do not play late in the evening Leave all your cuss words at home",
+      "driveMinutes": 10,
+      "driveMiles": 3.8,
       "scheduledDays": []
     },
     {
@@ -117,6 +125,8 @@
       "phone": "(425) 485-9797",
       "website": "https://www.seattleymca.org/locations/northshore-ymca",
       "notes": "https://www.facebook.com/NorthshoreYMCA/",
+      "driveMinutes": 9,
+      "driveMiles": 3.9,
       "scheduledDays": []
     },
     {
@@ -138,6 +148,8 @@
       "phone": "",
       "website": "https://www.bothellwa.gov/1024/Brickyard-Road-Park",
       "notes": "Pickleball nets are provided | No court lights | No water fountain | No Bathroom | Street parking only",
+      "driveMinutes": 3,
+      "driveMiles": 1.1,
       "scheduledDays": []
     },
     {
@@ -159,6 +171,8 @@
       "phone": "(425) 286-6122",
       "website": "http://www.seattleymca.org/locations/northshore-ymca",
       "notes": "https://www.facebook.com/pages/Carol-Edwards-Center/159605117407138",
+      "driveMinutes": 6,
+      "driveMiles": 2.8,
       "scheduledDays": []
     },
     {
@@ -180,6 +194,8 @@
       "phone": "",
       "website": "https://www.ci.woodinville.wa.us/facilities/facility/details/woodincreekpark-7",
       "notes": "https://www.facebook.com/pages/Woodin-Creek-Park/214996898711046 | As of July 2024, you have to bring your own pickleball net.",
+      "driveMinutes": 6,
+      "driveMiles": 2.8,
       "scheduledDays": []
     },
     {
@@ -201,6 +217,8 @@
       "phone": "(425) 470-6500",
       "website": "https://www.thelodgeatstedward.com/",
       "notes": "The Lodge closed temporarily on October 28 th 2026 and no longer hosts pickleball. | The owners are converting the building into a Nordic spa and expect to reopen in the fall of 2027. Whether pickleball will come back is not known. | Saint Edward State Park itself remains open. | https://www.facebook.com/lodgeatstedwardpark | Hardwood | Since The Lodge is located in a state park, you'll need a Discovery Pass to park your car. There is a pay station at the park where you can buy a pass",
+      "driveMinutes": 14,
+      "driveMiles": 5.3,
       "scheduledDays": []
     },
     {
@@ -222,6 +240,8 @@
       "phone": "(425) 487-1090",
       "website": "https://www.woodinvillesportsclub.com/",
       "notes": "https://www.facebook.com/WoodinvilleSportsClub | info@woodinvillesportsclub.com | Asphalt or concrete",
+      "driveMinutes": 9,
+      "driveMiles": 4.3,
       "scheduledDays": []
     },
     {
@@ -243,6 +263,8 @@
       "phone": "",
       "website": "https://www.cityoflfp.gov/305/Horizon-View-Park",
       "notes": "https://www.facebook.com/pages/Horizon-View-Park/163068770408420 | No lights | Off-street parking | Two roll-away semi-permanent pickleball nets are available.",
+      "driveMinutes": 18,
+      "driveMiles": 7.7,
       "scheduledDays": []
     },
     {
@@ -264,6 +286,8 @@
       "phone": "(425) 587-3350",
       "website": "https://www.kirklandwa.gov/depart/parks/Permits_and_Reservations/Community_Centers.htm",
       "notes": "https://www.facebook.com/pages/North-Kirkland-community-center/207459436044681 | eparks@kirklandwa.gov | Off-street parking",
+      "driveMinutes": 8,
+      "driveMiles": 3.7,
       "scheduledDays": []
     },
     {
@@ -285,6 +309,8 @@
       "phone": "(425) 892-9821",
       "website": "https://www.theridge.fun",
       "notes": "https://www.facebook.com/ridgeactivitycenter | No net included - Rental additional | Lighted | Restroom available during business hours | Water available during business hours | Off-street parking",
+      "driveMinutes": 13,
+      "driveMiles": 7,
       "scheduledDays": []
     },
     {
@@ -306,6 +332,8 @@
       "phone": "",
       "website": "https://lakeforestpark.ssd412.org/",
       "notes": "There are four roll-away semi-permanent pickleball nets . If you need help with those nets, email info@seattlemetropickleball.com . | This school is part of the Shoreline School District. | The campus and pickleball courts are closed to the general public until 4:30pm every school day. Please be kind and honor Shoreline Schools campus closure. | Note that the Shoreline School District has a different school calendar than the Seattle School District. | Lighted | Four roll-away semi-permanent pickleball nets are available.",
+      "driveMinutes": 18,
+      "driveMiles": 7.5,
       "scheduledDays": []
     },
     {
@@ -327,6 +355,8 @@
       "phone": "(425) 658-4046",
       "website": "http://topskirkland.org/",
       "notes": "https://www.facebook.com/Outreach... | Asphalt or concrete | Off-street parking | A group of Redmond Ridge Trilogy residents play at the Eastside Tennis Center on weekday mornings.",
+      "driveMinutes": 10,
+      "driveMiles": 4.1,
       "scheduledDays": []
     },
     {
@@ -348,6 +378,8 @@
       "phone": "(425) 827-0132",
       "website": "https://positiveplace.org/clubs/kirkland/",
       "notes": "https://www.facebook.com/KirkBoysGirlsClub | Hardwood | Off-street parking",
+      "driveMinutes": 9,
+      "driveMiles": 4.1,
       "scheduledDays": []
     },
     {
@@ -369,6 +401,8 @@
       "phone": "",
       "website": "https://www.kirklandwa.gov/Government/Departments/Parks-and-Community-Services/Find-a-Park/Mark-Twain-Park",
       "notes": "https://www.facebook.com/kirklandparks | eparks@kirklandwa.gov | You will have to bring a pickleball net.",
+      "driveMinutes": 10,
+      "driveMiles": 4.6,
       "scheduledDays": []
     },
     {
@@ -390,6 +424,8 @@
       "phone": "(425) 645-2650",
       "website": "https://pickleballkingdom.com/clubs/lynnwood-wa/",
       "notes": "https://www.facebook.com/profile.php?id=61561832656867 | info@pickleballkingdomlynnwood.com | Asphalt or Concrete | Off-street parking",
+      "driveMinutes": 17,
+      "driveMiles": 10.8,
       "scheduledDays": []
     },
     {
@@ -411,6 +447,8 @@
       "phone": "",
       "website": "https://www.kirklandwa.gov/Government/Departments/Parks-and-Community-Services/Find-a-Park/Van-Aalst-Park",
       "notes": "https://www.facebook.com/kirklandparks | eparks@kirklandwa.gov | Net provided. | Street Parking.",
+      "driveMinutes": 12,
+      "driveMiles": 6.2,
       "scheduledDays": []
     },
     {
@@ -432,6 +470,8 @@
       "phone": "",
       "website": "http://parkstrails.myparksandrecreation.com/Details.aspx?pid=352",
       "notes": "https://www.facebook.com/pages/Cottage-Lake-Park/202900713057678?fref=ts",
+      "driveMinutes": 13,
+      "driveMiles": 6.8,
       "scheduledDays": []
     },
     {
@@ -453,6 +493,8 @@
       "phone": "(206) 684-7522",
       "website": "http://www.seattle.gov/parks/find/centers/meadowbrook-community-center",
       "notes": "https://www.facebook.com/Meadowbrook... | Hardwood | Hardwood | Off-street parking next to the community center",
+      "driveMinutes": 24,
+      "driveMiles": 10.1,
       "scheduledDays": [
         "Thursday"
       ]
@@ -476,6 +518,8 @@
       "phone": "(206) 801-2600",
       "website": "http://www.shorelinewa.gov/government/departments/parks-recreation-cultural-services/recreation-facilities/spartan-recreation-center",
       "notes": "Hardwood | 3 | The pickleball courts in the Shoreline Spartan Recreation Center's gym are laid out in such a way that there is not enough space behind some of the baselines . This can make it difficult to serve and to return balls that bounce close to the baseline. | If you are going to use three courts, use the ones that are closest to the registration desk as they will have a little extra space behind the baseline closest to a wall. Bring down the curtains in the \"middle\" of the room so you don't have to chase balls through the whole gym. (Thanks to Pax for sharing this information.)",
+      "driveMinutes": 24,
+      "driveMiles": 14.9,
       "scheduledDays": [
         "Monday",
         "Tuesday",
@@ -501,6 +545,8 @@
       "phone": "",
       "website": "https://www.kirklandwa.gov/Government/Departments/Parks-and-Community-Services/Find-a-Park/Peter-Kirk-Park",
       "notes": "https://www.facebook.com/kirklandparks | eparks@kirklandwa.gov | Free underground parking is available at the Peter Kirk Municipal Parking Garage .",
+      "driveMinutes": 10,
+      "driveMiles": 5.8,
       "scheduledDays": []
     },
     {
@@ -522,6 +568,8 @@
       "phone": "",
       "website": "https://www.redmond.gov/Facilities/Facility/Details/Meadow-Park-41",
       "notes": "No lights | On street parking",
+      "driveMinutes": 13,
+      "driveMiles": 5.6,
       "scheduledDays": []
     },
     {
@@ -543,6 +591,8 @@
       "phone": "",
       "website": "https://www.redmond.gov/Facilities/Facility/Details/Municipal-Campus-11",
       "notes": "No lights | On street parking",
+      "driveMinutes": 13,
+      "driveMiles": 5.6,
       "scheduledDays": []
     },
     {
@@ -564,6 +614,8 @@
       "phone": "(206) 684-4946",
       "website": "https://www.seattle.gov/parks/find/parks/magnuson-park",
       "notes": "https://www.facebook.com/pages/Warren-G-Magnuson-Park/1940507726216697/ | Asphalt | These are very old tennis courts that probably date back to when this park was a military base. The court surface has numerous cracks and has not been maintained in ages. These courts don't seem to be part of the Seattle Parks and Recreation department official list of tennis courts . | As of mid-June 2018, pickleball players are marking some of those tennis courts for pickleball play. | Use the North Seattle Pickleball Players Facebook group to find other players at this location.",
+      "driveMinutes": 33,
+      "driveMiles": 18.4,
       "scheduledDays": []
     },
     {
@@ -585,6 +637,8 @@
       "phone": "(425) 670-5732",
       "website": "https://www.lynnwoodwa.gov/Community/Play-Lynnwood/Parks-Trails-and-Open-Space/South-Lynnwood-Park",
       "notes": "https://www.facebook.com/pages/South Lynnwood Park/536782636408559/ | Two roll-away semi-permanent pickleball nets are available. | Bring your own net if you have one.",
+      "driveMinutes": 21,
+      "driveMiles": 12,
       "scheduledDays": []
     },
     {
@@ -606,6 +660,8 @@
       "phone": "",
       "website": "https://www.cityofmillcreek.com/cms/One.aspx?portalId=9100937&pageId=10699327",
       "notes": "Asphalt or concrete | On street parking | You will have to bring a pickleball net. | As of 2022, you can borrow City of Mill Creek nets, paddles and balls from the Mill Creek Family YMCA for FREE. Call (425) 337-0123 for availability and hours.",
+      "driveMinutes": 19,
+      "driveMiles": 9.8,
       "scheduledDays": []
     },
     {
@@ -627,6 +683,8 @@
       "phone": "(206) 684-4080, x3",
       "website": "https://www.seattle.gov/parks/reserve/indoor-event-rentals/magnuson-park-event-space-reservations",
       "notes": "https://www.facebook.com/pages/Magnuson Park Hangar 30/1421070217952918// | Court Surface: concrete | Lots of room around the courts but more distance to fetch balls.",
+      "driveMinutes": 31,
+      "driveMiles": 18.1,
       "scheduledDays": []
     },
     {
@@ -648,6 +706,8 @@
       "phone": "(206) 801-2600",
       "website": "https://www.shorelinewa.gov/Home/Components/FacilityDirectory/FacilityDirectory/1061/135",
       "notes": "Asphalt or concrete | 1 public tennis court with lines for 2 pickleball courts | Restroom | No lights | Off-street parking | One roll-away semi-permanent pickleball net is available on the courts. | Bring your own net if you have one.",
+      "driveMinutes": 24,
+      "driveMiles": 10.2,
       "scheduledDays": []
     },
     {
@@ -669,6 +729,8 @@
       "phone": "",
       "website": "https://www.kirklandwa.gov/Government/Departments/Parks-and-Community-Services/Find-a-Park/Everest-Park",
       "notes": "https://www.facebook.com/pages/Everest-Park/122258877823598 | https://www.facebook.com/kirklandparks | eparks@kirklandwa.gov | Please do not park across the street from the pickleball courts. Park in the Everest Park North Parking Lot instead.",
+      "driveMinutes": 11,
+      "driveMiles": 5.8,
       "scheduledDays": [
         "Monday",
         "Tuesday",
@@ -698,6 +760,8 @@
       "phone": "(206) 684-7026",
       "website": "http://www.seattle.gov/parks/find/centers/magnuson-community-center",
       "notes": "https://www.facebook.com/Magnuson-Community-Center-413164202029354/ | Hardwood",
+      "driveMinutes": 30,
+      "driveMiles": 17.9,
       "scheduledDays": [
         "Thursday",
         "Saturday"
@@ -722,6 +786,8 @@
       "phone": "",
       "website": "https://www.shorelineschools.org/meridianpark",
       "notes": "Asphalt or concrete | 2 public tennis courts with painted lines for 4 pickleball courts. | There is one roll-away semi-permanent pickleball net . If you need help with this net, email info@seattlemetropickleball.com . | You can also bring your own pickleball net. | No lights | You will have to bring your own portable pickleball nets. | These courts belong to Shoreline Public Schools. On school days, you can use the courts after school, unless there are after-school events. On weekends and other non-school days, the courts are free to use anytime.",
+      "driveMinutes": 23,
+      "driveMiles": 15.4,
       "scheduledDays": []
     },
     {
@@ -743,6 +809,8 @@
       "phone": "",
       "website": "https://www.kirklandwa.gov/Government/Departments/Parks-and-Community-Services/Find-a-Park/Feriton-Spur-Park",
       "notes": "https://www.facebook.com/kirklandparks | eparks@kirklandwa.gov | Net provided.",
+      "driveMinutes": 11,
+      "driveMiles": 6.5,
       "scheduledDays": []
     },
     {
@@ -764,6 +832,8 @@
       "phone": "",
       "website": "https://www.redmond.gov/1787/Pickleball",
       "notes": "The tennis net serves as the pickleball net | Priority of use is for Lake Washington School District and/or City of Redmond programs. Otherwise, courts are first come first serve.",
+      "driveMinutes": 15,
+      "driveMiles": 6.3,
       "scheduledDays": []
     },
     {
@@ -785,6 +855,8 @@
       "phone": "(206) 363-0446",
       "website": "http://www.seattleymca.org/locations/dale-turner-family-ymca",
       "notes": "",
+      "driveMinutes": 23,
+      "driveMiles": 14.9,
       "scheduledDays": []
     },
     {
@@ -806,6 +878,8 @@
       "phone": "206-525-6378",
       "website": "https://www.nestseattle.org/",
       "notes": "https://www.facebook.com/NorthEastSeattleTogether/",
+      "driveMinutes": 28,
+      "driveMiles": 11.4,
       "scheduledDays": [
         "Friday"
       ]
@@ -829,6 +903,8 @@
       "phone": "",
       "website": "https://www.cityofmillcreek.com/cms/One.aspx?portalId=9100937&pageId=10699327",
       "notes": "Asphalt or concrete | On street parking | The current configuration allows people to play pickleball using the existing tennis net as the pickleball net.",
+      "driveMinutes": 18,
+      "driveMiles": 9.7,
       "scheduledDays": []
     },
     {
@@ -850,6 +926,8 @@
       "phone": "",
       "website": "https://www.kirklandwa.gov/Government/Departments/Parks-and-Community-Services/Find-a-Park/Former-Houghton-Park-Ride",
       "notes": "eparks@kirklandwa.gov",
+      "driveMinutes": 11,
+      "driveMiles": 6.3,
       "scheduledDays": []
     },
     {
@@ -871,6 +949,8 @@
       "phone": "",
       "website": "",
       "notes": "Concrete | Off-street parking is available. Enter through Ashworth Ave North. | Bring your own pickleball net. | These courts belong to Seattle Public Schools. They are available only outside of school hours when not in use by students. | If you would like to learn the process to follow to add pickleball lines to your Seattle school's tennis courts, please contact the Seattle Metro Pickleball Association",
+      "driveMinutes": 25,
+      "driveMiles": 10.7,
       "scheduledDays": []
     },
     {
@@ -892,6 +972,8 @@
       "phone": "(425) 556-2314",
       "website": "https://www.redmond.gov/206/Redmond-Senior-Center",
       "notes": "https://www.facebook.com/RedmondWASeniors/ | Off-street parking",
+      "driveMinutes": 17,
+      "driveMiles": 6.9,
       "scheduledDays": [
         "Monday",
         "Tuesday",
@@ -920,6 +1002,8 @@
       "phone": "",
       "website": "https://www.redmond.gov/facilities/facility/details/Reservoir-Park-45",
       "notes": "No lights | As of October 2026, there are no public pickleball nets. Bring your own. | Street parking",
+      "driveMinutes": 15,
+      "driveMiles": 6.4,
       "scheduledDays": []
     },
     {
@@ -941,6 +1025,8 @@
       "phone": "",
       "website": "https://www.redmond.gov/Facilities/Facility/Details/Hartman-Park-63",
       "notes": "No lights | One of the two tennis courts has lines for two pickleball courts: one pickleball court on each side of the tennis net. You will have to bring your own portable pickleball net to play on that court. | The other tennis court can be used as one pickleball court. On that court, the tennis net is also used as the pickleball net.",
+      "driveMinutes": 17,
+      "driveMiles": 6.8,
       "scheduledDays": []
     },
     {
@@ -962,6 +1048,8 @@
       "phone": "(206) 386-4283",
       "website": "http://www.seattle.gov/parks/find/centers/northgate-community-center",
       "notes": "https://www.facebook.com/Northgate-Community-Center-63872737623/ | Hardwood",
+      "driveMinutes": 27,
+      "driveMiles": 11.1,
       "scheduledDays": [
         "Monday",
         "Wednesday",
@@ -987,6 +1075,8 @@
       "phone": "",
       "website": "https://www.redmond.gov/1787/Pickleball",
       "notes": "The tennis net serves as the pickleball net | Priority of use is for Lake Washington School District and/or City of Redmond programs. Otherwise, courts are first come first serve.",
+      "driveMinutes": 14,
+      "driveMiles": 6.9,
       "scheduledDays": []
     },
     {
@@ -1008,6 +1098,8 @@
       "phone": "",
       "website": "https://www.redmond.gov/Facilities/Facility/Details/Nike-Park-42",
       "notes": "No lights | On Street Parking",
+      "driveMinutes": 17,
+      "driveMiles": 7.1,
       "scheduledDays": []
     },
     {
@@ -1029,6 +1121,8 @@
       "phone": "(206) 684-4075",
       "website": "http://www.seattle.gov/parks/find/parks/maple-leaf-reservoir-park",
       "notes": "https://www.facebook.com/groups/1452... | Public outdoor unfenced pickleball courts. | East-West orientation instead of the recommended North-South orientation. | A pedestrian path passes right behind the West baselines. Beware of collision potential with toddlers, trikes, etc... | On street parking",
+      "driveMinutes": 27,
+      "driveMiles": 11.6,
       "scheduledDays": [
         "Saturday",
         "Sunday"
@@ -1053,6 +1147,8 @@
       "phone": "(206) 684-7524",
       "website": "http://www.seattle.gov/parks/find/centers/bitter-lake-community-center",
       "notes": "https://www.facebook.com/Bitter-Lake-Community-Center-218180534886443/ | Hardwood | Off-street parking next to the community center | Most Community Center gyms are designed to host many different sports. As a result, the pickleball court line markings on the gym floors can be quite confusing. If that bothers you, you will be delighted to see that the Bitter Lake Community Center gym pickleball court lines are unambiguously marked.",
+      "driveMinutes": 27,
+      "driveMiles": 11.6,
       "scheduledDays": [
         "Tuesday",
         "Friday",
@@ -1078,6 +1174,8 @@
       "phone": "(206) 684-7524",
       "website": "http://www.seattle.gov/parks/find/parks/bitter-lake-playfield",
       "notes": "https://www.facebook.com/pages/Bitter Lake Tennis Courts/938654012992778/ | Concrete | Lighted. The lights were upgraded in January 2023. | Off-street parking next to the community center | Eight roll-away semi-permanent pickleball nets are available on the courts. If you need help with these nets, email info@seattlemetropickleball.com . | You can also bring your own pickleball net.",
+      "driveMinutes": 27,
+      "driveMiles": 11.6,
       "scheduledDays": [
         "Saturday",
         "Sunday"
@@ -1102,6 +1200,8 @@
       "phone": "",
       "website": "https://www.redmond.gov/1787/Pickleball",
       "notes": "Off-street parking",
+      "driveMinutes": 16,
+      "driveMiles": 8.4,
       "scheduledDays": []
     },
     {
@@ -1123,6 +1223,8 @@
       "phone": "(206) 801-2600",
       "website": "https://www.shorelinewa.gov/Home/Components/FacilityDirectory/FacilityDirectory/32/135",
       "notes": "Asphalt or concrete | 2 public tennis courts with painted lines for 4 pickleball courts. | There are two roll-away semi-permanent pickleball nets . If you need help with those nets, email info@seattlemetropickleball.com . | You can also bring your own pickleball net. | Off-street parking | You will have to bring your own portable pickleball nets.",
+      "driveMinutes": 26,
+      "driveMiles": 15.7,
       "scheduledDays": []
     },
     {
@@ -1144,6 +1246,8 @@
       "phone": "",
       "website": "https://www.redmond.gov/Facilities/Facility/Details/Spiritbrook-Park-51",
       "notes": "No lights | On street parking",
+      "driveMinutes": 15,
+      "driveMiles": 8.6,
       "scheduledDays": []
     },
     {
@@ -1165,6 +1269,8 @@
       "phone": "(206) 684-7534",
       "website": "http://www.seattle.gov/parks/find/centers/ravenna-eckstein-community-center",
       "notes": "https://www.facebook.com/Ravenna-Eckstein-Community-Center-152847138113639/ | Hardwood | Limited off-street parking next to the community center",
+      "driveMinutes": 27,
+      "driveMiles": 16.5,
       "scheduledDays": [
         "Monday",
         "Wednesday",
@@ -1190,6 +1296,8 @@
       "phone": "(206) 801-2600",
       "website": "http://www.shorelinewa.gov/Home/Components/FacilityDirectory/FacilityDirectory/1071/135",
       "notes": "Asphalt or concrete | 2 public tennis court with lines for 6 pickleball courts | Restroom | Water fountain | No lights | Off-street parking | There are 6 tennis courts. The ones on the Southeast have pickleball lines. | You can reserve the courts. This must be done 7+ days ahead of time otherwise it's first-come first-served. | You can check online to see if the courts have been reserved. | There are six roll-away semi-permanent pickleball nets . If you need help with those nets, email info@seattlemetropickleball.com . | You can also bring your own pickleball net.",
+      "driveMinutes": 29,
+      "driveMiles": 17.7,
       "scheduledDays": [
         "Monday",
         "Tuesday",
@@ -1219,6 +1327,8 @@
       "phone": "",
       "website": "http://www.seattle.gov/parks/find/parks/laurelhurst-playfield",
       "notes": "https://www.facebook.com/LaurelhurstCC | Asphalt or concrete | A permanent net is provided. | Off street parking at the Laurelhurst Community Center | Renovated summer 2021 .",
+      "driveMinutes": 28,
+      "driveMiles": 16.5,
       "scheduledDays": []
     },
     {
@@ -1240,6 +1350,8 @@
       "phone": "",
       "website": "https://www.redmond.gov/Facilities/Facility/Details/Westside-Park-57",
       "notes": "No lights | Off-street parking",
+      "driveMinutes": 17,
+      "driveMiles": 9.2,
       "scheduledDays": []
     },
     {
@@ -1261,6 +1373,8 @@
       "phone": "",
       "website": "http://www.edmondswa.gov/visit-a-park-text-15/parks-map/yost-park.html",
       "notes": "https://www.facebook.com/pages/Yost-Park-Edmonds/589030701235593 | 8 pickleball nets are usually available from spring to fall. | In November 2023, the Edmonds Parks department announced that the current nets would stay on the courts through the winter as long as they are safe and playable. New nets will arrive in spring 2024. | 8 a.m. to dusk. | Please don't start before 8 a.m. so as to no disturb the neighbors. | Donald says \"a group of us play there Sundays at 1:30 all year.\" | Patrick says \"Nice weather brings out 'advanced' play on Saturdays with upwards of 20-30 players. Sunday is geared mostly towards 'beginner' or 'recreational' players. Parking on-site is free with additional street parking as needed. These courts have become the go to outdoor courts in the north end.\" | Several groups of players organize games at Yost Park. Some games are organized through private email lists while others are organized through the Edmonds Pickleball Facebook group .",
+      "driveMinutes": 25,
+      "driveMiles": 14.6,
       "scheduledDays": []
     },
     {
@@ -1282,6 +1396,8 @@
       "phone": "(206) 684-4075",
       "website": "http://www.seattle.gov/parks/find/parks/green-lake-park",
       "notes": "https://www.facebook.com/pages/Green-Lake-Seattle/135915443108458/ | Asphalt or concrete | Limited off-street parking. | On street parking | There are eight roll-away semi-permanent pickleball nets . Most of those were bought with funds collected from pickleball players by the Seattle Metro Pickleball Association . Support them! | If you need help with the nets, email info@seattlemetropickleball.com . | The painted blue pickleball court lines you can barely see are courtesy of the Seattle Parks and Recreation Department. (#SeattleShines) | Rumor has it that the temporarily taped orange lines that you can clearly see have been installed by gremlins.",
+      "driveMinutes": 27,
+      "driveMiles": 17.8,
       "scheduledDays": [
         "Monday",
         "Tuesday",
@@ -1311,6 +1427,8 @@
       "phone": "(425) 337-0123",
       "website": "https://ymca-snoco.org/our-locations/mill-creek-ymca/",
       "notes": "https://www.facebook.com/ymcamillcreek",
+      "driveMinutes": 24,
+      "driveMiles": 13.2,
       "scheduledDays": []
     },
     {
@@ -1332,6 +1450,8 @@
       "phone": "",
       "website": "https://www.redmond.gov/Facilities/Facility/Details/Perrigo-Park-66",
       "notes": "Lighted | Mar - Oct until 11 p.m. | Nov - Feb until 10 p.m. | Off Street Parking | One of the three tennis courts has been converted into four dedicated pickleball courts. | Another tennis court can be used as one pickleball court. On that court, the tennis net is also used as the pickleball net. | Nets provided.",
+      "driveMinutes": 20,
+      "driveMiles": 8.8,
       "scheduledDays": [
         "Monday",
         "Tuesday",
@@ -1361,6 +1481,8 @@
       "phone": "",
       "website": "http://www.edmondswa.gov/visit-a-park-text-15/parks-map/seaview-park.html",
       "notes": "8 portable nets are on site from March to October. | To ask questions about these courts, visit the Edmonds Pickleball Facebook group .",
+      "driveMinutes": 24,
+      "driveMiles": 13.3,
       "scheduledDays": []
     },
     {
@@ -1382,6 +1504,8 @@
       "phone": "(206) 684-0780",
       "website": "http://www.seattle.gov/parks/find/centers/green-lake-community-center",
       "notes": "https://www.facebook.com/GreenLakeCC | Hardwood | If you have trouble seeing the ball, the lights might not be on all the way. Ask the front desk receptionists if they can give you more light.",
+      "driveMinutes": 27,
+      "driveMiles": 17.9,
       "scheduledDays": [
         "Tuesday",
         "Thursday",
@@ -1407,6 +1531,8 @@
       "phone": "(206) 523-0846",
       "website": "https://local.churchofjesuschrist.org/en/us/wa/seattle/5701-8th-avenue-northeast",
       "notes": "https://www.facebook.com/groups/seattleindoorpickleball/ | Hardwood | There is a parking lot in back of the church where you can access the gym very easily. | Play session might start with a prayer.",
+      "driveMinutes": 25,
+      "driveMiles": 17.4,
       "scheduledDays": []
     },
     {
@@ -1428,6 +1554,8 @@
       "phone": "(425) 771-0229 | (425) 771-0230",
       "website": "https://www.edmondswa.gov/government/departments/parks_and_recreation/frances_anderson_center",
       "notes": "https://www.facebook.com/pages/Frances-Anderson-Center/213815508652175 | Todd.Cort@edmondswa.gov",
+      "driveMinutes": 26,
+      "driveMiles": 15.1,
       "scheduledDays": []
     },
     {
@@ -1449,6 +1577,8 @@
       "phone": "(425) 452-7681",
       "website": "https://parks.bellevuewa.gov/community-centers/north-bellevue-community-center/",
       "notes": "https://www.facebook.com/pages/North-Bellevue-Community-Center/111386052251994 | Off Street Parking | Low ceiling makes lobbing difficult",
+      "driveMinutes": 17,
+      "driveMiles": 9.5,
       "scheduledDays": [
         "Monday",
         "Tuesday",
@@ -1476,6 +1606,8 @@
       "phone": "",
       "website": "https://bellevuewa.gov/city-government/departments/parks/parks-and-trails/parks/cherry-crest-mini-park",
       "notes": "Street Parking | Use the tennis net as a pickleball net",
+      "driveMinutes": 17,
+      "driveMiles": 10.1,
       "scheduledDays": []
     },
     {
@@ -1497,6 +1629,8 @@
       "phone": "",
       "website": "https://bellevuewa.gov/city-government/departments/parks/parks-and-trails/parks/hidden-valley-park",
       "notes": "Off Street Parking. | Two semi-permanent pickleball nets as of mid-July 2023.",
+      "driveMinutes": 16,
+      "driveMiles": 9.6,
       "scheduledDays": []
     },
     {
@@ -1518,6 +1652,8 @@
       "phone": "(206) 684-4075",
       "website": "http://www.seattle.gov/parks/find/parks/soundview-playfield",
       "notes": "https://www.facebook.com/pages/Soundview-Playfield/480937885334839/ | Asphalt or concrete | Off-street parking on 15th Ave NW and on NW 90th St. | There are two roll-away semi-permanent pickleball nets available. If you need help with those nets, email info@seattlemetropickleball.com . | You can also bring your own pickleball net.",
+      "driveMinutes": 35,
+      "driveMiles": 14.5,
       "scheduledDays": [
         "Monday",
         "Wednesday",
@@ -1543,6 +1679,8 @@
       "phone": "(425) 452-7681",
       "website": "https://parks.bellevuewa.gov/parks-and-trails/parks/hidden-valley-park/",
       "notes": "dlassiter@bellevuewa.gov | A large window affects lighting",
+      "driveMinutes": 16,
+      "driveMiles": 9.8,
       "scheduledDays": [
         "Tuesday",
         "Wednesday",
@@ -1568,6 +1706,8 @@
       "phone": "(425) 364-6896",
       "website": "https://www.gorintennis.com/pickleball/pickleball-redmond",
       "notes": "https://www.facebook.com/GorinTennisRedmond | RedmondTennisCenter@GorinTennis.com | Asphalt or concrete | Off-street parking",
+      "driveMinutes": 25,
+      "driveMiles": 11.3,
       "scheduledDays": []
     },
     {
@@ -1589,6 +1729,8 @@
       "phone": "(206) 684-4736",
       "website": "http://www.<wbr>seattle.<wbr>gov/<wbr>parks/<wbr>find/<wbr>centers/<wbr>montlake-community-center",
       "notes": "https://www.facebook.com/Montlake-Community-Center-161602093891155/ | Players email list: Mid-town Pickle Ball | Hardwood | Hardwood | Off-street parking next to the community center. Entrance at the intersection of E Calhoun St and 16th Ave E.",
+      "driveMinutes": 23,
+      "driveMiles": 15.1,
       "scheduledDays": [
         "Wednesday",
         "Friday",
@@ -1614,6 +1756,8 @@
       "phone": "",
       "website": "http://www.seattle.gov/parks/find/parks/montlake-playfield",
       "notes": "https://www.facebook.com/pages/Montlake-Playfield/135165053181980 | Players email list: Mid-town Pickle Ball | The Montlake Playfield has an unfenced sports court that is marked for pickleball amongst other sports. You will have to bring your own net or borrow one from the Montlake Community Center .",
+      "driveMinutes": 24,
+      "driveMiles": 15.2,
       "scheduledDays": []
     },
     {
@@ -1635,6 +1779,8 @@
       "phone": "",
       "website": "https://bellevuewa.gov/city-government/departments/parks/parks-and-trails/parks/zumdieck-park",
       "notes": "Limited Off Street Parking",
+      "driveMinutes": 15,
+      "driveMiles": 10.1,
       "scheduledDays": []
     },
     {
@@ -1656,6 +1802,8 @@
       "phone": "(425) 746-9900",
       "website": "http://www.seattleymca.org/locations/bellevue-family-ymca",
       "notes": "https://www.facebook.com/BellevueFamilyYMCA",
+      "driveMinutes": 18,
+      "driveMiles": 11.6,
       "scheduledDays": []
     },
     {
@@ -1677,6 +1825,8 @@
       "phone": "(425) 274-2969",
       "website": "https://www.gorintennis.com/pickleball/pickleball-in-bellevue-washington",
       "notes": "https://www.facebook.com/gorintennis | bellevuecustomercare@gorintennis.com | Asphalt or concrete | Off-street parking",
+      "driveMinutes": 16,
+      "driveMiles": 10.1,
       "scheduledDays": []
     },
     {
@@ -1698,6 +1848,8 @@
       "phone": "",
       "website": "https://bellevuewa.gov/city-government/departments/parks/parks-and-trails/parks/highland-park",
       "notes": "Off-Street Parking | Four roll-away semi-permanent pickleball nets are available. | Portable toilet by the parking lot, available only when the nearby indoor skate park is open.",
+      "driveMinutes": 18,
+      "driveMiles": 10.7,
       "scheduledDays": []
     },
     {
@@ -1719,6 +1871,8 @@
       "phone": "(206) 684-4052",
       "website": "http://www.seattle.gov/parks/find/centers/loyal-heights-community-center",
       "notes": "https://www.facebook.com/LoyalHeightsCC | Hardwood | On street parking",
+      "driveMinutes": 35,
+      "driveMiles": 21.3,
       "scheduledDays": [
         "Friday"
       ]
@@ -1742,6 +1896,8 @@
       "phone": "(206) 684-4075",
       "website": "https://www.seattle.gov/parks/find/parks/gilman-playground",
       "notes": "https://www.facebook.com/pages/Gilman Playground/... | Asphalt or Concrete | Two roll-away semi-permanent pickleball nets are available. | Bring your own pickleball net if you have one. | No lights | Street parking",
+      "driveMinutes": 32,
+      "driveMiles": 19,
       "scheduledDays": []
     },
     {
@@ -1763,6 +1919,8 @@
       "phone": "",
       "website": "https://www.redmond.gov/Facilities/Facility/Details/Viewpoint-Park-53",
       "notes": "No lights | Off-street parking",
+      "driveMinutes": 22,
+      "driveMiles": 11.4,
       "scheduledDays": []
     },
     {
@@ -1784,6 +1942,8 @@
       "phone": "(425) 866-7678",
       "website": "https://www.thebellevuepickleballclub.com/",
       "notes": "https://www.facebook.com/profile.php?id=61580236720569",
+      "driveMinutes": 16,
+      "driveMiles": 10.5,
       "scheduledDays": []
     },
     {
@@ -1805,6 +1965,8 @@
       "phone": "(425) 452-4874",
       "website": "https://bellevuewa.gov/city-government/departments/parks/community-centers/crossroads",
       "notes": "https://www.facebook.com/pages/Crossroads-Community-Center/199758873373715 | ccc@bellevuewa.gov | Off Street Parking",
+      "driveMinutes": 22,
+      "driveMiles": 12.9,
       "scheduledDays": []
     },
     {
@@ -1826,6 +1988,8 @@
       "phone": "",
       "website": "https://bellevuewa.gov/city-government/departments/parks/parks-and-trails/parks/crossroads-park",
       "notes": "Off-Street Parking | Three roll-away semi-permanent pickleball nets are available on the courts",
+      "driveMinutes": 21,
+      "driveMiles": 12.4,
       "scheduledDays": []
     },
     {
@@ -1847,6 +2011,8 @@
       "phone": "(425) 493-9622",
       "website": "http://www.ymca-snoco.org/mukilteo",
       "notes": "https://www.facebook.com/ymcamukilteo/ | Off-street parking",
+      "driveMinutes": 21,
+      "driveMiles": 13.5,
       "scheduledDays": []
     },
     {
@@ -1868,6 +2034,8 @@
       "phone": "(206) 684-4093",
       "website": "http://www.seattle.gov/parks/find/centers/ballard-community-center",
       "notes": "https://www.facebook.com/BallardCC | Hardwood | Limited off-street parking next to the community center. | On street parking.",
+      "driveMinutes": 37,
+      "driveMiles": 20.2,
       "scheduledDays": [
         "Tuesday",
         "Wednesday",
@@ -1893,6 +2061,8 @@
       "phone": "",
       "website": "http://www.seattle.gov/parks/find/parks?filterTerm=Webster&searchType=Name&centerX=&centerY=",
       "notes": "https://www.facebook.com/pages/Webster-Park/118614788214135 | Asphalt | On street parking | You will have to bring your own pickleball net",
+      "driveMinutes": 38,
+      "driveMiles": 20.7,
       "scheduledDays": []
     },
     {
@@ -1914,6 +2084,8 @@
       "phone": "",
       "website": "https://parks.bellevuewa.gov/parks-and-trails/parks/hillaire-park/",
       "notes": "Two semi-permanent pickleball nets on the tennis court. | One permanent pickleball net on the dedicated court.",
+      "driveMinutes": 21,
+      "driveMiles": 12.7,
       "scheduledDays": []
     },
     {
@@ -1935,6 +2107,8 @@
       "phone": "(206) 684-4753",
       "website": "http://www.seattle.gov/parks/find/centers/miller-community-center",
       "notes": "https://www.facebook.com/Miller-Community-Center-214925651885164/ | Hardwood | Off-street parking next to the community center. Upper parking lot entrance on 19th Ave E. Lower parking lot entrance on 20th Ave E. | If you have trouble seeing the ball, the lights might not be on all the way. Ask the front desk receptionists if they can give you more light.",
+      "driveMinutes": 26,
+      "driveMiles": 16.1,
       "scheduledDays": [
         "Monday",
         "Wednesday"
@@ -1959,6 +2133,8 @@
       "phone": "(206) 684-4753",
       "website": "https://www.seattle.gov/parks/find/parks/miller-playfield",
       "notes": "https://www.facebook.com/Miller-Community-Center-214925651885164/ | Players email list: Mid-town Pickle Ball | Asphalt or concrete | Restroom | Located to the left of the community center's lowest level entrance | We have heard several reports of this restroom being locked and unavailable. | Water fountain | Lighted | The lights were fixed during summer 2021, and a lot of tree branches that had grown in front of the lights have been cut back. | Off-street parking next to the community center. Upper parking lot entrance on 19th Ave E. Lower parking lot entrance on 20th Ave E. | Pickleball players gather here regularly all year. | There are four roll-away semi-permanent pickleball nets . | If you need help with these nets, email info@seattlemetropickleball.com .",
+      "driveMinutes": 26,
+      "driveMiles": 16.1,
       "scheduledDays": [
         "Monday",
         "Tuesday",
@@ -1986,6 +2162,8 @@
       "phone": "",
       "website": "https://local.churchofjesuschrist.org/en/us/wa/bellevue/14536-main-street",
       "notes": "Hardwood | Off street Parking. | Play session might start with a prayer.",
+      "driveMinutes": 20,
+      "driveMiles": 12.5,
       "scheduledDays": [
         "Thursday"
       ]
@@ -2009,6 +2187,8 @@
       "phone": "",
       "website": "http://www.bsd405.org/international/",
       "notes": "Use the school's upper parking lot. What looks like a lower parking lot is actually a receiving area and needs to be kept vacant at all times. | Check out Playtime Scheduler to join other players.",
+      "driveMinutes": 18,
+      "driveMiles": 11.4,
       "scheduledDays": [
         "Monday",
         "Tuesday",
@@ -2037,6 +2217,8 @@
       "phone": "(360) 305-7105",
       "website": "http://www.monroewa.gov/Facilities/Facility/Details/Lake-Tye-Park-8",
       "notes": "https://www.facebook.com/pages/Lake-Tye-Park/147273415297674 | Asphalt or concrete | Off-street parking | The tennis courts have been striped for pickleball",
+      "driveMinutes": 23,
+      "driveMiles": 14.8,
       "scheduledDays": []
     },
     {
@@ -2058,6 +2240,8 @@
       "phone": "(206) 386-4240",
       "website": "http://www.seattle.gov/parks/find/centers/queen-anne-community-center",
       "notes": "https://www.facebook.com/Queen-Anne-Community-Center-360536030690424/ | Hardwood | On street parking",
+      "driveMinutes": 31,
+      "driveMiles": 18.5,
       "scheduledDays": [
         "Monday",
         "Wednesday",
@@ -2084,6 +2268,8 @@
       "phone": "(206) 684-4075",
       "website": "http://www.seattle.gov/parks/find/parks/observatory-courts",
       "notes": "https://www.facebook.com/pages/Observatory-Courts/109499202589647 | Asphalt or concrete | Public outdoor tennis courts each also lined as one pickleball court. | Beware of the sun: One of the two courts is oriented East-West instead of North-South. | On street parking",
+      "driveMinutes": 29,
+      "driveMiles": 17.8,
       "scheduledDays": []
     },
     {
@@ -2105,6 +2291,8 @@
       "phone": "(206) 684-4788",
       "website": "http://www.seattle.gov/parks/find/centers/garfield-community-center",
       "notes": "https://www.facebook.com/GarfieldCommunityCenter | Hardwood",
+      "driveMinutes": 29,
+      "driveMiles": 16.9,
       "scheduledDays": [
         "Thursday",
         "Friday"
@@ -2129,6 +2317,8 @@
       "phone": "",
       "website": "https://www.sammamish.us/parks-recreation/parks-trails/east-sammamish-park/",
       "notes": "https://www.facebook.com/pages/East-Sammamish-Park/676288845805305 | As of March 2023, three roll-away semi-permanent pickleball nets are available on the courts and one more has been ordered.",
+      "driveMinutes": 29,
+      "driveMiles": 14.6,
       "scheduledDays": []
     },
     {
@@ -2150,6 +2340,8 @@
       "phone": "",
       "website": "http://www.ci.snohomish.wa.us/facilities/facility/details/pilchuck-park-6",
       "notes": "https://www.facebook.com/pages/Pilchuck-Park/108745445849607 | The tennis courts have been striped for pickleball | Off-street parking",
+      "driveMinutes": 28,
+      "driveMiles": 15.4,
       "scheduledDays": [
         "Monday",
         "Tuesday",
@@ -2179,6 +2371,8 @@
       "phone": "(206) 684-4075",
       "website": "http://www.seattle.gov/parks/find/parks/discovery-park",
       "notes": "https://www.facebook.com/DiscoveryParkELC/ | Asphalt or concrete | Off-street parking | Bring your own pickleball net or borrow one from the Discovery Park Environmental Learning Center .",
+      "driveMinutes": 40,
+      "driveMiles": 20.4,
       "scheduledDays": []
     },
     {
@@ -2200,6 +2394,8 @@
       "phone": "(360) 805-1879",
       "website": "http://ymca-snoco.org/locations/monroesky-valley-ymca/",
       "notes": "https://www.facebook.com/ymcamonroe/ | Contact Jim Johnson at (425) 308-5774",
+      "driveMinutes": 25,
+      "driveMiles": 15.6,
       "scheduledDays": []
     },
     {
@@ -2221,6 +2417,8 @@
       "phone": "(360) 568-7760",
       "website": "",
       "notes": "Jim says: \"Sunny weather play is at Pilchuck Park , across the street\"[ish].",
+      "driveMinutes": 26,
+      "driveMiles": 15,
       "scheduledDays": []
     },
     {
@@ -2242,6 +2440,8 @@
       "phone": "",
       "website": "",
       "notes": "Concrete | Permanent pickleball nets are provided | As of November 2023, 9am to 8pm . | Limited space behind the baselines",
+      "driveMinutes": 27,
+      "driveMiles": 17.5,
       "scheduledDays": []
     },
     {
@@ -2263,6 +2463,8 @@
       "phone": "(206) 236-3545",
       "website": "https://www.mercerisland.gov/parksrec/page/luther-burbank-park",
       "notes": "https://www.facebook.com/pages/Luther Burbank Park/142511822447934/ | Players organize games on PlayTime Scheduler and WhatsApp. | Asphalt or concrete | Off-street parking",
+      "driveMinutes": 24,
+      "driveMiles": 15.2,
       "scheduledDays": [
         "Monday",
         "Tuesday",
@@ -2292,6 +2494,8 @@
       "phone": "Community Center: (206) 275-7609 ; Gym Hotline: (206) 275-7892",
       "website": "https://www.mercerisland.gov/1047/Drop-In-Sports",
       "notes": "https://www.facebook.com/Mercer... | Hardwood | Off-street parking next to the community center",
+      "driveMinutes": 22,
+      "driveMiles": 15,
       "scheduledDays": [
         "Monday",
         "Tuesday",
@@ -2319,6 +2523,8 @@
       "phone": "",
       "website": "https://parks.bellevuewa.gov/parks-and-trails/parks/enatai-neighborhood-park/",
       "notes": "Off Street Parking | Two semi-permanent pickleball nets as of mid-July 2023.",
+      "driveMinutes": 18,
+      "driveMiles": 11.8,
       "scheduledDays": []
     },
     {
@@ -2340,6 +2546,8 @@
       "phone": "(206) 684-4075",
       "website": "http://www.seattle.gov/parks/find/parks/kinnear-park",
       "notes": "https://www.facebook.com/pages/Kinnear-Park/139871399385646 | Asphalt or concrete | Public outdoor tennis court, also lined as one pickleball court. | The pickleball baselines had not been painted the last time we checked. | On street parking",
+      "driveMinutes": 29,
+      "driveMiles": 17.9,
       "scheduledDays": []
     },
     {
@@ -2361,6 +2569,8 @@
       "phone": "",
       "website": "https://bellevuewa.gov/city-government/departments/parks/parks-and-trails/parks/norwood-village-neighborhood-park",
       "notes": "Off-Street Parking | Use the tennis net as a pickleball net",
+      "driveMinutes": 19,
+      "driveMiles": 11.8,
       "scheduledDays": []
     },
     {
@@ -2382,6 +2592,8 @@
       "phone": "",
       "website": "https://www.seapickleballclub.com/",
       "notes": "https://www.facebook.com/profile... | Asphalt or concrete | West: 5 parking spaces on the west side of the building reserved for play at the courts. There is also parking along the alley on the west side. North: A parking lot directly to the north of the building and a gravel parking lot with a EJ ( Elliott Junction) sign. East: Parking on Elliott Avenue in front of the building weekdays from 9-3pm and after 7pm, and then on weekends as well.",
+      "driveMinutes": 31,
+      "driveMiles": 18.5,
       "scheduledDays": []
     },
     {
@@ -2403,6 +2615,8 @@
       "phone": "(360) 305-7105",
       "website": "https://www.monroewa.gov/Facilities/Facility/Details/Skykomish-River-Park-12",
       "notes": "https://www.facebook.com/pages/Skykomish River Park/133237703905235/ | Asphalt or concrete | Off-street parking | No fencing around the courts to contain the balls or cut the wind.",
+      "driveMinutes": 24,
+      "driveMiles": 15,
       "scheduledDays": []
     },
     {
@@ -2424,6 +2638,8 @@
       "phone": "(360) 794-4775",
       "website": "https://bgcsc.org/clubs/monroe/",
       "notes": "https://www.facebook.com/profile.php?id=61583805721819 | monroe@bgcsc.org | Playtimes are organized on Playtime Scheduler . | Hardwood | Bring your own nets. | Off-street parking",
+      "driveMinutes": 24,
+      "driveMiles": 14.9,
       "scheduledDays": []
     },
     {
@@ -2445,6 +2661,8 @@
       "phone": "(206) 386-4235",
       "website": "http://www.seattle.gov/parks/find/centers/magnolia-community-center",
       "notes": "https://www.facebook.com/magnoliacommunity/",
+      "driveMinutes": 36,
+      "driveMiles": 20.3,
       "scheduledDays": [
         "Monday",
         "Tuesday",
@@ -2470,6 +2688,8 @@
       "phone": "",
       "website": "https://book.urbanpickleball.net/",
       "notes": "https://www.facebook.com/groups/1249436223043763 | Asphalt or concrete",
+      "driveMinutes": 25,
+      "driveMiles": 17.4,
       "scheduledDays": []
     },
     {
@@ -2491,6 +2711,8 @@
       "phone": "",
       "website": "https://www.seattle.gov/parks/find/parks/magnolia-playfield",
       "notes": "https://www.facebook.com/pages/West-Magnolia-playfield/125402300843420 | Asphalt or concrete | Six roll-away semi-permanent pickleball nets are available. | Bring your own pickleball net if you have one.",
+      "driveMinutes": 36,
+      "driveMiles": 20.3,
       "scheduledDays": []
     },
     {
@@ -2512,6 +2734,8 @@
       "phone": "(206) 386-1245",
       "website": "http://www.seattle.gov/parks/find/centers/yesler-community-center",
       "notes": "https://www.facebook.com/yeslercc/ | Hardwood | Off-street parking under and next to the community center. | Access to the parking lot is via 10th Avenue South.",
+      "driveMinutes": 27,
+      "driveMiles": 18.2,
       "scheduledDays": [
         "Tuesday",
         "Thursday"
@@ -2536,6 +2760,8 @@
       "phone": "(425) 452-7690",
       "website": "https://bellevuewa.gov/city-government/departments/parks/sports-and-athletics/robinswood-tennis-center",
       "notes": "The tennis courts in the bubble have lines for pickleball . | The Bellevue Parks Department counts these two courts in its inventory of pickleball courts. | As of December 9 th 2022, the Robinswood Tennis Center front desk didn't want to rent those courts for pickleball. | robinswoodinfo@bellevuewa.gov | Off Street Parking",
+      "driveMinutes": 23,
+      "driveMiles": 13.7,
       "scheduledDays": []
     },
     {
@@ -2557,6 +2783,8 @@
       "phone": "(206) 684-4075",
       "website": "https://www.seattle.gov/parks/find/parks/hing-hay-park",
       "notes": "https://www.facebook.com/Hing-Hay-Park-1369062383173572/ | Concrete | This public \"court\" is defined by lines etched in the concrete of a public plaza. There is no fence or barrier around the court, which means that passersby might wander on the court and your ball might end up under someone's table, in someone's lunch or on the street. | While pickleball courts measure only 22 feet wide by 44 feet long, they are supposed to be built on a minimum playing surface area measuring 30 feet wide and 60 feet long and a larger size of 40 feet by 64 feet is preferred . Unfortunately, the designers of the Hing Hay Park court don't seem to have been aware of the need to provide a playing area larger than the court itself. Click on the camera symbol above to see a picture of the court. | Two tall poles can be used to attach a badminton or pickleball net. No net was available when we visited, but you might be able to get one by contacting Seattle Parks and Recreation.",
+      "driveMinutes": 27,
+      "driveMiles": 18.2,
       "scheduledDays": []
     },
     {
@@ -2578,6 +2806,8 @@
       "phone": "",
       "website": "https://local.churchofjesuschrist.org/en/us/wa/bellevue/15205-southeast-28th-street",
       "notes": "Hardwood | Off street Parking. | Play session might start with a prayer.",
+      "driveMinutes": 22,
+      "driveMiles": 14.3,
       "scheduledDays": []
     },
     {
@@ -2599,6 +2829,8 @@
       "phone": "(206) 233-0042",
       "website": "http://www.seattle.gov/parks/find/centers/international-districtchinatown-community-center",
       "notes": "https://www.facebook.com/International-District-Community-Center-103675689707536/",
+      "driveMinutes": 27,
+      "driveMiles": 18.5,
       "scheduledDays": [
         "Monday",
         "Saturday"
@@ -2623,6 +2855,8 @@
       "phone": "(206) 232-7115",
       "website": "https://sjcc.org/programs/fitness/sjcc-gymnasium/",
       "notes": "https://www.facebook.com/sjccseattle | Hardwood | Off-street parking next to the community center",
+      "driveMinutes": 21,
+      "driveMiles": 13.7,
       "scheduledDays": [
         "Monday",
         "Saturday",
@@ -2648,6 +2882,8 @@
       "phone": "(206) 232-4548",
       "website": "https://positiveplace.org/clubs/mercer-island/",
       "notes": "https://www.facebook.com/MercerIslandBGC | Hardwood | Offers drop-in pickleball on Mondays, Wednesdays and Fridays on school days only. | To access pickleball, walk around the right side of the building and down the outside stairs; enter the double doors just off the kids' playing area. | Off-street parking",
+      "driveMinutes": 24,
+      "driveMiles": 14.7,
       "scheduledDays": [
         "Wednesday",
         "Friday"
@@ -2672,6 +2908,8 @@
       "phone": "(206) 684-4075",
       "website": "https://www.seattle.gov/parks/find/parks/beacon-hill-playfield",
       "notes": "Asphalt or Concrete | No lights | Street parking. | Two roll-away semi-permanent pickleball nets are available. | Bring your own pickleball net if you have one.",
+      "driveMinutes": 31,
+      "driveMiles": 20,
       "scheduledDays": [
         "Monday",
         "Tuesday",
@@ -2699,6 +2937,8 @@
       "phone": "",
       "website": "http://ims.lwsd.org/",
       "notes": "No lights | As of September 2024, there are no public pickleball nets yet. Bring your own. Four roll-away semi-permanent pickleball nets should be available by the end of the year. | Off street parking",
+      "driveMinutes": 31,
+      "driveMiles": 16.3,
       "scheduledDays": []
     },
     {
@@ -2720,6 +2960,8 @@
       "phone": "(206) 684-4081",
       "website": "http://www.seattle.gov/parks/find/parks/mount-baker-park",
       "notes": "Asphalt or concrete | Restroom | Portable toilet located in the park, south of the courts. | Lighted from about March through October | Limited off-street parking directly east of the courts. | There are four semi-permanet nets available.",
+      "driveMinutes": 31,
+      "driveMiles": 20.3,
       "scheduledDays": [
         "Tuesday",
         "Thursday"
@@ -2744,6 +2986,8 @@
       "phone": "",
       "website": "https://bellevuewa.gov/city-government/departments/parks/parks-and-trails/parks/eastgate-park",
       "notes": "No court lights | Off-Street Parking | Four roll-away semi-permanent pickleball nets are available on the courts | No restroom. You might be able to use the restrooms at the South Bellevue Community Center when it is open.",
+      "driveMinutes": 22,
+      "driveMiles": 14.4,
       "scheduledDays": [
         "Monday",
         "Tuesday",
@@ -2771,6 +3015,8 @@
       "phone": "(425) 391-4840",
       "website": "http://www.seattleymca.org/locations/sammamish-community-ymca",
       "notes": "https://www.facebook.com/YMCAinSammamish",
+      "driveMinutes": 31,
+      "driveMiles": 16.2,
       "scheduledDays": []
     },
     {
@@ -2792,6 +3038,8 @@
       "phone": "(425) 452-4240",
       "website": "https://parks.bellevuewa.gov/community-centers/sbcc/south-bellevue-community-center-fitness-center/",
       "notes": "https://www.facebook.com/southbellevuecommunitycenter/ | SBCC@BellevueWA.gov | Off Street Parking",
+      "driveMinutes": 22,
+      "driveMiles": 14.4,
       "scheduledDays": [
         "Monday",
         "Tuesday",
@@ -2820,6 +3068,8 @@
       "phone": "",
       "website": "https://everettwa.gov/Facilities/Facility/Details/Forest-Park-23",
       "notes": "https://www.facebook.com/pages/Forest Park, Everett/442167922470472/ | Off-street parking | You will have to bring your own pickleball net",
+      "driveMinutes": 29,
+      "driveMiles": 19.4,
       "scheduledDays": [
         "Wednesday",
         "Thursday"
@@ -2844,6 +3094,8 @@
       "phone": "(206) 684-7481",
       "website": "http://www.seattle.gov/parks/find/centers/jefferson-community-center",
       "notes": "https://www.facebook.com/Jefferson-Community-Center-453350118011001/ | Hardwood | Off-street parking next to the community center",
+      "driveMinutes": 31,
+      "driveMiles": 20.8,
       "scheduledDays": [
         "Monday"
       ]
@@ -2867,6 +3119,8 @@
       "phone": "(206) 386-1919",
       "website": "http://www.seattle.gov/parks/find/centers/rainier-community-center",
       "notes": "https://www.facebook.com/RainierCommunityCenter/ | Hardwood | Off-street parking next to the community center. Entrance on 38th Ave S.",
+      "driveMinutes": 35,
+      "driveMiles": 21.2,
       "scheduledDays": [
         "Monday",
         "Tuesday",
@@ -2893,6 +3147,8 @@
       "phone": "",
       "website": "",
       "notes": "parksrecreation@issaquahwa.gov | Tony says: \"An inch or two of grass is growing up between some of the concrete slabs. Also this is very close to some houses who may or may not like the sound of a pickleball being batted around. Doesn't look like it has been used much lately.\" (Aug 2018)",
+      "driveMinutes": 28,
+      "driveMiles": 17.7,
       "scheduledDays": []
     },
     {
@@ -2914,6 +3170,8 @@
       "phone": "",
       "website": "https://bellevuewa.gov/city-government/departments/parks/parks-and-trails/parks/lakemont-community-park",
       "notes": "Water fountain | No court lights | Off-Street Parking | Use the tennis net as a pickleball net",
+      "driveMinutes": 27,
+      "driveMiles": 17.4,
       "scheduledDays": []
     },
     {
@@ -2935,6 +3193,8 @@
       "phone": "(206) 684-7524",
       "website": "http://www.seattle.gov/parks/find/parks/dearborn-park",
       "notes": "https://www.facebook.com/pages/Dearborn Park/698784547185437/ | Asphalt or Concrete | No lights | Street parking | Two roll-away semi-permanent pickleball nets are available. | Bring your own pickleball net if you have one.",
+      "driveMinutes": 36,
+      "driveMiles": 22.5,
       "scheduledDays": []
     },
     {
@@ -2956,6 +3216,8 @@
       "phone": "(425) 258-9211",
       "website": "https://ymca-snoco.org/our-locations/everett-ymca/",
       "notes": "https://www.facebook.com/YMCAEverett/",
+      "driveMinutes": 28,
+      "driveMiles": 19.5,
       "scheduledDays": []
     },
     {
@@ -2977,6 +3239,8 @@
       "phone": "(206) 684-7524",
       "website": "https://www.seattle.gov/parks/find/parks/brighton-playfield",
       "notes": "https://www.facebook.com/pages/Brighton Playfields/149670815088623/ | Asphalt or Concrete | No lights | Street parking | Two roll-away semi-permanent pickleball nets are available. | Bring your own pickleball net if you have one. | The \"unofficial\" yellow pickleball court lines that had first spontaneously generated on these courts have been replaced by the Seattle Parks Department with much less visible blue pickleball lines.",
+      "driveMinutes": 36,
+      "driveMiles": 23.5,
       "scheduledDays": []
     },
     {
@@ -2998,6 +3262,8 @@
       "phone": "(206) 684-7441",
       "website": "http://www.seattle.gov/parks/find/centers/hiawatha-community-center",
       "notes": "https://www.facebook.com/West-Seattle-Community-Centers-103150522160/ | Hardwood",
+      "driveMinutes": 37,
+      "driveMiles": 23.6,
       "scheduledDays": [
         "Tuesday",
         "Thursday"
@@ -3022,6 +3288,8 @@
       "phone": "(425) 282-1500",
       "website": "http://www.seattleymca.org/locations/coal-creek-family-ymca",
       "notes": "https://www.facebook.com/CoalCreekFamilyYMCA/",
+      "driveMinutes": 26,
+      "driveMiles": 15.7,
       "scheduledDays": []
     },
     {
@@ -3043,6 +3311,8 @@
       "phone": "",
       "website": "https://everettwa.gov/Facilities/Facility/Details/Garfield-Park-24",
       "notes": "https://www.facebook.com/pages/Garfield-Park/276452795699297 | Off-street parking: On the East side of State Street, between 23rd and 24th Street. On the North side of 24th Street, between Walnut Street and State Street | You will have to bring your own pickleball net",
+      "driveMinutes": 28,
+      "driveMiles": 19.9,
       "scheduledDays": []
     },
     {
@@ -3064,6 +3334,8 @@
       "phone": "(206) 684-4075",
       "website": "http://www.seattle.gov/parks/find/parks/georgetown-playfield",
       "notes": "https://www.facebook.com/pages/Georgetown-Playfield/103293716400170/ | Asphalt or concrete | On street parking | You will have to bring your own pickleball net. | Beware of the sun : The Georgetown pickleball courts are oriented East-West.",
+      "driveMinutes": 33,
+      "driveMiles": 22.3,
       "scheduledDays": []
     },
     {
@@ -3085,6 +3357,8 @@
       "phone": "",
       "website": "https://everettwa.gov/Facilities/Facility/Details/Lowell-Park-31",
       "notes": "https://www.facebook.com/pages/Lowell Park/1453286608288745/ | Off-street parking | You will have to bring your own pickleball net",
+      "driveMinutes": 28,
+      "driveMiles": 19.9,
       "scheduledDays": []
     },
     {
@@ -3106,6 +3380,8 @@
       "phone": "(206) 684-7423",
       "website": "http://www.seattle.gov/parks/find/centers/delridge-community-center",
       "notes": "https://www.facebook.com/West-Seattle-Community-Centers-103150522160/ | Hardwood | Off-street parking",
+      "driveMinutes": 34,
+      "driveMiles": 22.6,
       "scheduledDays": [
         "Monday",
         "Wednesday",
@@ -3132,6 +3408,8 @@
       "phone": "(206) 684-4075",
       "website": "http://www.seattle.gov/parks/find/parks/delridge-playfield",
       "notes": "https://www.facebook.com/pages/Delridge-Playfields/222576364425181/ | Asphalt or concrete | Off-street parking | Four roll-away semi-permanent pickleball nets are available on the courts. If you need help with these nets, email info@seattlemetropickleball.com .",
+      "driveMinutes": 34,
+      "driveMiles": 22.7,
       "scheduledDays": [
         "Monday",
         "Tuesday",
@@ -3159,6 +3437,8 @@
       "phone": "",
       "website": "",
       "notes": "",
+      "driveMinutes": 33,
+      "driveMiles": 22.3,
       "scheduledDays": [
         "Wednesday",
         "Friday",
@@ -3185,6 +3465,8 @@
       "phone": "(206) 684-4075",
       "website": "https://www.seattle.gov/parks/find/parks/alki-playground",
       "notes": "https://www.facebook.com/pages/Alki-Tennis-Courts/254175064686306 | Asphalt or Concrete | Lighted | Street parking. | Four roll-away semi-permanent pickleball nets are available. | The pickleball lines were painted in fall 2022, but the courts haven't been resurfaced in quite a while.",
+      "driveMinutes": 40,
+      "driveMiles": 24.7,
       "scheduledDays": []
     },
     {
@@ -3206,6 +3488,8 @@
       "phone": "",
       "website": "https://www.4thavebeach.com/",
       "notes": "https://www.facebook.com/4thavebeach | Asphalt or Concrete | Lighted | Off-street parking",
+      "driveMinutes": 33,
+      "driveMiles": 22.3,
       "scheduledDays": []
     },
     {
@@ -3227,6 +3511,8 @@
       "phone": "(206) 386-1921",
       "website": "http://www.seattle.gov/parks/find/centers/van-asselt-community-center",
       "notes": "https://www.facebook.com/VanAsseltCC | Hardwood | There is not enough space behind some of the baselines of the Van Asselt Community Center pickleball courts. This can make it difficult to serve and to return balls that bounce close to the baseline. | Off-street parking next to the community center. Access via South Frontenac Street.",
+      "driveMinutes": 34,
+      "driveMiles": 23,
       "scheduledDays": [
         "Monday",
         "Wednesday"
@@ -3251,6 +3537,8 @@
       "phone": "(206) 935-6000",
       "website": "https://www.seattleymca.org/locations/west-seattle-fauntleroy-ymca",
       "notes": "https://www.facebook.com/WestSeattleYMCA/",
+      "driveMinutes": 35,
+      "driveMiles": 23.2,
       "scheduledDays": []
     },
     {
@@ -3272,6 +3560,8 @@
       "phone": "(425) 649-4444",
       "website": "http://www.ci.newcastle.wa.us/parks/parks_list.htm",
       "notes": "https://www.facebook.com/pages/Lake-Boren/145762488785081 | Asphalt or concrete | Nets provided. | Off-street parking",
+      "driveMinutes": 26,
+      "driveMiles": 16.3,
       "scheduledDays": []
     },
     {
@@ -3293,6 +3583,8 @@
       "phone": "(206) 386-1925",
       "website": "http://www.seattle.gov/parks/find/centers/rainier-beach-community-center",
       "notes": "https://www.facebook.com/thebeachatrb | Rainier Beach Pickleball Club | Hardwood | Off-street parking next to the community center.",
+      "driveMinutes": 39,
+      "driveMiles": 23.7,
       "scheduledDays": [
         "Sunday"
       ]
@@ -3316,6 +3608,8 @@
       "phone": "",
       "website": "https://issaquahwa.gov/Facilities/Facility/Details/Tibbetts-Valley-Park-33",
       "notes": "https://www.facebook.com/pages/Tibbets Valley Park/120834847969023/ | Off-street parking | Nets provided",
+      "driveMinutes": 27,
+      "driveMiles": 18.6,
       "scheduledDays": []
     },
     {
@@ -3337,6 +3631,8 @@
       "phone": "(206) 684-4075",
       "website": "https://www.seattle.gov/parks/find/parks/rainier-beach-playfield",
       "notes": "https://www.facebook.com/pages/Rainier-Beach-Playfield/... | Rainier Beach Pickleball Club Facebook group | Asphalt or Concrete | Eight roll-away semi-permanent pickleball nets are available. | Lighted",
+      "driveMinutes": 39,
+      "driveMiles": 23.9,
       "scheduledDays": [
         "Monday",
         "Wednesday",
@@ -3362,6 +3658,8 @@
       "phone": "(206) 684-7451",
       "website": "http://www.seattle.gov/parks/find/centers/south-park-community-center",
       "notes": "https://www.facebook.com/pages/South-Park-Community-Center/199537956756115 | Hardwood | Limited off-street parking next to the community center.",
+      "driveMinutes": 38,
+      "driveMiles": 24.1,
       "scheduledDays": [
         "Monday",
         "Wednesday",
@@ -3388,6 +3686,8 @@
       "phone": "(206) 684-4075",
       "website": "https://www.seattle.gov/parks/find/parks/south-park-playground",
       "notes": "https://www.facebook.com/pages/South-Park-Playground/267989583374595/ | Asphalt or concrete | Limited off-street parking next to the community center. | Bring your own pickleball net or borrow one from the South Park Community Center when it is open. | These courts are located right by a busy highway with a lot of truck traffic. If you enjoy the smell of diesel exhaust, you should definitely give this location a try. | There is a basketball hoop at one end of each pickleball court. Running into it could be dangerous.",
+      "driveMinutes": 39,
+      "driveMiles": 24.5,
       "scheduledDays": []
     },
     {
@@ -3409,6 +3709,8 @@
       "phone": "(206) 684-7422",
       "website": "http://www.seattle.gov/parks/find/centers/high-point-community-center",
       "notes": "https://www.facebook.com/West-Seattle-Community-Centers-103150522160/ | Hardwood",
+      "driveMinutes": 39,
+      "driveMiles": 24.7,
       "scheduledDays": [
         "Wednesday",
         "Friday"
@@ -3433,6 +3735,8 @@
       "phone": "",
       "website": "https://www.seattle.gov/parks/find/parks/walt-hundley-playfield",
       "notes": "https://www.facebook.com/pages/Walt-Hundley-Playfield/211753668892763 | Asphalt or concrete | Street Parking | Four roll-away semi-permanent pickleball nets are available on the courts. If you need help with these nets, email info@seattlemetropickleball.com .",
+      "driveMinutes": 40,
+      "driveMiles": 24.9,
       "scheduledDays": [
         "Monday",
         "Tuesday",
@@ -3462,6 +3766,8 @@
       "phone": "",
       "website": "https://everettwa.gov/Facilities/Facility/Details/Legion-Memorial-Park-47",
       "notes": "www.facebook.com/pages/American Legion Memorial Park/146227712072697/ | Off-street parking | You will have to bring your own pickleball net",
+      "driveMinutes": 33,
+      "driveMiles": 22.1,
       "scheduledDays": []
     },
     {
@@ -3483,6 +3789,8 @@
       "phone": "",
       "website": "https://www.seattle.gov/parks/find/parks/lakeridge-playfield",
       "notes": "Lakeridge Pickleball Club Facebook group | Asphalt or concrete | Permanent nets are provided. The net poles are taller than usual to allow the nets to be raised for badminton or lowered for pickleball. As of spring 2022, the mechanism to raise the nets was broken and the nets stuck in the pickleball position. | On street parking. Pay close attention to the parking signs! | As of summer 2022, pickleball players had taped a third court on the adjacent basketball court.",
+      "driveMinutes": 34,
+      "driveMiles": 22.2,
       "scheduledDays": []
     },
     {
@@ -3504,6 +3812,8 @@
       "phone": "",
       "website": "",
       "notes": "The tennis net serves as the pickleball net",
+      "driveMinutes": 27,
+      "driveMiles": 18.4,
       "scheduledDays": []
     },
     {
@@ -3525,6 +3835,8 @@
       "phone": "",
       "website": "https://www.issaquahwa.gov/3287/Pickleball-Tennis-Courts",
       "notes": "https://www.facebook.com/pages/Central-Park/288151354619287 | Off-street parking | 2 semi-permanent nets are available.",
+      "driveMinutes": 35,
+      "driveMiles": 22.6,
       "scheduledDays": []
     },
     {
@@ -3546,6 +3858,8 @@
       "phone": "(206) 684-7438",
       "website": "http://www.seattle.gov/parks/find/teen-programs",
       "notes": "https://www.facebook.com/SouthwestTeenLifeCenter",
+      "driveMinutes": 43,
+      "driveMiles": 25.8,
       "scheduledDays": []
     },
     {
@@ -3567,6 +3881,8 @@
       "phone": "",
       "website": "",
       "notes": "Concrete | Off-street parking is available. | Bring your own pickleball net. | These courts belong to Seattle Public Schools. They are reserved for Seattle Public School use only, Monday to Friday, 8:30am to 4:00pm during the school year. | If you would like to learn the process to follow to add pickleball lines to your Seattle school's tennis courts, please contact the Seattle Metro Pickleball Association",
+      "driveMinutes": 43,
+      "driveMiles": 25.9,
       "scheduledDays": []
     },
     {
@@ -3588,6 +3904,8 @@
       "phone": "(206) 767-3150",
       "website": "https://tsawhitecenter.org/",
       "notes": "https://www.facebook.com/SalvationArmySeattleWhiteCenter/ | info@tsawhitecenter.org | Hardwood",
+      "driveMinutes": 40,
+      "driveMiles": 25.5,
       "scheduledDays": []
     },
     {
@@ -3609,6 +3927,8 @@
       "phone": "(425) 837-3300",
       "website": "https://www.issaquahwa.gov/768/Community-Center",
       "notes": "https://www.facebook.com/pages/Issaquah-Community-Center/144930588874848 | parksrecreation@issaquahwa.gov | Carpet",
+      "driveMinutes": 30,
+      "driveMiles": 20.2,
       "scheduledDays": [
         "Monday",
         "Tuesday",
@@ -3635,6 +3955,8 @@
       "phone": "(206) 772-1950",
       "website": "https://swimlsc.com/",
       "notes": "https://www.facebook.com/pages/Lakeridge-Swim-Club/151709951515264/ | Tennis court",
+      "driveMinutes": 33,
+      "driveMiles": 21.5,
       "scheduledDays": []
     },
     {
@@ -3656,6 +3978,8 @@
       "phone": "(425) 430-6633",
       "website": "http://rentonwa.gov/senioractivitycenter/",
       "notes": "https://www.facebook.com/pages/Renton-Senior-Center/105382749537544 | Pickleball drop-in is open to all ages | Off-street parking | No permanent lines. Low Ceiling. | Jeff says: \"It is a pleasant rec room with hardwood floor but the compliments stop there. They have only one portable net set up and no permanent lines. Tonight they had this thin string taped to the floor at the corners. So even if you could see the lines, during play the lines would be disrupted with playing one game. The ceiling was also too low to lob. | This would be a very nice place for a senior player who was just learning to play; otherwise I would not recommend anyone going there. The program here had to have been set up by someone who heard pickleball was a great game for seniors but never actually played.",
+      "driveMinutes": 28,
+      "driveMiles": 19.2,
       "scheduledDays": []
     },
     {
@@ -3677,6 +4001,8 @@
       "phone": "(206) 768-2822",
       "website": "http://www.tukwilawa.gov/departments/parks-and-recreation/",
       "notes": "https://www.facebook.com/pages/Tukwila-Community-Center/1117184055326317 | Off-street parking | A lot of room all around each court",
+      "driveMinutes": 36,
+      "driveMiles": 22.9,
       "scheduledDays": [
         "Tuesday",
         "Thursday"
@@ -3701,6 +4027,8 @@
       "phone": "(206) 768-2822",
       "website": "http://www.tukwilawa.gov/departments/parks-and-recreation/",
       "notes": "https://www.facebook.com/groups/tukwilapickleball | Lighted | Off-street parking",
+      "driveMinutes": 36,
+      "driveMiles": 22.9,
       "scheduledDays": [
         "Monday",
         "Tuesday",
@@ -3728,6 +4056,8 @@
       "phone": "",
       "website": "https://www.rentonwa.gov/city_hall/parks_and_recreation/parks_and_trails/find_a_park_or_trail/liberty_park",
       "notes": "https://www.facebook.com/pages/Liberty-Park-Renton/401802773173577\" | Renton Pickleball Group | Each pickleball court has a permanent pickleball net",
+      "driveMinutes": 27,
+      "driveMiles": 19.3,
       "scheduledDays": []
     },
     {
@@ -3749,6 +4079,8 @@
       "phone": "(425) 430-6700",
       "website": "https://www.rentonwa.gov/Government/Departments-and-Offices/Parks-and-Recreation/Things-To-Do/Community-Centers/Renton-Community-Center",
       "notes": "https://www.facebook.com/pages/Renton-Community-Center/102782334762102 | recreation@rentonwa.gov | Off-street parking",
+      "driveMinutes": 28,
+      "driveMiles": 19.6,
       "scheduledDays": [
         "Monday",
         "Wednesday"
@@ -3773,6 +4105,8 @@
       "phone": "",
       "website": "https://www.tukwilawa.gov/departments/parks-and-recreation/parks-and-trails/joseph-foster-memorial-park/",
       "notes": "There is not enough space behind some of the baselines . This can make it difficult to serve and to return balls that bounce close to the baseline.",
+      "driveMinutes": 34,
+      "driveMiles": 24.2,
       "scheduledDays": []
     },
     {
@@ -3794,6 +4128,8 @@
       "phone": "(206) 973-4680",
       "website": "https://www.seatacwa.gov/Community-and-recreation/Community-Center",
       "notes": "https://www.facebook.com/seataccommunitycenter/ | Hardwood",
+      "driveMinutes": 37,
+      "driveMiles": 27.2,
       "scheduledDays": [
         "Monday",
         "Tuesday",
@@ -3821,6 +4157,8 @@
       "phone": "",
       "website": "http://rentonwa.gov/living/default.aspx?id=10064",
       "notes": "https://www.facebook.com/groups/748178114276334/ | Players organize games on PlayTime Scheduler and WhatsApp. | No lights | Six roll-away semi-permanent pickleball nets are available on the tennis courts. | The dedicated pickleball courts have permanent nets. | Off-street parking entrance on Talbot Road S. 15 spots.",
+      "driveMinutes": 29,
+      "driveMiles": 20.8,
       "scheduledDays": []
     },
     {
@@ -3842,6 +4180,8 @@
       "phone": "",
       "website": "https://www.tukwilawa.gov/departments/parks-and-recreation/parks-and-trails/tukwila-park/",
       "notes": "Use the tennis net as a pickleball net",
+      "driveMinutes": 31,
+      "driveMiles": 22.7,
       "scheduledDays": []
     },
     {
@@ -3863,6 +4203,8 @@
       "phone": "",
       "website": "https://www.tukwilawa.gov/departments/parks-and-recreation/parks-and-trails/crystal-springs-park/",
       "notes": "Use the tennis net as a pickleball net",
+      "driveMinutes": 34,
+      "driveMiles": 24.2,
       "scheduledDays": []
     },
     {
@@ -3884,6 +4226,8 @@
       "phone": "425-517-0810",
       "website": "https://www.familyfirstrenton.org",
       "notes": "https://familyfirstrenton.org/contact-us/ | Off-street parking",
+      "driveMinutes": 33,
+      "driveMiles": 22.3,
       "scheduledDays": [
         "Tuesday",
         "Wednesday",
@@ -3909,6 +4253,8 @@
       "phone": "",
       "website": "https://www.highlineschools.org/departments/communications/news/new-posts/~board/district-news/post/new-hhs-tennis-courts-under-construction-at-sunnydale",
       "notes": "Use the tennis net as a pickleball net | Off-street parking | From https://www.highlineschools.org/departments/school-construction/get-informed/faq : | As of September 11, [2021,] the courts are open to the public during daylight hours, seven days per week, allowing for school district student practice or competition as a priority activity. | Thanks for your patience as we worked out a plan for unlocking and locking the gates. There may be some variability on the exact time they are unlocked in the morning.",
+      "driveMinutes": 36,
+      "driveMiles": 26.6,
       "scheduledDays": [
         "Monday",
         "Wednesday",
@@ -3934,6 +4280,8 @@
       "phone": "",
       "website": "https://www.burienwa.gov/residents/parks_recreation_cultural_services/city_parks_and_trails/lake_burien_school_memorial_park",
       "notes": "https://www.facebook.com/pages/Lake-Burien-Park/128584477187905 | Use the tennis net as a pickleball net | Restroom | Water fountain | No court lights | Off-street parking",
+      "driveMinutes": 38,
+      "driveMiles": 27.7,
       "scheduledDays": []
     },
     {
@@ -3955,6 +4303,8 @@
       "phone": "",
       "website": "http://www.seatacwa.gov/government/city-departments/parks-community-programs-services/parks-facilities",
       "notes": "1 Permanent net",
+      "driveMinutes": 36,
+      "driveMiles": 26.1,
       "scheduledDays": []
     },
     {
@@ -3976,6 +4326,8 @@
       "phone": "",
       "website": "https://www.snoqualmiewa.gov/Facilities/Facility/Details/Crestview-Park-56",
       "notes": "Taped lines for 1 pickleball court on a basketball court. Bring your own pickleball net. | No lights | Street parking",
+      "driveMinutes": 44,
+      "driveMiles": 30.6,
       "scheduledDays": []
     },
     {
@@ -3997,6 +4349,8 @@
       "phone": "",
       "website": "https://www.snoqualmiewa.gov/Facilities/Facility/Details/Snoqualmie-Community-Park-11",
       "notes": "Use the tennis net as a pickleball net | No lights | Off-street parking",
+      "driveMinutes": 42,
+      "driveMiles": 29.9,
       "scheduledDays": []
     },
     {
@@ -4018,6 +4372,8 @@
       "phone": "(425) 256-3115",
       "website": "https://www.seattleymca.org/locations/snoqualmie-valley-ymca",
       "notes": "https://www.facebook.com/SnoqualmieValleyYMCA/",
+      "driveMinutes": 42,
+      "driveMiles": 29.9,
       "scheduledDays": []
     },
     {
@@ -4039,6 +4395,8 @@
       "phone": "",
       "website": "https://www.snoqualmiewa.gov/Facilities/Facility/Details/Crestview-Park-63",
       "notes": "Painted lines for 2 pickleball courts on a basketball court. Bring your own pickleball net. | No lights | Off-Street Parking",
+      "driveMinutes": 41,
+      "driveMiles": 30.1,
       "scheduledDays": []
     },
     {
@@ -4060,6 +4418,8 @@
       "phone": "(206) 248-7603",
       "website": "https://normandyparkwa.gov/recreation-community/recreation-facility-rentals/",
       "notes": "https://www.facebook.com/pages/Normandy-Park-Recreation-Center/425910074127708",
+      "driveMinutes": 40,
+      "driveMiles": 28.6,
       "scheduledDays": []
     },
     {
@@ -4081,6 +4441,8 @@
       "phone": "",
       "website": "https://www.snoqualmiewa.gov/Facilities/Facility/Details/Crestview-Park-13",
       "notes": "Painted lines for 3 pickleball courts on a basketball court. Bring your own pickleball net. | No lights | Off-Street Parking",
+      "driveMinutes": 40,
+      "driveMiles": 28.9,
       "scheduledDays": []
     },
     {
@@ -4102,6 +4464,8 @@
       "phone": "(206) 244-5880",
       "website": "http://www.seattleymca.org/locations/matt-griffin-ymca",
       "notes": "https://www.facebook.com/MattGriffinYMCA",
+      "driveMinutes": 36,
+      "driveMiles": 26.3,
       "scheduledDays": []
     },
     {
@@ -4123,6 +4487,8 @@
       "phone": "",
       "website": "https://www.kentwa.gov/departments/kent-parks/parks-places/parks-trails/van-doren-s-landing-park",
       "notes": "https://www.facebook.com/pages/Van-Dorens-Landing-Park/198375596866544",
+      "driveMinutes": 40,
+      "driveMiles": 27.9,
       "scheduledDays": []
     },
     {
@@ -4144,6 +4510,8 @@
       "phone": "(206) 870-6527",
       "website": "",
       "notes": "https://www.facebook.com/desmoines...",
+      "driveMinutes": 41,
+      "driveMiles": 29.3,
       "scheduledDays": []
     },
     {
@@ -4165,6 +4533,8 @@
       "phone": "",
       "website": "https://www.kentwa.gov/departments/kent-parks/parks-places/parks-trails/kent-memorial-park",
       "notes": "https://www.facebook.com/pages/Kent-Memorial-Park/118768824847107 | You will have to bring your own pickleball net.",
+      "driveMinutes": 37,
+      "driveMiles": 26.6,
       "scheduledDays": []
     },
     {
@@ -4186,6 +4556,8 @@
       "phone": "(253) 856-5000",
       "website": "http://kentwa.gov/kentcommons/",
       "notes": "https://www.facebook.com/pages/Kent-Commons/138157442892774",
+      "driveMinutes": 38,
+      "driveMiles": 27.2,
       "scheduledDays": [
         "Monday",
         "Tuesday",
@@ -4213,6 +4585,8 @@
       "phone": "",
       "website": "https://www.kentwa.gov/departments/kent-parks/parks-places/parks-trails/canterbury-park",
       "notes": "https://www.facebook.com/pages/Canterbury-Park/133334853404632",
+      "driveMinutes": 40,
+      "driveMiles": 26.8,
       "scheduledDays": []
     },
     {
@@ -4234,6 +4608,8 @@
       "phone": "(253) 246-8515",
       "website": "https://www.seattleymca.org/locations/kent-ymca",
       "notes": "https://www.facebook.com/KentYMCA/",
+      "driveMinutes": 41,
+      "driveMiles": 27,
       "scheduledDays": []
     },
     {
@@ -4255,6 +4631,8 @@
       "phone": "",
       "website": "https://www.covingtonwa.gov/city_departments/parks/covingtoncommunitypark.php",
       "notes": "https://www.facebook.com/pages/Covington Community Park/112723102204842/ | Asphalt or concrete | No lights | Off-street parking | Restroom | You will have to bring your own pickleball net",
+      "driveMinutes": 48,
+      "driveMiles": 30.8,
       "scheduledDays": []
     },
     {
@@ -4276,6 +4654,8 @@
       "phone": "(360) 836-0540",
       "website": "https://local.churchofjesuschrist.org/en/us/wa/kent/12817-southeast-256th-street/",
       "notes": "Off street parking | Enter through the east doors. | Play session might start with a prayer.",
+      "driveMinutes": 44,
+      "driveMiles": 28.5,
       "scheduledDays": [
         "Thursday"
       ]
@@ -4299,6 +4679,8 @@
       "phone": "",
       "website": "https://www.kentwa.gov/departments/kent-parks/parks-places/parks-trails/scenic-hill-park",
       "notes": "https://www.facebook.com/pages/Scenic-Hill-Park/127366884017540 | You will have to bring your own pickleball net.",
+      "driveMinutes": 42,
+      "driveMiles": 28.7,
       "scheduledDays": []
     },
     {
@@ -4320,6 +4702,8 @@
       "phone": "(253) 681-6510",
       "website": "https://positiveplace.org/clubs/federal-way-8th-ave/",
       "notes": "https://www.facebook.com/FedWayBGCKC | Hardwood | Off-street parking",
+      "driveMinutes": 49,
+      "driveMiles": 34.6,
       "scheduledDays": []
     },
     {
@@ -4341,6 +4725,8 @@
       "phone": "",
       "website": "http://www.auburnwa.gov/things_to_do/parks_trails/scootie_brown.htm",
       "notes": "https://www.facebook.com/pages/Scootie-Brown-Park/122531214599949 | Off-street parking",
+      "driveMinutes": 47,
+      "driveMiles": 33.6,
       "scheduledDays": []
     },
     {
@@ -4362,6 +4748,8 @@
       "phone": "",
       "website": "http://www.cityoffederalway.com/page/neighborhood-parks",
       "notes": "https://www.facebook.com/pages/SW-312th-Sports-Courts/1051306571554603 | On street parking",
+      "driveMinutes": 50,
+      "driveMiles": 35.7,
       "scheduledDays": []
     },
     {
@@ -4383,6 +4771,8 @@
       "phone": "(253) 931-3043",
       "website": "http://www.auburnwa.gov/play",
       "notes": "",
+      "driveMinutes": 48,
+      "driveMiles": 35.3,
       "scheduledDays": []
     },
     {
@@ -4404,6 +4794,8 @@
       "phone": "(253) 835-6900",
       "website": "http://itallhappenshere.org/",
       "notes": "https://www.facebook.com/fwcommunitycenter/ | Off Street Parking",
+      "driveMinutes": 51,
+      "driveMiles": 36.1,
       "scheduledDays": [
         "Monday",
         "Tuesday",
@@ -4431,6 +4823,8 @@
       "phone": "(253) 833-2770",
       "website": "http://www.seattleymca.org/locations/auburn-valley-ymca",
       "notes": "https://www.facebook.com/AuburnValleyYMCA/",
+      "driveMinutes": 48,
+      "driveMiles": 34.7,
       "scheduledDays": []
     },
     {
@@ -4452,6 +4846,8 @@
       "phone": "",
       "website": "http://www.auburnwa.gov/things_to_do/parks_trails/shaughnessy.htm",
       "notes": "https://www.facebook.com/pages/Shaugnessy-Park/163247250482884 | On street parking",
+      "driveMinutes": 53,
+      "driveMiles": 37.3,
       "scheduledDays": []
     },
     {
@@ -4473,6 +4869,8 @@
       "phone": "(253) 424-2840",
       "website": "https://rallypickleballclub.net/",
       "notes": "https://www.facebook.com/profile.php?id=61575009406307 | rallypbc@gmail.com",
+      "driveMinutes": 51,
+      "driveMiles": 36.1,
       "scheduledDays": []
     },
     {
@@ -4494,6 +4892,8 @@
       "phone": "",
       "website": "http://www.auburnwa.gov/things_to_do/parks_trails/game_farm.htm",
       "notes": "https://www.facebook.com/pages/Game-Farm-Park/125461140834682 | Bring your own net to play on the shared tennis and pickleball courts. | The dedicated pickleball courts have permanent nets. | The 8 pickleball courts shared with tennis do have lights. | The 4 dedicated pickleball courts do NOT have lights. | Off-street parking",
+      "driveMinutes": 53,
+      "driveMiles": 37,
       "scheduledDays": [
         "Tuesday",
         "Thursday",
@@ -4519,6 +4919,8 @@
       "phone": "",
       "website": "http://www.kingcounty.gov/services/parks-recreation/parks/parks-and-natural-lands/parksatoz.aspx",
       "notes": "https://www.facebook.com/pages/5-Mile-Lake/165040780227460 | You will have to bring your own pickleball net",
+      "driveMinutes": 51,
+      "driveMiles": 36.3,
       "scheduledDays": []
     },
     {
@@ -4540,6 +4942,8 @@
       "phone": "",
       "website": "",
       "notes": "",
+      "driveMinutes": null,
+      "driveMiles": null,
       "scheduledDays": []
     }
   ]
