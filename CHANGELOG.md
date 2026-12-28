@@ -2,6 +2,11 @@
 
 All notable changes to the hello_web data pages. Newest first.
 
+## 2026-12-28
+
+### Stock Market
+- **Daily report (Monday, Dec 28, 2026):** Sentiment **Cautiously Bearish** (Medium confidence) | Bullish: MP, XOM, OXY | Bearish: MSTR, CCL, TSLA
+
 ## 2026-12-27
 
 ### Pickleball
