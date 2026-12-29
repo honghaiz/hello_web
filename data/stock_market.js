@@ -21,10 +21,239 @@
  *     }
  */
 window.STOCK_MARKET_DATA = {
-  lastUpdated: '2026-12-28',
+  lastUpdated: '2026-12-29',
   maxReports: 5,
 
   reports: [
+    {
+      "date": "2026-12-29",
+      "asOfSession": "Tuesday, Dec 29, 2026",
+      "generatedAt": "2026-12-29T22:13:28.486Z",
+      "snapshot": [
+        {
+          "name": "S&P 500",
+          "value": "7,393.40",
+          "change": "-0.34% (-25.57 pts)",
+          "direction": "down",
+          "takeaway": "Closed lower for a second straight session as mega-cap tech weakness and 5%+ Treasury yields pushed its 50-day moving average to the brink of a death cross below its 200-day average."
+        },
+        {
+          "name": "Nasdaq Composite",
+          "value": "24,936.33",
+          "change": "-0.61% (-154.30 pts)",
+          "direction": "down",
+          "takeaway": "Led major benchmarks lower as semiconductor and AI leaders sold off ahead of Jan. 1 U.S. export curbs and Alphabet's Gemini breach disclosure."
+        },
+        {
+          "name": "Dow Jones Industrial Average",
+          "value": "50,455.94",
+          "change": "-0.05% (-25.98 pts)",
+          "direction": "down",
+          "takeaway": "Finished nearly flat as defensive rotation into energy, staples, and defense stocks offset technology declines."
+        },
+        {
+          "name": "Russell 2000",
+          "value": "2,686.33",
+          "change": "-0.22% (-5.86 pts)",
+          "direction": "down",
+          "takeaway": "Dipped modestly as higher long-end Treasury yields weighed on rate-sensitive small caps, though it outperformed the Nasdaq."
+        },
+        {
+          "name": "10-Year U.S. Treasury Yield",
+          "value": "5.07%",
+          "change": "+3 bps",
+          "direction": "up",
+          "takeaway": "Rose to ~5.068%—its highest level since early December—amid bear-steepening driven by fiscal-deficit worries and geopolitical caution."
+        },
+        {
+          "name": "CBOE VIX",
+          "value": "15.55",
+          "change": "+0.78% (+0.12 pts)",
+          "direction": "up",
+          "takeaway": "Edged higher into the mid-15s as thin holiday liquidity met heightened macro and geopolitical caution ahead of Wednesday's FOMC minutes."
+        }
+      ],
+      "topNews": [
+        {
+          "headline": "U.S. Airstrikes on Havana Facility Fuel Risk-Off Tone as 10-Year Yield Climbs to 5.07%",
+          "summary": "Wall Street closed lower for a second consecutive day as investors digested Monday's U.S. precision airstrikes on a naval shipyard and military facility in Havana, which Cuba condemned while severing remaining diplomatic ties. Bond markets sold off in a bear-steepening move that lifted the 10-year Treasury yield to roughly 5.07%, its highest mark since early December, amid fiscal-deficit and geopolitical anxieties.",
+          "marketImpact": "Higher long-end yields and sudden Western Hemisphere military escalation pressured travel and growth equities while supporting defense primes and keeping crude oil elevated near $90/bbl.",
+          "date": "2026-12-29",
+          "sources": [
+            "whitehouse.gov",
+            "pbs.org",
+            "aljazeera.com",
+            "kiplinger.com",
+            "washingtonpost.com"
+          ]
+        },
+        {
+          "headline": "Alphabet Discloses Christmas Cyber Breach Targeting Gemini 4 AI Model Code in SEC Filing",
+          "summary": "In a Form 8-K filed with the SEC, Alphabet disclosed that an intruder used a compromised employee credential on Dec. 24–25 to access a standalone cloud testing environment and copy code from its Gemini 4 Hydrogen and Gemini 4 Carbon models. Google blocked further access and reported no customer data compromise or model tampering, though filings did not specify whether proprietary model weights were taken as the FBI-assisted probe continues.",
+          "marketImpact": "Alphabet shares fell 1.56%, adding weight to mega-cap technology and prompting fresh scrutiny over frontier AI model security and intellectual-property protection.",
+          "date": "2026-12-29",
+          "sources": [
+            "sec.gov",
+            "kiplinger.com",
+            "stocktitan.net",
+            "decrypt.co"
+          ]
+        },
+        {
+          "headline": "Chipmakers Slide Ahead of Jan. 1 Enactment of U.S. Export Controls Modernization Act of 2026",
+          "summary": "Semiconductor stocks dropped broadly ahead of the Jan. 1 automatic enactment of Congress's unanimous Export Controls Modernization Act of 2026, which becomes law without President Trump's signature. The statute codifies curbs on advanced AI chips, overseas chip tracking, remote cloud access, and equipment servicing, drawing criticism from European and Asian allies and rare-earth retaliation warnings from Beijing.",
+          "marketImpact": "The VanEck Semiconductor ETF fell 1.70%, led by declines in Micron (-4.54%), AMD (-1.5%), and Nvidia (-1.23%), as investors priced in stricter licensing compliance and potential Chinese supply-chain retaliation.",
+          "date": "2026-12-29",
+          "sources": [
+            "broadbandbreakfast.com",
+            "scmp.com",
+            "taipeitimes.com",
+            "stocktitan.net"
+          ]
+        }
+      ],
+      "weekAhead": [
+        {
+          "event": "FOMC Meeting Minutes (Dec. 8–9, 2026 Policy Meeting)",
+          "dateAndTime": "Wednesday, Dec 30, 2026, 2:00 PM ET",
+          "expectation": "Detailed discussion behind the Fed's December rate hold at 3.75%–4.00% and policymakers' threshold for 2027 rate adjustments.",
+          "impact": "High — thin year-end liquidity could amplify swings in Treasury yields and equities if minutes highlight heightened concern over sticky inflation or fiscal pressures.",
+          "sources": [
+            "federalreserve.gov",
+            "tradingkey.com",
+            "heygotrade.com"
+          ]
+        },
+        {
+          "event": "Weekly Initial Jobless Claims",
+          "dateAndTime": "Thursday, Dec 31, 2026, 8:30 AM ET",
+          "expectation": "Consensus 185,000–188,000 new claims vs. 181,000 in the prior week.",
+          "impact": "Medium — the final labor-market pulse of 2026; sub-185K claims would reinforce higher-for-longer rate expectations, while an unexpected jump could offer temporary relief to bonds.",
+          "sources": [
+            "admiralmarkets.com",
+            "fxnx.com",
+            "hetmancapital.com"
+          ]
+        },
+        {
+          "event": "December ISM Manufacturing PMI & November JOLTS Job Openings",
+          "dateAndTime": "Tuesday, Jan 5, 2027, 10:00 AM ET",
+          "expectation": "ISM Manufacturing PMI consensus ~55.5 (vs. 55.4 prior; Prices Paid ~68.0 vs. 70.2 prior); JOLTS Job Openings consensus ~7.3M (vs. 7.739M prior).",
+          "impact": "High — the first Tier-1 macro test of 2027 after markets reopen from New Year's Day; sticky manufacturing input prices or resilient job openings could push 10-year yields further above 5% ahead of the Jan. 8 payrolls report.",
+          "sources": [
+            "ismworld.org",
+            "bls.gov",
+            "tradingeconomics.com",
+            "financecalendar.com"
+          ]
+        }
+      ],
+      "sentiment": {
+        "rating": "Cautiously Bearish",
+        "confidence": "Medium",
+        "horizon": "Next 7 days",
+        "drivers": [
+          "Rates & Macro: The 10-year U.S. Treasury yield climbed to 5.07% on bear-steepening and fiscal-deficit concerns, pressuring equity valuations ahead of Dec. 30 FOMC minutes and Jan. 5 ISM/JOLTS data.",
+          "Policy & Geopolitics: The Export Controls Modernization Act of 2026 takes effect Jan. 1 amid Beijing's rare-earth retaliation warnings, while U.S. airstrikes on Havana keep geopolitical risk premiums elevated.",
+          "Breadth & Technicals: Roughly 58% of S&P 500 constituents finished lower on Dec. 29 as mega-cap tech lagged, bringing the index's 50-day moving average (~7,394) to the verge of a death cross below its 200-day average (~7,399).",
+          "Volatility & Positioning: VIX rose to 15.55 in holiday-thinned trading, leaving stretched tech multiples vulnerable to year-end rebalancing flows until full institutional liquidity returns Jan. 4."
+        ],
+        "invalidationRisk": "A dovish tone in the Dec. 30 FOMC minutes or cooler-than-expected Jan. 5 ISM Prices Paid and JOLTS figures that pull the 10-year Treasury yield decisively back below 4.95% could trigger a sharp new-year relief rally in mega-cap tech and semiconductors."
+      },
+      "bullishStocks": [
+        {
+          "ticker": "IONQ",
+          "company": "IonQ, Inc.",
+          "sector": "Information Technology",
+          "price": "$32.05",
+          "move": "+8.39%",
+          "thesis": "IonQ rallied sharply after S&P Dow Jones Indices announced its addition to the S&P MidCap 400 (replacing Equitable Holdings) effective prior to the market open on Monday, Jan. 4, 2027. Anticipated passive index-fund inflows and renewed investor appetite for quantum-computing leaders provide a clear near-term upside catalyst into the inclusion date.",
+          "keyRisk": "Post-inclusion profit-taking once passive index buying completes, compounded by high-beta valuation sensitivity to 5%+ Treasury yields.",
+          "sources": [
+            "morningstar.com",
+            "fool.com",
+            "mlq.ai"
+          ]
+        },
+        {
+          "ticker": "CVX",
+          "company": "Chevron Corporation",
+          "sector": "Energy",
+          "price": "$215.77",
+          "move": "+1.20%",
+          "thesis": "Chevron outperformed the broader market as crude oil held near $90 per barrel amid ongoing Middle East tanker risks and fresh U.S.-Cuba geopolitical friction. Its integrated cash generation, dividend support, and ongoing defensive rotation favor energy equities while 5%+ Treasury yields pressure long-duration growth stocks.",
+          "keyRisk": "A rapid de-escalation in Middle East or Caribbean geopolitical tensions or softer Jan. 5 manufacturing PMI data could pull crude prices lower and reverse energy gains.",
+          "sources": [
+            "investing.com",
+            "jkn.co.kr",
+            "admiralmarkets.com"
+          ]
+        },
+        {
+          "ticker": "RTX",
+          "company": "RTX Corporation",
+          "sector": "Industrials",
+          "price": "$210.25",
+          "move": "+0.72%",
+          "thesis": "RTX advanced alongside aerospace and defense peers after U.S. airstrikes on a Havana military facility underscored heightened security priorities heading into 2027. Multi-year defense order backlogs and counter-cyclical earnings visibility make the stock a favored beneficiary of defensive rotation away from mega-cap technology.",
+          "keyRisk": "Geopolitical de-escalation headlines, defense-budget pushback, or commercial-aerospace supply-chain bottlenecks could cap near-term multiple expansion.",
+          "sources": [
+            "simplywall.st",
+            "financecharts.com",
+            "nasdaq.com",
+            "aljazeera.com"
+          ]
+        }
+      ],
+      "bearishStocks": [
+        {
+          "ticker": "MU",
+          "company": "Micron Technology, Inc.",
+          "sector": "Information Technology",
+          "price": "$712.35",
+          "move": "-4.54%",
+          "thesis": "Micron led major semiconductor decliners as investors weighed memory-chip competition concerns and supply-chain risks ahead of the Jan. 1 implementation of the Export Controls Modernization Act of 2026. Elevated valuation following its 2026 run leaves shares exposed to further de-risking if Beijing enacts critical-mineral or rare-earth countermeasures.",
+          "keyRisk": "Stronger-than-expected AI high-bandwidth memory (HBM) demand commentary or a de-escalation in U.S.-China trade rhetoric could trigger a sharp oversold rebound.",
+          "sources": [
+            "investing.com",
+            "stocktitan.net",
+            "fool.com",
+            "broadbandbreakfast.com"
+          ]
+        },
+        {
+          "ticker": "GOOGL",
+          "company": "Alphabet Inc.",
+          "sector": "Communication Services",
+          "price": "$285.64",
+          "move": "-1.56%",
+          "thesis": "Alphabet fell after disclosing in an SEC Form 8-K that an attacker exploited a compromised employee credential over Dec. 24–25 to copy code from its Gemini 4 Hydrogen and Gemini 4 Carbon testing environment. Although Google blocked further access and reported no customer data breach, unanswered questions over whether proprietary model weights were exposed create a near-term sentiment overhang alongside 5%+ yields.",
+          "keyRisk": "Confirmation from the ongoing law-enforcement investigation that proprietary model weights were untouched, alongside a pullback in Treasury yields, could restore mega-cap AI buying.",
+          "sources": [
+            "sec.gov",
+            "stockanalysis.com",
+            "kiplinger.com",
+            "decrypt.co"
+          ]
+        },
+        {
+          "ticker": "NVDA",
+          "company": "NVIDIA Corporation",
+          "sector": "Information Technology",
+          "price": "$139.62",
+          "move": "-1.23%",
+          "thesis": "Nvidia declined as Congress's unanimous Export Controls Modernization Act of 2026 prepares to take effect Jan. 1, codifying strict restrictions on advanced AI chips, overseas hardware tracking, and third-country remote cloud access. Rising 10-year Treasury yields above 5% and Beijing's threats of rare-earth retaliation add near-term valuation and supply-chain pressure across AI hardware.",
+          "keyRisk": "With direct mainland China sales curbs largely priced in, strong early-January hyperscaler AI capex updates or a retreat in 10-year yields below 5% could spark a rapid recovery.",
+          "sources": [
+            "statmuse.com",
+            "stocktitan.net",
+            "scmp.com",
+            "broadbandbreakfast.com"
+          ]
+        }
+      ],
+      "disclaimer": "For informational purposes only; this summary does not constitute investment, financial, or trading advice and reflects verified market data as of the Tuesday, Dec. 29, 2026 U.S. market close."
+    },
     {
       "date": "2026-12-28",
       "asOfSession": "Monday, Dec 28, 2026",
@@ -954,233 +1183,6 @@ window.STOCK_MARKET_DATA = {
         }
       ],
       "disclaimer": "For informational purposes only; not investment, legal, or financial advice."
-    },
-    {
-      "date": "2026-12-22",
-      "asOfSession": "Tuesday, Dec 22, 2026",
-      "generatedAt": "2026-12-22T22:04:18.364Z",
-      "snapshot": [
-        {
-          "name": "S&P 500",
-          "value": "7,318.07",
-          "change": "-0.42% (-31.09 pts)",
-          "direction": "down",
-          "takeaway": "Snapped a four-day winning streak as semiconductor declines outweighed defensive gains in healthcare and energy."
-        },
-        {
-          "name": "Nasdaq Composite",
-          "value": "24,745.98",
-          "change": "-1.08% (-271.30 pts)",
-          "direction": "down",
-          "takeaway": "Led index losses after Congress passed strict China AI chip export controls and S&P downgraded Nvidia's credit rating."
-        },
-        {
-          "name": "Dow Jones Industrial Average",
-          "value": "49,781.23",
-          "change": "-0.04% (-18.60 pts)",
-          "direction": "down",
-          "takeaway": "Held nearly flat as strength in energy majors and healthcare offset technology component weakness."
-        },
-        {
-          "name": "Russell 2000",
-          "value": "2,676.87",
-          "change": "-0.70% (-18.79 pts)",
-          "direction": "down",
-          "takeaway": "Small caps retreated amid 5%+ benchmark Treasury yields and cautious positioning ahead of Wednesday's PCE inflation release."
-        },
-        {
-          "name": "10-Year U.S. Treasury Yield",
-          "value": "5.02%",
-          "change": "+1 bp",
-          "direction": "up",
-          "takeaway": "Held above the 5.00% threshold in holiday-thinned bond trading ahead of November PCE inflation and final Q3 GDP data."
-        },
-        {
-          "name": "CBOE VIX",
-          "value": "17.72",
-          "change": "+4.24% (+0.72 pts)",
-          "direction": "up",
-          "takeaway": "Climbed from 17.00 as chip-sector selling and Middle East oil disruptions lifted demand for near-term portfolio hedges."
-        }
-      ],
-      "topNews": [
-        {
-          "headline": "Sweeping China AI Chip Export Bill and S&P Downgrade of Nvidia Trigger Semiconductor Rout",
-          "summary": "Semiconductor stocks sold off sharply Tuesday after the U.S. House passed the Export Controls Modernization Act of 2026 (S. 6088) by a 331-0 vote on Dec 21 following unanimous Senate passage, sending strict AI chip licensing and tracking mandates to President Trump's desk. Adding to the pressure, S&P Global Ratings downgraded Nvidia's long-term credit rating from AA to AA- with a Negative outlook, citing material weaknesses in internal controls and ongoing federal and state compliance investigations.",
-          "marketImpact": "Mega-cap chipmakers dragged the Nasdaq down 1.08% and snapped the S&P 500's four-day rally, introducing fresh revenue, tracking, and compliance overhangs across the AI hardware supply chain.",
-          "date": "2026-12-22",
-          "sources": [
-            "house.gov",
-            "fidelity.com",
-            "nasdaq.com",
-            "stocktitan.net"
-          ]
-        },
-        {
-          "headline": "WTI Crude Surges Over 3% Past $84 on Middle East Tanker Escalations, Lifting Energy Equities",
-          "summary": "West Texas Intermediate crude jumped more than 3% into the mid-$84 per barrel range while Brent crude climbed past $93 following fresh tanker incidents and strikes near the Strait of Hormuz and Gulf of Oman. Energy stocks bucked the broader equity downturn, with Exxon Mobil and Chevron gaining roughly 2% as investors rotated into commodities and inflation hedges.",
-          "marketImpact": "Rising oil prices bolster energy sector earnings while threatening to keep headline inflation sticky, reinforcing upward pressure on 5%+ Treasury yields weeks after the Fed's December rate hike.",
-          "date": "2026-12-22",
-          "sources": [
-            "oilprice.com",
-            "stonex.com",
-            "fidelity.com",
-            "investing.com"
-          ]
-        },
-        {
-          "headline": "Gilead Wins Accelerated FDA Approval for Multiple Myeloma CAR-T Therapy ZENDDMYA",
-          "summary": "Gilead Sciences and its Kite cell-therapy unit received accelerated FDA approval on Tuesday for ZENDDMYA (anito-cel), a single-infusion CAR T-cell treatment for adult patients with relapsed or refractory multiple myeloma. The approval expands Gilead's commercial oncology footprint and drew institutional defensive inflows amid Tuesday's semiconductor volatility.",
-          "marketImpact": "The regulatory milestone drove a nearly 4% rally in Gilead shares and helped anchor defensive healthcare outperformance, cushioning the Dow Jones Industrial Average against steep tech losses.",
-          "date": "2026-12-22",
-          "sources": [
-            "gilead.com",
-            "ajmc.com",
-            "fool.com",
-            "nasdaq.com"
-          ]
-        }
-      ],
-      "weekAhead": [
-        {
-          "event": "U.S. November PCE Inflation, Personal Spending, Q3 Final GDP & Initial Jobless Claims",
-          "dateAndTime": "Wednesday, Dec 23, 2026 at 8:30 AM ET",
-          "expectation": "Core PCE consensus +0.2% MoM (cooling from +0.3%) and 3.3%-3.4% YoY; Headline PCE +0.1% MoM / 3.7% YoY; Q3 Final GDP expected steady at 4.3% annualized.",
-          "impact": "As the Federal Reserve's preferred inflation gauge following its Dec 9 hike to 4.00%-4.25%, an upside surprise could cement 2027 rate-hike expectations and push 10-year yields deeper above 5%, while a cooler reading could spark a year-end relief rally.",
-          "sources": [
-            "investing.com",
-            "newsquawk.com",
-            "fxstreet.com",
-            "federalreserve.gov"
-          ]
-        },
-        {
-          "event": "Christmas Holiday Shortened Trading Schedule & Year-End Thin-Liquidity Window",
-          "dateAndTime": "Thursday, Dec 24, 2026 (Equities close 1:00 PM ET, Bonds 2:00 PM ET) & Friday, Dec 25, 2026 (Closed)",
-          "expectation": "Light institutional participation across the shortened holiday stretch as major corporate earnings pause and the seasonal Santa Claus Rally period opens on Dec 24.",
-          "impact": "Thinned order books can magnify intraday price swings from macro headlines, tax-loss harvesting, and institutional year-end rebalancing, particularly in volatile semiconductor and energy names.",
-          "sources": [
-            "nasdaq.com",
-            "cmegroup.com",
-            "econ-calendar.app"
-          ]
-        },
-        {
-          "event": "U.S. Treasury 2-Year, 5-Year, and 7-Year Note Auctions",
-          "dateAndTime": "Monday, Dec 28, 2026 (2-Year & 5-Year Notes) and Tuesday, Dec 29, 2026 (7-Year Note); offering sizes announced Dec 24",
-          "expectation": "Markets will closely monitor indirect bidding and bid-to-cover demand with benchmark 10-year yields hovering above 5.00% ahead of Dec 31 settlement.",
-          "impact": "Soft auction demand in holiday-thinned markets could push yields higher and extend pressure on rate-sensitive growth stocks and homebuilders, while solid demand could stabilize fixed income heading into 2027.",
-          "sources": [
-            "saferate.com",
-            "tradingeconomics.com",
-            "investing.com"
-          ]
-        }
-      ],
-      "sentiment": {
-        "rating": "Cautiously Bearish",
-        "confidence": "Medium",
-        "horizon": "Next 7 days",
-        "drivers": [
-          "Rates & Fed Policy: The 10-year Treasury yield holding above 5.00% (5.02%) after the FOMC's Dec 9 rate hike to 4.00%-4.25% leaves equity valuations vulnerable ahead of Wednesday's November PCE inflation print.",
-          "Semiconductor Leadership Breakdown: Unanimous House passage of the Export Controls Modernization Act (331-0) and S&P's downgrade of Nvidia to AA- (Negative outlook) create immediate regulatory and governance headwinds for the market's largest growth sector.",
-          "Energy & Inflation Pressure: WTI crude jumping over 3% above $84 amid Strait of Hormuz tanker disruptions threatens to keep headline inflation sticky and complicate the Fed's 2027 tightening path.",
-          "Volatility & Holiday Liquidity: The VIX rose 4.24% to 17.72 as market breadth narrowed into energy and healthcare, while thin Christmas-week trading volumes and Dec 28-29 Treasury note auctions risk amplifying downside swings."
-        ],
-        "invalidationRisk": "A softer-than-expected November Core PCE reading (+0.1% MoM or lower) that pulls the 10-year yield back below 5.00%, combined with benign executive guidance on chip export implementation or de-escalation in Middle East shipping tensions, could trigger a broad Santa Claus relief rally."
-      },
-      "bullishStocks": [
-        {
-          "ticker": "MP",
-          "company": "MP Materials Corp.",
-          "sector": "Materials",
-          "price": "$40.83",
-          "move": "+13.96%",
-          "thesis": "MP Materials surged as investors positioned ahead of the January 1, 2027 Pentagon ban on Chinese-sourced rare-earth magnets for defense contractors amid escalating U.S.-China trade restrictions. Supported by its multi-billion-dollar Department of Defense partnership and a 10-year NdPr price floor to expand domestic Texas magnet manufacturing, MP carries strong near-term policy and momentum tailwinds.",
-          "keyRisk": "Post-rally profit-taking in holiday-thinned liquidity, operational delays scaling its Texas magnet facility, or softer-than-expected enforcement of defense sourcing restrictions.",
-          "sources": [
-            "fool.com",
-            "nasdaq.com",
-            "tradingview.com"
-          ]
-        },
-        {
-          "ticker": "GILD",
-          "company": "Gilead Sciences, Inc.",
-          "sector": "Health Care",
-          "price": "$161.82",
-          "move": "+3.96%",
-          "thesis": "Gilead and its Kite cell-therapy unit received accelerated FDA approval on December 22 for ZENDDMYA (anito-cel), a single-infusion CAR T-cell therapy for adult patients with relapsed or refractory multiple myeloma. The regulatory milestone bolsters Gilead's oncology growth trajectory while making shares a prime beneficiary of defensive institutional rotation out of high-beta tech.",
-          "keyRisk": "Slower-than-projected commercial launch uptake, CAR-T manufacturing capacity bottlenecks, or intensifying competition in relapsed/refractory multiple myeloma.",
-          "sources": [
-            "gilead.com",
-            "ajmc.com",
-            "fool.com"
-          ]
-        },
-        {
-          "ticker": "XOM",
-          "company": "Exxon Mobil Corporation",
-          "sector": "Energy",
-          "price": "$158.73",
-          "move": "+1.82%",
-          "thesis": "Exxon Mobil outperformed a falling broader market as WTI crude jumped over 3% past $84 per barrel and Brent topped $93 following fresh tanker incidents near the Strait of Hormuz. With robust free cash flow generation and high institutional liquidity, XOM offers direct upside exposure to persistent energy risk premiums and cyclical sector rotation into year-end.",
-          "keyRisk": "Rapid diplomatic de-escalation in Middle East shipping lanes or weak global demand data that causes crude oil to quickly give back its geopolitical risk premium.",
-          "sources": [
-            "investing.com",
-            "oilprice.com",
-            "fool.com",
-            "stocktitan.net"
-          ]
-        }
-      ],
-      "bearishStocks": [
-        {
-          "ticker": "NVDA",
-          "company": "NVIDIA Corporation",
-          "sector": "Information Technology",
-          "price": "$135.13",
-          "move": "-4.46%",
-          "thesis": "Nvidia faces a dual regulatory and governance overhang after Congress passed the Export Controls Modernization Act tightening AI chip tracking and China restrictions, and S&P Global Ratings downgraded its credit rating from AA to AA- with a Negative outlook citing internal control weaknesses and compliance investigations. Elevated valuation sensitivity alongside potential year-end institutional de-risking keeps near-term downside pressure elevated.",
-          "keyRisk": "Favorable resolution of federal and state compliance probes without material penalties, resilient non-China hyperscaler demand, or a softer-than-expected Core PCE print sparking a broad semiconductor rebound.",
-          "sources": [
-            "fool.com",
-            "house.gov",
-            "stocktitan.net",
-            "nasdaq.com"
-          ]
-        },
-        {
-          "ticker": "AMD",
-          "company": "Advanced Micro Devices, Inc.",
-          "sector": "Information Technology",
-          "price": "$465.86",
-          "move": "-7.74%",
-          "thesis": "AMD slid sharply on direct regulatory exposure for its China-bound data-center AI accelerators following passage of sweeping U.S. semiconductor export controls. After surging more than 130% year-to-date, shares remain particularly vulnerable to year-end profit-taking and heightened volatility in holiday-thinned trading.",
-          "keyRisk": "Narrower-than-feared executive implementation of the chip export bill or aggressive dip-buying in AI infrastructure leaders if Treasury yields retreat below 5.00%.",
-          "sources": [
-            "gurufocus.com",
-            "jkn.co.kr",
-            "heygotrade.com",
-            "seekingalpha.com"
-          ]
-        },
-        {
-          "ticker": "KBH",
-          "company": "KB Home",
-          "sector": "Consumer Discretionary",
-          "price": "$39.52",
-          "move": "-2.61% (regular close; ~4%-5.5% lower after-hours)",
-          "thesis": "KB Home reported Q4 earnings after Tuesday's close that missed Wall Street expectations on both EPS ($1.07 vs. $1.21 consensus) and revenue ($1.54B vs. $1.56B), sending shares down roughly 4% to 5.5% after-hours. With 10-year yields above 5% pushing up mortgage rates and forcing higher promotional incentives, management warned that fiscal Q1 2027 revenue and profitability will mark the low points of the year.",
-          "keyRisk": "A sharp drop in Treasury yields and mortgage rates following a cooler November PCE inflation report, which could quickly revive homebuyer affordability and spark short covering across homebuilders.",
-          "sources": [
-            "investing.com",
-            "prnewswire.com",
-            "newsquawk.com"
-          ]
-        }
-      ],
-      "disclaimer": "This market summary is for informational purposes only and does not constitute investment, financial, legal, or tax advice."
     }
   ],
 };
