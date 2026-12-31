@@ -19,6 +19,39 @@ All notable changes to the hello_web data pages. Newest first.
 - **Updated:** Phở Bắc Súp Shop — added branch: 1923 7th Ave, Seattle, WA 98101; added branch: 3300 Rainier Ave S, Seattle, WA 98144 (sources: thephobac.com, seattlemet.com, dailyhive.com, seattleschild.com)
 - **Updated:** Sacral Nail & Hand Spa — website: "unverified" -> "https://sacral-nail-hand-spa.glossgenius.com/" (sources: glossgenius.com, atly.com)
 
+### Seattle Events
+- **Expired (pruned):** Holiday Magic at the Washington State Fair (Final Run), Argosy Christmas Ship Grand Finale, Next Stop Comedy at Side Hustle Taproom, Snowflake Lane, George Balanchine's The Nutcracker (Pacific Northwest Ballet), Village Theatre: Come From Away (Issaquah), The Lights of Christmas
+- **Updated:** MoPOP: Halo: The Great Journey — cost/parking updated (sources: mopop.org, knkx.org)
+- **Updated:** Bellevue Downtown Ice Rink — cost/parking updated; url updated (sources: bellevueicerink.com, visitbellevue.com, downtownbellevue.com, bellevueexplorer.com)
+- **Updated:** Tulalip Lights & Ice — cost/parking updated (sources: quilcedavillage.com, dailymarysville.com, parentmap.com)
+- **Updated:** Seattle Art Museum Exhibitions — cost/parking updated (sources: museumsatlas.com, mutualart.com, deeparrival.com, respectmyregion.com)
+- **Updated:** Redmond Lights — cost/parking updated (sources: redmond.gov, letsconnectredmond.com, seattleschild.com)
+- **Updated:** Point Defiance Zoo & Aquarium Zoolights — cost/parking updated (sources: pdza.org, parkstacoma.gov)
+- **Updated:** Garden d'Lights — cost/parking updated (sources: bellevuebotanical.org)
+- **Updated:** Seattle Christmas Market & Winterfest — cost/parking updated (sources: seattlecenter.com, seattlechristmasmarket.com, knkx.org)
+- **Updated:** Washington State Parks MLK Day Free Day — cost/parking updated (sources: wa.gov, wta.org, parentmap.com)
+- **Updated:** Washington State History Museum MLK Day Free Admission & Nihonjin Face — cost/parking updated (sources: visitpiercecounty.com, tacomaartslive.org, tacomairl.com)
+- **Updated:** Good Day Sunshine: Band on the Run + Greatest Hits — cost/parking updated (sources: kpcenter.org, gooddaysunshineband.com)
+- **Updated:** Monster Jam Freestyle Mania — cost/parking updated (sources: tacomadome.org, monsterjam.com, seattletimes.com)
+- **Updated:** Moms Unhinged Standup Comedy Show — cost/parking updated (sources: meydenbauer.com, momsunhinged.com, bellevuedowntown.com, humanitix.com)
+- **Updated:** Bainbridge Island First Friday Art Walk & BIMA Winter Exhibits — cost/parking updated (sources: biartmuseum.org, bainbridgeisland.com, jgartgallery.com)
+- **Updated:** Pioneer Square First Thursday Art Walk & Free Museum Day — cost/parking updated (sources: pioneersquare.org, everout.com, parentmap.com, seattlemag.com)
+- **Updated:** Washington State Parks First Day Hikes — cost/parking updated (sources: wa.gov, patch.com)
+- **Updated:** Lake Sammamish State Park Polar Bear Plunge — cost/parking updated (sources: lakesammamishfriends.org, issaquahwa.gov, seattleschild.com)
+- **Updated:** Alaska Airlines New Year's at the Needle & Seattle Center NYE — cost/parking updated (sources: spaceneedle.com, seattlecenter.com, seattle.gov, kiro7.com)
+- **Added (dated):** Seattle Thunderbirds vs. Wenatchee Wild (WHL Hockey) (2027-01-08..2027-01-09; sources: seattlethunderbirds.com, eliteprospects.com, vividseats.com)
+- **Added (dated):** 2nd Annual Anderson School Wassail Cider Fest (2027-01-09..2027-01-09; sources: mcmenamins.com, cascadetickets.com, everout.com)
+- **Added (dated):** Mavis Staples at Edmonds Center for the Arts (2027-01-14..2027-01-14; sources: edmondscenterforthearts.org, exploreedmonds.com, seatgeek.com)
+- **Added (dated):** Great Train Show at Washington State Fair Events Center (2027-01-16..2027-01-17; sources: thefair.com, greattrainshow.com, trainshow.com)
+- **Added (dated):** Hadestown at The Paramount Theatre (2027-01-19..2027-01-24; sources: stgpresents.org, ticketmaster.com, seattle-theatre.com)
+- **Added (dated):** Monthly Wildlife Photo Walk at Juanita Bay Park (2027-01-21..2027-01-21; sources: eastsideaudubon.org, explorekirkland.com, eventbrite.com)
+- **Added (dated):** Everett Comedy Night: Stand-Up with Chad Daniels (2027-01-21..2027-01-21; sources: everetttheater.org, liveineverett.com, everettcommunity.org)
+- **Added (dated):** Little Saigon Tết Market 2027 (2027-01-23..2027-01-23; sources: flsseattle.org, eventbrite.com, nwasianweekly.com, 6amcity.com)
+- **Added (dated):** Gracie Abrams: The Look at My Life Tour (2027-01-26..2027-01-29; sources: climatepledgearena.com, gracieabrams.com, seattlecenter.com, livenation.com)
+- **Added (seasonal):** Frye Art Museum: An Indigenous Present (2026-11-07..2027-02-14; sources: fryemuseum.org, seeke.art, everout.com)
+- **Added (seasonal):** Tacoma Art Museum: Project NW — Eirik Johnson: Leviathan Rising (2026-10-29..2027-01-24; sources: tacomaartmuseum.org, parentmap.com)
+- **Added (seasonal):** Cascadia Art Museum: The Muse Awakens, 1865–1920 (2027-01-16..2027-07-18; sources: cascadiaartmuseum.org, edmondsbeacon.com)
+
 ## 2026-12-29
 
 ### Stock Market
