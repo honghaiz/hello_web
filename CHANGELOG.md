@@ -2,6 +2,11 @@
 
 All notable changes to the hello_web data pages. Newest first.
 
+## 2026-12-31
+
+### Stock Market
+- **Daily report (Thursday, Dec 31, 2026):** Sentiment **Cautiously Bearish** (Medium confidence) | Bullish: FCX, XOM, CVX | Bearish: NVDA, CCL, UAL
+
 ## 2026-12-30
 
 ### Stock Market
