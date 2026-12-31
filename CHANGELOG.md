@@ -52,6 +52,16 @@ All notable changes to the hello_web data pages. Newest first.
 - **Added (seasonal):** Tacoma Art Museum: Project NW — Eirik Johnson: Leviathan Rising (2026-10-29..2027-01-24; sources: tacomaartmuseum.org, parentmap.com)
 - **Added (seasonal):** Cascadia Art Museum: The Muse Awakens, 1865–1920 (2027-01-16..2027-07-18; sources: cascadiaartmuseum.org, edmondsbeacon.com)
 
+### Movies
+- **Mix:** AI Asian 100, AI other 100, Human Asian 100, Human other 100, AI Cinema 89 (total 489).
+- **Trimmed (lowest likes/views over quota):** 49
+- **Added (46):** 喜宴變喪宴：百年屍王 [Human, 86m], The Millionaire's Grandma Chose the Delivery Girl [Human, 112m], Cry Me a Sad River (悲伤逆流成河) [Human, 103m], Kiss and Steal: Season 1 (키스 앤 스틸) [AI, 64m], She Was Carrying the Billionaire's Heir [Human, 57m], Star Trek: Renegades [Human, 88m], Ali Baba and the 40 Thieves: Part 1 [Human, 61m], Oversize Love (月半爱丽丝) [Human, 104m] (+38 more)
+- **Removed:** 七零歲月放下癡戀 (PCzot5vXAYE — oembed_http_404)
+- **Removed:** 八零暖婚先生请多指教 第三季 (yp7jLWS9AP0 — oembed_http_404)
+- **Removed:** 落水獲救，嫁給大我10歲的地質隊長 (1lBAPh5g-4k — oembed_http_404)
+- **Removed:** They Created the Perfect Girl... But She Wasn't Human! (qT6T-oVVVsM — oembed_http_404)
+- **Removed:** Medusa (kVfyhEG9sOE — oembed_http_404)
+
 ## 2026-12-29
 
 ### Stock Market

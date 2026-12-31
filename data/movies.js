@@ -7,7 +7,7 @@
  * with an explicit AI-origin label (human, ai_generated, or ai_assisted).
  */
 window.MOVIES_DATA = {
-  lastUpdated: '2026-12-24',
+  lastUpdated: '2026-12-30',
   maxMovies: 500,
   minDurationMin: 50,
   collections: [
@@ -47,6 +47,321 @@ window.MOVIES_DATA = {
 
   movies: [
     {
+      "videoId": "bm5h4R8RjTI",
+      "title": "그림자 속의 태양 (Sun in the Shadow)",
+      "releaseYear": 2026,
+      "durationMin": 106,
+      "lengthSeconds": 6356,
+      "collection": "asian",
+      "genres": [
+        "Historical",
+        "Action",
+        "Drama"
+      ],
+      "language": "Korean",
+      "subtitles": "Unverified",
+      "director": "",
+      "channel": "쇠꼬비 검프",
+      "channelId": "UC93JCTpuG9K4E86qUkMY1XA",
+      "uploadDate": "2026-12-29",
+      "embeddable": true,
+      "synopsis": "Set in 732 AD, this AI-generated Korean historical epic dramatizes the fierce conflict between the Kingdom of Balhae and the Tang Dynasty. Centered on General Jang Mun-hyu's daring naval assault on Dengzhou, it revives a rarely depicted chapter of Korean history.",
+      "whyRecommended": "Ambitious feature-length AI historical war epic spotlighting dramatic Balhae period armor, costumes, and large-scale battle staging.",
+      "aiStatus": "ai_generated",
+      "aiReason": "Explicitly titled and described by the creator as an AI-generated feature-length historical film ('AI 장편 사극 영화').",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 277317,
+      "likeCount": 2055,
+      "addedAt": "2026-12-30",
+      "lastChecked": "2026-12-30",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "jbqai6mVPDg",
+      "title": "Ali Baba and the 40 Thieves: Part 1",
+      "releaseYear": null,
+      "durationMin": 61,
+      "lengthSeconds": 3674,
+      "collection": "english_classic",
+      "genres": [
+        "Fantasy",
+        "Drama"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "",
+      "channel": "The Next Show | Stories That Feel Like Movies",
+      "channelId": "UCEbhMBucfh4N48Av0NJp2WQ",
+      "uploadDate": "2026-12-29",
+      "embeddable": true,
+      "synopsis": "Humble woodcutter Ali Baba discovers a hidden forest cave filled with treasure belonging to forty thieves, unlocked by two magic words. What begins as a windfall soon puts him and his loved ones in grave danger in this Arabian Nights adaptation.",
+      "whyRecommended": "A feature-length cinematic retelling of the classic Arabian Nights folktale filled with ancient-world atmosphere, mystery, and high stakes.",
+      "aiStatus": "unknown",
+      "aiReason": "No synthetic disclosure or AI-tool keywords appear in the metadata, but the channel branding ('Stories That Feel Like Movies') and lack of real studio or cast credits leave its production origin unconfirmed.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 6301184,
+      "likeCount": 19140,
+      "addedAt": "2026-12-30",
+      "lastChecked": "2026-12-30",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "GMLz6DX68Go",
+      "title": "우렁각시 (The Snail Bride)",
+      "releaseYear": 2026,
+      "durationMin": 84,
+      "lengthSeconds": 5055,
+      "collection": "asian",
+      "genres": [
+        "Fantasy",
+        "Romance",
+        "Drama"
+      ],
+      "language": "Korean",
+      "subtitles": "Unverified",
+      "director": "",
+      "channel": "AI단편극장",
+      "channelId": "UCXF8-h55_5y1IX0qfepvlYw",
+      "uploadDate": "2026-12-28",
+      "embeddable": false,
+      "synopsis": "A feature-length AI-generated Korean fantasy romance retelling the classic folktale of Manseok, a poor farmer who brings home a mysterious snail that transforms into a devoted bride while asking him to wait three months before revealing her secret.",
+      "whyRecommended": "A visually lush 4K AI-generated Korean folktale romance with striking period aesthetics and an enchanting love story.",
+      "aiStatus": "ai_generated",
+      "aiReason": "Explicitly labeled 'AI영화' (AI movie) in the title and uploaded by the Korean AI film channel 'AI단편극장'.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 186124,
+      "likeCount": 1700,
+      "addedAt": "2026-12-30",
+      "lastChecked": "2026-12-30",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "lUGltn5drXY",
+      "title": "Arabpati Driver",
+      "releaseYear": null,
+      "durationMin": 131,
+      "lengthSeconds": 7856,
+      "collection": "other",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "language": "Hindi",
+      "subtitles": "Unverified",
+      "director": "",
+      "channel": "SIVIJ STUDIOS",
+      "channelId": "UCLdeifTtYdFcU3f7UyFb1VQ",
+      "uploadDate": "2026-12-28",
+      "embeddable": true,
+      "synopsis": "Forced into a contract marriage with her family's humble driver Aarav, Siya endures ridicule from relatives and rivals who look down on his modest status. Unbeknownst to them, the unassuming man is secretly a billionaire tycoon who owns a fleet of 12,000 vehicles.",
+      "whyRecommended": "A glossy Hindi secret-billionaire romance built around glamorous reveals, attractive leads, and dramatic social reversals.",
+      "aiStatus": "unknown",
+      "aiReason": "Metadata lacks synthetic disclosure, AI tool tags, or verified cast and crew credits to confirm whether the film is human-shot or AI-generated.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 3064001,
+      "likeCount": 22707,
+      "addedAt": "2026-12-30",
+      "lastChecked": "2026-12-30",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "MTeX7y5VMtM",
+      "title": "Assistant Manager Kang Returns (돌아온 강대리)",
+      "releaseYear": 2026,
+      "durationMin": 69,
+      "lengthSeconds": 4130,
+      "collection": "asian",
+      "genres": [
+        "Drama",
+        "Fantasy"
+      ],
+      "language": "Korean",
+      "subtitles": "Unverified",
+      "director": "",
+      "channel": "다음화면",
+      "channelId": "UC5aGkpDx7XfArpJ82tgDVFw",
+      "uploadDate": "2026-12-26",
+      "embeddable": true,
+      "synopsis": "Betrayed by his wife and a senior colleague who stole his blueprints to become chairman, Tae-jun dies in a hospital bed only to awaken in 1996 as his 28-year-old self. Armed with thirty years of foresight before the IMF crisis, he sets out to reclaim his life and outmaneuver his betrayers.",
+      "whyRecommended": "A sleek Korean time-regression corporate revenge drama compiled seamlessly across seven chapters with evocative 1990s retro styling.",
+      "aiStatus": "ai_generated",
+      "aiReason": "Tagged with the AI movie keyword ('aimovie') on the Korean AI drama channel 다음화면.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 493252,
+      "likeCount": 2262,
+      "addedAt": "2026-12-30",
+      "lastChecked": "2026-12-30",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "qUDXUos9vYI",
+      "title": "Say My Name",
+      "releaseYear": 2026,
+      "durationMin": 116,
+      "lengthSeconds": 6933,
+      "collection": "english_classic",
+      "genres": [
+        "Romance",
+        "Drama"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "",
+      "channel": "Ai.LoveSeries",
+      "channelId": "UCyfFZz2wV0HWhQjfUNDpqGw",
+      "uploadDate": "2026-12-26",
+      "embeddable": true,
+      "synopsis": "After accidentally spilling coffee on cold CEO Adrian Cole on her first morning, personal assistant Mia Carter is drawn into an intense office romance complicated by a childhood secret from twenty years earlier.",
+      "whyRecommended": "A glossy AI-generated romantic drama featuring glamorous, attractive leads and classic billionaire-assistant chemistry.",
+      "aiStatus": "ai_generated",
+      "aiReason": "Explicitly branded 'AI Love Drama Series' in the title and uploaded by the dedicated AI drama channel 'Ai.LoveSeries'.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 929514,
+      "likeCount": 15522,
+      "addedAt": "2026-12-30",
+      "lastChecked": "2026-12-30",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "Yidp1yejhr4",
+      "title": "Northmen: A Viking Saga",
+      "releaseYear": 2014,
+      "durationMin": 98,
+      "lengthSeconds": 5854,
+      "collection": "english_classic",
+      "genres": [
+        "Action",
+        "Historical",
+        "Drama"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "Claudio Fäh",
+      "channel": "MovieSphere - Action Full Movies",
+      "channelId": "UCjBkEAv-bOvEDwyQ-HQ4_EA",
+      "uploadDate": "2026-12-26",
+      "embeddable": true,
+      "synopsis": "Shipwrecked behind enemy lines on the rugged coast of Scotland, a band of exiled Vikings captures a royal princess for ransom. Pursued across unforgiving terrain by ruthless mercenaries, the warriors must fight for survival to reach their settlement.",
+      "whyRecommended": "Visually crisp, kinetic Viking survival thriller headlined by a handsome, charismatic ensemble cast including Tom Hopper, Ryan Kwanten, Ed Skrein, and Charlie Murphy.",
+      "aiStatus": "human",
+      "aiReason": "Verified 2014 live-action theatrical historical action film directed by Claudio Fäh and starring Tom Hopper, Ryan Kwanten, and Ed Skrein.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 2935804,
+      "likeCount": 9398,
+      "addedAt": "2026-12-30",
+      "lastChecked": "2026-12-30",
+      "sources": [
+        "youtube.com",
+        "imdb.com"
+      ]
+    },
+    {
+      "videoId": "DorgjWUzJQo",
+      "title": "Ondal (온달)",
+      "releaseYear": 2026,
+      "durationMin": 90,
+      "lengthSeconds": 5382,
+      "collection": "asian",
+      "genres": [
+        "Historical",
+        "Drama",
+        "Romance"
+      ],
+      "language": "Korean",
+      "subtitles": "English subs",
+      "director": "Ki Seok Choi",
+      "channel": "AI단편극장",
+      "channelId": "UCXF8-h55_5y1IX0qfepvlYw",
+      "uploadDate": "2026-12-25",
+      "embeddable": false,
+      "synopsis": "Adapted from the Samguk Sagi legend of General Ondal and Princess Pyeonggang, an exiled princess and a ridiculed outcast rise together to serve the Goguryeo court. After betrayal claims Ondal's life at Adanseong Fortress, his coffin refuses to budge until Pyeonggang confronts those who wronged them.",
+      "whyRecommended": "A sweeping 90-minute 4K AI historical epic with ornate Goguryeo-era styling, tragic romance, and built-in Korean and English subtitles.",
+      "aiStatus": "ai_generated",
+      "aiReason": "Explicitly described as 'AI 도구로 만든 영화입니다' (a film made with AI tools) and titled 'AI영화' on AI단편극장.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 531007,
+      "likeCount": 2276,
+      "addedAt": "2026-12-30",
+      "lastChecked": "2026-12-30",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "A9U963IJYgA",
+      "title": "Jacheongbi (자청비)",
+      "releaseYear": 2026,
+      "durationMin": 85,
+      "lengthSeconds": 5086,
+      "collection": "asian",
+      "genres": [
+        "Fantasy",
+        "Romance",
+        "Drama"
+      ],
+      "language": "Korean",
+      "subtitles": "Unverified",
+      "director": "",
+      "channel": "AI단편극장",
+      "channelId": "UCXF8-h55_5y1IX0qfepvlYw",
+      "uploadDate": "2026-12-23",
+      "embeddable": false,
+      "synopsis": "Retelling the Jeju myth of Jacheongbi, an earthly woman disguises herself as a man to study beside Mundo-ryeong and journeys to the otherworldly Seocheon Flower Garden to save him. To stay by his side, she must endure a perilous heavenly trial across twelve blades set over burning coals.",
+      "whyRecommended": "A lush 4K AI-crafted Korean mythological fantasy romance featuring striking traditional styling and a devoted, visually captivating couple.",
+      "aiStatus": "ai_generated",
+      "aiReason": "Explicitly labeled 'AI영화' (AI Movie) on the AI-cinema channel AI단편극장.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 504900,
+      "likeCount": 2839,
+      "addedAt": "2026-12-30",
+      "lastChecked": "2026-12-30",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "Gsfos_T8aoM",
+      "title": "Her Dad Locked Her Out in the Snow",
+      "releaseYear": null,
+      "durationMin": 63,
+      "lengthSeconds": 3762,
+      "collection": "english_classic",
+      "genres": [
+        "Drama"
+      ],
+      "language": "English",
+      "subtitles": "Unverified",
+      "director": "",
+      "channel": "Spectacular Drama",
+      "channelId": "UCYAnf9aFrPb3IgPRuGZEvPA",
+      "uploadDate": "2026-12-23",
+      "embeddable": true,
+      "synopsis": "Locked out in the freezing snow by her cruel father and stepmother, a three-year-old girl calls her estranged uncle Simon for help. Overjoyed to find their missing sister's child after four years of searching, Simon and his seven brothers vow to rescue and protect her.",
+      "whyRecommended": "An emotional, melodramatic family rescue drama centered on devoted, heroic uncles rallying around a vulnerable child.",
+      "aiStatus": "unknown",
+      "aiReason": "The metadata provides no synthetic disclosure, AI tool credits, or verifiable live-action cast details to confirm whether it is human-filmed or AI-generated.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 3352031,
+      "likeCount": 17657,
+      "addedAt": "2026-12-30",
+      "lastChecked": "2026-12-30",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
       "videoId": "LL3dU90yEA8",
       "title": "Doomsday",
       "releaseYear": null,
@@ -70,42 +385,71 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "A live-action English sci-fi thriller about a rogue sentient computer program uploaded to a free movie channel with no AI-generation signals or synthetic disclosure.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 8475,
-      "likeCount": 44,
+      "viewCount": 29856,
+      "likeCount": 108,
       "addedAt": "2026-12-24",
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
     },
     {
-      "videoId": "jfVEG1GftKs",
-      "title": "家中藏著通往異界的入口，帶回稀世寶物翻身發跡",
+      "videoId": "PSorFCwSiSE",
+      "title": "반찬가게 회장님 (The Side-Dish Shop Chairwoman)",
       "releaseYear": 2026,
-      "durationMin": 285,
-      "lengthSeconds": 17110,
+      "durationMin": 134,
+      "lengthSeconds": 8038,
       "collection": "asian",
       "genres": [
-        "Animation",
-        "Fantasy",
-        "Action"
+        "Drama"
       ],
-      "language": "Mandarin",
+      "language": "Korean",
       "subtitles": "Unverified",
       "director": "",
-      "channel": "09爽劇俱樂部",
-      "channelId": "UCnMOQyEij0VpIApyjuJ0EaA",
+      "channel": "AI드라마세상",
+      "channelId": "UCjw_DlP96H5x9lyj2KrmsLQ",
       "uploadDate": "2026-12-22",
       "embeddable": true,
-      "synopsis": "After discovering a hidden portal to another realm inside his home, an ordinary man casually brings back curiosities that turn out to be priceless treasures. Leveraging his otherworldly finds, he swiftly rises from obscurity to fortune.",
-      "whyRecommended": "A full-length AI motion-comic fantasy compilation offering brisk portal-world treasure hunting and rags-to-riches escalation.",
+      "synopsis": "After her fiancé humiliates her and calls off their wedding because her mother sells side dishes at a market stall, a bride leaves the venue in a delivery truck. Neither the groom nor his family realizes her humble mother actually founded their company thirty years earlier.",
+      "whyRecommended": "A complete, seamless nine-episode AI-generated Korean chaebol-reversal melodrama with glossy K-drama character styling and gratifying emotional payoffs.",
       "aiStatus": "ai_generated",
-      "aiReason": "Explicitly tagged with '#AI', '#AI漫剧', '#MotionComic', and '#AIAnime' in the description on an AI drama compilation channel.",
+      "aiReason": "Explicitly labeled 'AI드라마' in the title and published by the dedicated AI-drama channel 'AI드라마세상'.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 5939,
-      "likeCount": 24,
+      "viewCount": 364867,
+      "likeCount": 2254,
+      "addedAt": "2026-12-30",
+      "lastChecked": "2026-12-30",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "l5NkBYRyv3E",
+      "title": "The Fifth Element: The Lost Worlds",
+      "releaseYear": 2026,
+      "durationMin": 64,
+      "lengthSeconds": 3841,
+      "collection": "english_classic",
+      "genres": [
+        "Sci-Fi",
+        "Action"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "",
+      "channel": "GOLDEN HORIZON",
+      "channelId": "UCQc0k8vWCqZtvrQGQhg4PEA",
+      "uploadDate": "2026-12-22",
+      "embeddable": true,
+      "synopsis": "When a spacecraft carrying 242 people mysteriously disappears, Leeloo and Kai embark on an interstellar rescue mission across uncharted alien worlds. Their quest takes them through futuristic civilizations, ancient cosmic structures, and perilous encounters across deep space.",
+      "whyRecommended": "An ambitious feature-length AI-generated sci-fi fan film that expands the universe of The Fifth Element with 4K cosmic worldbuilding and adventure.",
+      "aiStatus": "ai_generated",
+      "aiReason": "The video's metadata triggers the keywordAiSignal 'aimovie' and is an independently uploaded 2026 AI-generated sci-fi fan film from the GOLDEN HORIZON channel.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 113133,
+      "likeCount": 1317,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -134,166 +478,41 @@ window.MOVIES_DATA = {
       "aiStatus": "ai_generated",
       "aiReason": "Published by Drama Queen AI and explicitly titled as a full AI film.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 71812,
-      "likeCount": 432,
+      "viewCount": 112744,
+      "likeCount": 712,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
     },
     {
-      "videoId": "l5NkBYRyv3E",
-      "title": "The Fifth Element: The Lost Worlds",
+      "videoId": "_p4bYD2qpqw",
+      "title": "The Christmas She Found Love Again",
       "releaseYear": 2026,
-      "durationMin": 64,
-      "lengthSeconds": 3841,
+      "durationMin": 93,
+      "lengthSeconds": 5564,
       "collection": "english_classic",
       "genres": [
-        "Sci-Fi",
-        "Action"
+        "Romance",
+        "Drama"
       ],
       "language": "English",
       "subtitles": "Native English",
       "director": "",
-      "channel": "GOLDEN HORIZON",
-      "channelId": "UCQc0k8vWCqZtvrQGQhg4PEA",
+      "channel": "GRACESTUDIOS",
+      "channelId": "UC2zhRnmpvbRgbv_bggNNlMA",
       "uploadDate": "2026-12-22",
       "embeddable": true,
-      "synopsis": "When a spacecraft carrying 242 people mysteriously disappears, Leeloo and Kai embark on an interstellar rescue mission across uncharted alien worlds. Their quest takes them through futuristic civilizations, ancient cosmic structures, and perilous encounters across deep space.",
-      "whyRecommended": "An ambitious feature-length AI-generated sci-fi fan film that expands the universe of The Fifth Element with 4K cosmic worldbuilding and adventure.",
-      "aiStatus": "ai_generated",
-      "aiReason": "The video's metadata triggers the keywordAiSignal 'aimovie' and is an independently uploaded 2026 AI-generated sci-fi fan film from the GOLDEN HORIZON channel.",
+      "synopsis": "During a festive holiday season, a woman opens her heart to family, forgiveness, and an unexpected second chance at love. As Christmas draws everyone together, she embraces the warmth of new beginnings.",
+      "whyRecommended": "A cozy, heartwarming holiday romance filled with festive visual polish and uplifting second-chance drama.",
+      "aiStatus": "unknown",
+      "aiReason": "The description lacks AI disclosures or tool tags, as well as verifiable cast and crew credits, leaving live-action versus AI origin unconfirmed.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 29671,
-      "likeCount": 447,
-      "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
-      "sources": [
-        "youtube.com"
-      ]
-    },
-    {
-      "videoId": "PCzot5vXAYE",
-      "title": "七零歲月放下癡戀",
-      "releaseYear": 2026,
-      "durationMin": 325,
-      "lengthSeconds": 19488,
-      "collection": "asian",
-      "genres": [
-        "Romance",
-        "Drama"
-      ],
-      "language": "Mandarin",
-      "subtitles": "Chinese subs",
-      "director": "",
-      "channel": "雪雪看劇",
-      "channelId": "UCxn_snryM3K76mzDwcJdUJA",
-      "uploadDate": "2026-12-21",
-      "embeddable": true,
-      "synopsis": "Set in 1970s China, this long-form period short-drama compilation follows characters who let go of misguided obsessions, focus on personal growth, and eventually find lasting happiness with a childhood acquaintance.",
-      "whyRecommended": "A warm, lighthearted 1970s-era Chinese AI comic-drama anthology focused on personal growth and sweet second-chance romance.",
-      "aiStatus": "ai_generated",
-      "aiReason": "Keyword signal and channel profile (雪雪看劇) match AI comic-drama (#ai漫剧) compilation content with no verified human film credits.",
-      "youtubeSyntheticDisclosure": false,
-      "viewCount": 110201,
-      "likeCount": 991,
-      "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
-      "sources": [
-        "youtube.com"
-      ]
-    },
-    {
-      "videoId": "WPSmZu67HI8",
-      "title": "七年真心餵了狗，演唱會取消求婚",
-      "releaseYear": null,
-      "durationMin": 121,
-      "lengthSeconds": 7232,
-      "collection": "asian",
-      "genres": [
-        "Drama",
-        "Romance"
-      ],
-      "language": "Mandarin",
-      "subtitles": "Unverified",
-      "director": "",
-      "channel": "喜喜劇場",
-      "channelId": "UCLr5iHmcsUIsa0o53_5iCbQ",
-      "uploadDate": "2026-12-21",
-      "embeddable": true,
-      "synopsis": "After devoting seven years to his girlfriend, a secretly wealthy man is publicly slapped by her over a newly hired male intern. He cancels his concert proposal on the spot and cuts off all private backing, leaving her desperate when his true identity comes to light.",
-      "whyRecommended": "A fast-paced AI-generated Mandarin revenge micro-drama packed with hidden-identity reveals and satisfying reversals.",
-      "aiStatus": "ai_generated",
-      "aiReason": "Explicitly labeled in the channel description and metadata as an AI live-action style short drama ('AI真人短劇' / 'AI真人劇情').",
-      "youtubeSyntheticDisclosure": false,
-      "viewCount": 84147,
-      "likeCount": 707,
-      "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
-      "sources": [
-        "youtube.com"
-      ]
-    },
-    {
-      "videoId": "hgmEbbbNhdE",
-      "title": "《一月单身一生错过》",
-      "releaseYear": 2026,
-      "durationMin": 93,
-      "lengthSeconds": 5598,
-      "collection": "asian",
-      "genres": [
-        "Romance",
-        "Drama"
-      ],
-      "language": "Mandarin",
-      "subtitles": "Chinese subs",
-      "director": "",
-      "channel": "盛世短剧",
-      "channelId": "UC_GcrznCXn6b-i1Y7DOn54A",
-      "uploadDate": "2026-12-21",
-      "embeddable": true,
-      "synopsis": "Taking her twenty-year childhood sweetheart for granted, a bride removes her engagement ring to travel with a male colleague before their wedding. When she later tries in tears to win him back, she discovers he has moved on to a new chapter with someone who truly values him.",
-      "whyRecommended": "A brisk modern-romance AI short-drama compilation centered on regret, self-respect, and a satisfying emotional turnaround.",
-      "aiStatus": "ai_generated",
-      "aiReason": "Explicitly labeled as an AI short drama (#AI短剧, #AI真人剧, #AI漫剧) in both the title and description with no verified cast specific to the story.",
-      "youtubeSyntheticDisclosure": false,
-      "viewCount": 103874,
-      "likeCount": 573,
-      "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
-      "sources": [
-        "youtube.com"
-      ]
-    },
-    {
-      "videoId": "Z5J1wvNBiC4",
-      "title": "遇强则强系统修仙漫剧全集",
-      "releaseYear": 2026,
-      "durationMin": 490,
-      "lengthSeconds": 29418,
-      "collection": "asian",
-      "genres": [
-        "Animation",
-        "Fantasy",
-        "Action"
-      ],
-      "language": "Mandarin",
-      "subtitles": "Chinese subs",
-      "director": "",
-      "channel": "星星漫剧",
-      "channelId": "UCCEcf3mWZJFp_ktZw4hOt1w",
-      "uploadDate": "2026-12-21",
-      "embeddable": true,
-      "synopsis": "Publicly humiliated as a powerless nobody, a young man awakens a cultivation system that automatically makes him stronger than whatever opponent he faces. This marathon AI animated compilation follows his unstoppable rise through the xianxia martial world.",
-      "whyRecommended": "An expansive, over-eight-hour AI xianxia comic-drama compilation packed with classic power-progression fantasy tropes.",
-      "aiStatus": "ai_generated",
-      "aiReason": "Channel branding (星星漫剧) and description hashtags (#ai短剧, #ai漫剧, #3danimation, #动态漫画) explicitly identify this as an AI-generated animated comic-drama compilation.",
-      "youtubeSyntheticDisclosure": false,
-      "viewCount": 59422,
-      "likeCount": 721,
-      "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "viewCount": 2314990,
+      "likeCount": 20716,
+      "addedAt": "2026-12-30",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -322,10 +541,104 @@ window.MOVIES_DATA = {
       "aiStatus": "ai_generated",
       "aiReason": "Explicitly tagged as an AI live-action style drama (#aidrama, #AI真人, #AI) in the video description.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 55930,
-      "likeCount": 635,
+      "viewCount": 521826,
+      "likeCount": 7623,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "WPSmZu67HI8",
+      "title": "七年真心餵了狗，演唱會取消求婚",
+      "releaseYear": null,
+      "durationMin": 121,
+      "lengthSeconds": 7232,
+      "collection": "asian",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "language": "Mandarin",
+      "subtitles": "Unverified",
+      "director": "",
+      "channel": "喜喜劇場",
+      "channelId": "UCLr5iHmcsUIsa0o53_5iCbQ",
+      "uploadDate": "2026-12-21",
+      "embeddable": true,
+      "synopsis": "After devoting seven years to his girlfriend, a secretly wealthy man is publicly slapped by her over a newly hired male intern. He cancels his concert proposal on the spot and cuts off all private backing, leaving her desperate when his true identity comes to light.",
+      "whyRecommended": "A fast-paced AI-generated Mandarin revenge micro-drama packed with hidden-identity reveals and satisfying reversals.",
+      "aiStatus": "ai_generated",
+      "aiReason": "Explicitly labeled in the channel description and metadata as an AI live-action style short drama ('AI真人短劇' / 'AI真人劇情').",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 158647,
+      "likeCount": 1277,
+      "addedAt": "2026-12-22",
+      "lastChecked": "2026-12-30",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "hgmEbbbNhdE",
+      "title": "《一月单身一生错过》",
+      "releaseYear": 2026,
+      "durationMin": 93,
+      "lengthSeconds": 5598,
+      "collection": "asian",
+      "genres": [
+        "Romance",
+        "Drama"
+      ],
+      "language": "Mandarin",
+      "subtitles": "Chinese subs",
+      "director": "",
+      "channel": "盛世短剧",
+      "channelId": "UC_GcrznCXn6b-i1Y7DOn54A",
+      "uploadDate": "2026-12-21",
+      "embeddable": true,
+      "synopsis": "Taking her twenty-year childhood sweetheart for granted, a bride removes her engagement ring to travel with a male colleague before their wedding. When she later tries in tears to win him back, she discovers he has moved on to a new chapter with someone who truly values him.",
+      "whyRecommended": "A brisk modern-romance AI short-drama compilation centered on regret, self-respect, and a satisfying emotional turnaround.",
+      "aiStatus": "ai_generated",
+      "aiReason": "Explicitly labeled as an AI short drama (#AI短剧, #AI真人剧, #AI漫剧) in both the title and description with no verified cast specific to the story.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 147501,
+      "likeCount": 870,
+      "addedAt": "2026-12-22",
+      "lastChecked": "2026-12-30",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "Z5J1wvNBiC4",
+      "title": "遇强则强系统修仙漫剧全集",
+      "releaseYear": 2026,
+      "durationMin": 490,
+      "lengthSeconds": 29418,
+      "collection": "asian",
+      "genres": [
+        "Animation",
+        "Fantasy",
+        "Action"
+      ],
+      "language": "Mandarin",
+      "subtitles": "Chinese subs",
+      "director": "",
+      "channel": "星星漫剧",
+      "channelId": "UCCEcf3mWZJFp_ktZw4hOt1w",
+      "uploadDate": "2026-12-21",
+      "embeddable": true,
+      "synopsis": "Publicly humiliated as a powerless nobody, a young man awakens a cultivation system that automatically makes him stronger than whatever opponent he faces. This marathon AI animated compilation follows his unstoppable rise through the xianxia martial world.",
+      "whyRecommended": "An expansive, over-eight-hour AI xianxia comic-drama compilation packed with classic power-progression fantasy tropes.",
+      "aiStatus": "ai_generated",
+      "aiReason": "Channel branding (星星漫剧) and description hashtags (#ai短剧, #ai漫剧, #3danimation, #动态漫画) explicitly identify this as an AI-generated animated comic-drama compilation.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 78604,
+      "likeCount": 884,
+      "addedAt": "2026-12-22",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -353,10 +666,41 @@ window.MOVIES_DATA = {
       "aiStatus": "ai_generated",
       "aiReason": "Explicitly tagged as '#ai短剧' and '#最新ai短剧' in both the video title and description.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 52789,
-      "likeCount": 407,
+      "viewCount": 65567,
+      "likeCount": 487,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "6sMQz8xn6_o",
+      "title": "War of the Worlds",
+      "releaseYear": 2026,
+      "durationMin": 96,
+      "lengthSeconds": 5750,
+      "collection": "english_classic",
+      "genres": [
+        "Sci-Fi",
+        "Action"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "",
+      "channel": "Epic AI Films Sci-Fi",
+      "channelId": "",
+      "uploadDate": "2026-12-21",
+      "embeddable": true,
+      "synopsis": "When an Independence Day earthquake splits open an Alaskan valley, an ancient buried signal awakens after 65 million years. As an alien mothership rises, humanity faces an all-out invasion stretching from Alaska to Washington and New York.",
+      "whyRecommended": "High-gloss 4K AI-generated sci-fi spectacle delivering widescreen alien-invasion action and apocalyptic disaster visuals.",
+      "aiStatus": "ai_generated",
+      "aiReason": "Published by 'Epic AI Films Sci-Fi' as an original 2026 AI-generated sci-fi feature film.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 1721405,
+      "likeCount": 23095,
+      "addedAt": "2026-12-30",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -385,10 +729,41 @@ window.MOVIES_DATA = {
       "aiStatus": "ai_generated",
       "aiReason": "Uploaded as an original 4K sci-fi feature by the AI-focused YouTube channel 'AI Trailer Cinema' with no human cast or studio credits.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 170892,
-      "likeCount": 1335,
+      "viewCount": 377297,
+      "likeCount": 2433,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "r49P6X9LKtI",
+      "title": "A Dog of Flanders (플란다스의 개)",
+      "releaseYear": 2026,
+      "durationMin": 89,
+      "lengthSeconds": 5359,
+      "collection": "english_classic",
+      "genres": [
+        "Drama",
+        "Animation"
+      ],
+      "language": "English",
+      "subtitles": "Korean & English subs",
+      "director": "",
+      "channel": "갓까치 Gat Kkachi",
+      "channelId": "UCPeEB71ZP0uVxubw6J2rfPA",
+      "uploadDate": "2026-12-21",
+      "embeddable": false,
+      "synopsis": "Based on Ouida's classic novel, this 4K AI-generated feature film follows young aspiring painter Nello and his loyal dog Patrasche from their humble milk-cart days in Flanders to Christmas Eve at Antwerp Cathedral.",
+      "whyRecommended": "A painterly, emotionally resonant 4K AI-generated adaptation of the beloved classic with glowing European period styling and dual subtitles.",
+      "aiStatus": "ai_generated",
+      "aiReason": "Both the title ('4K AI 장편영화') and description explicitly state it is an AI-generated feature film created by channel Gat Kkachi.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 224122,
+      "likeCount": 1486,
+      "addedAt": "2026-12-30",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -417,44 +792,13 @@ window.MOVIES_DATA = {
       "aiStatus": "ai_generated",
       "aiReason": "Explicitly credited in the description as a 'PixVerse Original by Epic AI Films, made with PixVerse V7'.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 33924,
-      "likeCount": 723,
+      "viewCount": 79554,
+      "likeCount": 1443,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "pixverse.ai"
-      ]
-    },
-    {
-      "videoId": "mmAi-lsK7Xo",
-      "title": "The 800-Billion-Won Company Collapsed After I Quit (사표 던진 뒤 8,000억 회사가 무너졌다)",
-      "releaseYear": 2026,
-      "durationMin": 77,
-      "lengthSeconds": 4625,
-      "collection": "asian",
-      "genres": [
-        "Drama",
-        "Thriller"
-      ],
-      "language": "Korean",
-      "subtitles": "English subs",
-      "director": "",
-      "channel": "Dreamina_사이다 역전극장",
-      "channelId": "UC-9r7OG5jxWuNW0Uw7HzzrQ",
-      "uploadDate": "2026-12-20",
-      "embeddable": true,
-      "synopsis": "After an ace corporate team leader who built up a 400-billion-won company receives a humiliatingly tiny bonus while his boss steals the credit, he resigns and triggers a cascading financial collapse. Teaming up with a sharp corporate-litigation lawyer friend, he exposes forged signatures, slush funds, and debt fraud to bring down the corrupt conglomerate.",
-      "whyRecommended": "A slick, English-subbed complete AI-generated Korean corporate revenge thriller featuring sharp-dressed leads and deeply satisfying boardroom payback.",
-      "aiStatus": "ai_generated",
-      "aiReason": "Explicitly tagged 'AI드라마' (AI drama) in the title and published by the Dreamina-branded AI drama channel 'Dreamina_사이다 역전극장'.",
-      "youtubeSyntheticDisclosure": false,
-      "viewCount": 372740,
-      "likeCount": 940,
-      "addedAt": "2026-12-23",
-      "lastChecked": "2026-12-23",
-      "sources": [
-        "youtube.com"
       ]
     },
     {
@@ -481,73 +825,41 @@ window.MOVIES_DATA = {
       "aiStatus": "ai_generated",
       "aiReason": "Explicitly tagged #aidrama, #ai短剧, #AI短劇, and #aivideo in both the title and description.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 158969,
-      "likeCount": 1366,
+      "viewCount": 661554,
+      "likeCount": 5535,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
     },
     {
-      "videoId": "cIsQi428ESE",
-      "title": "甜品鋪追妻：萌寶認回豪門奶奶",
-      "releaseYear": null,
-      "durationMin": 94,
-      "lengthSeconds": 5625,
-      "collection": "asian",
-      "genres": [
-        "Romance",
-        "Comedy",
-        "Drama"
-      ],
-      "language": "Mandarin",
-      "subtitles": "Unverified",
-      "director": "",
-      "channel": "土豆剧场",
-      "channelId": "UChuqjKxSAvp-NDzMNgS2BUw",
-      "uploadDate": "2026-12-20",
-      "embeddable": true,
-      "synopsis": "A single mother raises her daughter for four years by running a small cake shop, until the little girl accidentally reconnects with her wealthy grandmother during a cake delivery. When the child's CEO father shows up hoping to win them back, he ends up working odd jobs at the bakery to earn their trust.",
-      "whyRecommended": "A lighthearted AI-generated Mandarin romance short-drama compilation combining cute-kid comedy with billionaire-pursuit tropes.",
-      "aiStatus": "ai_generated",
-      "aiReason": "Explicitly tagged as '#aidrama' and '#AI' in the channel's description for this serialized short drama.",
-      "youtubeSyntheticDisclosure": false,
-      "viewCount": 71708,
-      "likeCount": 327,
-      "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
-      "sources": [
-        "youtube.com"
-      ]
-    },
-    {
-      "videoId": "HmkKE4H6KGw",
-      "title": "回家那天，全家听心声避险",
-      "releaseYear": null,
-      "durationMin": 137,
-      "lengthSeconds": 8196,
+      "videoId": "mmAi-lsK7Xo",
+      "title": "The 800-Billion-Won Company Collapsed After I Quit (사표 던진 뒤 8,000억 회사가 무너졌다)",
+      "releaseYear": 2026,
+      "durationMin": 77,
+      "lengthSeconds": 4625,
       "collection": "asian",
       "genres": [
         "Drama",
-        "Fantasy"
+        "Thriller"
       ],
-      "language": "Mandarin",
-      "subtitles": "Unverified",
+      "language": "Korean",
+      "subtitles": "English subs",
       "director": "",
-      "channel": "古风好剧",
-      "channelId": "UCG3Pk-VokdJ5oaJhvzB4oZA",
+      "channel": "Dreamina_사이다 역전극장",
+      "channelId": "UC-9r7OG5jxWuNW0Uw7HzzrQ",
       "uploadDate": "2026-12-20",
       "embeddable": true,
-      "synopsis": "Upon returning home, a protagonist discovers that her entire family can suddenly hear her inner thoughts, enabling them to foresee hidden traps, avert impending disasters, and outsmart scheming rivals.",
-      "whyRecommended": "An entertaining feature-length Chinese AI drama compilation built on a lively mind-reading family comedy-drama hook.",
+      "synopsis": "After an ace corporate team leader who built up a 400-billion-won company receives a humiliatingly tiny bonus while his boss steals the credit, he resigns and triggers a cascading financial collapse. Teaming up with a sharp corporate-litigation lawyer friend, he exposes forged signatures, slush funds, and debt fraud to bring down the corrupt conglomerate.",
+      "whyRecommended": "A slick, English-subbed complete AI-generated Korean corporate revenge thriller featuring sharp-dressed leads and deeply satisfying boardroom payback.",
       "aiStatus": "ai_generated",
-      "aiReason": "Explicitly labeled as an AI short drama (#ai短剧, #最新ai短剧) in both the video title and channel description.",
+      "aiReason": "Explicitly tagged 'AI드라마' (AI drama) in the title and published by the Dreamina-branded AI drama channel 'Dreamina_사이다 역전극장'.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 42440,
-      "likeCount": 373,
-      "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "viewCount": 747803,
+      "likeCount": 2115,
+      "addedAt": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -576,10 +888,73 @@ window.MOVIES_DATA = {
       "aiStatus": "ai_generated",
       "aiReason": "Explicitly tagged as an AI-generated drama (#aidrama, #ai短剧, #aivideo) in both the title and channel description.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 34348,
-      "likeCount": 299,
+      "viewCount": 79591,
+      "likeCount": 618,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "HmkKE4H6KGw",
+      "title": "回家那天，全家听心声避险",
+      "releaseYear": null,
+      "durationMin": 137,
+      "lengthSeconds": 8196,
+      "collection": "asian",
+      "genres": [
+        "Drama",
+        "Fantasy"
+      ],
+      "language": "Mandarin",
+      "subtitles": "Unverified",
+      "director": "",
+      "channel": "古风好剧",
+      "channelId": "UCG3Pk-VokdJ5oaJhvzB4oZA",
+      "uploadDate": "2026-12-20",
+      "embeddable": true,
+      "synopsis": "Upon returning home, a protagonist discovers that her entire family can suddenly hear her inner thoughts, enabling them to foresee hidden traps, avert impending disasters, and outsmart scheming rivals.",
+      "whyRecommended": "An entertaining feature-length Chinese AI drama compilation built on a lively mind-reading family comedy-drama hook.",
+      "aiStatus": "ai_generated",
+      "aiReason": "Explicitly labeled as an AI short drama (#ai短剧, #最新ai短剧) in both the video title and channel description.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 72891,
+      "likeCount": 562,
+      "addedAt": "2026-12-22",
+      "lastChecked": "2026-12-30",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "cIsQi428ESE",
+      "title": "甜品鋪追妻：萌寶認回豪門奶奶",
+      "releaseYear": null,
+      "durationMin": 94,
+      "lengthSeconds": 5625,
+      "collection": "asian",
+      "genres": [
+        "Romance",
+        "Comedy",
+        "Drama"
+      ],
+      "language": "Mandarin",
+      "subtitles": "Unverified",
+      "director": "",
+      "channel": "土豆剧场",
+      "channelId": "UChuqjKxSAvp-NDzMNgS2BUw",
+      "uploadDate": "2026-12-20",
+      "embeddable": true,
+      "synopsis": "A single mother raises her daughter for four years by running a small cake shop, until the little girl accidentally reconnects with her wealthy grandmother during a cake delivery. When the child's CEO father shows up hoping to win them back, he ends up working odd jobs at the bakery to earn their trust.",
+      "whyRecommended": "A lighthearted AI-generated Mandarin romance short-drama compilation combining cute-kid comedy with billionaire-pursuit tropes.",
+      "aiStatus": "ai_generated",
+      "aiReason": "Explicitly tagged as '#aidrama' and '#AI' in the channel's description for this serialized short drama.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 79430,
+      "likeCount": 340,
+      "addedAt": "2026-12-22",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -607,10 +982,10 @@ window.MOVIES_DATA = {
       "aiStatus": "ai_generated",
       "aiReason": "Explicitly tagged #AI仿真人 and disclosed by CatDrama in the description as AI-generated fictional drama created with photorealistic AI video technology.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 44664,
-      "likeCount": 199,
+      "viewCount": 69440,
+      "likeCount": 257,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -639,41 +1014,10 @@ window.MOVIES_DATA = {
       "aiStatus": "ai_generated",
       "aiReason": "Both the title and description explicitly tag the 52-episode compilation as #ai短剧 and #最新ai短剧 (matching keywordAiSignal 'ai短剧'), confirming it is an AI-generated short drama.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 26671,
-      "likeCount": 144,
+      "viewCount": 33968,
+      "likeCount": 170,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
-      "sources": [
-        "youtube.com"
-      ]
-    },
-    {
-      "videoId": "yJwMpmrUTOM",
-      "title": "隱瞞豪門千金身份創業後回歸家族逆襲",
-      "releaseYear": 2026,
-      "durationMin": 116,
-      "lengthSeconds": 6985,
-      "collection": "asian",
-      "genres": [
-        "Drama",
-        "Romance"
-      ],
-      "language": "Mandarin",
-      "subtitles": "Unverified",
-      "director": "",
-      "channel": "万花筒剧场",
-      "channelId": "UCF-LuMmsMsKiXo2REMRITLA",
-      "uploadDate": "2026-12-20",
-      "embeddable": true,
-      "synopsis": "A wealthy heiress conceals her identity to help her partner build his business from scratch, only to be abandoned once he achieves success. Returning to take charge of her family conglomerate, she watches his company spiral downward without her support.",
-      "whyRecommended": "A complete 116-minute AI-generated Chinese romance drama centered on a brisk hidden-heiress comeback plot.",
-      "aiStatus": "ai_generated",
-      "aiReason": "Explicitly tagged as '#aidrama' and '#ai短剧' in the description and uploaded as a full AI short-drama compilation.",
-      "youtubeSyntheticDisclosure": false,
-      "viewCount": 9092,
-      "likeCount": 104,
-      "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -702,10 +1046,10 @@ window.MOVIES_DATA = {
       "aiStatus": "ai_generated",
       "aiReason": "Produced by Shanhay Studio, a YouTube studio dedicated to full-length 4K AI-generated fantasy and sci-fi films.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 310861,
-      "likeCount": 2210,
+      "viewCount": 461051,
+      "likeCount": 2847,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -732,10 +1076,10 @@ window.MOVIES_DATA = {
       "aiStatus": "ai_generated",
       "aiReason": "Identified by the video's AI keyword signal ('aimovie') and produced as an AI-generated fantasy feature on MaxCineon.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 111431,
-      "likeCount": 1139,
+      "viewCount": 201439,
+      "likeCount": 2112,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -763,10 +1107,10 @@ window.MOVIES_DATA = {
       "aiStatus": "ai_generated",
       "aiReason": "Explicitly titled 'AI Full Fantasy Movie (4K)' on the Teer channel.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 132307,
-      "likeCount": 363,
+      "viewCount": 174465,
+      "likeCount": 473,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -795,10 +1139,10 @@ window.MOVIES_DATA = {
       "aiStatus": "unknown",
       "aiReason": "Released by the YouTube channel Deen Stories TV / Rise of Faith Studios with no human cast or director credits and no explicit AI disclosure or keyword signals, leaving its production origin unverified.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 546727,
-      "likeCount": 3946,
+      "viewCount": 1283363,
+      "likeCount": 8416,
       "addedAt": "2026-12-23",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "riseoffaithstudios.com"
@@ -828,41 +1172,10 @@ window.MOVIES_DATA = {
       "aiStatus": "ai_generated",
       "aiReason": "Explicitly tagged with #aidrama, #AI, and #AI真人 in the description and uploaded by the AI drama channel 曼曼漫劇社.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 297601,
-      "likeCount": 8134,
+      "viewCount": 465669,
+      "likeCount": 11488,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
-      "sources": [
-        "youtube.com"
-      ]
-    },
-    {
-      "videoId": "yp7jLWS9AP0",
-      "title": "八零暖婚先生请多指教 第三季",
-      "releaseYear": null,
-      "durationMin": 176,
-      "lengthSeconds": 10565,
-      "collection": "asian",
-      "genres": [
-        "Romance",
-        "Drama"
-      ],
-      "language": "Mandarin",
-      "subtitles": "Unverified",
-      "director": "",
-      "channel": "古风好剧",
-      "channelId": "UCG3Pk-VokdJ5oaJhvzB4oZA",
-      "uploadDate": "2026-12-19",
-      "embeddable": true,
-      "synopsis": "Set against a 1980s backdrop, the third season of this AI-generated Chinese short-drama omnibus continues a warm marriage romance filled with rebirth twists, counterattacks, and domestic intrigue.",
-      "whyRecommended": "A marathon-length 1980s-set Chinese AI romance compilation tailored for fans of nostalgic marriage and comeback melodramas.",
-      "aiStatus": "ai_generated",
-      "aiReason": "Explicitly tagged as an AI short drama (#ai短剧, #最新ai短剧) in both the video title and description.",
-      "youtubeSyntheticDisclosure": false,
-      "viewCount": 41842,
-      "likeCount": 316,
-      "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -890,10 +1203,10 @@ window.MOVIES_DATA = {
       "aiStatus": "ai_generated",
       "aiReason": "Explicitly tagged as an AI live-action style drama (#aidrama, #AI真人) in both the video title and description.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 45677,
-      "likeCount": 208,
+      "viewCount": 46861,
+      "likeCount": 209,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -921,41 +1234,10 @@ window.MOVIES_DATA = {
       "aiStatus": "ai_generated",
       "aiReason": "The title and channel description explicitly tag the 141-minute short-drama compilation with #ai, #aidrama, and #AI真人, indicating AI-generated live-action-style drama production.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 33197,
-      "likeCount": 147,
+      "viewCount": 35130,
+      "likeCount": 156,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
-      "sources": [
-        "youtube.com"
-      ]
-    },
-    {
-      "videoId": "jeGt96Zmx5I",
-      "title": "結婚周年夜提出離婚：認回宗家逆襲",
-      "releaseYear": 2026,
-      "durationMin": 147,
-      "lengthSeconds": 8806,
-      "collection": "asian",
-      "genres": [
-        "Drama",
-        "Romance"
-      ],
-      "language": "Mandarin",
-      "subtitles": "Unverified",
-      "director": "",
-      "channel": "万花筒剧场",
-      "channelId": "UCF-LuMmsMsKiXo2REMRITLA",
-      "uploadDate": "2026-12-19",
-      "embeddable": true,
-      "synopsis": "On her wedding anniversary, a woman takes off her ring and demands a divorce after her husband defends a scheming rival. Returning to her prominent family clan, she climbs back from the ground up while her ex-husband is left to regret his betrayal.",
-      "whyRecommended": "A feature-length AI-generated Chinese urban melodrama delivering a complete divorce-and-comeback revenge arc.",
-      "aiStatus": "ai_generated",
-      "aiReason": "Explicitly tagged as '#aidrama' and '#ai短剧' in the description and presented as a complete AI short-drama compilation.",
-      "youtubeSyntheticDisclosure": false,
-      "viewCount": 17170,
-      "likeCount": 97,
-      "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -983,10 +1265,10 @@ window.MOVIES_DATA = {
       "aiStatus": "ai_generated",
       "aiReason": "Published by ReelFate, an AI-generated digital storytelling channel producing synthetic feature-length melodramas without live-action studio credits.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 1288002,
-      "likeCount": 7221,
+      "viewCount": 2022766,
+      "likeCount": 10602,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -1015,10 +1297,10 @@ window.MOVIES_DATA = {
       "aiStatus": "ai_generated",
       "aiReason": "The solo creator at Artilleon Films explicitly states they independently produced DIANA using AI tools to generate its visuals, character voices, and sound design.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 757942,
-      "likeCount": 6610,
+      "viewCount": 1178557,
+      "likeCount": 10144,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -1046,10 +1328,41 @@ window.MOVIES_DATA = {
       "aiStatus": "ai_generated",
       "aiReason": "MA'S Production explicitly discloses that the film's visuals and voices were generated with AI tools and finished with human editing and scoring.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 45128,
-      "likeCount": 311,
+      "viewCount": 59729,
+      "likeCount": 392,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "uZvvGLu5BYM",
+      "title": "Thugs Cornered Her — Three Seconds, and Not One Was Left",
+      "releaseYear": null,
+      "durationMin": 82,
+      "lengthSeconds": 4914,
+      "collection": "asian",
+      "genres": [
+        "Action",
+        "Martial Arts"
+      ],
+      "language": "Mandarin",
+      "subtitles": "English subs",
+      "director": "",
+      "channel": "Kingly Kung Fu",
+      "channelId": "UC2oGwHoYeoRoTs-HHsXYyrQ",
+      "uploadDate": "2026-12-19",
+      "embeddable": true,
+      "synopsis": "An officially licensed Chinese martial arts action movie following a formidable female warrior who swiftly dismantles a gang of thugs in high-octane combat.",
+      "whyRecommended": "An officially licensed Chinese kung fu action feature with English subtitles for martial arts fans.",
+      "aiStatus": "human",
+      "aiReason": "Distributed by Kingly Kung Fu as an officially licensed live-action Chinese martial arts film sourced from iQIYI, with no AI-generation indicators.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 2482081,
+      "likeCount": 4991,
+      "addedAt": "2026-12-22",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -1078,41 +1391,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Standard live-action Mainland Chinese short-drama complete cut distributed by a multi-sub C-drama channel with no synthetic or AI-generation indicators.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 379989,
-      "likeCount": 4087,
+      "viewCount": 822909,
+      "likeCount": 7986,
       "addedAt": "2026-12-23",
-      "lastChecked": "2026-12-23",
-      "sources": [
-        "youtube.com"
-      ]
-    },
-    {
-      "videoId": "uZvvGLu5BYM",
-      "title": "Thugs Cornered Her — Three Seconds, and Not One Was Left",
-      "releaseYear": null,
-      "durationMin": 82,
-      "lengthSeconds": 4914,
-      "collection": "asian",
-      "genres": [
-        "Action",
-        "Martial Arts"
-      ],
-      "language": "Mandarin",
-      "subtitles": "English subs",
-      "director": "",
-      "channel": "Kingly Kung Fu",
-      "channelId": "UC2oGwHoYeoRoTs-HHsXYyrQ",
-      "uploadDate": "2026-12-19",
-      "embeddable": true,
-      "synopsis": "An officially licensed Chinese martial arts action movie following a formidable female warrior who swiftly dismantles a gang of thugs in high-octane combat.",
-      "whyRecommended": "An officially licensed Chinese kung fu action feature with English subtitles for martial arts fans.",
-      "aiStatus": "human",
-      "aiReason": "Distributed by Kingly Kung Fu as an officially licensed live-action Chinese martial arts film sourced from iQIYI, with no AI-generation indicators.",
-      "youtubeSyntheticDisclosure": false,
-      "viewCount": 884165,
-      "likeCount": 1957,
-      "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -1135,16 +1417,16 @@ window.MOVIES_DATA = {
       "channel": "설화시네마",
       "channelId": "",
       "uploadDate": "2026-12-18",
-      "embeddable": true,
+      "embeddable": false,
       "synopsis": "In 1592 Joseon, haunted tiger-hunter commander Kang Cheol-woo reluctantly leads twelve elite soldiers and guide Yoon So-hwa across a severed sacred boundary into a snowbound mountain realm where a monstrous black tiger lurks and time moves ten times faster outside.",
       "whyRecommended": "A striking 4K Joseon dark-fantasy action epic combining atmospheric snowy folklore imagery with supernatural monster-hunting suspense.",
       "aiStatus": "ai_generated",
       "aiReason": "YouTube-exclusive December 2026 4K Joseon dark fantasy full-movie compilation ('완결판') on Korean storytelling channel '설화시네마' with no human cast, director, or studio credits, matching the Korean AI cinema format.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 1455872,
-      "likeCount": 3945,
+      "viewCount": 2085829,
+      "likeCount": 5539,
       "addedAt": "2026-12-23",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -1172,10 +1454,10 @@ window.MOVIES_DATA = {
       "aiStatus": "ai_generated",
       "aiReason": "Verified as a 2026 feature-length AI horror film written and directed by Jiya Kapur using the Higgsfield AI video generation platform (\"higgsfield\" signal).",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 756346,
-      "likeCount": 3420,
+      "viewCount": 1167309,
+      "likeCount": 4796,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -1204,45 +1486,12 @@ window.MOVIES_DATA = {
       "aiStatus": "unknown",
       "aiReason": "Uploaded by commercial movie channel Hollywood Action as a 97-minute English-dubbed animated Monkey King feature with no AI indicators, though the metadata lacks studio, director, or release credits to definitively verify the exact underlying production.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 2161934,
-      "likeCount": 11169,
+      "viewCount": 3069886,
+      "likeCount": 15695,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
-      ]
-    },
-    {
-      "videoId": "D4QbSTEGTYk",
-      "title": "The Blackout",
-      "releaseYear": 2009,
-      "durationMin": 79,
-      "lengthSeconds": 4765,
-      "collection": "english_classic",
-      "genres": [
-        "Horror",
-        "Thriller",
-        "Sci-Fi"
-      ],
-      "language": "English",
-      "subtitles": "Native English",
-      "director": "Robert David Sanders",
-      "channel": "Cinemavault",
-      "channelId": "UCXDpNNKzYGk64m3_qvdRbjw",
-      "uploadDate": "2026-12-18",
-      "embeddable": true,
-      "synopsis": "When a mysterious citywide blackout traps the tenants of an apartment building in darkness, they are forced to band together as a vicious breed of subterranean creatures hatches in the basement. Cut off from the outside world, the survivors must fight through the high-rise to stay alive.",
-      "whyRecommended": "A scrappy, claustrophobic 2009 creature-feature throwback distributed by Cinemavault for fans of indie monster horror.",
-      "aiStatus": "human",
-      "aiReason": "Verified 2009 human-made independent horror feature directed by Robert David Sanders, uploaded here under an alternate Cinemavault title.",
-      "youtubeSyntheticDisclosure": false,
-      "viewCount": 227771,
-      "likeCount": 1109,
-      "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
-      "sources": [
-        "youtube.com",
-        "wikipedia.org"
       ]
     },
     {
@@ -1269,10 +1518,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Licensed live-action sci-fi feature distributed on the Boxoffice movie channel with no synthetic-media indicators.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 14332,
-      "likeCount": 69,
+      "viewCount": 18847,
+      "likeCount": 91,
       "addedAt": "2026-12-24",
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -1300,10 +1549,10 @@ window.MOVIES_DATA = {
       "aiStatus": "ai_generated",
       "aiReason": "Channel 乘風劇場 explicitly labels its videos as AI animated short dramas (#aidrama, #AI動漫, #AI短劇, #AI漫劇).",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 293955,
-      "likeCount": 2497,
+      "viewCount": 387559,
+      "likeCount": 3510,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -1332,10 +1581,10 @@ window.MOVIES_DATA = {
       "aiStatus": "ai_generated",
       "aiReason": "Explicitly tagged as an AI short drama (#ai短剧, #最新ai短剧) in both the title and description with no live-action human cast credits.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 91036,
-      "likeCount": 460,
+      "viewCount": 91649,
+      "likeCount": 462,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -1363,10 +1612,10 @@ window.MOVIES_DATA = {
       "aiStatus": "ai_generated",
       "aiReason": "Published by Myla's Movies, a YouTube channel specializing in AI-generated Nollywood-inspired dramatic storytelling films.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 1241736,
-      "likeCount": 4962,
+      "viewCount": 1928245,
+      "likeCount": 7658,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -1394,10 +1643,10 @@ window.MOVIES_DATA = {
       "aiStatus": "ai_generated",
       "aiReason": "Uploaded by TEDDYKWAPS, a channel known for Nollywood-inspired serialized digital movies produced using AI-generated visuals and synthetic voices.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 424849,
-      "likeCount": 2904,
+      "viewCount": 775207,
+      "likeCount": 4539,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -1426,12 +1675,12 @@ window.MOVIES_DATA = {
       "aiReason": "Uploaded by Epic AI Films with an AI-film keyword signal and explicitly described as a dark fantasy feature from an AI film studio.",
       "youtubeSyntheticDisclosure": false,
       "addedAt": "2026-12-16",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ],
-      "viewCount": 1892895,
-      "likeCount": 14714
+      "viewCount": 2998842,
+      "likeCount": 20949
     },
     {
       "videoId": "78i4ziPEjUM",
@@ -1456,41 +1705,10 @@ window.MOVIES_DATA = {
       "aiStatus": "ai_generated",
       "aiReason": "Published by the dedicated AI filmmaking channel StarCine AI as an original AI-generated feature.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 70035,
-      "likeCount": 316,
+      "viewCount": 149882,
+      "likeCount": 623,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
-      "sources": [
-        "youtube.com"
-      ]
-    },
-    {
-      "videoId": "eSFZ-qRZrB0",
-      "title": "Venom Warrior Queen",
-      "releaseYear": null,
-      "durationMin": 74,
-      "lengthSeconds": 4436,
-      "collection": "asian",
-      "genres": [
-        "Action",
-        "Sci-Fi"
-      ],
-      "language": "Mandarin",
-      "subtitles": "Unverified",
-      "director": "",
-      "channel": "华语影院",
-      "channelId": "UCdcpkMmrVbmPNO6wsDiE0YA",
-      "uploadDate": "2026-12-16",
-      "embeddable": true,
-      "synopsis": "When savage mechanical aliens launch a brutal invasion of Earth, a fierce warrior queen draws her blade to lead the defense against the extraterrestrial threat. Packed with high-stakes sci-fi combat, she battles relentlessly to save humanity.",
-      "whyRecommended": "A fast-paced sci-fi action feature spotlighting a striking warrior heroine clashing with sleek mechanical alien invaders.",
-      "aiStatus": "unknown",
-      "aiReason": "Uploaded by the Chinese movie aggregator channel 华语影院 with a sensational English title, no cast or director credits, and no AI disclosure or keyword signals, leaving its production origin unverified.",
-      "youtubeSyntheticDisclosure": false,
-      "viewCount": 874817,
-      "likeCount": 3282,
-      "addedAt": "2026-12-23",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -1518,10 +1736,41 @@ window.MOVIES_DATA = {
       "aiStatus": "unknown",
       "aiReason": "Uploaded by Huace Global Nova Studio without cast or director credits, an official title, or any AI-generation disclosure, leaving its production origin unverified.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 733990,
-      "likeCount": 2058,
+      "viewCount": 1455450,
+      "likeCount": 4293,
       "addedAt": "2026-12-23",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "eSFZ-qRZrB0",
+      "title": "Venom Warrior Queen",
+      "releaseYear": null,
+      "durationMin": 74,
+      "lengthSeconds": 4436,
+      "collection": "asian",
+      "genres": [
+        "Action",
+        "Sci-Fi"
+      ],
+      "language": "Mandarin",
+      "subtitles": "Unverified",
+      "director": "",
+      "channel": "华语影院",
+      "channelId": "UCdcpkMmrVbmPNO6wsDiE0YA",
+      "uploadDate": "2026-12-16",
+      "embeddable": true,
+      "synopsis": "When savage mechanical aliens launch a brutal invasion of Earth, a fierce warrior queen draws her blade to lead the defense against the extraterrestrial threat. Packed with high-stakes sci-fi combat, she battles relentlessly to save humanity.",
+      "whyRecommended": "A fast-paced sci-fi action feature spotlighting a striking warrior heroine clashing with sleek mechanical alien invaders.",
+      "aiStatus": "unknown",
+      "aiReason": "Uploaded by the Chinese movie aggregator channel 华语影院 with a sensational English title, no cast or director credits, and no AI disclosure or keyword signals, leaving its production origin unverified.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 1030091,
+      "likeCount": 3894,
+      "addedAt": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -1549,10 +1798,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Verified 2016 live-action thriller directed by Nick Lyon (produced by The Asylum) starring Kimberley Hews and Tonya Kay.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 352265,
-      "likeCount": 753,
+      "viewCount": 621598,
+      "likeCount": 1237,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "tvguide.com",
@@ -1583,10 +1832,10 @@ window.MOVIES_DATA = {
       "aiStatus": "ai_generated",
       "aiReason": "YouTube-native December 2026 4K biblical epic with no live-action studio, director, or cast credits, matching the 2026 AI-generated biblical cinema format.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 1362083,
-      "likeCount": 11885,
+      "viewCount": 2026183,
+      "likeCount": 17305,
       "addedAt": "2026-12-23",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -1614,10 +1863,10 @@ window.MOVIES_DATA = {
       "aiStatus": "ai_generated",
       "aiReason": "Flagged with the aifilm keyword signal and released by Little Still Studio as an original 2026 AI-generated holiday feature.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 549690,
-      "likeCount": 4925,
+      "viewCount": 1035984,
+      "likeCount": 9562,
       "addedAt": "2026-12-23",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -1646,42 +1895,10 @@ window.MOVIES_DATA = {
       "aiStatus": "ai_generated",
       "aiReason": "Original feature-length sci-fi saga produced by NEXORA CINEMA using generative AI tools for its visual scenes, characters, and environments.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 156528,
-      "likeCount": 2345,
+      "viewCount": 212240,
+      "likeCount": 3060,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
-      "sources": [
-        "youtube.com"
-      ]
-    },
-    {
-      "videoId": "SJjHAl1vTlY",
-      "title": "雨夜誤入別院，冷面世子假戲真做",
-      "releaseYear": 2026,
-      "durationMin": 147,
-      "lengthSeconds": 8827,
-      "collection": "asian",
-      "genres": [
-        "Historical",
-        "Romance",
-        "Drama"
-      ],
-      "language": "Mandarin",
-      "subtitles": "English subs",
-      "director": "",
-      "channel": "花開有戲",
-      "channelId": "UCiKI40jaB6LpuOqPTLZC9zQ",
-      "uploadDate": "2026-12-15",
-      "embeddable": true,
-      "synopsis": "After stumbling into a secluded courtyard on a rainy night, a young woman mistakes a cold, aloof noble heir for her husband. Playing along with the mistaken identity, the prince gradually falls deeply in love with her across this complete historical romance micro-drama compilation.",
-      "whyRecommended": "Delivers a complete, English-subtitled 147-minute binge watch of a popular Chinese costume sweet-romance micro-drama.",
-      "aiStatus": "human",
-      "aiReason": "Published by 花開有戲, a live-action Chinese female-oriented micro-drama channel, with no AI-generation disclosures or synthetic video signals.",
-      "youtubeSyntheticDisclosure": false,
-      "viewCount": 256418,
-      "likeCount": 1356,
-      "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -1710,10 +1927,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Verified as the live-action 2025 Asylum feature film Shark Terror directed by Mario N. Bonassin with a human cast, repackaged under the alternate title Edge of Ocean.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 610487,
-      "likeCount": 1541,
+      "viewCount": 743026,
+      "likeCount": 1820,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "rottentomatoes.com",
@@ -1742,41 +1959,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Human-produced feature documentary composed of expert interviews and investigative commentary on AI and transhumanism, with no synthetic-media indicators.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 510970,
-      "likeCount": 5167,
+      "viewCount": 595578,
+      "likeCount": 5981,
       "addedAt": "2026-12-24",
-      "lastChecked": "2026-12-24",
-      "sources": [
-        "youtube.com"
-      ]
-    },
-    {
-      "videoId": "1lBAPh5g-4k",
-      "title": "落水獲救，嫁給大我10歲的地質隊長",
-      "releaseYear": 2026,
-      "durationMin": 194,
-      "lengthSeconds": 11659,
-      "collection": "asian",
-      "genres": [
-        "Romance",
-        "Drama"
-      ],
-      "language": "Mandarin",
-      "subtitles": "English subs",
-      "director": "",
-      "channel": "笑笑看劇",
-      "channelId": "UC1q9vIugAGSS0zMJJXSsLkQ",
-      "uploadDate": "2026-12-14",
-      "embeddable": true,
-      "synopsis": "After being rescued from drowning, a young woman unexpectedly marries a steadfast geology team captain ten years her senior, sparking a warm period-style marriage-first romance.",
-      "whyRecommended": "An epic-length AI-generated Mandarin period romance compilation offering English captions and comforting domestic drama.",
-      "aiStatus": "ai_generated",
-      "aiReason": "Explicitly tagged as #AI剧 and matched with AI漫剧 metadata, indicating an AI-generated Chinese romance short-drama compilation.",
-      "youtubeSyntheticDisclosure": false,
-      "viewCount": 1159882,
-      "likeCount": 9336,
-      "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -1804,10 +1990,10 @@ window.MOVIES_DATA = {
       "aiStatus": "ai_generated",
       "aiReason": "Explicitly titled '【AI漫剧全集】' and tagged '#AI短剧' in the title.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 278168,
-      "likeCount": 649,
+      "viewCount": 382340,
+      "likeCount": 779,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -1836,10 +2022,10 @@ window.MOVIES_DATA = {
       "aiStatus": "ai_generated",
       "aiReason": "Published by Yinnovate Studio, a digital channel producing English-language biblical feature retellings with generative AI visuals and voiceovers, with no live-action cast or studio credits.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 974239,
-      "likeCount": 8771,
+      "viewCount": 1767054,
+      "likeCount": 13114,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -1867,12 +2053,12 @@ window.MOVIES_DATA = {
       "aiReason": "Published by Hollow Oak Tales, a YouTube channel dedicated to full-length melodramas created with generative AI tools and synthetic voiceovers.",
       "youtubeSyntheticDisclosure": false,
       "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ],
-      "viewCount": 163940,
-      "likeCount": 1253
+      "viewCount": 169536,
+      "likeCount": 1321
     },
     {
       "videoId": "GpXeSOwqqAc",
@@ -1899,12 +2085,12 @@ window.MOVIES_DATA = {
       "aiReason": "Verified as an AI-generated full-length revisionist Western feature utilizing generative AI visuals and voiceovers on YouTube.",
       "youtubeSyntheticDisclosure": false,
       "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ],
-      "viewCount": 38731,
-      "likeCount": 109
+      "viewCount": 38950,
+      "likeCount": 110
     },
     {
       "videoId": "4dFoSCjViNw",
@@ -1929,11 +2115,11 @@ window.MOVIES_DATA = {
       "aiReason": "Published by Obsidian Grace, a YouTube AI storytelling channel producing synthetic full-length moral melodramas.",
       "youtubeSyntheticDisclosure": false,
       "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ],
-      "viewCount": 10224,
+      "viewCount": 10373,
       "likeCount": 104
     },
     {
@@ -1960,13 +2146,13 @@ window.MOVIES_DATA = {
       "aiReason": "Produced as a YouArt AI Originals release (youart.ai) and compiled as a full-length AI-generated fantasy film on Fading Realities.",
       "youtubeSyntheticDisclosure": false,
       "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "youart.ai"
       ],
-      "viewCount": 4202198,
-      "likeCount": 25462
+      "viewCount": 4795534,
+      "likeCount": 29068
     },
     {
       "videoId": "3GCnH0zGTCQ",
@@ -1991,10 +2177,10 @@ window.MOVIES_DATA = {
       "aiStatus": "ai_generated",
       "aiReason": "Flagged by the 'aifilm' metadata signal on YouTube and released as an independent 2026 AI fantasy feature on Coast Bug.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 722895,
-      "likeCount": 6595,
+      "viewCount": 1004045,
+      "likeCount": 8682,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -2023,10 +2209,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Confirmed 2013 theatrical CGI animated feature directed by Reinhard Klooss and produced by Constantin Film, uploaded by licensed distributor MovieSphere Family.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 1371832,
-      "likeCount": 4456,
+      "viewCount": 1813074,
+      "likeCount": 5749,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "wikipedia.org",
@@ -2057,45 +2243,13 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Real 2018 live-action Serbian-English sci-fi feature (originally titled Ederlezi Rising) directed by Lazar Bodroža, with no AI-generation indicators.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 21739,
-      "likeCount": 143,
+      "viewCount": 22432,
+      "likeCount": 147,
       "addedAt": "2026-12-24",
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "imdb.com"
-      ]
-    },
-    {
-      "videoId": "qT6T-oVVVsM",
-      "title": "They Created the Perfect Girl... But She Wasn't Human!",
-      "releaseYear": null,
-      "durationMin": 115,
-      "lengthSeconds": 6928,
-      "collection": "ai_cinema",
-      "genres": [
-        "Sci-Fi",
-        "Drama",
-        "Thriller"
-      ],
-      "language": "Mandarin",
-      "subtitles": "Unverified",
-      "director": "",
-      "channel": "Ravenmark Chronicles",
-      "channelId": "UCNJk80KtTsKijvMD4pi1SuQ",
-      "uploadDate": "2026-12-12",
-      "embeddable": true,
-      "synopsis": "Humans create an android girl with striking beauty and extraordinary intelligence who appears indistinguishable from a real person, until a hidden secret and her emerging self-awareness change everything.",
-      "whyRecommended": "Centers on an appealing, visually striking android lead in an emotional, suspense-driven Mandarin sci-fi drama about sentient AI.",
-      "aiStatus": "ai_generated",
-      "aiReason": "Although the hashtags include #AI电影 alongside robot and AI topic tags, there is no explicit synthetic-content disclosure and no verified human cast, director, or studio credits.",
-      "youtubeSyntheticDisclosure": false,
-      "viewCount": 31,
-      "likeCount": 0,
-      "addedAt": "2026-12-24",
-      "lastChecked": "2026-12-24",
-      "sources": [
-        "youtube.com"
       ]
     },
     {
@@ -2122,12 +2276,12 @@ window.MOVIES_DATA = {
       "aiReason": "Explicitly tagged in the description as #AI漫劇, #AI短劇, #AI動畫, and #AIDrama.",
       "youtubeSyntheticDisclosure": false,
       "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ],
-      "viewCount": 98083,
-      "likeCount": 432
+      "viewCount": 99173,
+      "likeCount": 439
     },
     {
       "videoId": "mS9_CU8B_E8",
@@ -2153,12 +2307,12 @@ window.MOVIES_DATA = {
       "aiReason": "Explicitly tagged #aidrama, #ai短剧, and #ai in the opening of the description by 万花筒剧场.",
       "youtubeSyntheticDisclosure": false,
       "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ],
-      "viewCount": 41206,
-      "likeCount": 596
+      "viewCount": 42246,
+      "likeCount": 603
     },
     {
       "videoId": "qi1RSM5Dfws",
@@ -2184,12 +2338,12 @@ window.MOVIES_DATA = {
       "aiReason": "Description explicitly states the drama is powered by 2026 hyper-realistic AI live-action technology (超写实AI真人技术打造).",
       "youtubeSyntheticDisclosure": false,
       "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ],
-      "viewCount": 208486,
-      "likeCount": 973
+      "viewCount": 211694,
+      "likeCount": 980
     },
     {
       "videoId": "AX84E6P6nwM",
@@ -2215,12 +2369,12 @@ window.MOVIES_DATA = {
       "aiReason": "Description explicitly states the drama is produced entirely with 2026 hyper-realistic AI live-action technology (超写实AI真人技术打造).",
       "youtubeSyntheticDisclosure": false,
       "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ],
-      "viewCount": 228956,
-      "likeCount": 797
+      "viewCount": 251621,
+      "likeCount": 841
     },
     {
       "videoId": "zzXapcicqcA",
@@ -2247,12 +2401,12 @@ window.MOVIES_DATA = {
       "aiReason": "Tagged as an AI film (aifilm) and produced as a generative AI sci-fi feature by The Erebus Protocol.",
       "youtubeSyntheticDisclosure": false,
       "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ],
-      "viewCount": 237137,
-      "likeCount": 1980
+      "viewCount": 279530,
+      "likeCount": 2523
     },
     {
       "videoId": "8hN0Ic05Kvc",
@@ -2277,10 +2431,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Standard 83-minute Chinese sci-fi monster web movie uploaded by a Chinese film aggregator channel with no YouTube synthetic disclosure or AI-generation tags.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 1441588,
-      "likeCount": 6198,
+      "viewCount": 1696864,
+      "likeCount": 7322,
       "addedAt": "2026-12-24",
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -2309,10 +2463,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Real 2015 live-action Syfy sci-fi disaster movie directed by Nick Lyon; artificial intelligence is solely the film's storyline.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 26661,
-      "likeCount": 102,
+      "viewCount": 28011,
+      "likeCount": 115,
       "addedAt": "2026-12-24",
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "imdb.com"
@@ -2342,12 +2496,12 @@ window.MOVIES_DATA = {
       "aiReason": "Tagged with '#ai', '#aidrama', and '#AI真人' in the title and description by the channel 涨鱼剧场.",
       "youtubeSyntheticDisclosure": false,
       "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ],
-      "viewCount": 87414,
-      "likeCount": 373
+      "viewCount": 89302,
+      "likeCount": 377
     },
     {
       "videoId": "65Us9aTvCTs",
@@ -2373,12 +2527,12 @@ window.MOVIES_DATA = {
       "aiReason": "Explicitly disclosed in the title and description as an AI Movie Concept whose script, thumbnail, and character scenes are created with AI by the channel.",
       "youtubeSyntheticDisclosure": false,
       "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ],
-      "viewCount": 43641,
-      "likeCount": 134
+      "viewCount": 45046,
+      "likeCount": 137
     },
     {
       "videoId": "PRfctP-Baro",
@@ -2403,10 +2557,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Confirmed 2024 live-action Hollywood heist thriller ('Cash Out', re-titled 'Game of No Return') directed by Ives and starring John Travolta and Kristin Davis.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 2606679,
-      "likeCount": 7570,
+      "viewCount": 3168222,
+      "likeCount": 8590,
       "addedAt": "2026-12-23",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "imdb.com"
@@ -2436,10 +2590,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Live-action English sci-fi action thriller uploaded by a movie channel with no synthetic disclosure or AI-generation keywords.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 221999,
-      "likeCount": 611,
+      "viewCount": 225569,
+      "likeCount": 614,
       "addedAt": "2026-12-24",
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -2467,10 +2621,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Officially licensed live-action Chinese martial arts film distributed by Kingly Kung Fu, a licensed wuxia movie channel with no AI indicators.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 580799,
-      "likeCount": 1594,
+      "viewCount": 633619,
+      "likeCount": 1686,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -2500,12 +2654,12 @@ window.MOVIES_DATA = {
       "aiReason": "Explicitly tagged '#AI漫劇' in both the title and description, confirming it is an AI-generated motion-comic compilation.",
       "youtubeSyntheticDisclosure": false,
       "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ],
-      "viewCount": 306171,
-      "likeCount": 1674
+      "viewCount": 350761,
+      "likeCount": 1841
     },
     {
       "videoId": "jsFdy-nG6hw",
@@ -2532,12 +2686,12 @@ window.MOVIES_DATA = {
       "aiReason": "Explicitly tagged '#AI短剧' in the title and confirmed by the 'ai短剧' keyword signal.",
       "youtubeSyntheticDisclosure": false,
       "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ],
-      "viewCount": 181400,
-      "likeCount": 957
+      "viewCount": 199273,
+      "likeCount": 1033
     },
     {
       "videoId": "PpflMX1f8sM",
@@ -2563,12 +2717,12 @@ window.MOVIES_DATA = {
       "aiReason": "Flagged as made with AI in video metadata and presented as a generative AI sci-fi feature by JLew Vibrations.",
       "youtubeSyntheticDisclosure": false,
       "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ],
-      "viewCount": 107746,
-      "likeCount": 1551
+      "viewCount": 112827,
+      "likeCount": 1591
     },
     {
       "videoId": "s3PAUcxZ4d4",
@@ -2594,10 +2748,10 @@ window.MOVIES_DATA = {
       "aiStatus": "unknown",
       "aiReason": "No verified studio film credits exist and the metadata includes no YouTube synthetic disclosure or AI-tool keywords, leaving its production method unconfirmed.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 512903,
-      "likeCount": 3218,
+      "viewCount": 550389,
+      "likeCount": 3299,
       "addedAt": "2026-12-24",
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -2624,10 +2778,10 @@ window.MOVIES_DATA = {
       "aiStatus": "unknown",
       "aiReason": "Original YouTube documentary channel upload with neither verified human filmmaker credits nor an explicit AI-generation disclosure.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 97,
+      "viewCount": 102,
       "likeCount": 0,
       "addedAt": "2026-12-24",
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -2657,12 +2811,12 @@ window.MOVIES_DATA = {
       "aiReason": "Tagged '#AI漫劇' and '#漫剧' in the description and matched by the 'ai漫劇' keyword signal on the motion-comic channel 沐森漫劇閣.",
       "youtubeSyntheticDisclosure": false,
       "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ],
-      "viewCount": 268997,
-      "likeCount": 1090
+      "viewCount": 296582,
+      "likeCount": 1160
     },
     {
       "videoId": "2Q3MXMzVQBs",
@@ -2688,10 +2842,10 @@ window.MOVIES_DATA = {
       "aiStatus": "ai_generated",
       "aiReason": "Explicitly labeled 'AI漫剧全集' (complete AI comic drama) in the video title.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 87967,
-      "likeCount": 215,
+      "viewCount": 90427,
+      "likeCount": 217,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -2720,12 +2874,12 @@ window.MOVIES_DATA = {
       "aiReason": "Produced by Ninth Hour, a YouTube channel verified to create feature-length biblical films using generative AI visual tools guided by human direction.",
       "youtubeSyntheticDisclosure": false,
       "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ],
-      "viewCount": 4471003,
-      "likeCount": 36956
+      "viewCount": 5699820,
+      "likeCount": 43770
     },
     {
       "videoId": "zGVAIR7_2tI",
@@ -2751,10 +2905,10 @@ window.MOVIES_DATA = {
       "aiStatus": "ai_generated",
       "aiReason": "Identified as an AI-generated English-language mafia romance drama produced for the Velvet Drama - Full Movies YouTube channel with no real-world cast or studio credits.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 161080,
-      "likeCount": 1869,
+      "viewCount": 166183,
+      "likeCount": 1892,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -2782,10 +2936,10 @@ window.MOVIES_DATA = {
       "aiStatus": "ai_generated",
       "aiReason": "Tagged with the 'aimovie' AI-generation keyword signal and presented as an independent creator-made AI sci-fi thriller accompanied by a creator's epilogue.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 2339,
-      "likeCount": 21,
+      "viewCount": 2587,
+      "likeCount": 24,
       "addedAt": "2026-12-24",
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -2814,10 +2968,10 @@ window.MOVIES_DATA = {
       "aiStatus": "ai_generated",
       "aiReason": "Verified as a Chinese AI-generated animated short drama (AI漫剧) titled 《傻女闯荒年，带全家炫肉》 with AI-generated visuals and voice acting rather than live-action actors.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 819948,
-      "likeCount": 2372,
+      "viewCount": 851930,
+      "likeCount": 2467,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -2847,12 +3001,12 @@ window.MOVIES_DATA = {
       "aiReason": "Explicitly credited as A LatentDiffusion Film with Seedance AI video generation metadata, imagining a 1979 dark fantasy adaptation of a block-building game.",
       "youtubeSyntheticDisclosure": false,
       "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ],
-      "viewCount": 1091100,
-      "likeCount": 35243
+      "viewCount": 1244475,
+      "likeCount": 39425
     },
     {
       "videoId": "MdzYszfi5Pw",
@@ -2878,12 +3032,12 @@ window.MOVIES_DATA = {
       "aiReason": "Produced by VALTHERON FILMS as a generative AI fantasy feature using AI video workflows for its 4K visual storytelling.",
       "youtubeSyntheticDisclosure": false,
       "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ],
-      "viewCount": 2265804,
-      "likeCount": 6276
+      "viewCount": 2526518,
+      "likeCount": 6767
     },
     {
       "videoId": "lT9Y-36lmt4",
@@ -2908,12 +3062,12 @@ window.MOVIES_DATA = {
       "aiReason": "Uploaded by Touching Movies, a YouTube channel specializing in formulaic AI-generated emotional full-length melodramas.",
       "youtubeSyntheticDisclosure": false,
       "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ],
-      "viewCount": 838549,
-      "likeCount": 2291
+      "viewCount": 919512,
+      "likeCount": 2417
     },
     {
       "videoId": "G5Qdhfm_yE8",
@@ -2939,12 +3093,12 @@ window.MOVIES_DATA = {
       "aiReason": "Explicitly billed in the title and description as a feature-length AI epic fantasy fan film.",
       "youtubeSyntheticDisclosure": false,
       "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ],
-      "viewCount": 220776,
-      "likeCount": 2136
+      "viewCount": 223425,
+      "likeCount": 2143
     },
     {
       "videoId": "YUUtzdR-138",
@@ -2970,10 +3124,10 @@ window.MOVIES_DATA = {
       "aiStatus": "ai_generated",
       "aiReason": "Explicitly billed in the video title as a 'Complete AI Fantasy Film' by Dhaneera Studios.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 121094,
-      "likeCount": 391,
+      "viewCount": 141252,
+      "likeCount": 427,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -3003,12 +3157,12 @@ window.MOVIES_DATA = {
       "aiReason": "Explicitly tagged '#AI短剧', '#AI真人剧', and '#AI漫剧' across the title and description.",
       "youtubeSyntheticDisclosure": false,
       "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ],
-      "viewCount": 1537699,
-      "likeCount": 5946
+      "viewCount": 1620198,
+      "likeCount": 6075
     },
     {
       "videoId": "IXs8sqxaKYg",
@@ -3034,10 +3188,10 @@ window.MOVIES_DATA = {
       "aiStatus": "unknown",
       "aiReason": "Uploaded with a clickbait sequel title and generic template description that provide neither verified studio production credits nor AI generation disclosures.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 521517,
-      "likeCount": 5167,
+      "viewCount": 542861,
+      "likeCount": 5191,
       "addedAt": "2026-12-24",
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -3066,12 +3220,12 @@ window.MOVIES_DATA = {
       "aiReason": "Published by Epic AI Films and explicitly labeled in the description as an AI full movie.",
       "youtubeSyntheticDisclosure": false,
       "addedAt": "2026-12-16",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ],
-      "viewCount": 287501,
-      "likeCount": 2117
+      "viewCount": 306671,
+      "likeCount": 2289
     },
     {
       "videoId": "UPAWOa142-0",
@@ -3096,10 +3250,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Live-action Chinese action drama compilation uploaded by C-drama channel 'Fresh Drama +' / 'InDrama' with no AI generation signals.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 2673157,
-      "likeCount": 6690,
+      "viewCount": 3198348,
+      "likeCount": 7851,
       "addedAt": "2026-12-23",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -3128,10 +3282,10 @@ window.MOVIES_DATA = {
       "aiStatus": "unknown",
       "aiReason": "Although hosted on a channel named Pulse AI Theatre, the title matches a MoboReels/Kraina Krótkich Form vertical micro-drama and lacks explicit disclosure confirming AI-generated visuals versus live-action footage.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 658562,
-      "likeCount": 5613,
+      "viewCount": 694821,
+      "likeCount": 5817,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "moboreels.com"
@@ -3162,12 +3316,12 @@ window.MOVIES_DATA = {
       "aiReason": "Tagged '#AI漫剧', '#AIAnime', and '#动态漫画' in the description and flagged by the 'ai漫剧' keyword signal.",
       "youtubeSyntheticDisclosure": false,
       "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ],
-      "viewCount": 345139,
-      "likeCount": 1978
+      "viewCount": 365530,
+      "likeCount": 2100
     },
     {
       "videoId": "QR7yXXdYhJo",
@@ -3192,10 +3346,10 @@ window.MOVIES_DATA = {
       "aiStatus": "ai_generated",
       "aiReason": "Published by Talewright Films, a YouTube channel dedicated to narrative fantasy features created with generative AI video tools.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 121086,
+      "viewCount": 121578,
       "likeCount": 457,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -3224,12 +3378,45 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Uploaded as a standard full-length live-action sci-fi monster thriller with no YouTube synthetic disclosure or AI-generation signals.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 2526428,
-      "likeCount": 12356,
+      "viewCount": 2724482,
+      "likeCount": 13041,
       "addedAt": "2026-12-24",
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
+      ]
+    },
+    {
+      "videoId": "2cdKoHo0kdU",
+      "title": "The Trollenberg Terror (The Crawling Eye)",
+      "releaseYear": 1958,
+      "durationMin": 84,
+      "lengthSeconds": 5011,
+      "collection": "english_classic",
+      "genres": [
+        "Sci-Fi",
+        "Horror",
+        "Mystery"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "Quentin Lawrence",
+      "channel": "Cult Cinema Classics",
+      "channelId": "UCycDFnpMeWzaITQSD1dWsOA",
+      "uploadDate": "2026-12-01",
+      "embeddable": true,
+      "synopsis": "A radioactive cloud settles over a Swiss alpine peak, bringing freezing temperatures and a wave of gruesome decapitations among climbers. A UN investigator and a young telepathic woman uncover terrifying alien creatures hidden in the mist before they descend on the village below.",
+      "whyRecommended": "A crisp 1958 British alpine sci-fi thriller anchored by charismatic mid-century leads Forrest Tucker and Janet Munro.",
+      "aiStatus": "human",
+      "aiReason": "Confirmed 1958 live-action British feature film (The Trollenberg Terror / The Crawling Eye) directed by Quentin Lawrence.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 739760,
+      "likeCount": 5445,
+      "addedAt": "2026-12-30",
+      "lastChecked": "2026-12-30",
+      "sources": [
+        "youtube.com",
+        "imdb.com"
       ]
     },
     {
@@ -3256,10 +3443,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Licensed live-action indie adventure feature uploaded by free-movie distributor Plushollywood with no synthetic disclosure or AI tool signals.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 1518313,
-      "likeCount": 4741,
+      "viewCount": 1745716,
+      "likeCount": 5206,
       "addedAt": "2026-12-24",
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -3288,10 +3475,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Confirmed 2017 human-made live-action feature (24 Hours to Live) starring Ethan Hawke and directed by Brian Smrz, uploaded by the Boxoffice licensed movie channel under an alternate title with no AI generation signals.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 884243,
-      "likeCount": 2956,
+      "viewCount": 1034538,
+      "likeCount": 3272,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "imdb.com"
@@ -3321,12 +3508,12 @@ window.MOVIES_DATA = {
       "aiReason": "Uploaded by the AI filmmaking channel MAX AI MOVIE and flagged by the 'ai movie' keyword signal as an original AI-generated feature.",
       "youtubeSyntheticDisclosure": false,
       "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ],
-      "viewCount": 244598,
-      "likeCount": 3322
+      "viewCount": 248252,
+      "likeCount": 3338
     },
     {
       "videoId": "L46AoUtX8Gc",
@@ -3352,10 +3539,42 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "A live-action sci-fi action film uploaded to the CineBox movie channel with no synthetic disclosure or AI-generation signals.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 5655,
+      "viewCount": 5769,
       "likeCount": 20,
       "addedAt": "2026-12-24",
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-30",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "HT2ygV5_zzo",
+      "title": "Codename J: Season 2",
+      "releaseYear": 2026,
+      "durationMin": 65,
+      "lengthSeconds": 3894,
+      "collection": "asian",
+      "genres": [
+        "Action",
+        "Thriller",
+        "Drama"
+      ],
+      "language": "Korean",
+      "subtitles": "English subs",
+      "director": "",
+      "channel": "MoistenAI",
+      "channelId": "UCSudvLWMmjwcxCjkyEACTcA",
+      "uploadDate": "2026-11-27",
+      "embeddable": true,
+      "synopsis": "The feature-length Season 2 compilation of MoistenAI's original Korean AI-generated drama series Codename J, combining covert intrigue with stylized action.",
+      "whyRecommended": "A sleek, visually polished AI-generated Korean drama compilation featuring attractive stylized leads and multi-language subtitle support.",
+      "aiStatus": "ai_generated",
+      "aiReason": "Explicitly tagged '#AI드라마 #aidrama' and states 'This video was created using AI' in the description on channel MoistenAI.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 236046,
+      "likeCount": 1093,
+      "addedAt": "2026-12-30",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -3385,12 +3604,12 @@ window.MOVIES_DATA = {
       "aiReason": "Flagged by the 'created with ai' keyword signal and released by Artilleon Films as an original AI-generated 4K fantasy feature.",
       "youtubeSyntheticDisclosure": false,
       "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ],
-      "viewCount": 3547749,
-      "likeCount": 11613
+      "viewCount": 4245492,
+      "likeCount": 13029
     },
     {
       "videoId": "JGBXoX-OMMo",
@@ -3416,10 +3635,41 @@ window.MOVIES_DATA = {
       "aiStatus": "ai_generated",
       "aiReason": "Produced in collaboration with Dreamina Originals (#dreaminaoriginals), ByteDance's generative AI video platform.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 689345,
-      "likeCount": 3899,
+      "viewCount": 725904,
+      "likeCount": 4082,
       "addedAt": "2026-12-24",
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-30",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "pQOHsDnZOpI",
+      "title": "Chimerism: The Secrets in Our DNA",
+      "releaseYear": 2026,
+      "durationMin": 109,
+      "lengthSeconds": 6530,
+      "collection": "english_classic",
+      "genres": [
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "",
+      "channel": "TwoAmateurAdventurers",
+      "channelId": "UCnoukJz7nqrbI0Wm67PioEA",
+      "uploadDate": "2026-11-27",
+      "embeddable": true,
+      "synopsis": "To save her life, brilliant protagonist Maya Sarin undergoes an experimental, genetically engineered cellular graft. Surviving the procedure is only the beginning as unsettling secrets hidden within her altered DNA begin to surface.",
+      "whyRecommended": "An ambitious, sleekly styled feature-length AI biotech thriller driven by an intriguing heroine and a gripping genetic-engineering mystery.",
+      "aiStatus": "ai_generated",
+      "aiReason": "The title and description explicitly state it is a full-length AI movie produced solo on a home PC with visuals generated using MiniMax H3.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 49520,
+      "likeCount": 998,
+      "addedAt": "2026-12-30",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -3448,44 +3698,12 @@ window.MOVIES_DATA = {
       "aiStatus": "unknown",
       "aiReason": "No AI disclosure or generative platform is mentioned in the metadata, but this solo-creator 2026 Patreon-backed space opera lacks verified studio or production-pipeline credits confirming human animation versus AI generation.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 394457,
-      "likeCount": 7315,
+      "viewCount": 443788,
+      "likeCount": 7905,
       "addedAt": "2026-12-24",
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
-      ]
-    },
-    {
-      "videoId": "pGRYMQGJQOg",
-      "title": "Laserhawk",
-      "releaseYear": 1997,
-      "durationMin": 107,
-      "lengthSeconds": 6438,
-      "collection": "english_classic",
-      "genres": [
-        "Sci-Fi",
-        "Action"
-      ],
-      "language": "English",
-      "subtitles": "Native English",
-      "director": "Jean Pellerin",
-      "channel": "Epic Movie Chronicles",
-      "channelId": "UC1ZzSsKO2mFx1IrvDhFPX0Q",
-      "uploadDate": "2026-11-27",
-      "embeddable": true,
-      "synopsis": "A group of small-town Midwestern teenagers become the unlikely crew of a mysterious spacecraft and team up with an eccentric comic book artist to stop an alien invasion.",
-      "whyRecommended": "A nostalgic late-1990s teen sci-fi adventure featuring playful retro alien-invasion thrills and a memorable supporting turn from Mark Hamill.",
-      "aiStatus": "human",
-      "aiReason": "Verified 1997 live-action Canadian science fiction feature directed by Jean Pellerin with no synthetic or AI-restoration indicators.",
-      "youtubeSyntheticDisclosure": false,
-      "viewCount": 213187,
-      "likeCount": 1398,
-      "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
-      "sources": [
-        "youtube.com",
-        "fandom.com"
       ]
     },
     {
@@ -3512,10 +3730,10 @@ window.MOVIES_DATA = {
       "aiStatus": "ai_generated",
       "aiReason": "Explicitly billed as a 'Full Length AI Movie' created by a solo filmmaker ('One creator') in both the title and description.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 155896,
-      "likeCount": 511,
+      "viewCount": 157004,
+      "likeCount": 510,
       "addedAt": "2026-12-24",
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -3545,48 +3763,13 @@ window.MOVIES_DATA = {
       "aiReason": "Live-action Chinese action movie uploaded on iQIYI's official action film channel with no synthetic or AI indicators.",
       "youtubeSyntheticDisclosure": false,
       "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "iq.com"
       ],
-      "viewCount": 417626,
-      "likeCount": 1579
-    },
-    {
-      "videoId": "RVfw9lPToOs",
-      "title": "The Holdout",
-      "releaseYear": 2026,
-      "durationMin": 94,
-      "lengthSeconds": 5656,
-      "collection": "english_classic",
-      "genres": [
-        "Action",
-        "Drama",
-        "Thriller"
-      ],
-      "language": "English",
-      "subtitles": "Native English",
-      "director": "Michael Fredianelli",
-      "channel": "Wild Dogs Productions",
-      "channelId": "UCrnOvIXYpYgtWrJRB-yqxpg",
-      "uploadDate": "2026-11-26",
-      "embeddable": false,
-      "synopsis": "When expanding AI data centers contaminate a fiercely independent rancher's land and water, killing his livestock while neighbors accept buyouts, Harold Milton refuses to back down. After corporate security attacks his ranch hand, he takes his fight directly to the company's CEO in San Francisco.",
-      "whyRecommended": "A timely 2026 live-action indie thriller tackling contemporary tech-expansion conflicts through a gritty lone-holdout premise.",
-      "aiStatus": "human",
-      "aiReason": "Verified 2026 live-action indie film by Wild Dogs Productions written and directed by Michael Fredianelli and starring Kevin Karrick and Robert Paine; AI data centers are merely the plot antagonist.",
-      "youtubeSyntheticDisclosure": false,
-      "viewCount": 251799,
-      "likeCount": 1379,
-      "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
-      "sources": [
-        "youtube.com",
-        "wilddogsproductions.com",
-        "rottentomatoes.com",
-        "filmaffinity.com"
-      ]
+      "viewCount": 463649,
+      "likeCount": 1733
     },
     {
       "videoId": "MlpvAmLu3yk",
@@ -3611,10 +3794,42 @@ window.MOVIES_DATA = {
       "aiStatus": "ai_generated",
       "aiReason": "Uploaded by The Ledger Hidden, a channel producing full-length English melodramas using AI-generated imagery and narration.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 1604483,
-      "likeCount": 8600,
+      "viewCount": 1885140,
+      "likeCount": 9083,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "eMU3MdLc6yc",
+      "title": "Kiss and Steal: Season 1 (키스 앤 스틸)",
+      "releaseYear": 2026,
+      "durationMin": 64,
+      "lengthSeconds": 3862,
+      "collection": "asian",
+      "genres": [
+        "Action",
+        "Fantasy",
+        "Romance"
+      ],
+      "language": "Korean",
+      "subtitles": "Unverified",
+      "director": "",
+      "channel": "도파민픽처스",
+      "channelId": "UCzqUNwHSP0ncc-lTcv-Kv6g",
+      "uploadDate": "2026-11-24",
+      "embeddable": true,
+      "synopsis": "Harin, a thief who can steal anyone's supernatural ability for 24 hours with a kiss, collides with Enforcement Bureau agent Doyoon, the one man immune to her power. After stealing the mysterious Box 13, the two face a night of escalating battles against rival ability users.",
+      "whyRecommended": "A slick, stylized Korean AI-generated superpower action-romance featuring attractive character designs and brisk heist intrigue across a complete six-episode feature compilation.",
+      "aiStatus": "ai_generated",
+      "aiReason": "Explicitly tagged as an AI-generated Korean drama ('#AI드라마', '#aivideo', '#aidrama') produced by Dopamine Pictures.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 617702,
+      "likeCount": 3249,
+      "addedAt": "2026-12-30",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -3643,10 +3858,10 @@ window.MOVIES_DATA = {
       "aiStatus": "ai_generated",
       "aiReason": "Channel 恋羽剧场LoveDrama explicitly states in its description that all videos on the channel are fictional AI live-action-style short dramas (\"本頻道所有影片均為虛構 AI 真人短劇\").",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 164925,
-      "likeCount": 2146,
+      "viewCount": 176424,
+      "likeCount": 2270,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -3676,12 +3891,12 @@ window.MOVIES_DATA = {
       "aiReason": "Explicitly titled 'Epic Dark Fantasy AI Movie (2026)' by Veylora Studios and flagged by the 'ai movie' keyword signal.",
       "youtubeSyntheticDisclosure": false,
       "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ],
-      "viewCount": 375094,
-      "likeCount": 739
+      "viewCount": 462665,
+      "likeCount": 857
     },
     {
       "videoId": "bIiW-1xPXy4",
@@ -3707,10 +3922,10 @@ window.MOVIES_DATA = {
       "aiStatus": "ai_generated",
       "aiReason": "Flagged with the 'aifilm' keyword signal and presented by MayaKaal as an original AI-generated science-fiction feature compilation of all six Season 1 episodes.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 604569,
-      "likeCount": 4458,
+      "viewCount": 609428,
+      "likeCount": 4479,
       "addedAt": "2026-12-24",
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -3737,10 +3952,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Human-produced investigative journalism documentary from Deutsche Welle's official DW Documentary Hindi channel.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 1042864,
-      "likeCount": 6502,
+      "viewCount": 1171393,
+      "likeCount": 7206,
       "addedAt": "2026-12-24",
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "dw.com"
@@ -3770,10 +3985,10 @@ window.MOVIES_DATA = {
       "aiStatus": "ai_generated",
       "aiReason": "Explicitly tagged #AI短剧, #AI真人剧, and #AI漫剧 in the title and description on the 盛世短剧 channel.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 158440,
-      "likeCount": 422,
+      "viewCount": 175526,
+      "likeCount": 437,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -3802,10 +4017,10 @@ window.MOVIES_DATA = {
       "aiStatus": "ai_generated",
       "aiReason": "Explicitly titled '【AI漫剧全集】' (AI comic-drama full collection) and tagged '#AI短剧' on the KK爱看 channel.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 120419,
-      "likeCount": 277,
+      "viewCount": 123436,
+      "likeCount": 280,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -3834,43 +4049,12 @@ window.MOVIES_DATA = {
       "aiReason": "Produced by Epic AI Films with an AI-movie keyword signal as part of its original AI-generated fantasy feature catalog.",
       "youtubeSyntheticDisclosure": false,
       "addedAt": "2026-12-16",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ],
-      "viewCount": 1322819,
-      "likeCount": 11703
-    },
-    {
-      "videoId": "Fxs4yc2sfE0",
-      "title": "异兽蜂拥降临摧毁都市，重甲战士血战死守最后幸存者",
-      "releaseYear": null,
-      "durationMin": 84,
-      "lengthSeconds": 5045,
-      "collection": "asian",
-      "genres": [
-        "Sci-Fi",
-        "Action"
-      ],
-      "language": "Mandarin",
-      "subtitles": "Multi-language subs",
-      "director": "",
-      "channel": "阿星影院",
-      "channelId": "UCtG68tGg8t4r7Kmy3FgqhEQ",
-      "uploadDate": "2026-11-21",
-      "embeddable": true,
-      "synopsis": "When swarms of alien beasts descend to destroy a metropolis, heavily armored soldiers make a desperate last stand to protect the remaining human survivors.",
-      "whyRecommended": "A fast-paced Mandarin sci-fi monster-invasion action feature with multi-language subtitles for fans of urban siege spectacles.",
-      "aiStatus": "unknown",
-      "aiReason": "Uploaded by Chinese movie aggregator channel 阿星影院 without original film credits, cast, or any AI-generation disclosure, making its production origin unverified.",
-      "youtubeSyntheticDisclosure": false,
-      "viewCount": 2439501,
-      "likeCount": 10297,
-      "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
-      "sources": [
-        "youtube.com"
-      ]
+      "viewCount": 1400564,
+      "likeCount": 12294
     },
     {
       "videoId": "20M5XdFPr7I",
@@ -3896,10 +4080,41 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Officially licensed live-action Chinese wuxia web movie uploaded by Kingly Kung Fu with no AI-generation indicators.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 3081247,
-      "likeCount": 8217,
+      "viewCount": 3590023,
+      "likeCount": 9131,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "Fxs4yc2sfE0",
+      "title": "异兽蜂拥降临摧毁都市，重甲战士血战死守最后幸存者",
+      "releaseYear": null,
+      "durationMin": 84,
+      "lengthSeconds": 5045,
+      "collection": "asian",
+      "genres": [
+        "Sci-Fi",
+        "Action"
+      ],
+      "language": "Mandarin",
+      "subtitles": "Multi-language subs",
+      "director": "",
+      "channel": "阿星影院",
+      "channelId": "UCtG68tGg8t4r7Kmy3FgqhEQ",
+      "uploadDate": "2026-11-21",
+      "embeddable": true,
+      "synopsis": "When swarms of alien beasts descend to destroy a metropolis, heavily armored soldiers make a desperate last stand to protect the remaining human survivors.",
+      "whyRecommended": "A fast-paced Mandarin sci-fi monster-invasion action feature with multi-language subtitles for fans of urban siege spectacles.",
+      "aiStatus": "unknown",
+      "aiReason": "Uploaded by Chinese movie aggregator channel 阿星影院 without original film credits, cast, or any AI-generation disclosure, making its production origin unverified.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 2605568,
+      "likeCount": 10805,
+      "addedAt": "2026-12-22",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -3926,10 +4141,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Human-filmed investigative feature documentary produced and officially published by Deutsche Welle (DW Documentary).",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 3857933,
-      "likeCount": 21320,
+      "viewCount": 4143344,
+      "likeCount": 22305,
       "addedAt": "2026-12-24",
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "dw.com"
@@ -3959,77 +4174,12 @@ window.MOVIES_DATA = {
       "aiStatus": "ai_generated",
       "aiReason": "Explicitly titled as an AI真人電影版 (AI live-action movie version) with the ai電影 keyword signal and description detailing AI-generated visual production.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 592421,
-      "likeCount": 3120,
+      "viewCount": 623349,
+      "likeCount": 3207,
       "addedAt": "2026-12-23",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
-      ]
-    },
-    {
-      "videoId": "_Nb054uueag",
-      "title": "穿越武俠，系統逼我相親",
-      "releaseYear": 2026,
-      "durationMin": 74,
-      "lengthSeconds": 4438,
-      "collection": "asian",
-      "genres": [
-        "Martial Arts",
-        "Comedy",
-        "Animation"
-      ],
-      "language": "Mandarin",
-      "subtitles": "Chinese subs",
-      "director": "",
-      "channel": "09爽劇俱樂部",
-      "channelId": "UCnMOQyEij0VpIApyjuJ0EaA",
-      "uploadDate": "2026-11-20",
-      "embeddable": true,
-      "synopsis": "Transported into a wuxia world, a protagonist is bound to a quirky matchmaking system that rewards every blind date with maxed-out legendary martial arts techniques. Going from the Nine Swords of Dugu to longevity manuals, he accidentally becomes invincible simply by going on dates.",
-      "whyRecommended": "A lighthearted system-based wuxia AI motion comic that mixes martial-arts power fantasies with romantic comedy.",
-      "aiStatus": "ai_generated",
-      "aiReason": "Explicitly tagged '#AI', '#AI短剧', '#AI漫剧', and '#AIAnime' across the title and description.",
-      "youtubeSyntheticDisclosure": false,
-      "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-23",
-      "sources": [
-        "youtube.com"
-      ],
-      "viewCount": 30511,
-      "likeCount": 129
-    },
-    {
-      "videoId": "R7xJTRp0isA",
-      "title": "Coroner Creek",
-      "releaseYear": 1948,
-      "durationMin": 88,
-      "lengthSeconds": 5297,
-      "collection": "english_classic",
-      "genres": [
-        "Action",
-        "Drama"
-      ],
-      "language": "English",
-      "subtitles": "Native English",
-      "director": "Ray Enright",
-      "channel": "Western Frontier Cinema",
-      "channelId": "UCzrxLUW3c1Dn-r2EJvIOdZQ",
-      "uploadDate": "2026-11-20",
-      "embeddable": true,
-      "synopsis": "Consumed by grief after his fiancée is murdered in a stagecoach holdup, drifter Chris Danning rides into Coroner Creek determined to uncover and destroy the powerful rancher behind the ambush.",
-      "whyRecommended": "One of Randolph Scott's darkest and toughest 1940s revenge Westerns, notable for its bleak psychological edge and brutal fistfight climax.",
-      "aiStatus": "human",
-      "aiReason": "Verified 1948 classic Hollywood Western directed by Ray Enright and starring Randolph Scott, with no AI generation or restoration claims.",
-      "youtubeSyntheticDisclosure": false,
-      "viewCount": 328837,
-      "likeCount": 1013,
-      "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
-      "sources": [
-        "youtube.com",
-        "wikipedia.org",
-        "tcm.com"
       ]
     },
     {
@@ -4056,44 +4206,13 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Classic 1966 human-made American sci-fi feature film directed by Franklin Adreon and starring Michael Rennie and Karen Steele.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 333284,
-      "likeCount": 2666,
+      "viewCount": 353560,
+      "likeCount": 2785,
       "addedAt": "2026-12-24",
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "imdb.com"
-      ]
-    },
-    {
-      "videoId": "0yB9-Ng5sng",
-      "title": "The Fake Mother Conspiracy (假母親騙了我多年)",
-      "releaseYear": 2026,
-      "durationMin": 101,
-      "lengthSeconds": 6052,
-      "collection": "asian",
-      "genres": [
-        "Drama",
-        "Mystery"
-      ],
-      "language": "Mandarin",
-      "subtitles": "Chinese subs",
-      "director": "",
-      "channel": "雲星劇場",
-      "channelId": "UCdmmXG0dHYPOxJLcNo4BXJQ",
-      "uploadDate": "2026-11-19",
-      "embeddable": true,
-      "synopsis": "After his father's tragic death, successful entrepreneur Qin Ming discovers that his wife and her family embezzled the millions he sent home and even hired an impostor to pose as his mother, prompting him to fight back through the law.",
-      "whyRecommended": "A feature-length 101-minute Mandarin AI photorealistic family drama delivering a complete twist-filled legal revenge arc.",
-      "aiStatus": "ai_generated",
-      "aiReason": "Explicitly labeled 【AI真人短劇】 in the title and described by channel 雲星劇場 as an AI short drama.",
-      "youtubeSyntheticDisclosure": false,
-      "viewCount": 440466,
-      "likeCount": 2469,
-      "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
-      "sources": [
-        "youtube.com"
       ]
     },
     {
@@ -4121,12 +4240,43 @@ window.MOVIES_DATA = {
       "aiReason": "Explicitly tagged '#AI修仙短劇' in the title and '#AI真人劇合集' in the description, and matched by the 'ai真人劇' keyword signal.",
       "youtubeSyntheticDisclosure": false,
       "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ],
-      "viewCount": 472430,
-      "likeCount": 2346
+      "viewCount": 530329,
+      "likeCount": 2539
+    },
+    {
+      "videoId": "0yB9-Ng5sng",
+      "title": "The Fake Mother Conspiracy (假母親騙了我多年)",
+      "releaseYear": 2026,
+      "durationMin": 101,
+      "lengthSeconds": 6052,
+      "collection": "asian",
+      "genres": [
+        "Drama",
+        "Mystery"
+      ],
+      "language": "Mandarin",
+      "subtitles": "Chinese subs",
+      "director": "",
+      "channel": "雲星劇場",
+      "channelId": "UCdmmXG0dHYPOxJLcNo4BXJQ",
+      "uploadDate": "2026-11-19",
+      "embeddable": true,
+      "synopsis": "After his father's tragic death, successful entrepreneur Qin Ming discovers that his wife and her family embezzled the millions he sent home and even hired an impostor to pose as his mother, prompting him to fight back through the law.",
+      "whyRecommended": "A feature-length 101-minute Mandarin AI photorealistic family drama delivering a complete twist-filled legal revenge arc.",
+      "aiStatus": "ai_generated",
+      "aiReason": "Explicitly labeled 【AI真人短劇】 in the title and described by channel 雲星劇場 as an AI short drama.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 448595,
+      "likeCount": 2480,
+      "addedAt": "2026-12-22",
+      "lastChecked": "2026-12-30",
+      "sources": [
+        "youtube.com"
+      ]
     },
     {
       "videoId": "Atguir1esW0",
@@ -4152,10 +4302,10 @@ window.MOVIES_DATA = {
       "aiStatus": "ai_generated",
       "aiReason": "Uploaded by the channel 'AAAAAIGC' (explicitly denoting AI-Generated Content) as a 351-minute anthology compilation adapting Liu Cixin's The Three-Body Problem without live-action studio credits.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 258709,
-      "likeCount": 1685,
+      "viewCount": 262529,
+      "likeCount": 1705,
       "addedAt": "2026-12-24",
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -4182,10 +4332,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Human-produced science documentary from SLICE Science featuring live-action interviews with neuroscientists, ethicists, and technologists.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 1265,
+      "viewCount": 1273,
       "likeCount": 10,
       "addedAt": "2026-12-24",
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -4213,10 +4363,10 @@ window.MOVIES_DATA = {
       "aiStatus": "ai_generated",
       "aiReason": "Released by Rise Path Daily-TV, a digital channel specializing in AI-generated and synthetic-voiced fantasy micro-movies and motion-comic features.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 620446,
-      "likeCount": 2712,
+      "viewCount": 668493,
+      "likeCount": 2786,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -4245,12 +4395,12 @@ window.MOVIES_DATA = {
       "aiReason": "Explicitly titled '【AI 真人短劇全集】' and introduced in the description as an 'AI 精品短劇' on the channel 雲星劇場.",
       "youtubeSyntheticDisclosure": false,
       "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ],
-      "viewCount": 326325,
-      "likeCount": 626
+      "viewCount": 331862,
+      "likeCount": 629
     },
     {
       "videoId": "WHS5JWIeQKo",
@@ -4275,10 +4425,10 @@ window.MOVIES_DATA = {
       "aiStatus": "ai_generated",
       "aiReason": "Published by Domain Films A.I with an explicit copyright notice referencing its original AI-generated audiovisual assets.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 4612814,
-      "likeCount": 48343,
+      "viewCount": 5003850,
+      "likeCount": 51793,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -4307,10 +4457,10 @@ window.MOVIES_DATA = {
       "aiStatus": "unknown",
       "aiReason": "No AI disclosures or keywords appear in the metadata, but the upload strips all verifiable film credits behind generic template text, leaving its production origin unconfirmed.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 2091289,
-      "likeCount": 5322,
+      "viewCount": 2345044,
+      "likeCount": 5808,
       "addedAt": "2026-12-24",
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -4339,10 +4489,10 @@ window.MOVIES_DATA = {
       "aiStatus": "ai_generated",
       "aiReason": "Explicitly labeled AI BL and #ai漫剧 (AI motion-comic drama) in both the title and description on Youku's official mini-drama channel.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 274671,
-      "likeCount": 5462,
+      "viewCount": 292553,
+      "likeCount": 5711,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -4370,10 +4520,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Confirmed 2021 live-action Chinese sci-fi war film (铁血：生死隧战) directed by Chang Chen and starring Ren Tianye; artificial intelligence is solely a story element, not how the movie was made.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 662224,
-      "likeCount": 1623,
+      "viewCount": 709740,
+      "likeCount": 1744,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "mydramalist.com",
@@ -4404,46 +4554,14 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Verified 2022 live-action indie sci-fi thriller directed by Jay Ness with a human cast; artificial intelligence is the film's plot subject rather than its production tool.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 385503,
-      "likeCount": 2008,
+      "viewCount": 426326,
+      "likeCount": 2121,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "tubitv.com",
         "apple.com"
-      ]
-    },
-    {
-      "videoId": "J35oB-DTKMI",
-      "title": "I Love Trouble",
-      "releaseYear": 1948,
-      "durationMin": 95,
-      "lengthSeconds": 5680,
-      "collection": "english_classic",
-      "genres": [
-        "Noir",
-        "Mystery",
-        "Thriller"
-      ],
-      "language": "English",
-      "subtitles": "Native English",
-      "director": "S. Sylvan Simon",
-      "channel": "Boomer Channel",
-      "channelId": "UCOv1csPs0typx-G4mNLxgSg",
-      "uploadDate": "2026-11-14",
-      "embeddable": true,
-      "synopsis": "A sharp-tongued private detective hired by a wealthy politician to investigate his missing wife's past quickly finds himself tangled in blackmail, double-crosses, and murder.",
-      "whyRecommended": "A witty, fast-talking 1948 Columbia film noir packed with snappy dialogue and a standout cast including Franchot Tone and Raymond Burr.",
-      "aiStatus": "human",
-      "aiReason": "Verified 1948 classic Hollywood studio film noir directed by S. Sylvan Simon with no AI generation or restoration claims.",
-      "youtubeSyntheticDisclosure": false,
-      "viewCount": 170925,
-      "likeCount": 1601,
-      "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
-      "sources": [
-        "youtube.com"
       ]
     },
     {
@@ -4470,12 +4588,12 @@ window.MOVIES_DATA = {
       "aiReason": "The channel description explicitly identifies this as an AI motion-comic (AI 漫剧) and AI short drama created with AI animation tools.",
       "youtubeSyntheticDisclosure": false,
       "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ],
-      "viewCount": 1155777,
-      "likeCount": 4927
+      "viewCount": 1250642,
+      "likeCount": 5218
     },
     {
       "videoId": "q3ohn0i2SKE",
@@ -4501,10 +4619,10 @@ window.MOVIES_DATA = {
       "aiStatus": "ai_generated",
       "aiReason": "Explicitly labeled 'AI BL' and '#AIDrama' by creator Citrus.L as a remastered, AI-generated feature-length drama compilation.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 369962,
-      "likeCount": 6568,
+      "viewCount": 411266,
+      "likeCount": 6995,
       "addedAt": "2026-12-23",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -4534,13 +4652,13 @@ window.MOVIES_DATA = {
       "aiReason": "The description explicitly credits 'Made with LibTV' (LiblibAI's generative video platform), and VeylornStudios is verified as an AI dark-fantasy filmmaking channel.",
       "youtubeSyntheticDisclosure": false,
       "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "metamovies.ai"
       ],
-      "viewCount": 16860395,
-      "likeCount": 107849
+      "viewCount": 18158151,
+      "likeCount": 113835
     },
     {
       "videoId": "fSWQRS3nty4",
@@ -4565,13 +4683,13 @@ window.MOVIES_DATA = {
       "aiReason": "Verified 2002 acclaimed British independent drama directed by Lynne Ramsay and starring Samantha Morton, distributed officially by FilmRise.",
       "youtubeSyntheticDisclosure": false,
       "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "wikipedia.org",
         "youtube.com"
       ],
-      "viewCount": 1025102,
-      "likeCount": 3502
+      "viewCount": 1069579,
+      "likeCount": 3672
     },
     {
       "videoId": "0WLXWlDHeeg",
@@ -4596,10 +4714,10 @@ window.MOVIES_DATA = {
       "aiStatus": "ai_generated",
       "aiReason": "Uploaded by solo creator channel 'Stories by Annie' with the 'aimovie' tag, 'AI science fiction movie' branding, and no live-action cast or studio credits, indicating an AI-generated feature.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 666,
+      "viewCount": 674,
       "likeCount": 10,
       "addedAt": "2026-12-24",
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -4629,12 +4747,12 @@ window.MOVIES_DATA = {
       "aiReason": "Released by Epic AI Films with an AI-film keyword signal as a 2026 AI-generated sci-fi feature.",
       "youtubeSyntheticDisclosure": false,
       "addedAt": "2026-12-16",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ],
-      "viewCount": 1653630,
-      "likeCount": 13051
+      "viewCount": 1812792,
+      "likeCount": 13988
     },
     {
       "videoId": "iMJpjgaJQUo",
@@ -4660,10 +4778,10 @@ window.MOVIES_DATA = {
       "aiStatus": "unknown",
       "aiReason": "No AI disclosure or generative-AI tags appear in the metadata, but no cast, director, or studio credits are provided to confirm live-action production for this late-2026 short-drama compilation.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 499380,
-      "likeCount": 3671,
+      "viewCount": 530203,
+      "likeCount": 3865,
       "addedAt": "2026-12-23",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -4692,10 +4810,10 @@ window.MOVIES_DATA = {
       "aiStatus": "ai_generated",
       "aiReason": "Published by the channel '에이아이드라마' (AI Drama) with an explicit Korean disclaimer stating it is an original drama created using AI technology.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 386588,
-      "likeCount": 2105,
+      "viewCount": 417761,
+      "likeCount": 2236,
       "addedAt": "2026-12-23",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -4724,44 +4842,76 @@ window.MOVIES_DATA = {
       "aiStatus": "ai_generated",
       "aiReason": "Produced by Bladeworn Studios using generative AI filmmaking tools and matched by AI film metadata signals (\"aifilm\").",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 559659,
-      "likeCount": 5350,
+      "viewCount": 588814,
+      "likeCount": 5494,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
     },
     {
-      "videoId": "npBf3BpFw-s",
-      "title": "Tobor the Great",
-      "releaseYear": 1954,
-      "durationMin": 76,
-      "lengthSeconds": 4546,
+      "videoId": "4GPr9b-nO8g",
+      "title": "The Legend of King Ji Fa",
+      "releaseYear": null,
+      "durationMin": 68,
+      "lengthSeconds": 4054,
+      "collection": "asian",
+      "genres": [
+        "Animation",
+        "Fantasy",
+        "Action"
+      ],
+      "language": "Mandarin",
+      "subtitles": "Unverified",
+      "director": "",
+      "channel": "iQIYI Anime Asia - Get the iQIYI APP",
+      "channelId": "UCVQvZ-qsSF2UWzFhmCv079A",
+      "uploadDate": "2026-11-10",
+      "embeddable": true,
+      "synopsis": "Born with divine powers feared by King Zhou, Ji Fa pushes himself to the brink of death to protect his loved ones. After suffering devastating losses, he leads the immortals on a mythic quest for vengeance.",
+      "whyRecommended": "Polished Chinese studio donghua featuring sleek mythic character designs, supernatural action set pieces, and epic Fengshen-inspired fantasy worldbuilding.",
+      "aiStatus": "human",
+      "aiReason": "Official Chinese animated feature distributed on iQIYI's verified Anime Asia channel with no AI-generation disclosure or signals.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 373819,
+      "likeCount": 2429,
+      "addedAt": "2026-12-30",
+      "lastChecked": "2026-12-30",
+      "sources": [
+        "youtube.com",
+        "iq.com"
+      ]
+    },
+    {
+      "videoId": "-D-NMhGJIf4",
+      "title": "She Was Carrying the Billionaire's Heir",
+      "releaseYear": null,
+      "durationMin": 57,
+      "lengthSeconds": 3411,
       "collection": "english_classic",
       "genres": [
-        "Sci-Fi",
-        "Drama"
+        "Drama",
+        "Romance"
       ],
       "language": "English",
       "subtitles": "Native English",
-      "director": "Lee Sholem",
-      "channel": "FBX Films",
-      "channelId": "UCbCkUIZMUTtBxmXhn4ofdZQ",
+      "director": "",
+      "channel": "Hearthstone Films",
+      "channelId": "UC8ywHpmbmrZr7WSkpIPrSTg",
       "uploadDate": "2026-11-10",
       "embeddable": true,
-      "synopsis": "Two scientists build Tobor, a powerful telepathic robot intended for dangerous deep-space exploration, who unexpectedly forms a deep bond with one inventor's young grandson. When foreign spies kidnap the scientist to steal the technology, the boy and the gentle metal giant must mount a rescue.",
-      "whyRecommended": "A charming, nostalgic 1950s Cold War sci-fi gem that helped establish the classic boy-and-his-robot formula.",
-      "aiStatus": "human",
-      "aiReason": "Verified 1954 Republic Pictures human-made sci-fi feature directed by Lee Sholem; its plot is about a robot rather than AI filmmaking.",
+      "synopsis": "Cast out into the rain by her wealthy husband Marcus after a falsified DNA report convinces him her unborn child is not his, Elena rebuilds her life alone. Five years later, she makes a striking entrance at his business summit to expose the deception.",
+      "whyRecommended": "A brisk, glossy revenge-and-redemption melodrama built around a glamorous comeback and high-society betrayal twists.",
+      "aiStatus": "unknown",
+      "aiReason": "No synthetic disclosure or AI-tool keywords are present, but the lack of verified cast, director, or studio credits leaves its production origin uncertain.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 281000,
-      "likeCount": 1828,
-      "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "viewCount": 6889501,
+      "likeCount": 24416,
+      "addedAt": "2026-12-30",
+      "lastChecked": "2026-12-30",
       "sources": [
-        "youtube.com",
-        "wikipedia.org"
+        "youtube.com"
       ]
     },
     {
@@ -4788,10 +4938,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Distributed by a licensed Chinese film channel with no AI-generation signals, consistent with a human-made Chinese sci-fi action web movie.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 69038,
+      "viewCount": 69088,
       "likeCount": 227,
       "addedAt": "2026-12-24",
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -4819,10 +4969,10 @@ window.MOVIES_DATA = {
       "aiStatus": "ai_generated",
       "aiReason": "Published by Fate Comes Back, a YouTube channel confirmed to produce full-length AI-generated drama movies using synthetic storytelling tools.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 5738567,
-      "likeCount": 24596,
+      "viewCount": 6164350,
+      "likeCount": 25675,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "vidiq.com"
@@ -4852,12 +5002,12 @@ window.MOVIES_DATA = {
       "aiReason": "Confirmed as an AI-generated sci-fi movie by the 'aimovie' keyword signal on YouTube.",
       "youtubeSyntheticDisclosure": false,
       "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ],
-      "viewCount": 4333738,
-      "likeCount": 16835
+      "viewCount": 5052971,
+      "likeCount": 19171
     },
     {
       "videoId": "sf8Gmf7Uo3s",
@@ -4882,10 +5032,10 @@ window.MOVIES_DATA = {
       "aiStatus": "unknown",
       "aiReason": "No AI disclosure or generative-AI tags appear in the metadata, but no cast, director, or studio credits are provided to confirm live-action production for this late-2026 micro-drama upload.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 1082232,
-      "likeCount": 5123,
+      "viewCount": 1218143,
+      "likeCount": 5642,
       "addedAt": "2026-12-23",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -4915,12 +5065,12 @@ window.MOVIES_DATA = {
       "aiReason": "The title explicitly labels this release as an AI webtoon/motion-comic (#ai, #ai漫剧) produced by Mango TV's animation drama channel.",
       "youtubeSyntheticDisclosure": false,
       "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ],
-      "viewCount": 271868,
-      "likeCount": 1402
+      "viewCount": 313086,
+      "likeCount": 1569
     },
     {
       "videoId": "QF1qUcLnbC4",
@@ -4945,10 +5095,10 @@ window.MOVIES_DATA = {
       "aiStatus": "ai_generated",
       "aiReason": "Flagged with the 'aifilm' keyword signal as an original AI-generated 4K sci-fi action film on SHITONG FILMS.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 470405,
-      "likeCount": 1646,
+      "viewCount": 478098,
+      "likeCount": 1666,
       "addedAt": "2026-12-24",
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -4977,10 +5127,10 @@ window.MOVIES_DATA = {
       "aiStatus": "ai_generated",
       "aiReason": "The title ('AI 드라마'), channel ('씬나루 AI Studio'), and description explicitly state that this 9-episode fantasy drama compilation was created using AI technology.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 2883778,
-      "likeCount": 16918,
+      "viewCount": 3119957,
+      "likeCount": 17830,
       "addedAt": "2026-12-23",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -5008,10 +5158,10 @@ window.MOVIES_DATA = {
       "aiStatus": "ai_generated",
       "aiReason": "Explicitly billed in the title as a 78-minute AI film ('AI 電影') by creator channel YFLJ, matching the 'ai 電影' AI-generation keyword signal.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 218325,
-      "likeCount": 2086,
+      "viewCount": 225254,
+      "likeCount": 2145,
       "addedAt": "2026-12-24",
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -5039,10 +5189,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Verified on Douban as a 2026 live-action Chinese feature film directed by An Jiaxing, starring Guo Xiaoting and Zhou Guobin, and released officially on iQIYI Movie Theater.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 425454,
-      "likeCount": 1803,
+      "viewCount": 453609,
+      "likeCount": 1891,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "douban.com"
@@ -5072,12 +5222,12 @@ window.MOVIES_DATA = {
       "aiReason": "Both the title and description explicitly tag this full-length drama as AI live-action (#AI真人, #aidrama).",
       "youtubeSyntheticDisclosure": false,
       "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ],
-      "viewCount": 670240,
-      "likeCount": 4933
+      "viewCount": 688145,
+      "likeCount": 5027
     },
     {
       "videoId": "aEzIx15cj58",
@@ -5103,12 +5253,12 @@ window.MOVIES_DATA = {
       "aiReason": "The video is explicitly tagged #ai in its title and uploaded by 拾夢短劇場, a Chinese short-drama channel producing AI-generated vertical dramas.",
       "youtubeSyntheticDisclosure": false,
       "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ],
-      "viewCount": 398020,
-      "likeCount": 1850
+      "viewCount": 417934,
+      "likeCount": 1872
     },
     {
       "videoId": "ZcWTsSjdWps",
@@ -5134,12 +5284,12 @@ window.MOVIES_DATA = {
       "aiReason": "Both the title and description explicitly confirm this is a 60-minute fully AI-generated film (完全AI制作电影) entered in the RunningHub Global AI Feature Film Contest.",
       "youtubeSyntheticDisclosure": false,
       "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ],
-      "viewCount": 163099,
-      "likeCount": 1342
+      "viewCount": 167035,
+      "likeCount": 1356
     },
     {
       "videoId": "X1C0ChFOmD0",
@@ -5165,10 +5315,41 @@ window.MOVIES_DATA = {
       "aiStatus": "ai_generated",
       "aiReason": "Uploaded by the 'Paris AI Drama' channel as a feature-length compiled AI-generated fantasy short drama.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 360460,
-      "likeCount": 4314,
+      "viewCount": 376813,
+      "likeCount": 4412,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "kJrJUIpgzGI",
+      "title": "The Dragon & the Girl",
+      "releaseYear": null,
+      "durationMin": 68,
+      "lengthSeconds": 4106,
+      "collection": "english_classic",
+      "genres": [
+        "Fantasy",
+        "Drama"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "",
+      "channel": "Era One",
+      "channelId": "UCoJ8ApmkULNnyzWA5nhk2Cg",
+      "uploadDate": "2026-11-02",
+      "embeddable": true,
+      "synopsis": "A young girl discovers a mysterious baby dragon in a forbidden forest and forms a deep bond as it grows. When a fearful kingdom captures the dragon's mother, the pair embark on a perilous quest to save her.",
+      "whyRecommended": "A visually styled 4K fantasy adventure centered on a heartfelt human-dragon friendship and sweeping mythic quests.",
+      "aiStatus": "unknown",
+      "aiReason": "Uploaded to an unverified channel with no cast, director, or studio credits and no explicit AI-generation disclosure, leaving its production origin uncertain.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 3137035,
+      "likeCount": 18497,
+      "addedAt": "2026-12-30",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -5197,10 +5378,41 @@ window.MOVIES_DATA = {
       "aiStatus": "ai_generated",
       "aiReason": "The video description explicitly credits the AI video platform Vivix W1 ('Made with Vivix W1: https://vivix.ai').",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 524504,
-      "likeCount": 6160,
+      "viewCount": 528946,
+      "likeCount": 6190,
       "addedAt": "2026-12-24",
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-30",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "19fgP_hV698",
+      "title": "The Millionaire's Grandma Chose the Delivery Girl",
+      "releaseYear": null,
+      "durationMin": 112,
+      "lengthSeconds": 6703,
+      "collection": "english_classic",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "",
+      "channel": "Fate Comes Back",
+      "channelId": "",
+      "uploadDate": "2026-11-01",
+      "embeddable": true,
+      "synopsis": "Zara Nwosu, a hardworking delivery girl in Lagos, Nigeria, defends a seemingly homeless elderly woman from a billionaire's cruel fiancée. Unbeknownst to Zara, the woman is a wealthy matriarch who decides to reshape her destiny.",
+      "whyRecommended": "An earnest Cinderella-style Lagos melodrama centered on a warmhearted heroine and classic family-fortune reversals.",
+      "aiStatus": "unknown",
+      "aiReason": "No synthetic disclosure, AI-tool keywords, or verified cast and studio credits are provided, so whether the film is human-shot or AI-generated cannot be confirmed.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 13118857,
+      "likeCount": 64716,
+      "addedAt": "2026-12-30",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -5229,12 +5441,12 @@ window.MOVIES_DATA = {
       "aiReason": "Produced by Epic AI Films and explicitly credited as a PixVerse Original, indicating generative AI video production.",
       "youtubeSyntheticDisclosure": false,
       "addedAt": "2026-12-16",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ],
-      "viewCount": 6787288,
-      "likeCount": 26711
+      "viewCount": 8424694,
+      "likeCount": 30182
     },
     {
       "videoId": "yIMxtjs15NY",
@@ -5261,12 +5473,12 @@ window.MOVIES_DATA = {
       "aiReason": "Explicitly billed as an 'AI-Made Sci-Fi Action Thriller' and matched by the 'ai-generated feature' keyword signal.",
       "youtubeSyntheticDisclosure": false,
       "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ],
-      "viewCount": 25747,
-      "likeCount": 1587
+      "viewCount": 27321,
+      "likeCount": 1650
     },
     {
       "videoId": "Y-yZLlJ1-ig",
@@ -5292,70 +5504,41 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Confirmed human-made live-action sci-fi movie credited to director Jesse Baget and cast Richie Ammons, Michael Ayiotis, and Art Brown, with no synthetic-content disclosure.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 370,
+      "viewCount": 387,
       "likeCount": 4,
       "addedAt": "2026-12-24",
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
     },
     {
-      "videoId": "jDBuimIR51U",
-      "title": "The It Girl",
-      "releaseYear": null,
-      "durationMin": 66,
-      "lengthSeconds": 3973,
-      "collection": "english_classic",
+      "videoId": "2LqBvLa4MmQ",
+      "title": "瘦马院",
+      "releaseYear": 2026,
+      "durationMin": 103,
+      "lengthSeconds": 6151,
+      "collection": "asian",
       "genres": [
-        "Drama"
+        "Drama",
+        "Historical"
       ],
-      "language": "English",
+      "language": "Mandarin",
       "subtitles": "Unverified",
       "director": "",
-      "channel": "CINEVERSE🍿📽️",
-      "channelId": "UCwORm0Qgphw3WmBtLamkrTg",
+      "channel": "Xiao Liu",
+      "channelId": "UCy_nanV9gouZ4h7Dd7IR-Eg",
       "uploadDate": "2026-10-30",
       "embeddable": true,
-      "synopsis": "This AI-generated drama centers on the glamorous yet treacherous world of an 'It Girl' caught in a web of secrets, lies, and betrayal. As hidden motives surface, fragile loyalties shatter with dramatic consequences.",
-      "whyRecommended": "A feature-length AI-crafted melodrama packed with glossy social intrigue, secrets, and soap-opera betrayal.",
+      "synopsis": "A complete 103-minute AI-generated Chinese historical drama compilation exploring intrigue, rivalry, and survival inside a period courtesan training house.",
+      "whyRecommended": "A feature-length AI-generated Chinese period drama featuring ornate traditional costumes, striking character visuals, and gripping melodrama.",
       "aiStatus": "ai_generated",
-      "aiReason": "The verified YouTube title explicitly labels the 66-minute feature a 'Full AI Drama Movie,' confirming it is AI-generated cinema.",
+      "aiReason": "Explicitly titled 'AI短片 AI短劇' (AI short film / AI short drama) indicating AI-generated visuals and storytelling.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 836,
-      "likeCount": 5,
-      "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
-      "sources": [
-        "youtube.com"
-      ]
-    },
-    {
-      "videoId": "oa_yxfL8qmc",
-      "title": "Husband Dumped His Pregnant Wife For A Mistress, Blind To Her $2B Fortune",
-      "releaseYear": 2026,
-      "durationMin": 75,
-      "lengthSeconds": 4476,
-      "collection": "english_classic",
-      "genres": [
-        "Drama"
-      ],
-      "language": "English",
-      "subtitles": "Native English",
-      "director": "",
-      "channel": "The Lord’s Message",
-      "channelId": "UCi8T3vOqr6PuNT4dQVqT2Zw",
-      "uploadDate": "2026-10-29",
-      "embeddable": true,
-      "synopsis": "Mocked and served divorce papers while eight months pregnant, Simone starts over from scratch as a night-shift baker while concealing that she is the sole heiress to the multi-billion-dollar Whitmore Hospitality empire.",
-      "whyRecommended": "A feature-length AI-generated revenge melodrama delivering classic hidden-fortune twists and karmic comeuppance.",
-      "aiStatus": "ai_generated",
-      "aiReason": "Published by The Lord's Message, a YouTube channel confirmed to release feature-length moral revenge dramas created with generative AI visuals and voice narration.",
-      "youtubeSyntheticDisclosure": false,
-      "viewCount": 2476938,
-      "likeCount": 17176,
-      "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "viewCount": 221716,
+      "likeCount": 1666,
+      "addedAt": "2026-12-30",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -5385,12 +5568,42 @@ window.MOVIES_DATA = {
       "aiReason": "Uploaded by DD FILM AI, whose description explicitly promotes 'AI cinematic stories', and matched by the 'aimovie' keyword signal.",
       "youtubeSyntheticDisclosure": false,
       "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ],
-      "viewCount": 2696309,
-      "likeCount": 14817
+      "viewCount": 3077097,
+      "likeCount": 15922
+    },
+    {
+      "videoId": "oa_yxfL8qmc",
+      "title": "Husband Dumped His Pregnant Wife For A Mistress, Blind To Her $2B Fortune",
+      "releaseYear": 2026,
+      "durationMin": 75,
+      "lengthSeconds": 4476,
+      "collection": "english_classic",
+      "genres": [
+        "Drama"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "",
+      "channel": "The Lord’s Message",
+      "channelId": "UCi8T3vOqr6PuNT4dQVqT2Zw",
+      "uploadDate": "2026-10-29",
+      "embeddable": false,
+      "synopsis": "Mocked and served divorce papers while eight months pregnant, Simone starts over from scratch as a night-shift baker while concealing that she is the sole heiress to the multi-billion-dollar Whitmore Hospitality empire.",
+      "whyRecommended": "A feature-length AI-generated revenge melodrama delivering classic hidden-fortune twists and karmic comeuppance.",
+      "aiStatus": "ai_generated",
+      "aiReason": "Published by The Lord's Message, a YouTube channel confirmed to release feature-length moral revenge dramas created with generative AI visuals and voice narration.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 2476938,
+      "likeCount": 17176,
+      "addedAt": "2026-12-22",
+      "lastChecked": "2026-12-30",
+      "sources": [
+        "youtube.com"
+      ]
     },
     {
       "videoId": "S6TctyavOQA",
@@ -5415,10 +5628,10 @@ window.MOVIES_DATA = {
       "aiStatus": "ai_generated",
       "aiReason": "Published by Moonlit Crowns, a channel specializing in long-form automated and AI-generated romantasy dramas using synthetic visuals and voiceovers.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 1637071,
-      "likeCount": 11805,
+      "viewCount": 1665145,
+      "likeCount": 11896,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -5447,10 +5660,10 @@ window.MOVIES_DATA = {
       "aiStatus": "ai_generated",
       "aiReason": "Feature-length 2026 horror anthology from Jiya Kapur Films, an independent YouTube production banner known for crafting original horror shorts and seasonal compilations using generative AI filmmaking tools.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 594445,
-      "likeCount": 2540,
+      "viewCount": 615068,
+      "likeCount": 2627,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -5479,12 +5692,45 @@ window.MOVIES_DATA = {
       "aiStatus": "unknown",
       "aiReason": "Although the uncredited 2026 'original' sci-fi channel packaging and generic synopsis suggest possible AI generation, there is no explicit AI disclosure, synthetic keyword, or verifiable production credit to confirm its origin.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 2213469,
-      "likeCount": 15922,
+      "viewCount": 2363459,
+      "likeCount": 16514,
       "addedAt": "2026-12-23",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
+      ]
+    },
+    {
+      "videoId": "47TJx2nzN_c",
+      "title": "American Warships",
+      "releaseYear": 2012,
+      "durationMin": 88,
+      "lengthSeconds": 5266,
+      "collection": "english_classic",
+      "genres": [
+        "Sci-Fi",
+        "Action",
+        "Thriller"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "Thunder Levin",
+      "channel": "Cinema 8",
+      "channelId": "UCFgudTLgtVc24KzGSO6-Jzg",
+      "uploadDate": "2026-10-29",
+      "embeddable": true,
+      "synopsis": "When an unknown force destroys a U.S. aircraft overseas and threatens to ignite war with North Korea, military leaders discover the true attacker is an alien fleet that only a single vintage battleship can stop.",
+      "whyRecommended": "A fast-paced naval sci-fi action thriller pitting classic analog battleship firepower against an extraterrestrial armada.",
+      "aiStatus": "human",
+      "aiReason": "Confirmed 2012 live-action sci-fi feature film (American Warships) directed by Thunder Levin with no AI-generation signals.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 964105,
+      "likeCount": 2957,
+      "addedAt": "2026-12-30",
+      "lastChecked": "2026-12-30",
+      "sources": [
+        "youtube.com",
+        "imdb.com"
       ]
     },
     {
@@ -5511,10 +5757,10 @@ window.MOVIES_DATA = {
       "aiStatus": "ai_generated",
       "aiReason": "Explicitly labeled 'AI漫剧全集' and '#AI短剧' in the video title.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 51928,
-      "likeCount": 379,
+      "viewCount": 53501,
+      "likeCount": 381,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -5543,10 +5789,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Verified 1990 live-action British-Canadian cult gothic horror drama written and directed by Philip Ridley (originally titled The Reflecting Skin), retitled here by a licensed movie channel.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 443257,
-      "likeCount": 2533,
+      "viewCount": 468479,
+      "likeCount": 2625,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "wikipedia.org",
@@ -5578,12 +5824,12 @@ window.MOVIES_DATA = {
       "aiReason": "Uploaded by 一刻钟AI剧 and explicitly tagged #ai短剧 in the title as an AI-generated short drama.",
       "youtubeSyntheticDisclosure": false,
       "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ],
-      "viewCount": 448397,
-      "likeCount": 2258
+      "viewCount": 456620,
+      "likeCount": 2294
     },
     {
       "videoId": "N7gfEv2Y3wI",
@@ -5610,12 +5856,12 @@ window.MOVIES_DATA = {
       "aiReason": "The title explicitly labels this compilation as a complete AI motion-comic and AI short drama (【AI漫剧全集】, #AI短剧).",
       "youtubeSyntheticDisclosure": false,
       "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ],
-      "viewCount": 87299,
-      "likeCount": 288
+      "viewCount": 93663,
+      "likeCount": 302
     },
     {
       "videoId": "uvGUSaGwMrI",
@@ -5642,12 +5888,12 @@ window.MOVIES_DATA = {
       "aiReason": "The title explicitly identifies this release as a complete AI motion-comic and AI short drama (【AI漫剧全集】, #AI短剧).",
       "youtubeSyntheticDisclosure": false,
       "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ],
-      "viewCount": 49434,
-      "likeCount": 205
+      "viewCount": 49595,
+      "likeCount": 207
     },
     {
       "videoId": "nyntoEQh3GM",
@@ -5673,12 +5919,12 @@ window.MOVIES_DATA = {
       "aiReason": "Explicitly labeled 'AI MOVIES' in both the video title and description by the channel AJI MOVIES.",
       "youtubeSyntheticDisclosure": false,
       "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ],
-      "viewCount": 102991,
-      "likeCount": 215
+      "viewCount": 113295,
+      "likeCount": 223
     },
     {
       "videoId": "l5ICXoEffPs",
@@ -5704,10 +5950,10 @@ window.MOVIES_DATA = {
       "aiStatus": "ai_generated",
       "aiReason": "Explicitly tagged #AIStory and #AIShortDrama by Nov Drama, which describes its uploads as AI cinematic storytelling.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 1516235,
-      "likeCount": 4446,
+      "viewCount": 1621094,
+      "likeCount": 4624,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -5735,10 +5981,10 @@ window.MOVIES_DATA = {
       "aiStatus": "ai_generated",
       "aiReason": "Published by the channel Ai Full Movies and explicitly tagged #aigenerated and #aimovie.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 11832,
-      "likeCount": 384,
+      "viewCount": 14817,
+      "likeCount": 433,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -5766,10 +6012,10 @@ window.MOVIES_DATA = {
       "aiStatus": "ai_generated",
       "aiReason": "Uploaded by Epic AI Films and explicitly described in the video summary as an AI full movie.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 1090097,
-      "likeCount": 6873,
+      "viewCount": 1162971,
+      "likeCount": 7210,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -5797,12 +6043,12 @@ window.MOVIES_DATA = {
       "aiReason": "Explicitly described in both the title and synopsis as a 'Full AI Nollywood Movie 2026' from Mira Manuel Pictures.",
       "youtubeSyntheticDisclosure": false,
       "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ],
-      "viewCount": 189669,
-      "likeCount": 1294
+      "viewCount": 197468,
+      "likeCount": 1309
     },
     {
       "videoId": "iNCTExeP9Ew",
@@ -5827,10 +6073,10 @@ window.MOVIES_DATA = {
       "aiStatus": "ai_generated",
       "aiReason": "Explicitly presented by the channel 무빙툰결 as an 'AI 웹툰 드라마' (AI webtoon drama) and 'AI 드라마' in its video description.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 548645,
-      "likeCount": 2184,
+      "viewCount": 567120,
+      "likeCount": 2226,
       "addedAt": "2026-12-23",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -5859,45 +6105,13 @@ window.MOVIES_DATA = {
       "aiReason": "Although creator PoppySu describes it as an 'AI-assisted film' to emphasize her personal writing and direction, the visuals are produced with generative AI video tools rather than AI restoration of a live-action classic, and it triggers the 'aifilm' keyword signal.",
       "youtubeSyntheticDisclosure": false,
       "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "4mstories.com"
       ],
-      "viewCount": 1253623,
-      "likeCount": 7623
-    },
-    {
-      "videoId": "3sSi66SA1Ko",
-      "title": "Force of Evil",
-      "releaseYear": 1948,
-      "durationMin": 79,
-      "lengthSeconds": 4736,
-      "collection": "english_classic",
-      "genres": [
-        "Noir",
-        "Drama",
-        "Thriller"
-      ],
-      "language": "English",
-      "subtitles": "Native English",
-      "director": "Abraham Polonsky",
-      "channel": "IvanovCinemaClassics",
-      "channelId": "UCSoOuAyWsSgP5YbYMbybguQ",
-      "uploadDate": "2026-10-23",
-      "embeddable": true,
-      "synopsis": "An ambitious Wall Street lawyer helps a powerful crime boss rig New York's illegal numbers racket into a lucrative monopoly. When his scheme threatens to destroy his honest older brother's modest business, he is forced to confront the moral cost of his corruption.",
-      "whyRecommended": "One of classic Hollywood's finest poetic film noirs, celebrated for John Garfield's powerhouse performance and razor-sharp dialogue.",
-      "aiStatus": "human",
-      "aiReason": "Verified 1948 classic Hollywood film noir directed by Abraham Polonsky and starring John Garfield, with no AI-restoration or synthetic claims.",
-      "youtubeSyntheticDisclosure": false,
-      "viewCount": 218253,
-      "likeCount": 1893,
-      "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
-      "sources": [
-        "youtube.com"
-      ]
+      "viewCount": 1322792,
+      "likeCount": 7922
     },
     {
       "videoId": "PTU-WhNxJ60",
@@ -5924,12 +6138,12 @@ window.MOVIES_DATA = {
       "aiReason": "The title explicitly labels this release as a complete AI motion-comic and AI short drama (【AI漫剧全集】, #AI短剧).",
       "youtubeSyntheticDisclosure": false,
       "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ],
-      "viewCount": 105675,
-      "likeCount": 797
+      "viewCount": 107286,
+      "likeCount": 803
     },
     {
       "videoId": "I0B-Nbky3QE",
@@ -5955,43 +6169,12 @@ window.MOVIES_DATA = {
       "aiReason": "The description explicitly calls it a 'complete AI-generated romance drama' featuring 'AI-generated storytelling' from Velvet Romance.",
       "youtubeSyntheticDisclosure": false,
       "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ],
-      "viewCount": 2551189,
-      "likeCount": 14992
-    },
-    {
-      "videoId": "Vsc0cFf7tgI",
-      "title": "What the Moon Kept",
-      "releaseYear": 2026,
-      "durationMin": 92,
-      "lengthSeconds": 5538,
-      "collection": "english_classic",
-      "genres": [
-        "Sci-Fi",
-        "Mystery"
-      ],
-      "language": "English",
-      "subtitles": "Native English",
-      "director": "",
-      "channel": "Scene Forge",
-      "channelId": "UCqKBKVPVGaAX4reYckmTSJQ",
-      "uploadDate": "2026-10-22",
-      "embeddable": true,
-      "synopsis": "An astrophysicist deciphers an enigmatic tablet discovered on the Moon, constructs an interstellar gateway, and uncovers a hidden truth about who walked the Earth before humanity.",
-      "whyRecommended": "Offers an intriguing, atmospheric hard-sci-fi mystery structured into cleanly paced narrative chapters for fans of cerebral lunar-discovery tales.",
-      "aiStatus": "unknown",
-      "aiReason": "No synthetic disclosure or AI keywords are present, yet the channel name 'Scene Forge', absence of cast or crew credits, and rigidly uniform 3-minute chapter intervals leave its production origin unverified.",
-      "youtubeSyntheticDisclosure": false,
-      "viewCount": 143132,
-      "likeCount": 2840,
-      "addedAt": "2026-12-24",
-      "lastChecked": "2026-12-24",
-      "sources": [
-        "youtube.com"
-      ]
+      "viewCount": 2689758,
+      "likeCount": 15221
     },
     {
       "videoId": "_cHp-jACZ68",
@@ -6016,10 +6199,10 @@ window.MOVIES_DATA = {
       "aiStatus": "unknown",
       "aiReason": "The description explicitly discloses AI-generated English voice dubbing alongside '#ai' and '#aivideo' tags, making it uncertain whether the underlying visuals are AI-generated or a live-action short drama with AI dubbing.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 999373,
-      "likeCount": 8061,
+      "viewCount": 1048869,
+      "likeCount": 8250,
       "addedAt": "2026-12-23",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -6048,10 +6231,10 @@ window.MOVIES_DATA = {
       "aiStatus": "ai_generated",
       "aiReason": "Flagged by the 'aimovie' keyword signal as a feature-length AI-generated sci-fi horror movie uploaded by MKVLTA.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 277941,
-      "likeCount": 2833,
+      "viewCount": 286536,
+      "likeCount": 2929,
       "addedAt": "2026-12-24",
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -6080,10 +6263,10 @@ window.MOVIES_DATA = {
       "aiStatus": "ai_generated",
       "aiReason": "Explicitly labeled 【AI漫剧全集】 and #AI短剧 in the video title as a full AI-generated animated drama series.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 460693,
-      "likeCount": 2110,
+      "viewCount": 471241,
+      "likeCount": 2123,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -6113,12 +6296,12 @@ window.MOVIES_DATA = {
       "aiReason": "Both the title (#AIStory) and Nov Drama's description explicitly market this feature as cinematic AI storytelling and an AI short drama.",
       "youtubeSyntheticDisclosure": false,
       "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ],
-      "viewCount": 5131407,
-      "likeCount": 32104
+      "viewCount": 5433256,
+      "likeCount": 33168
     },
     {
       "videoId": "qmp3Ymllvwk",
@@ -6144,12 +6327,108 @@ window.MOVIES_DATA = {
       "aiReason": "The title (#ai) and Drama Diary description explicitly brand this release as an English Dub AI Drama (#aivideo) produced with AI-generated English voice dubbing and synthetic drama production.",
       "youtubeSyntheticDisclosure": false,
       "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ],
-      "viewCount": 167724,
-      "likeCount": 863
+      "viewCount": 174874,
+      "likeCount": 877
+    },
+    {
+      "videoId": "EW-k1yTjrMs",
+      "title": "Hands of Steel",
+      "releaseYear": 1986,
+      "durationMin": 93,
+      "lengthSeconds": 5584,
+      "collection": "ai_cinema",
+      "genres": [
+        "Sci-Fi",
+        "Action",
+        "Thriller"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "Sergio Martino",
+      "channel": "Cyberpunk Screen",
+      "channelId": "UCIMVBB5KDtv1WO5nCRFR7-Q",
+      "uploadDate": "2026-10-19",
+      "embeddable": true,
+      "synopsis": "Programmed to assassinate a crucial scientist, a cyborg defies his orders and hides out at a remote desert diner run by a sympathetic woman. Soon he must fend off both the ruthless syndicate hunting him and a fierce local arm-wrestling champion.",
+      "whyRecommended": "A charismatic 1980s cult cyberpunk action ride starring handsome lead Daniel Greene and glamorous Janet Agren with punchy retro-futuristic flair.",
+      "aiStatus": "human",
+      "aiReason": "This is a verified real human-made 1986 Italian-American sci-fi action movie (Hands of Steel, directed by Sergio Martino) re-uploaded under a clickbait title.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 136285,
+      "likeCount": 532,
+      "addedAt": "2026-12-30",
+      "lastChecked": "2026-12-30",
+      "sources": [
+        "youtube.com",
+        "imdb.com"
+      ]
+    },
+    {
+      "videoId": "LtytXp8jU2Y",
+      "title": "Wasteland Empress",
+      "releaseYear": 2026,
+      "durationMin": 69,
+      "lengthSeconds": 4110,
+      "collection": "english_classic",
+      "genres": [
+        "Sci-Fi",
+        "Action"
+      ],
+      "language": "English",
+      "subtitles": "Unverified",
+      "director": "",
+      "channel": "Mount Buzhou Films Studio",
+      "channelId": "UC-JUE3FSjrHEZm7izAccFZQ",
+      "uploadDate": "2026-10-17",
+      "embeddable": true,
+      "synopsis": "Exiled as a child over a genetic bloodline conspiracy and forged in the wastelands into a deadly mech warrior, Sierra must pilot the forbidden mech Sul to defend humanity against a devastating Zerg invasion.",
+      "whyRecommended": "A visually bold AI-generated sci-fi action feature spotlighting a fierce heroine, sleek mech battles, and dramatic wasteland spectacle.",
+      "aiStatus": "ai_generated",
+      "aiReason": "Flagged with the 'aifilm' keyword signal and produced by Mount Buzhou Films Studio as an AI-generated sci-fi feature.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 679347,
+      "likeCount": 7982,
+      "addedAt": "2026-12-30",
+      "lastChecked": "2026-12-30",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "JZhx8gjttdc",
+      "title": "Burnt",
+      "releaseYear": 2015,
+      "durationMin": 101,
+      "lengthSeconds": 6076,
+      "collection": "english_classic",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "John Wells",
+      "channel": "MovieSphere Full Movies",
+      "channelId": "UCXSbCZCU50ijqaYTYe1AAtQ",
+      "uploadDate": "2026-10-17",
+      "embeddable": true,
+      "synopsis": "After destructive habits derail his two-Michelin-star career in Paris, sober chef Adam Jones relocates to London to assemble a top culinary team and chase a third Michelin star.",
+      "whyRecommended": "Led by glamorous, charismatic stars Bradley Cooper and Sienna Miller, this sleek culinary drama pairs glossy restaurant cinematography with high-stakes emotional intensity.",
+      "aiStatus": "human",
+      "aiReason": "Verified 2015 live-action theatrical studio film directed by John Wells and starring Bradley Cooper and Sienna Miller.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 1976384,
+      "likeCount": 12430,
+      "addedAt": "2026-12-30",
+      "lastChecked": "2026-12-30",
+      "sources": [
+        "youtube.com",
+        "imdb.com"
+      ]
     },
     {
       "videoId": "5dJ3j1_mk-Q",
@@ -6175,10 +6454,10 @@ window.MOVIES_DATA = {
       "aiStatus": "ai_generated",
       "aiReason": "Uploaded by the Korean channel '에이아이드라마' (AI Drama) with an explicit description disclosure stating the drama was created using AI.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 2032096,
-      "likeCount": 7001,
+      "viewCount": 2131929,
+      "likeCount": 7221,
       "addedAt": "2026-12-23",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -6207,10 +6486,10 @@ window.MOVIES_DATA = {
       "aiStatus": "ai_generated",
       "aiReason": "Tagged as an AI drama ('ai드라마') and released as a feature-length AI-generated fantasy series compilation by Robolab Studio (로보랩 스튜디오).",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 649272,
-      "likeCount": 4898,
+      "viewCount": 689364,
+      "likeCount": 5137,
       "addedAt": "2026-12-23",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -6238,10 +6517,10 @@ window.MOVIES_DATA = {
       "aiStatus": "ai_generated",
       "aiReason": "Produced and published by the dedicated AI filmmaking channel Epic AI Films and tagged as an AI movie.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 9850623,
-      "likeCount": 37602,
+      "viewCount": 10353015,
+      "likeCount": 38791,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -6271,12 +6550,12 @@ window.MOVIES_DATA = {
       "aiReason": "The title ('自制Ai影片') and description ('内容全部由AI生成') explicitly state that the entire film is AI-generated.",
       "youtubeSyntheticDisclosure": false,
       "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ],
-      "viewCount": 625908,
-      "likeCount": 6294
+      "viewCount": 642405,
+      "likeCount": 6356
     },
     {
       "videoId": "_IVr26gU22s",
@@ -6301,10 +6580,10 @@ window.MOVIES_DATA = {
       "aiStatus": "ai_generated",
       "aiReason": "Both the title ('AI Sci-Fi') and description explicitly state it is a full-length AI sci-fi mystery movie on Stellar Cinema.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 194504,
-      "likeCount": 1005,
+      "viewCount": 201335,
+      "likeCount": 1021,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -6331,10 +6610,10 @@ window.MOVIES_DATA = {
       "aiStatus": "ai_generated",
       "aiReason": "Creator 菲菲飞 explicitly identifies as an AI director and AIGC creator presenting an original AI short drama (#AI短剧, AIGC, AI Cinema).",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 371835,
-      "likeCount": 2144,
+      "viewCount": 384124,
+      "likeCount": 2193,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -6363,10 +6642,10 @@ window.MOVIES_DATA = {
       "aiStatus": "unknown",
       "aiReason": "No AI generation disclosure or AI tool credits appear in the metadata, but this 2026 YouTube-distributed sci-fi release from Zoven Studios/WOM Network lacks independently verifiable human studio or cast credits.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 1692049,
-      "likeCount": 5667,
+      "viewCount": 1707041,
+      "likeCount": 5724,
       "addedAt": "2026-12-24",
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -6394,10 +6673,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "An official Korean Film Archive (KMDb) release of master director Im Kwon-taek's 1997 theatrical drama starring Shin Eun-kyung.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 6053431,
-      "likeCount": 28784,
+      "viewCount": 6354732,
+      "likeCount": 29582,
       "addedAt": "2026-12-23",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "kmdb.or.kr"
@@ -6427,10 +6706,10 @@ window.MOVIES_DATA = {
       "aiStatus": "ai_generated",
       "aiReason": "Produced by Sho AI Studio Animation and flagged with the 'ai studio' keyword signal as an AI-created anime series compilation.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 319921,
-      "likeCount": 4161,
+      "viewCount": 320497,
+      "likeCount": 4162,
       "addedAt": "2026-12-24",
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -6459,12 +6738,12 @@ window.MOVIES_DATA = {
       "aiReason": "The title (#ai) and Drama Diary description explicitly label this release as an English Dub AI Drama (#aivideo) utilizing AI-generated English voice dubbing and synthetic drama production.",
       "youtubeSyntheticDisclosure": false,
       "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ],
-      "viewCount": 473981,
-      "likeCount": 1248
+      "viewCount": 486549,
+      "likeCount": 1264
     },
     {
       "videoId": "AD8h0bTCQZY",
@@ -6490,10 +6769,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Verified 1981 studio action-western feature directed by Peter R. Hunt and starring Charles Bronson and Lee Marvin.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 2919077,
-      "likeCount": 14358,
+      "viewCount": 2983945,
+      "likeCount": 14649,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -6522,12 +6801,12 @@ window.MOVIES_DATA = {
       "aiReason": "The title and channel (GOOGLE FLOW AI MOVIES) explicitly identify this as an AI-generated feature film created with Google Flow.",
       "youtubeSyntheticDisclosure": false,
       "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ],
-      "viewCount": 97934,
-      "likeCount": 393
+      "viewCount": 99696,
+      "likeCount": 395
     },
     {
       "videoId": "zXJEUr7YxDw",
@@ -6553,10 +6832,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Verified 2007 live-action horror-thriller directed by Terry Ingram featuring human actors Haylie Duff, Gwynyth Walsh, and Jesse Hutch.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 484801,
-      "likeCount": 1820,
+      "viewCount": 498257,
+      "likeCount": 1844,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "tubitv.com"
@@ -6586,12 +6865,12 @@ window.MOVIES_DATA = {
       "aiReason": "Explicitly tagged as an AI short drama and AI motion-comic (#AI短剧, #AI真人剧, #AI漫剧) in the video metadata and corroborated by Chinese short-drama listings.",
       "youtubeSyntheticDisclosure": false,
       "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "duanjubaike.net"
       ],
-      "viewCount": 87588,
+      "viewCount": 87765,
       "likeCount": 488
     },
     {
@@ -6618,12 +6897,45 @@ window.MOVIES_DATA = {
       "aiReason": "Explicitly labeled with #AI短剧, #AI真人剧, and #AI漫剧 in the title and description and confirmed as a Chinese AI short drama.",
       "youtubeSyntheticDisclosure": false,
       "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ],
-      "viewCount": 109034,
+      "viewCount": 109131,
       "likeCount": 388
+    },
+    {
+      "videoId": "iabHV3mXdl0",
+      "title": "Invaders from Mars",
+      "releaseYear": 1953,
+      "durationMin": 79,
+      "lengthSeconds": 4721,
+      "collection": "english_classic",
+      "genres": [
+        "Sci-Fi",
+        "Horror",
+        "Thriller"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "William Cameron Menzies",
+      "channel": "Cult Cinema Classics",
+      "channelId": "UCycDFnpMeWzaITQSD1dWsOA",
+      "uploadDate": "2026-10-08",
+      "embeddable": true,
+      "synopsis": "After young David MacLean sees a flying saucer burrow into a sandpit behind his house, his parents and neighbors return cold and marked on the neck as part of a covert alien takeover. Only a sympathetic psychologist and an astronomer believe him in time to fight back.",
+      "whyRecommended": "Restored in crisp 4K, William Cameron Menzies' surreal 1953 sci-fi classic boasts bold, dreamlike visual design and an appealing lead turn by Helena Carter.",
+      "aiStatus": "human",
+      "aiReason": "Verified 1953 theatrical sci-fi horror classic directed by William Cameron Menzies; 4K restoration of a human-made archive film is classified as human.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 1134127,
+      "likeCount": 7499,
+      "addedAt": "2026-12-30",
+      "lastChecked": "2026-12-30",
+      "sources": [
+        "youtube.com",
+        "imdb.com"
+      ]
     },
     {
       "videoId": "U25OBMPB6nw",
@@ -6649,10 +6961,10 @@ window.MOVIES_DATA = {
       "aiStatus": "ai_generated",
       "aiReason": "Explicitly tagged as an AI short drama (#ai短剧) on a channel specializing in AI and live-action short dramas.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 45770,
-      "likeCount": 226,
+      "viewCount": 46156,
+      "likeCount": 228,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -6681,12 +6993,12 @@ window.MOVIES_DATA = {
       "aiReason": "Both the title and description explicitly designate Love Without a Name as an 'Ai movie' from AJI MOVIES.",
       "youtubeSyntheticDisclosure": false,
       "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ],
-      "viewCount": 632824,
-      "likeCount": 2164
+      "viewCount": 684083,
+      "likeCount": 2199
     },
     {
       "videoId": "Nbj7ExHuSCY",
@@ -6712,12 +7024,12 @@ window.MOVIES_DATA = {
       "aiReason": "The title (#ai) and Drama Diary description explicitly present this as an English Dub AI Drama (#aivideo) produced with AI-generated English voice dubbing and synthetic drama tooling.",
       "youtubeSyntheticDisclosure": false,
       "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ],
-      "viewCount": 222062,
-      "likeCount": 581
+      "viewCount": 278316,
+      "likeCount": 671
     },
     {
       "videoId": "PqBWNDtCYGQ",
@@ -6742,10 +7054,10 @@ window.MOVIES_DATA = {
       "aiStatus": "unknown",
       "aiReason": "Uploaded as an English-dubbed Chinese short-drama compilation on Eve DramaTV without cast credits or AI disclosure to confirm live-action versus AI-assisted/dubbed production.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 4293477,
-      "likeCount": 34034,
+      "viewCount": 4390428,
+      "likeCount": 34320,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -6774,12 +7086,12 @@ window.MOVIES_DATA = {
       "aiReason": "Explicitly labeled as an AI animated drama compilation (AI漫剧全集 and #AI短剧) created with AI visual generation tools.",
       "youtubeSyntheticDisclosure": false,
       "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ],
-      "viewCount": 162150,
-      "likeCount": 160
+      "viewCount": 174515,
+      "likeCount": 173
     },
     {
       "videoId": "jbb-mrcUa3g",
@@ -6805,10 +7117,10 @@ window.MOVIES_DATA = {
       "aiStatus": "unknown",
       "aiReason": "Uploaded on an unrelated nursery-rhymes channel with clickbait packaging and no cast, director, or studio credits, yet without an explicit synthetic-content disclosure or named AI tool.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 718,
+      "viewCount": 728,
       "likeCount": null,
       "addedAt": "2026-12-24",
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -6837,10 +7149,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Confirmed 1993 live-action American Western feature The Last Outlaw directed by Geoff Murphy and starring Mickey Rourke and Dermot Mulroney.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 569552,
-      "likeCount": 1922,
+      "viewCount": 570329,
+      "likeCount": 1924,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -6869,45 +7181,12 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Uploaded as a full-length live-action sci-fi action feature film with no synthetic disclosure or AI-generation keywords.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 3750197,
-      "likeCount": 11897,
+      "viewCount": 3803989,
+      "likeCount": 12128,
       "addedAt": "2026-12-24",
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
-      ]
-    },
-    {
-      "videoId": "qnQmepYXb7A",
-      "title": "Phantom from Space",
-      "releaseYear": 1953,
-      "durationMin": 73,
-      "lengthSeconds": 4350,
-      "collection": "english_classic",
-      "genres": [
-        "Sci-Fi",
-        "Mystery",
-        "Horror"
-      ],
-      "language": "English",
-      "subtitles": "Native English",
-      "director": "W. Lee Wilder",
-      "channel": "SilverNova Films",
-      "channelId": "UCODUktd0bLbEUFbojX75GxA",
-      "uploadDate": "2026-10-02",
-      "embeddable": true,
-      "synopsis": "After strange radar interference and a deadly encounter in Southern California, federal investigators track an extraterrestrial visitor clad in a radioactive suit who becomes completely invisible once the suit is removed. Racing against panic and military escalation, scientists try to determine whether the fugitive alien is hostile or desperately seeking help.",
-      "whyRecommended": "A crisp, atmospheric 1950s sci-fi procedural that blends detective mystery with classic invisible-alien suspense.",
-      "aiStatus": "human",
-      "aiReason": "Verified 1953 human-made classic American sci-fi mystery directed by W. Lee Wilder, with no AI-restoration or synthetic-content claims.",
-      "youtubeSyntheticDisclosure": false,
-      "viewCount": 278669,
-      "likeCount": 1705,
-      "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
-      "sources": [
-        "youtube.com",
-        "wikipedia.org"
       ]
     },
     {
@@ -6937,7 +7216,7 @@ window.MOVIES_DATA = {
       "viewCount": 636,
       "likeCount": 15,
       "addedAt": "2026-12-24",
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -6966,10 +7245,10 @@ window.MOVIES_DATA = {
       "aiStatus": "ai_generated",
       "aiReason": "Explicitly tagged as '#AI短剧', '#AI真人剧', and '#AI漫剧' in the title and description, and confirmed online as an AI short drama.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 58066,
-      "likeCount": 383,
+      "viewCount": 58365,
+      "likeCount": 385,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "5dmj.com"
@@ -6999,76 +7278,13 @@ window.MOVIES_DATA = {
       "aiReason": "Published by 盛世短剧 under #AI短剧, #AI漫剧, and #AI真人剧 tags as an AI-generated animated/virtual short drama without live-action cast credits.",
       "youtubeSyntheticDisclosure": false,
       "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "duanjubaike.org"
       ],
-      "viewCount": 48703,
+      "viewCount": 48842,
       "likeCount": 144
-    },
-    {
-      "videoId": "aozJmnAFG_0",
-      "title": "Kepler: The Reclamation",
-      "releaseYear": 2026,
-      "durationMin": 83,
-      "lengthSeconds": 4951,
-      "collection": "english_classic",
-      "genres": [
-        "Sci-Fi",
-        "Action"
-      ],
-      "language": "English",
-      "subtitles": "Native English",
-      "director": "",
-      "channel": "Stellar Cinema",
-      "channelId": "UCdgZlLka1o3c2bkdHDDdZpQ",
-      "uploadDate": "2026-09-28",
-      "embeddable": true,
-      "synopsis": "As Earth's fleet launches an annihilation assault on Kepler, a solitary Orbital Titan stands in defense while survivors Ellie and Saevra battle to protect the last cryo-sleepers. Amid the invasion, fleet defector Vance uncovers a 50,000-year-old secret tied to Earth's own fate.",
-      "whyRecommended": "A full-length AI-generated space-war sci-fi sequel combining large-scale orbital combat with deep-space conspiracy lore.",
-      "aiStatus": "ai_generated",
-      "aiReason": "Explicitly labeled as an 'AI Sci-Fi' full movie in the title and matched to AI-film metadata on Stellar Cinema.",
-      "youtubeSyntheticDisclosure": false,
-      "viewCount": 8991,
-      "likeCount": 44,
-      "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
-      "sources": [
-        "youtube.com"
-      ]
-    },
-    {
-      "videoId": "shLVZzVAsio",
-      "title": "The Immortal Wars: Dekay's Paradox",
-      "releaseYear": null,
-      "durationMin": 115,
-      "lengthSeconds": 6916,
-      "collection": "english_classic",
-      "genres": [
-        "Sci-Fi",
-        "Action",
-        "Thriller"
-      ],
-      "language": "English",
-      "subtitles": "Native English",
-      "director": "",
-      "channel": "Pixel Mirage",
-      "channelId": "UCWpjoZUUWSVxebZQtBbj_9g",
-      "uploadDate": "2026-09-28",
-      "embeddable": true,
-      "synopsis": "Set as a prequel to The Immortal Wars, this dystopian sci-fi action thriller follows a fugitive superhuman named Paradox hiding from the ruthless Dominion Industries while fighting to rescue his older sister.",
-      "whyRecommended": "Delivers energetic dystopian rebellion set pieces and stylized sci-fi action tailored for fans of superhuman survival thrillers.",
-      "aiStatus": "human",
-      "aiReason": "Live-action independent sci-fi action entry in The Immortal Wars film series with no synthetic disclosure or AI-generation signals.",
-      "youtubeSyntheticDisclosure": false,
-      "viewCount": 312384,
-      "likeCount": 1147,
-      "addedAt": "2026-12-24",
-      "lastChecked": "2026-12-24",
-      "sources": [
-        "youtube.com"
-      ]
     },
     {
       "videoId": "49lSvhULtHM",
@@ -7095,13 +7311,13 @@ window.MOVIES_DATA = {
       "aiReason": "Verified as an AI-generated animated short drama (AI短剧/漫剧) with no live-action cast, distributed by 盛世短剧.",
       "youtubeSyntheticDisclosure": false,
       "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "duanjubaike.org"
       ],
-      "viewCount": 297068,
-      "likeCount": 1468
+      "viewCount": 305634,
+      "likeCount": 1482
     },
     {
       "videoId": "A9_lbI79KkI",
@@ -7126,10 +7342,10 @@ window.MOVIES_DATA = {
       "aiStatus": "unknown",
       "aiReason": "The upload claims officially licensed short-drama content with no AI disclosure, but lacks studio, director, or actor credits to confirm human versus AI production.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 3258224,
-      "likeCount": 22579,
+      "viewCount": 3364181,
+      "likeCount": 22858,
       "addedAt": "2026-12-23",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -7157,10 +7373,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Uploaded by the licensed full-movie aggregator Boxoffice with no AI-generation keywords or synthetic disclosure, pointing to a live-action indie sci-fi release.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 80228,
-      "likeCount": 374,
+      "viewCount": 81201,
+      "likeCount": 375,
       "addedAt": "2026-12-24",
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -7190,11 +7406,11 @@ window.MOVIES_DATA = {
       "aiReason": "Explicitly titled 【AI漫剧全集】 and tagged #AI短剧 and #漫剧 on KK爱看, confirming AI-generated animated production.",
       "youtubeSyntheticDisclosure": false,
       "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ],
-      "viewCount": 175298,
+      "viewCount": 175648,
       "likeCount": 868
     },
     {
@@ -7221,10 +7437,10 @@ window.MOVIES_DATA = {
       "aiStatus": "unknown",
       "aiReason": "Uploaded as a full-length Chinese short-drama compilation by 滿糖劇場ShortTV without cast credits, original title, or any AI-generation disclosure.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 2037595,
-      "likeCount": 11057,
+      "viewCount": 2064397,
+      "likeCount": 11086,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -7252,10 +7468,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Live-action Chinese Shaolin martial arts film hosted on a general action-movie aggregator channel with no AI-generation signals.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 996076,
-      "likeCount": 3200,
+      "viewCount": 1056079,
+      "likeCount": 3344,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -7283,10 +7499,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Independent sci-fi production by Black Frame Films (directed by Adam \"Ace\" Silvia and starring Keith Van Nelson) combining live-action indie filmmaking with AI-assisted generative visuals and VFX.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 530475,
-      "likeCount": 5379,
+      "viewCount": 568120,
+      "likeCount": 5605,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "melaninflicks.com"
@@ -7315,10 +7531,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Live-action Chinese sci-fi action feature presented in an English dub on licensed channel Sci-Fi Central, with no synthetic-media indicators.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 12600,
-      "likeCount": 103,
+      "viewCount": 12681,
+      "likeCount": 104,
       "addedAt": "2026-12-24",
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -7346,10 +7562,10 @@ window.MOVIES_DATA = {
       "aiStatus": "ai_generated",
       "aiReason": "Verified via SynthCine and YouTube as an AI-generated sci-fi film created by the AI filmmaking channel Unseen Stories.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 799884,
-      "likeCount": 4541,
+      "viewCount": 821602,
+      "likeCount": 4600,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "synthcine.net"
@@ -7379,10 +7595,10 @@ window.MOVIES_DATA = {
       "aiStatus": "ai_generated",
       "aiReason": "Published by 玲珑漫剧社, a Chinese #漫剧 channel known for producing multi-hour web-novel adaptations using AI-generated visuals and voice synthesis.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 1722767,
-      "likeCount": 9292,
+      "viewCount": 1838975,
+      "likeCount": 9493,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -7411,12 +7627,12 @@ window.MOVIES_DATA = {
       "aiReason": "The description explicitly calls BEASTLANDS 'an epic fantasy action AI movie in 4K' on the channel AI Trailer Cinema.",
       "youtubeSyntheticDisclosure": false,
       "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ],
-      "viewCount": 2594676,
-      "likeCount": 8218
+      "viewCount": 2858807,
+      "likeCount": 8698
     },
     {
       "videoId": "60uELu2HoQY",
@@ -7441,78 +7657,13 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Verified 2016 live-action American indie thriller directed by Ashley Avis and starring Mischa Barton, with no AI-generation signals.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 721833,
-      "likeCount": 3006,
+      "viewCount": 740853,
+      "likeCount": 3049,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "imdb.com"
-      ]
-    },
-    {
-      "videoId": "MDCgd1iMx1Q",
-      "title": "Django the Bastard",
-      "releaseYear": 1969,
-      "durationMin": 99,
-      "lengthSeconds": 5942,
-      "collection": "english_classic",
-      "genres": [
-        "Action",
-        "Drama",
-        "Thriller"
-      ],
-      "language": "English",
-      "subtitles": "Native English",
-      "director": "Sergio Garrone",
-      "channel": "FreeStream Westerns",
-      "channelId": "UCprMnfwRdVC1cC0n19TVy-A",
-      "uploadDate": "2026-09-18",
-      "embeddable": true,
-      "synopsis": "A mysterious gunslinger named Django arrives in a frontier town to hunt down the traitors who left him for dead, sparking eerie rumors that he has returned from the grave.",
-      "whyRecommended": "A haunting, gothic-tinged 1969 Spaghetti Western whose ghostly avenger motif famously influenced Clint Eastwood's High Plains Drifter.",
-      "aiStatus": "human",
-      "aiReason": "Verified 1969 Italian Spaghetti Western directed by Sergio Garrone and starring Anthony Steffen, with no AI generation or restoration claims.",
-      "youtubeSyntheticDisclosure": false,
-      "viewCount": 367498,
-      "likeCount": 1239,
-      "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
-      "sources": [
-        "youtube.com",
-        "wikipedia.org"
-      ]
-    },
-    {
-      "videoId": "rrtR43FA_Gk",
-      "title": "江南才子甘愿卖身到豪门",
-      "releaseYear": null,
-      "durationMin": 94,
-      "lengthSeconds": 5645,
-      "collection": "asian",
-      "genres": [
-        "Comedy",
-        "Romance",
-        "Drama"
-      ],
-      "language": "Mandarin",
-      "subtitles": "Multi-subtitles",
-      "director": "",
-      "channel": "阿星影院",
-      "channelId": "UCtG68tGg8t4r7Kmy3FgqhEQ",
-      "uploadDate": "2026-09-17",
-      "embeddable": true,
-      "synopsis": "A gifted Jiangnan scholar willingly sells himself into a wealthy household as a lowly servant to win the affection of a captivating beauty. Navigating aristocratic schemes and comic misunderstandings, he relies on his wit and charm to pursue love.",
-      "whyRecommended": "A lively classic period romantic comedy pairing a charismatic scholar with a radiant leading lady in a witty tale of undercover courtship.",
-      "aiStatus": "human",
-      "aiReason": "Uploaded as a full-length classic Chinese period comedy on a movie archive channel with no YouTube synthetic disclosure or AI-generation indicators.",
-      "youtubeSyntheticDisclosure": false,
-      "viewCount": 431905,
-      "likeCount": 1273,
-      "addedAt": "2026-12-23",
-      "lastChecked": "2026-12-23",
-      "sources": [
-        "youtube.com"
       ]
     },
     {
@@ -7538,10 +7689,10 @@ window.MOVIES_DATA = {
       "aiStatus": "ai_generated",
       "aiReason": "Explicitly tagged as an AI short drama and AI comic drama (#AI短剧, #AI真人剧, #AI漫剧) in both the video title and description on 盛世短剧.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 419670,
-      "likeCount": 1976,
+      "viewCount": 425850,
+      "likeCount": 2010,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -7571,13 +7722,13 @@ window.MOVIES_DATA = {
       "aiReason": "Distributed by 盛世短剧 under #AI短剧, #AI漫剧, and #AI真人剧 labels as an AI-animated dynamic short drama without live-action cast credits.",
       "youtubeSyntheticDisclosure": false,
       "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "duanjubaike.org"
       ],
-      "viewCount": 340791,
-      "likeCount": 710
+      "viewCount": 358615,
+      "likeCount": 746
     },
     {
       "videoId": "uMI_pFf1wGQ",
@@ -7604,12 +7755,12 @@ window.MOVIES_DATA = {
       "aiReason": "Released by 盛世短剧 as an AI-generated short drama compilation tagged #AI短剧, #漫剧, and #AI真人剧.",
       "youtubeSyntheticDisclosure": false,
       "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "5dmj.com"
       ],
-      "viewCount": 269508,
+      "viewCount": 271248,
       "likeCount": 564
     },
     {
@@ -7635,10 +7786,10 @@ window.MOVIES_DATA = {
       "aiStatus": "ai_generated",
       "aiReason": "Original feature-length Christian crime drama produced by Kingdom Soundz using AI-generated cinematic visuals paired with original music and sound design.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 1123033,
-      "likeCount": 7516,
+      "viewCount": 1211080,
+      "likeCount": 7869,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -7665,10 +7816,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Human-directed feature documentary by Valerie Veatch officially distributed by PBS Documentaries with no synthetic disclosure.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 1269551,
-      "likeCount": 18189,
+      "viewCount": 1289981,
+      "likeCount": 18366,
       "addedAt": "2026-12-24",
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "pbs.org"
@@ -7698,10 +7849,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Verified 2021 live-action indie horror thriller written and directed by Randy Van Dyke and starring Annabel Barrett and Ignacyo Matynia.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 10814343,
-      "likeCount": 43269,
+      "viewCount": 11162463,
+      "likeCount": 44029,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "wikipedia.org"
@@ -7731,10 +7882,41 @@ window.MOVIES_DATA = {
       "aiStatus": "ai_generated",
       "aiReason": "Original feature-length fantasy saga produced and released by the dedicated AI filmmaking channel Epic AI Films.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 18811280,
-      "likeCount": 62057,
+      "viewCount": 19135280,
+      "likeCount": 62706,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "9EB7IugmKLM",
+      "title": "CEO Rejected 99 Princesses, Chose Poor Nanny",
+      "releaseYear": null,
+      "durationMin": 74,
+      "lengthSeconds": 4435,
+      "collection": "asian",
+      "genres": [
+        "Romance",
+        "Drama"
+      ],
+      "language": "English (dubbed)",
+      "subtitles": "Unverified",
+      "director": "",
+      "channel": "Spark ShortDrama",
+      "channelId": "UC8ivmRrKtXQR3VViPuid6kQ",
+      "uploadDate": "2026-09-09",
+      "embeddable": true,
+      "synopsis": "After rejecting ninety-nine aristocratic suitors, a wealthy CEO falls for a compassionate nanny who wins him over by nursing an adorable puppy back to health. Together they overcome high-society snobbery as she becomes his most treasured partner.",
+      "whyRecommended": "A glamorous, feel-good Cinderella-style Asian romance drama featuring charming, attractive leads and sweet romantic wish fulfillment.",
+      "aiStatus": "human",
+      "aiReason": "The channel explicitly states all scenes are filmed by professional actors, consistent with live-action Asian short dramas dubbed into English.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 1352972,
+      "likeCount": 12550,
+      "addedAt": "2026-12-30",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -7762,42 +7944,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "A retitled live-action Chinese martial arts feature dubbed into English with no AI-generation disclosures or synthetic indicators.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 394754,
-      "likeCount": 2063,
+      "viewCount": 405785,
+      "likeCount": 2099,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
-      "sources": [
-        "youtube.com"
-      ]
-    },
-    {
-      "videoId": "JHNocpP5qrs",
-      "title": "一碗炒饭，一份机缘",
-      "releaseYear": null,
-      "durationMin": 87,
-      "lengthSeconds": 5200,
-      "collection": "asian",
-      "genres": [
-        "Fantasy",
-        "Comedy",
-        "Romance"
-      ],
-      "language": "Mandarin",
-      "subtitles": "Unverified",
-      "director": "",
-      "channel": "盛世短剧",
-      "channelId": "UC_GcrznCXn6b-i1Y7DOn54A",
-      "uploadDate": "2026-09-08",
-      "embeddable": true,
-      "synopsis": "A simple plate of fried rice sparks an extraordinary twist of fate in this feature-length Chinese AI fantasy-comedy omnibus blending transmigration, cultivation, and lighthearted romance.",
-      "whyRecommended": "A breezy, feature-length Chinese AI xianxia-comedy compilation with an approachable slice-of-life fantasy premise.",
-      "aiStatus": "ai_generated",
-      "aiReason": "Explicitly tagged as an AI short and comic drama (#AI短剧, #AI漫剧, #AI真人剧) in the video title and description.",
-      "youtubeSyntheticDisclosure": false,
-      "viewCount": 46286,
-      "likeCount": 138,
-      "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -7824,10 +7974,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Verified 2023 live-action Japanese theatrical drama directed by Wim Wenders and starring Koji Yakusho, with no AI-generation signals.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 215353,
-      "likeCount": 4358,
+      "viewCount": 228839,
+      "likeCount": 4588,
       "addedAt": "2026-12-23",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "imdb.com"
@@ -7857,10 +8007,10 @@ window.MOVIES_DATA = {
       "aiStatus": "ai_generated",
       "aiReason": "Independent YouTube cyberpunk feature from channel MKVLTA flagged as AI-generated in discovery metadata and framed as a groundbreaking feature-length synthetic cinema release.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 478156,
-      "likeCount": 3853,
+      "viewCount": 488605,
+      "likeCount": 3895,
       "addedAt": "2026-12-24",
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -7890,13 +8040,13 @@ window.MOVIES_DATA = {
       "aiReason": "The description and YouArt.ai page explicitly describe it as an original AI live-action doujinshi created with AI filmmaking tools including Midjourney, Seedance, and ElevenLabs.",
       "youtubeSyntheticDisclosure": false,
       "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "youart.ai"
       ],
-      "viewCount": 8561108,
-      "likeCount": 72108
+      "viewCount": 8811572,
+      "likeCount": 73343
     },
     {
       "videoId": "rk-qiHH41Ns",
@@ -7922,10 +8072,10 @@ window.MOVIES_DATA = {
       "aiStatus": "ai_generated",
       "aiReason": "Explicitly titled 'Post-Apocalyptic AI Horror Film' and created as an independent AI passion project by filmmaker Dair K. (digidoc_ai).",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 1890430,
-      "likeCount": 18109,
+      "viewCount": 1961201,
+      "likeCount": 18323,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -7954,13 +8104,13 @@ window.MOVIES_DATA = {
       "aiReason": "Explicitly tagged #ai短剧 in the title by 心動放映機 and distributed as an AI-generated emotional short drama.",
       "youtubeSyntheticDisclosure": false,
       "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "duanjubaike.org"
       ],
-      "viewCount": 574115,
-      "likeCount": 5359
+      "viewCount": 594363,
+      "likeCount": 5487
     },
     {
       "videoId": "iFmbKYrEaBo",
@@ -7987,12 +8137,12 @@ window.MOVIES_DATA = {
       "aiReason": "Uploaded by Epic AI Films in partnership with the AI video platform Dreamina as an AI-generated fantasy feature film.",
       "youtubeSyntheticDisclosure": false,
       "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ],
-      "viewCount": 20840472,
-      "likeCount": 81521
+      "viewCount": 21360268,
+      "likeCount": 82699
     },
     {
       "videoId": "gwJfa9-AMx4",
@@ -8018,13 +8168,13 @@ window.MOVIES_DATA = {
       "aiReason": "Both the title ('Full AI Movie 4K') and description ('A 70-MINUTE FEATURE-LENGTH AI FILM' by OVIS AI) explicitly confirm this film is AI-generated.",
       "youtubeSyntheticDisclosure": false,
       "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "ovisplatform.ai"
       ],
-      "viewCount": 1735215,
-      "likeCount": 7657
+      "viewCount": 1803374,
+      "likeCount": 7840
     },
     {
       "videoId": "3eYnXsVlSt0",
@@ -8050,12 +8200,12 @@ window.MOVIES_DATA = {
       "aiReason": "Confirmed via Cine Drop's channel catalog as an original AI-generated feature-length digital sci-fi film.",
       "youtubeSyntheticDisclosure": false,
       "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ],
-      "viewCount": 20494344,
-      "likeCount": 104613
+      "viewCount": 20838988,
+      "likeCount": 105708
     },
     {
       "videoId": "iuxqsBmMq6k",
@@ -8081,12 +8231,12 @@ window.MOVIES_DATA = {
       "aiReason": "Published by MAX AI MOVIE and explicitly verified as an AI-generated sci-fi action feature film.",
       "youtubeSyntheticDisclosure": false,
       "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ],
-      "viewCount": 1898567,
-      "likeCount": 14133
+      "viewCount": 1912491,
+      "likeCount": 14140
     },
     {
       "videoId": "6tbGfoVqrN4",
@@ -8111,10 +8261,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Live-action Chinese short drama distributed by ReelSeries+ with no AI-generation tags or synthetic content disclosures.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 480658,
-      "likeCount": 2045,
+      "viewCount": 496021,
+      "likeCount": 2077,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -8143,10 +8293,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Confirmed 1978 Taiwanese live-action martial arts feature (also known as The Chase / 追獵) directed by Huang Fei-long.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 1071145,
-      "likeCount": 3912,
+      "viewCount": 1106227,
+      "likeCount": 3993,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "blu-ray.com",
@@ -8176,10 +8326,10 @@ window.MOVIES_DATA = {
       "aiStatus": "ai_generated",
       "aiReason": "Explicitly described as 'Hero AI Dramas — AI short dramas made exclusively for men' on the Hero AI Dramas channel.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 228522,
-      "likeCount": 2526,
+      "viewCount": 229840,
+      "likeCount": 2530,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -8209,12 +8359,12 @@ window.MOVIES_DATA = {
       "aiReason": "Explicitly labeled 【AI漫剧全集】 and #AI短剧 on KK爱看, confirming AI-generated animation.",
       "youtubeSyntheticDisclosure": false,
       "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ],
-      "viewCount": 893214,
-      "likeCount": 1940
+      "viewCount": 929108,
+      "likeCount": 2007
     },
     {
       "videoId": "AmYNKBpTDHc",
@@ -8240,10 +8390,10 @@ window.MOVIES_DATA = {
       "aiStatus": "unknown",
       "aiReason": "No description or cast and director credits are provided, making it impossible to confirm the underlying film's production origin from metadata alone.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 596051,
-      "likeCount": 5261,
+      "viewCount": 598093,
+      "likeCount": 5263,
       "addedAt": "2026-12-24",
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -8272,10 +8422,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Live-action English sci-fi feature film uploaded on a full-movie channel with no synthetic disclosure or AI-generation indicators.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 172901,
-      "likeCount": 709,
+      "viewCount": 174866,
+      "likeCount": 712,
       "addedAt": "2026-12-24",
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -8303,10 +8453,10 @@ window.MOVIES_DATA = {
       "aiStatus": "unknown",
       "aiReason": "There are no AI disclosure flags or synthetic keywords, but the upload provides no cast, director, or studio credits to confirm whether it is a retitled human indie movie or AI-generated.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 3427011,
-      "likeCount": 15129,
+      "viewCount": 3536252,
+      "likeCount": 15399,
       "addedAt": "2026-12-23",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -8335,10 +8485,10 @@ window.MOVIES_DATA = {
       "aiStatus": "ai_generated",
       "aiReason": "Explicitly tagged with '#ai短剧', '#ai漫剧', and 'AI微剧' on an AI anime and short-drama channel (ZenCutsuku).",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 900260,
-      "likeCount": 3713,
+      "viewCount": 901818,
+      "likeCount": 3715,
       "addedAt": "2026-12-23",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -8367,10 +8517,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "2010 live-action catalog sci-fi feature distributed by Babel Popcorn Movies, predating generative AI video tools.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 23896,
+      "viewCount": 23904,
       "likeCount": 65,
       "addedAt": "2026-12-24",
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -8398,10 +8548,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Live-action independent sci-fi thriller with credited director Derry Shillitto and cast; the 'aimovie' keyword tag refers to its AI plot rather than AI-generated production.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 1349,
+      "viewCount": 1359,
       "likeCount": 15,
       "addedAt": "2026-12-24",
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -8430,10 +8580,10 @@ window.MOVIES_DATA = {
       "aiStatus": "ai_generated",
       "aiReason": "Produced and published by Epic AI Films, a YouTube channel dedicated to full-length AI-generated sci-fi movies.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 1378990,
-      "likeCount": 11670,
+      "viewCount": 1400143,
+      "likeCount": 11777,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -8461,74 +8611,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Live-action Chinese vertical short drama performed by human actors on PureLove Drama with no AI-generation disclosures or signals.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 776019,
-      "likeCount": 4230,
+      "viewCount": 801822,
+      "likeCount": 4282,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
-      "sources": [
-        "youtube.com"
-      ]
-    },
-    {
-      "videoId": "0pUMRjoCkP8",
-      "title": "Woodland Murder (丛林猎凶)",
-      "releaseYear": 2026,
-      "durationMin": 73,
-      "lengthSeconds": 4372,
-      "collection": "asian",
-      "genres": [
-        "Thriller",
-        "Mystery",
-        "Action"
-      ],
-      "language": "Mandarin",
-      "subtitles": "Multi-sub (English subs)",
-      "director": "",
-      "channel": "iQIYI English - Get the iQIYI APP",
-      "channelId": "UCZrZaZM9IfX-uB-9yWf5gfQ",
-      "uploadDate": "2026-08-13",
-      "embeddable": true,
-      "synopsis": "After rescuing stranded tourists in the misty mountains, a forest ranger and his loyal dog become trapped in a deadly wilderness hunting ground as survivors are picked off one by one.",
-      "whyRecommended": "An atmospheric, fast-paced iQIYI wilderness suspense thriller with crisp cinematography and escalating survival tension.",
-      "aiStatus": "human",
-      "aiReason": "Official live-action Chinese suspense thriller released by iQIYI English with no synthetic content disclosure or AI-generation indicators.",
-      "youtubeSyntheticDisclosure": false,
-      "viewCount": 460271,
-      "likeCount": 1398,
-      "addedAt": "2026-12-23",
-      "lastChecked": "2026-12-23",
-      "sources": [
-        "youtube.com",
-        "iq.com"
-      ]
-    },
-    {
-      "videoId": "krc27qoPT2c",
-      "title": "They Were Surrounded by Cowboys — Then the Fight Began",
-      "releaseYear": null,
-      "durationMin": 99,
-      "lengthSeconds": 5911,
-      "collection": "english_classic",
-      "genres": [
-        "Action",
-        "Drama"
-      ],
-      "language": "English",
-      "subtitles": "Native English",
-      "director": "",
-      "channel": "LoneBullet Westerns",
-      "channelId": "UC4gnlpFlthMcZZDwd4nxnag",
-      "uploadDate": "2026-08-13",
-      "embeddable": true,
-      "synopsis": "Outnumbered on the unforgiving American frontier, a band of hardened men finds themselves cornered by armed cowboys with no escape. What starts as a tense standoff erupts into a desperate gunfight testing their courage and loyalty.",
-      "whyRecommended": "A full-length frontier action Western delivering classic standoff tension and gunfights.",
-      "aiStatus": "human",
-      "aiReason": "Uploaded by LoneBullet Westerns, a channel specializing in re-titled classic human-made Western films, with no AI-generation tags or disclosures.",
-      "youtubeSyntheticDisclosure": false,
-      "viewCount": 573413,
-      "likeCount": 1558,
-      "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -8556,10 +8642,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Classic 1962 human-made studio sci-fi film directed by Wesley Barry with full cast and crew credits.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 61059,
-      "likeCount": 1113,
+      "viewCount": 61778,
+      "likeCount": 1121,
       "addedAt": "2026-12-24",
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "imdb.com"
@@ -8589,10 +8675,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Confirmed 1951 human-made studio-distributed sci-fi drama written and directed by Arch Oboler, starring Susan Douglas Rubeš and William Phipps.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 558441,
-      "likeCount": 4312,
+      "viewCount": 589512,
+      "likeCount": 4427,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "wikipedia.org"
@@ -8621,10 +8707,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Human-made independent sci-fi drama distributed by Cinema Epoch with no synthetic disclosure or AI-generation signals.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 66240,
-      "likeCount": 1008,
+      "viewCount": 66424,
+      "likeCount": 1007,
       "addedAt": "2026-12-24",
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -8653,10 +8739,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Verified as the 2020 live-action independent supernatural horror film directed by Cate Devaney (Catherine Devaney) and licensed on Dzango Movies.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 769374,
-      "likeCount": 4629,
+      "viewCount": 797910,
+      "likeCount": 4751,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "tvguide.com"
@@ -8685,10 +8771,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Human-made 2025 independent live-action sci-fi drama titled 'A.I.' distributed on Sci-Fi Central; the 'aimovie' keyword reflects its subject matter rather than AI-generated production.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 47442,
-      "likeCount": 928,
+      "viewCount": 47668,
+      "likeCount": 929,
       "addedAt": "2026-12-24",
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -8716,10 +8802,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Confirmed 1952 live-action Republic Pictures sci-fi serial directed by Fred C. Brannon and featuring Judd Holdren and Leonard Nimoy.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 390605,
-      "likeCount": 4288,
+      "viewCount": 410817,
+      "likeCount": 4387,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "wikipedia.org"
@@ -8748,10 +8834,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Live-action Chinese vertical romance short drama compilation uploaded by PureLove Drama with no AI-generation disclosures or tags.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 1219017,
-      "likeCount": 12835,
+      "viewCount": 1255664,
+      "likeCount": 12905,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -8782,7 +8868,7 @@ window.MOVIES_DATA = {
       "viewCount": 2092509,
       "likeCount": 14727,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -8811,10 +8897,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Verified 1995 Paramount Pictures live-action studio sci-fi thriller (Virtuosity) directed by Brett Leonard; 4K remastering does not make it AI-generated.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 678324,
-      "likeCount": 4072,
+      "viewCount": 700661,
+      "likeCount": 4125,
       "addedAt": "2026-12-24",
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "imdb.com"
@@ -8844,10 +8930,10 @@ window.MOVIES_DATA = {
       "aiStatus": "ai_generated",
       "aiReason": "Produced by the channel Epic AI Films and matched by AI film metadata signals (\"aifilm\").",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 550241,
-      "likeCount": 8156,
+      "viewCount": 629441,
+      "likeCount": 8499,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -8875,10 +8961,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Live-action Chinese vertical short drama distributed by PinkPetal Drama with human actors and no AI-generation indicators.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 444149,
-      "likeCount": 5059,
+      "viewCount": 449392,
+      "likeCount": 5070,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -8907,10 +8993,10 @@ window.MOVIES_DATA = {
       "aiStatus": "ai_generated",
       "aiReason": "Explicitly tagged as an AI short drama (#ai短劇 and #ai短剧) in the title, indicating visuals and storytelling generated with AI video tools.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 171522,
-      "likeCount": 942,
+      "viewCount": 172763,
+      "likeCount": 944,
       "addedAt": "2026-12-24",
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -8939,10 +9025,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Licensed live-action indie action film distributed by the Boxoffice Full Movies network with no AI-generation signals or synthetic disclosure.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 128476,
-      "likeCount": 524,
+      "viewCount": 129017,
+      "likeCount": 525,
       "addedAt": "2026-12-24",
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -8971,42 +9057,10 @@ window.MOVIES_DATA = {
       "aiStatus": "ai_generated",
       "aiReason": "Explicitly titled a 'Full AI Movie' and described by the creator as a 90-minute AI film generated over 24 days using Doubao and Jimeng (即梦).",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 185861,
-      "likeCount": 1552,
+      "viewCount": 186057,
+      "likeCount": 1551,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
-      "sources": [
-        "youtube.com"
-      ]
-    },
-    {
-      "videoId": "SdEVa3GpK1g",
-      "title": "The Forensic Queen's Deadly Game",
-      "releaseYear": 2026,
-      "durationMin": 70,
-      "lengthSeconds": 4207,
-      "collection": "english_classic",
-      "genres": [
-        "Thriller",
-        "Mystery",
-        "Drama"
-      ],
-      "language": "English",
-      "subtitles": "Native English",
-      "director": "",
-      "channel": "New Movie Marathon",
-      "channelId": "UCiKK2idecnZAzDrPmttisQg",
-      "uploadDate": "2026-07-24",
-      "embeddable": true,
-      "synopsis": "Renowned forensic investigator Dr. Elena Cross confronts a series of meticulously executed murders whose clues are tailored specifically for her. Following the trail leads her into a dangerous web of corruption, betrayal, and a deadly cat-and-mouse game.",
-      "whyRecommended": "A sleek, feature-length 4K AI-generated crime thriller with polished visual styling and an engaging forensic mystery premise.",
-      "aiStatus": "ai_generated",
-      "aiReason": "Explicitly marketed as an 'AI Crime Thriller Full Movie' in 2026 on a movie marathon channel with no real cast or studio credits and a non-AI murder mystery plot, indicating AI-generated production.",
-      "youtubeSyntheticDisclosure": false,
-      "viewCount": 14993,
-      "likeCount": 96,
-      "addedAt": "2026-12-24",
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -9035,10 +9089,10 @@ window.MOVIES_DATA = {
       "aiStatus": "ai_generated",
       "aiReason": "Explicitly tagged #aidrama in the title as a complete AI short-drama adaptation of the web novel with no verified human film cast or studio credits.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 433262,
+      "viewCount": 434971,
       "likeCount": 3227,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -9067,10 +9121,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Verified 2024 Chinese live-action wuxia web film directed by Guo Yulong and Wang Jiqing and officially distributed by iQIYI English.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 641730,
-      "likeCount": 1818,
+      "viewCount": 667753,
+      "likeCount": 1848,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "iq.com",
@@ -9102,12 +9156,12 @@ window.MOVIES_DATA = {
       "aiReason": "Released by dedicated AI film channel AIFilmPulse as an original synthetic fantasy feature created with AI video generation tools.",
       "youtubeSyntheticDisclosure": false,
       "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ],
-      "viewCount": 247905,
-      "likeCount": 1588
+      "viewCount": 250070,
+      "likeCount": 1591
     },
     {
       "videoId": "TM1klHiidTI",
@@ -9133,10 +9187,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Verified 1947 British studio noir thriller directed by George King, with no mention of AI restoration or synthetic content.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 320476,
-      "likeCount": 2662,
+      "viewCount": 337285,
+      "likeCount": 2722,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "wikipedia.org",
@@ -9167,10 +9221,10 @@ window.MOVIES_DATA = {
       "aiStatus": "ai_generated",
       "aiReason": "Flagged by AI-movie keyword signals and produced by Somex Studios as an original AI-generated cyberpunk sci-fi feature film.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 2864214,
-      "likeCount": 19640,
+      "viewCount": 2902464,
+      "likeCount": 19811,
       "addedAt": "2026-12-24",
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -9199,10 +9253,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Real 2006 live-action sci-fi action film (originally titled Shockwave) directed by Jim Wynorski and uploaded by a licensed movie aggregator channel.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 20899,
-      "likeCount": 144,
+      "viewCount": 21184,
+      "likeCount": 145,
       "addedAt": "2026-12-24",
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "imdb.com"
@@ -9232,10 +9286,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Verified 2009 live-action direct-to-video sci-fi action movie produced by The Asylum and directed by Xavier Puslowski.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 1101,
-      "likeCount": 5,
+      "viewCount": 1112,
+      "likeCount": 6,
       "addedAt": "2026-12-24",
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "imdb.com"
@@ -9265,10 +9319,10 @@ window.MOVIES_DATA = {
       "aiStatus": "ai_generated",
       "aiReason": "The description explicitly identifies the channel as Glory Real AI Short Drama Club producing AI real-person short dramas.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 367352,
-      "likeCount": 4269,
+      "viewCount": 383984,
+      "likeCount": 4337,
       "addedAt": "2026-12-24",
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -9297,10 +9351,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Official live-action 2025 Chinese film uploaded by China Movie Channel ENGLISH (CCTV6) with full director, screenwriter, and cast credits.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 724785,
-      "likeCount": 3275,
+      "viewCount": 750374,
+      "likeCount": 3317,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "tvmao.com"
@@ -9331,11 +9385,11 @@ window.MOVIES_DATA = {
       "aiReason": "Explicitly tagged #AI漫剧 and #AI in both title and description by 破晓动漫社 Dawn Anime Club as an AI-generated animated cultivation drama.",
       "youtubeSyntheticDisclosure": false,
       "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ],
-      "viewCount": 91640,
+      "viewCount": 91831,
       "likeCount": 420
     },
     {
@@ -9362,42 +9416,10 @@ window.MOVIES_DATA = {
       "aiStatus": "ai_generated",
       "aiReason": "Explicitly tagged #AI短劇, #AI 真人短劇, and #AI真人 in the title and description on the 柚見劇場 channel.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 73274,
+      "viewCount": 74032,
       "likeCount": 936,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
-      "sources": [
-        "youtube.com"
-      ]
-    },
-    {
-      "videoId": "JEUomFd_CtE",
-      "title": "The Mysterious Inn (冷雨剑潇潇)",
-      "releaseYear": null,
-      "durationMin": 90,
-      "lengthSeconds": 5417,
-      "collection": "asian",
-      "genres": [
-        "Martial Arts",
-        "Action",
-        "Mystery"
-      ],
-      "language": "Mandarin",
-      "subtitles": "English subs",
-      "director": "",
-      "channel": "China Movie Channel ENGLISH",
-      "channelId": "UCGhGr_hznZxISOI_kaLWpfw",
-      "uploadDate": "2026-07-13",
-      "embeddable": true,
-      "synopsis": "In the Ming Dynasty, martial artist Mo Wenjun travels to Luoyan Town for a mysterious tournament to find his missing master and teams up with young wanderer Ye Zhiqiu. Together they survive deadly traps to unravel an unsolved martial arts conspiracy and uncover the truth of Mo Wenjun's origins.",
-      "whyRecommended": "A polished official CCTV-6 wuxia feature offering stylish Ming Dynasty visuals, dashing young martial arts leads, brisk swordplay, and an intriguing inn conspiracy.",
-      "aiStatus": "human",
-      "aiReason": "Official live-action Mandarin wuxia feature distributed by CCTV-6's China Movie Channel ENGLISH with no YouTube synthetic disclosure or AI-generation signals.",
-      "youtubeSyntheticDisclosure": false,
-      "viewCount": 364024,
-      "likeCount": 1520,
-      "addedAt": "2026-12-23",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -9426,45 +9448,13 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Classic 1989 Japanese hand-drawn anime OVA series produced by Visual 80 and adapted from Yoshiki Takaya's manga.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 461716,
-      "likeCount": 7939,
+      "viewCount": 470239,
+      "likeCount": 8005,
       "addedAt": "2026-12-24",
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "imdb.com"
-      ]
-    },
-    {
-      "videoId": "zgIt9Cu5mpM",
-      "title": "The Bounty Man",
-      "releaseYear": 1972,
-      "durationMin": 71,
-      "lengthSeconds": 4239,
-      "collection": "english_classic",
-      "genres": [
-        "Action",
-        "Drama"
-      ],
-      "language": "English",
-      "subtitles": "Native English",
-      "director": "John Llewellyn Moxey",
-      "channel": "ClipRush - Classic Movies",
-      "channelId": "UCrzDhqiJoWfZsdiXJC-I0IA",
-      "uploadDate": "2026-07-12",
-      "embeddable": true,
-      "synopsis": "A tough, principled bounty hunter named Kincaid tracks a wanted killer across the harsh frontier while fending off rival outlaws and a ruthless gang determined to intercept his prisoner.",
-      "whyRecommended": "A taut, gritty 1972 television Western anchored by Clint Walker's stoic screen presence and relentless desert pursuit.",
-      "aiStatus": "human",
-      "aiReason": "Verified 1972 live-action Western directed by John Llewellyn Moxey and starring Clint Walker, with no AI generation or restoration claims.",
-      "youtubeSyntheticDisclosure": false,
-      "viewCount": 336505,
-      "likeCount": 1428,
-      "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
-      "sources": [
-        "youtube.com",
-        "wikipedia.org"
       ]
     },
     {
@@ -9489,10 +9479,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Distributed by Peak Overlord TV, a channel specializing in live-action Chinese vertical short-drama compilations with no AI-generation disclosures or indicators.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 253034,
-      "likeCount": 3269,
+      "viewCount": 253582,
+      "likeCount": 3270,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -9522,12 +9512,12 @@ window.MOVIES_DATA = {
       "aiReason": "Explicitly titled 【AI漫剧全集】 and tagged #AI短剧 and #漫剧 on KK爱看, confirming AI-generated animated production.",
       "youtubeSyntheticDisclosure": false,
       "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ],
-      "viewCount": 97511,
-      "likeCount": 928
+      "viewCount": 100138,
+      "likeCount": 931
     },
     {
       "videoId": "lKbQ8M9LglA",
@@ -9552,10 +9542,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Distributed as a licensed live-action sci-fi feature film on the Boxoffice Full Movies channel with no AI-generation signals or synthetic disclosures.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 3238274,
-      "likeCount": 16604,
+      "viewCount": 3322602,
+      "likeCount": 16802,
       "addedAt": "2026-12-24",
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -9584,10 +9574,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Confirmed 2015 live-action Kazakh-American crime action film ('Diamond Cartel' / 'The Whole World at Our Feet') directed by Salamat Mukhammed-Ali.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 3310810,
-      "likeCount": 8814,
+      "viewCount": 3389548,
+      "likeCount": 8901,
       "addedAt": "2026-12-23",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "imdb.com"
@@ -9618,11 +9608,11 @@ window.MOVIES_DATA = {
       "aiReason": "Explicitly tagged #AI短劇, #AI 真人短劇, and #AI真人 across its title and description by 柚見劇場.",
       "youtubeSyntheticDisclosure": false,
       "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ],
-      "viewCount": 56672,
+      "viewCount": 56927,
       "likeCount": 919
     },
     {
@@ -9649,10 +9639,10 @@ window.MOVIES_DATA = {
       "aiStatus": "ai_generated",
       "aiReason": "Explicitly titled 'AI真人大电影' (AI live-action feature movie), indicating an AI-generated cinematic fan adaptation.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 76439,
-      "likeCount": 509,
+      "viewCount": 77330,
+      "likeCount": 512,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -9682,11 +9672,11 @@ window.MOVIES_DATA = {
       "aiReason": "Tagged #AI and #AI漫剧 in the description by 破晓动漫社 Dawn Anime Club as an AI-generated animated cultivation drama.",
       "youtubeSyntheticDisclosure": false,
       "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ],
-      "viewCount": 452172,
+      "viewCount": 455572,
       "likeCount": 2024
     },
     {
@@ -9713,10 +9703,10 @@ window.MOVIES_DATA = {
       "aiStatus": "ai_generated",
       "aiReason": "Produced by the dedicated AI filmmaking channel 'Neo Cinematic AI' as an original 65-minute cyberpunk film with no live-action studio or cast credits.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 1181,
+      "viewCount": 1185,
       "likeCount": 8,
       "addedAt": "2026-12-24",
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -9745,45 +9735,44 @@ window.MOVIES_DATA = {
       "aiStatus": "ai_generated",
       "aiReason": "Explicitly described as 'A CinemaEX Original AI Film Experience' from the @CinemaEXAIFilms channel.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 335691,
-      "likeCount": 4800,
+      "viewCount": 345768,
+      "likeCount": 4816,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
     },
     {
-      "videoId": "5XOlH_jug6g",
-      "title": "《修仙一亿年：都市真仙》",
+      "videoId": "UWSB3zdigYo",
+      "title": "CEO Ex Humiliates Me With German Menu",
       "releaseYear": null,
-      "durationMin": 69,
-      "lengthSeconds": 4153,
+      "durationMin": 83,
+      "lengthSeconds": 4963,
       "collection": "asian",
       "genres": [
-        "Fantasy",
-        "Action",
+        "Romance",
         "Drama"
       ],
-      "language": "Mandarin",
+      "language": "Mandarin (English dub)",
       "subtitles": "Unverified",
       "director": "",
-      "channel": "AAA短剧批发",
-      "channelId": "UCRY8CkC-ivb33iovMh5fwgQ",
-      "uploadDate": "2026-06-20",
+      "channel": "Spark ShortDrama",
+      "channelId": "UC8ivmRrKtXQR3VViPuid6kQ",
+      "uploadDate": "2026-06-21",
       "embeddable": true,
-      "synopsis": "After cultivating for a hundred million years to attain supreme immortality, an ancient true immortal returns to the modern urban world. Navigating contemporary rivalries and hidden threats, he effortlessly humbles the arrogant and defends those he cares for.",
-      "whyRecommended": "A punchy 69-minute urban-cultivation photorealistic AI drama packed with overpowered-protagonist twists.",
-      "aiStatus": "ai_generated",
-      "aiReason": "Explicitly tagged #AI and #真人AI短剧 in the title by AAA短剧批发, identifying it as a photorealistic AI-generated short drama.",
+      "synopsis": "When her arrogant CEO ex tries to humiliate her at an upscale restaurant with an all-German menu, a woman effortlessly orders in fluent German. Unaware she speaks eight languages, her ex is left stunned as she turns the tables in style.",
+      "whyRecommended": "A polished, fast-paced Asian romantic drama featuring stylish, attractive leads and satisfying high-society comeuppance.",
+      "aiStatus": "human",
+      "aiReason": "The channel explicitly states all scenes are filmed by professional actors, consistent with live-action Chinese short dramas dubbed into English.",
       "youtubeSyntheticDisclosure": false,
-      "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-23",
+      "viewCount": 1482657,
+      "likeCount": 15543,
+      "addedAt": "2026-12-30",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
-      ],
-      "viewCount": 25229,
-      "likeCount": 246
+      ]
     },
     {
       "videoId": "pZYF3-rUXgE",
@@ -9810,12 +9799,12 @@ window.MOVIES_DATA = {
       "aiReason": "Channel description explicitly states '專注AI真人短劇' (focused on photorealistic AI short dramas) and tags the release #AI短劇 and #真人AI短劇.",
       "youtubeSyntheticDisclosure": false,
       "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ],
-      "viewCount": 666217,
-      "likeCount": 5984
+      "viewCount": 683346,
+      "likeCount": 6016
     },
     {
       "videoId": "9ZYvRlLqrWE",
@@ -9841,10 +9830,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Verified 2017 Taiwanese live-action theatrical horror feature directed by Cheng Wei-hao and officially distributed by CONtv.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 545721,
-      "likeCount": 2470,
+      "viewCount": 547931,
+      "likeCount": 2473,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "mydramalist.com"
@@ -9873,10 +9862,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "A celebrated 1928 silent comedy classic written, directed by, and starring Charlie Chaplin, verified as an authentic human-made archival film.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 1563081,
-      "likeCount": 10244,
+      "viewCount": 1611764,
+      "likeCount": 10363,
       "addedAt": "2026-12-23",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "imdb.com"
@@ -9906,42 +9895,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Licensed live-action English-language sci-fi feature distributed by the commercial Boxoffice YouTube movie network with no AI-generation signals.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 1522348,
-      "likeCount": 9857,
+      "viewCount": 1548610,
+      "likeCount": 9949,
       "addedAt": "2026-12-24",
-      "lastChecked": "2026-12-24",
-      "sources": [
-        "youtube.com"
-      ]
-    },
-    {
-      "videoId": "ID7i2i4s_Bo",
-      "title": "Remote",
-      "releaseYear": 2026,
-      "durationMin": 76,
-      "lengthSeconds": 4566,
-      "collection": "english_classic",
-      "genres": [
-        "Thriller",
-        "Mystery",
-        "Drama"
-      ],
-      "language": "English",
-      "subtitles": "Native English",
-      "director": "",
-      "channel": "Indie Rights Movies For Free",
-      "channelId": "UCJuyiB0GT9-q92gC_M3XLpg",
-      "uploadDate": "2026-06-14",
-      "embeddable": true,
-      "synopsis": "Grieving the loss of her fiancé, isolated remote worker Gabriella suffers disturbing sleepwalking visions of a dark figure until her employer, Artificial Analytics, offers her an unsettling corporate 'work therapy' program.",
-      "whyRecommended": "A polished, unsettling indie psychological thriller anchored by a compelling female lead and sleek modern suspense atmosphere.",
-      "aiStatus": "human",
-      "aiReason": "Legitimate human-made independent psychological thriller distributed by Indie Rights Movies For Free with no synthetic disclosure or AI-generation signals.",
-      "youtubeSyntheticDisclosure": false,
-      "viewCount": 172124,
-      "likeCount": 2753,
-      "addedAt": "2026-12-24",
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -9970,10 +9927,10 @@ window.MOVIES_DATA = {
       "aiStatus": "ai_generated",
       "aiReason": "Explicitly marked '【AI anime】' in the title and tagged '#AIAnime #AIGenerated #AIShort' in the description.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 152010,
-      "likeCount": 1605,
+      "viewCount": 153209,
+      "likeCount": 1609,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -10001,10 +9958,10 @@ window.MOVIES_DATA = {
       "aiStatus": "ai_generated",
       "aiReason": "The video metadata explicitly triggers the 'aimovie' keyword signal on a 2026 upload with no verified studio or human cast credits, indicating an AI-generated feature.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 80661,
+      "viewCount": 80770,
       "likeCount": 593,
       "addedAt": "2026-12-24",
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -10033,10 +9990,10 @@ window.MOVIES_DATA = {
       "aiStatus": "ai_generated",
       "aiReason": "Explicitly tagged with #AI and #AI漫剧 (AI motion-comic drama) in the description and uploaded by a Chinese AI animation channel.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 651692,
+      "viewCount": 652349,
       "likeCount": 6187,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -10065,10 +10022,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Licensed human-made English sci-fi action film distributed by the commercial full-movie channel Boxoffice with no synthetic disclosure or AI-generation signals.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 350498,
+      "viewCount": 351273,
       "likeCount": 2718,
       "addedAt": "2026-12-24",
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -10097,10 +10054,10 @@ window.MOVIES_DATA = {
       "aiStatus": "ai_generated",
       "aiReason": "Explicitly titled '【AI anime】' and tagged #AIAnime, #AIGenerated, and #AIShort as an AI-generated animated comic compilation.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 95985,
+      "viewCount": 96110,
       "likeCount": 873,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -10127,10 +10084,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Human-produced science documentary from the Naked Science channel with no synthetic content disclosure or AI-generation signals.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 108480,
-      "likeCount": 1690,
+      "viewCount": 110050,
+      "likeCount": 1692,
       "addedAt": "2026-12-24",
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -10158,10 +10115,10 @@ window.MOVIES_DATA = {
       "aiStatus": "unknown",
       "aiReason": "No AI disclosures or keyword signals are present, though the channel omits original title, cast, and studio credits so human vs. AI production cannot be confirmed from metadata alone.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 1633433,
-      "likeCount": 8579,
+      "viewCount": 1662611,
+      "likeCount": 8647,
       "addedAt": "2026-12-24",
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -10190,45 +10147,13 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Verified 2014 live-action British-Irish sci-fi thriller written and directed by Stéphanie Joalland and starring Dakota Blue Richards.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 1937892,
-      "likeCount": 9864,
+      "viewCount": 1968233,
+      "likeCount": 9942,
       "addedAt": "2026-12-24",
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "imdb.com"
-      ]
-    },
-    {
-      "videoId": "iV1iFBtM_9U",
-      "title": "Avatar of Blood",
-      "releaseYear": null,
-      "durationMin": 96,
-      "lengthSeconds": 5782,
-      "collection": "english_classic",
-      "genres": [
-        "Sci-Fi",
-        "Action",
-        "Thriller"
-      ],
-      "language": "English",
-      "subtitles": "Native English",
-      "director": "",
-      "channel": "Titan Entertainment",
-      "channelId": "UCdRPsZ7XmMy7BvIpASPE5Nw",
-      "uploadDate": "2026-05-22",
-      "embeddable": true,
-      "synopsis": "In a sprawling future megacity dominated by addictive virtual-reality networks and shadowy corporations, a skilled agent investigates a chain of deadly crimes where digital and physical worlds collide.",
-      "whyRecommended": "Combines moody neon-soaked cyberpunk visuals with a fast-moving corporate-conspiracy detective premise.",
-      "aiStatus": "unknown",
-      "aiReason": "Although no synthetic disclosure or AI keywords appear, the lack of cast or director credits combined with an upstream AI-generated hint on a movie-aggregator channel leaves its production origin uncertain.",
-      "youtubeSyntheticDisclosure": false,
-      "viewCount": 267469,
-      "likeCount": 1504,
-      "addedAt": "2026-12-24",
-      "lastChecked": "2026-12-24",
-      "sources": [
-        "youtube.com"
       ]
     },
     {
@@ -10253,13 +10178,43 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Official human-produced broadcast documentary from German public broadcaster Deutsche Welle (DW Documentary).",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 423141,
-      "likeCount": 6416,
+      "viewCount": 425287,
+      "likeCount": 6429,
       "addedAt": "2026-12-24",
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "dw.com"
+      ]
+    },
+    {
+      "videoId": "W6NV1_yK1Jo",
+      "title": "AI & Killer Robots: The Future of War",
+      "releaseYear": null,
+      "durationMin": 55,
+      "lengthSeconds": 3271,
+      "collection": "ai_cinema",
+      "genres": [
+        "Documentary"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "",
+      "channel": "Best Documentary",
+      "channelId": "UCmOCpBKeoBPp-HwarhIBA2g",
+      "uploadDate": "2026-05-17",
+      "embeddable": true,
+      "synopsis": "An investigative documentary traveling from Ukrainian frontlines to European defense labs to examine how autonomous killer drones, hypersonic weapons, and military AI are reshaping modern warfare.",
+      "whyRecommended": "A timely, professionally produced feature documentary examining the real-world rise of autonomous weapons and battlefield artificial intelligence.",
+      "aiStatus": "human",
+      "aiReason": "Human-produced investigative documentary about autonomous weapons and military AI distributed by the Best Documentary channel, with no AI-generation signals.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 107435,
+      "likeCount": 1644,
+      "addedAt": "2026-12-30",
+      "lastChecked": "2026-12-30",
+      "sources": [
+        "youtube.com"
       ]
     },
     {
@@ -10286,12 +10241,45 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "A live-action feature film directed by Hakan Kadioglu with credited human cast and producers, and no synthetic disclosure.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 3253,
+      "viewCount": 3268,
       "likeCount": 45,
       "addedAt": "2026-12-24",
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
+      ]
+    },
+    {
+      "videoId": "kvZ_4ehkJ9c",
+      "title": "Topper Returns",
+      "releaseYear": 1941,
+      "durationMin": 89,
+      "lengthSeconds": 5311,
+      "collection": "english_classic",
+      "genres": [
+        "Comedy",
+        "Mystery",
+        "Fantasy"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "Roy Del Ruth",
+      "channel": "MovieDrop Free",
+      "channelId": "UCv2Lsv38xuIzwNBTXD4Yslg",
+      "uploadDate": "2026-05-08",
+      "embeddable": true,
+      "synopsis": "After switching bedrooms with her wealthy friend at a shadowy mansion, lively Gail Richards is mistakenly murdered and returns as a mischievous ghost. Determined to expose her killer, she enlists reluctant amateur sleuth Cosmo Topper to unravel the old dark house mystery.",
+      "whyRecommended": "A sparkling 1941 Hollywood supernatural whodunit showcasing glamorous stars Joan Blondell and Carole Landis in a crisp 4K presentation.",
+      "aiStatus": "human",
+      "aiReason": "Confirmed 1941 live-action Hollywood studio feature (Topper Returns) directed by Roy Del Ruth; 4K remastering or upscaling still classifies as human.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 622010,
+      "likeCount": 8395,
+      "addedAt": "2026-12-30",
+      "lastChecked": "2026-12-30",
+      "sources": [
+        "youtube.com",
+        "imdb.com"
       ]
     },
     {
@@ -10316,10 +10304,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Human-filmed independent feature documentary following real-life AI researcher Cameron Berg and interviewed philosophers and scientists, with no synthetic disclosure.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 1521143,
-      "likeCount": 24671,
+      "viewCount": 1534076,
+      "likeCount": 24801,
       "addedAt": "2026-12-24",
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -10347,44 +10335,13 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Verified 1989 Hong Kong live-action martial arts feature starring Yukari Oshima with no AI generation or restoration claims.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 2315706,
-      "likeCount": 7835,
+      "viewCount": 2374363,
+      "likeCount": 7978,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "tvguide.com"
-      ]
-    },
-    {
-      "videoId": "YB_A7hyEY5c",
-      "title": "Rage at Dawn",
-      "releaseYear": 1955,
-      "durationMin": 87,
-      "lengthSeconds": 5201,
-      "collection": "english_classic",
-      "genres": [
-        "Action",
-        "Drama"
-      ],
-      "language": "English",
-      "subtitles": "Native English",
-      "director": "Tim Whelan",
-      "channel": "Classics 4 You",
-      "channelId": "UCZHkA7ue8R8sOiDnlacCYfQ",
-      "uploadDate": "2026-05-01",
-      "embeddable": true,
-      "synopsis": "Special agent James Barlow goes undercover to infiltrate the notorious Reno Brothers outlaw gang after a string of brutal train robberies terrorizes the frontier.",
-      "whyRecommended": "A crisp, briskly paced 1950s Randolph Scott Western that blends undercover tension with classic frontier justice.",
-      "aiStatus": "human",
-      "aiReason": "Confirmed 1955 RKO studio Western directed by Tim Whelan and starring Randolph Scott, with no synthetic disclosure or explicit AI-restoration claim.",
-      "youtubeSyntheticDisclosure": false,
-      "viewCount": 404772,
-      "likeCount": 1800,
-      "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
-      "sources": [
-        "youtube.com"
       ]
     },
     {
@@ -10411,13 +10368,46 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Verified 2007 Hong Kong live-action crime drama directed by Derek Chiu, with no explicit AI upscaling or restoration claimed.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 747785,
-      "likeCount": 2401,
+      "viewCount": 754513,
+      "likeCount": 2407,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "wikipedia.org"
+      ]
+    },
+    {
+      "videoId": "FGXQnl4v8k0",
+      "title": "Attraction 2: Invasion",
+      "releaseYear": 2020,
+      "durationMin": 134,
+      "lengthSeconds": 8010,
+      "collection": "other",
+      "genres": [
+        "Sci-Fi",
+        "Action",
+        "Thriller"
+      ],
+      "language": "Russian",
+      "subtitles": "Unverified",
+      "director": "Fyodor Bondarchuk",
+      "channel": "THE SCI-FI MOVIE ZONE",
+      "channelId": "UCrfvSMt8nCovxf1SjNzjRGA",
+      "uploadDate": "2026-04-28",
+      "embeddable": true,
+      "synopsis": "Three years after an alien spacecraft crashed in Moscow, Julia becomes the focal point of an escalating extraterrestrial threat as governments and scientists race to understand the alien technology linked to her.",
+      "whyRecommended": "A big-budget Russian sci-fi spectacle delivering glossy visual effects, high-stakes disaster set pieces, and a captivating lead turn by Irina Starshenbaum.",
+      "aiStatus": "human",
+      "aiReason": "Confirmed 2020 live-action Russian theatrical sci-fi blockbuster directed by Fyodor Bondarchuk.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 509159,
+      "likeCount": 4257,
+      "addedAt": "2026-12-30",
+      "lastChecked": "2026-12-30",
+      "sources": [
+        "youtube.com",
+        "imdb.com"
       ]
     },
     {
@@ -10443,10 +10433,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Full-length 88-minute English sci-fi action feature on a movie aggregator channel with no synthetic-media disclosures or AI-generation signals.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 1271,
+      "viewCount": 1275,
       "likeCount": 12,
       "addedAt": "2026-12-24",
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -10475,13 +10465,46 @@ window.MOVIES_DATA = {
       "aiStatus": "ai_generated",
       "aiReason": "Description explicitly promotes Flova AI for creating cinematic AI videos, confirming this complete webtoon-style romance-fantasy compilation is AI-generated.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 430000,
-      "likeCount": 4037,
+      "viewCount": 432259,
+      "likeCount": 4042,
       "addedAt": "2026-12-23",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "flova.ai"
+      ]
+    },
+    {
+      "videoId": "maysHY8vV2k",
+      "title": "The Paradine Case",
+      "releaseYear": 1947,
+      "durationMin": 112,
+      "lengthSeconds": 6742,
+      "collection": "english_classic",
+      "genres": [
+        "Drama",
+        "Thriller",
+        "Romance"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "Alfred Hitchcock",
+      "channel": "Cultmov Ent.",
+      "channelId": "UCA-ruhAHZIXoDdStr76dsaA",
+      "uploadDate": "2026-04-26",
+      "embeddable": false,
+      "synopsis": "A respected, happily married London barrister becomes dangerously infatuated with the enigmatic woman he is defending against charges of poisoning her blind husband. As the courtroom trial unfolds, his consuming passion threatens his marriage, ethics, and career.",
+      "whyRecommended": "A sleek, star-studded Alfred Hitchcock courtroom drama anchored by handsome leading man Gregory Peck and luminous co-stars Alida Valli and Ann Todd.",
+      "aiStatus": "human",
+      "aiReason": "Confirmed 1947 live-action Hollywood feature film (The Paradine Case) directed by Alfred Hitchcock.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 712615,
+      "likeCount": 7345,
+      "addedAt": "2026-12-30",
+      "lastChecked": "2026-12-30",
+      "sources": [
+        "youtube.com",
+        "imdb.com"
       ]
     },
     {
@@ -10508,10 +10531,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Confirmed 1963 Universal Pictures live-action mystery-thriller directed by Stanley Donen and starring Audrey Hepburn and Cary Grant.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 1309124,
-      "likeCount": 10369,
+      "viewCount": 1338775,
+      "likeCount": 10453,
       "addedAt": "2026-12-23",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "imdb.com"
@@ -10541,10 +10564,10 @@ window.MOVIES_DATA = {
       "aiStatus": "unknown",
       "aiReason": "Independent YouTube sci-fi fan film compilation with no verified studio credits and no synthetic-content disclosure or AI-tool keywords in metadata.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 461296,
-      "likeCount": 4448,
+      "viewCount": 474025,
+      "likeCount": 4534,
       "addedAt": "2026-12-24",
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -10573,10 +10596,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Verified 2017 live-action feature thriller directed by Natasha Kermani and starring Molly Burnett and Ray Wise, with no AI-generation disclosure.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 496134,
-      "likeCount": 3472,
+      "viewCount": 498971,
+      "likeCount": 3479,
       "addedAt": "2026-12-23",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "imdb.com"
@@ -10605,10 +10628,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "This is a 2022 live-action independent sci-fi thriller with no synthetic content disclosure or AI-generation signals.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 46242,
+      "viewCount": 46317,
       "likeCount": 946,
       "addedAt": "2026-12-24",
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "imdb.com"
@@ -10637,10 +10660,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Distributed by a licensed Chinese movie channel with no synthetic disclosure or AI-generation signals, consistent with a human-made Chinese sci-fi action web feature.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 66132,
+      "viewCount": 66343,
       "likeCount": 433,
       "addedAt": "2026-12-24",
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -10669,10 +10692,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Verified 2009 live-action television thriller directed by Norma Bailey and starring Rob Lowe, Lauren Holly, and Michelle Hurd.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 752766,
-      "likeCount": 5910,
+      "viewCount": 761943,
+      "likeCount": 5931,
       "addedAt": "2026-12-23",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "imdb.com"
@@ -10702,10 +10725,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Verified live-action 2018 independent feature film directed by Princeton Holt and starring Dean Cain, with no AI-generated visuals.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 7677,
-      "likeCount": 59,
+      "viewCount": 7987,
+      "likeCount": 60,
       "addedAt": "2026-12-24",
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "imdb.com"
@@ -10734,10 +10757,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Confirmed 2005 human-made British dark comedy directed by Niall Johnson and distributed on MovieSphere Full Movies with no AI disclosure or generation signals.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 5739235,
-      "likeCount": 72036,
+      "viewCount": 5815412,
+      "likeCount": 72353,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "imdb.com"
@@ -10767,10 +10790,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Human-made 1990 theatrical sci-fi action film (Class of 1999, retitled Destroyers by Boxoffice) featuring live-action performances by Bradley Gregg, Traci Lind, Malcolm McDowell, and Pam Grier.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 825800,
-      "likeCount": 4650,
+      "viewCount": 835530,
+      "likeCount": 4676,
       "addedAt": "2026-12-24",
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "imdb.com"
@@ -10799,10 +10822,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Live-action Japanese action film featuring credited human actors (Tomohisa and Mikako) distributed by a commercial movie-upload channel with no AI indicators.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 2310731,
-      "likeCount": 7196,
+      "viewCount": 2422590,
+      "likeCount": 7427,
       "addedAt": "2026-12-23",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -10831,10 +10854,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Verified live-action 2019 independent feature film directed by Harley Wallen, presented in 4K with no AI-generated visuals.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 2465,
-      "likeCount": 23,
+      "viewCount": 2487,
+      "likeCount": 24,
       "addedAt": "2026-12-24",
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "imdb.com"
@@ -10864,10 +10887,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Verified 2014 South Korean live-action theatrical feature directed by Park Je-hyun and starring Ha Ji-won, Kang Ye-won, and Son Ga-in, licensed by CONtv.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 996131,
-      "likeCount": 4702,
+      "viewCount": 1005138,
+      "likeCount": 4712,
       "addedAt": "2026-12-23",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "imdb.com"
@@ -10897,10 +10920,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Verified 1976 classic Taiwanese/Hong Kong live-action martial arts movie directed by Chan Siu-Pang and Jen-Tao Chang.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 951353,
-      "likeCount": 3261,
+      "viewCount": 965719,
+      "likeCount": 3287,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "filmaffinity.com",
@@ -10931,10 +10954,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "It is a human-made CGI animated feature from the Indonesian Riki Rhino franchise distributed in English, with no AI disclosure or synthetic-generation signals.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 10014220,
-      "likeCount": 30626,
+      "viewCount": 10237992,
+      "likeCount": 30946,
       "addedAt": "2026-12-23",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -10963,45 +10986,12 @@ window.MOVIES_DATA = {
       "aiReason": "Produced by Epic AI Films as an original AI-driven sci-fi feature whose cinematic scenes are generated with AI video tools.",
       "youtubeSyntheticDisclosure": false,
       "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ],
-      "viewCount": 1382740,
-      "likeCount": 7719
-    },
-    {
-      "videoId": "kVfyhEG9sOE",
-      "title": "Medusa",
-      "releaseYear": 2026,
-      "durationMin": 50,
-      "lengthSeconds": 3001,
-      "collection": "english_classic",
-      "genres": [
-        "Fantasy",
-        "Horror",
-        "Mystery"
-      ],
-      "language": "English",
-      "subtitles": "English subs",
-      "director": "",
-      "channel": "DESERT STORM KW - Productions",
-      "channelId": "UCaahvQYGjvxgXAh0Vjx6i7Q",
-      "uploadDate": "2026-03-20",
-      "embeddable": true,
-      "synopsis": "When Johnny and Ahmad uncover a buried statue at an ancient archaeological site on Failaka Island, they awaken a terrifying secret tied to the Greek legend of Medusa. As ancient myth bleeds into modern reality, the pair confront the dark origins of the curse.",
-      "whyRecommended": "A sleek 4K AI mythological thriller fusing a modern archaeological mystery on Failaka Island with classic Greek lore.",
-      "aiStatus": "ai_generated",
-      "aiReason": "Explicitly titled and described as an AI Feature Film produced by Kuwait-based AI studio DESERT STORM KW - Productions.",
-      "youtubeSyntheticDisclosure": false,
-      "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-23",
-      "sources": [
-        "youtube.com",
-        "desertstormkw.com"
-      ],
-      "viewCount": 2374209,
-      "likeCount": 19415
+      "viewCount": 1393928,
+      "likeCount": 7744
     },
     {
       "videoId": "X5caxcT22P8",
@@ -11028,11 +11018,11 @@ window.MOVIES_DATA = {
       "aiReason": "Explicitly titled '原创Ai漫剧' with the '#AI动画' tag and produced by 夢境動畫社, a channel known for creating fan-made donghua compilations with generative AI animation tools.",
       "youtubeSyntheticDisclosure": false,
       "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ],
-      "viewCount": 97113,
+      "viewCount": 97216,
       "likeCount": 851
     },
     {
@@ -11058,10 +11048,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Distributed by established independent film label Cinema Epoch with live-action narrative credits and no synthetic disclosure.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 51749,
-      "likeCount": 594,
+      "viewCount": 52658,
+      "likeCount": 597,
       "addedAt": "2026-12-24",
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -11090,10 +11080,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Description explicitly confirms all roles are played by human actors ('所有角色均為演員扮演') and credits live-action leads Ye Xinxin and Liu Xiaoxu.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 517514,
-      "likeCount": 7024,
+      "viewCount": 518538,
+      "likeCount": 7027,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -11121,42 +11111,10 @@ window.MOVIES_DATA = {
       "aiStatus": "ai_generated",
       "aiReason": "Title explicitly credits Grok Imagine, an AI video generation tool, for producing this 50-minute sci-fi movie.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 194,
+      "viewCount": 199,
       "likeCount": 4,
       "addedAt": "2026-12-24",
-      "lastChecked": "2026-12-24",
-      "sources": [
-        "youtube.com"
-      ]
-    },
-    {
-      "videoId": "zEv-XyVkkms",
-      "title": "Six-Fingered Demon Lute (六指琴魔)",
-      "releaseYear": null,
-      "durationMin": 92,
-      "lengthSeconds": 5520,
-      "collection": "asian",
-      "genres": [
-        "Martial Arts",
-        "Action",
-        "Drama"
-      ],
-      "language": "Mandarin",
-      "subtitles": "English & Chinese subs",
-      "director": "",
-      "channel": "追剧萤火虫",
-      "channelId": "UCYPZqJnVOZko4rhjF3zDUBA",
-      "uploadDate": "2026-03-02",
-      "embeddable": true,
-      "synopsis": "After mastering peerless martial arts from a hidden mentor in childhood, a formidable heroine confronts the six major martial arts sects in a sweeping tale of revenge and justice in the jianghu.",
-      "whyRecommended": "A lively, bilingual-subbed Chinese wuxia feature offering dramatic martial-arts showdowns, classic swordplay aesthetics, and charismatic period costuming.",
-      "aiStatus": "human",
-      "aiReason": "Licensed live-action Chinese wuxia adaptation of 'Six-Fingered Demon Lute' (六指琴魔) with bilingual subtitles and no synthetic or AI-generation indicators.",
-      "youtubeSyntheticDisclosure": false,
-      "viewCount": 395299,
-      "likeCount": 1731,
-      "addedAt": "2026-12-23",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -11185,10 +11143,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "A live-action indie sci-fi anthology distributed by Hewes Pictures with no synthetic content disclosure or AI-generation signals.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 8750,
+      "viewCount": 8809,
       "likeCount": 48,
       "addedAt": "2026-12-24",
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -11217,10 +11175,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Live-action Chinese wuxia web film featuring credited real actors Chen Minghao, Li Jiayi, Jackie Lui (Lu Songxian), and Fan Tiantian with no AI generation signals.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 803336,
-      "likeCount": 2948,
+      "viewCount": 811781,
+      "likeCount": 2959,
       "addedAt": "2026-12-23",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -11249,10 +11207,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Verified 2005 human-made live-action apocalyptic thriller directed by Craig R. Baxley, explicitly identified in the description.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 2344561,
-      "likeCount": 8720,
+      "viewCount": 2379754,
+      "likeCount": 8766,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "wikipedia.org"
@@ -11282,10 +11240,10 @@ window.MOVIES_DATA = {
       "aiStatus": "ai_generated",
       "aiReason": "Tagged with 'aimovie' and lacking cast or director credits on Timeline Cinema without an explicit synthetic-media disclosure, leaving it uncertain whether it is AI-generated or a retitled indie film.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 996,
+      "viewCount": 1013,
       "likeCount": 9,
       "addedAt": "2026-12-24",
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -11314,10 +11272,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Real 2020 live-action Chinese sci-fi romantic comedy directed by Wang Weicheng and starring human actors Bao Bei'er and Xin Zhilei.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 1145087,
-      "likeCount": 9901,
+      "viewCount": 1147545,
+      "likeCount": 9903,
       "addedAt": "2026-12-24",
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "imdb.com"
@@ -11347,10 +11305,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Real 2011 live-action sci-fi disaster TV movie directed by Paul Ziller with a human cast and conventional visual effects.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 1355671,
-      "likeCount": 9766,
+      "viewCount": 1364371,
+      "likeCount": 9798,
       "addedAt": "2026-12-24",
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "imdb.com"
@@ -11381,11 +11339,11 @@ window.MOVIES_DATA = {
       "aiReason": "Explicitly labeled Full Movie AI and described as a full-length AI survival movie created by Solus AI Cinema.",
       "youtubeSyntheticDisclosure": false,
       "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ],
-      "viewCount": 80738,
+      "viewCount": 81602,
       "likeCount": 317
     },
     {
@@ -11411,10 +11369,41 @@ window.MOVIES_DATA = {
       "aiStatus": "unknown",
       "aiReason": "No official sequel titled 'I, Robot 2: Awakening' exists and the upload lacks cast, director, or studio credits, making it uncertain whether it is a re-titled human B-movie or AI-generated footage.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 92114,
-      "likeCount": 306,
+      "viewCount": 95483,
+      "likeCount": 312,
       "addedAt": "2026-12-24",
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-30",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "COla5Ze5K7Q",
+      "title": "Robot's Journey",
+      "releaseYear": null,
+      "durationMin": 63,
+      "lengthSeconds": 3751,
+      "collection": "ai_cinema",
+      "genres": [
+        "Sci-Fi",
+        "Mystery"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "",
+      "channel": "Chris Lee",
+      "channelId": "UCvRk86KoiDJmjVs0iGreIDg",
+      "uploadDate": "2026-01-07",
+      "embeddable": true,
+      "synopsis": "After decades of solitary travel through deep space, an autonomous robot arrives on an Earth-like planet scouted as humanity's new home. As strange forms, silent structures, and unseen forces emerge, its exploration mission shifts into a tense fight for survival.",
+      "whyRecommended": "An atmospheric, visually moody sci-fi feature following an autonomous robot through mysterious alien landscapes and escalating isolation.",
+      "aiStatus": "unknown",
+      "aiReason": "The upload has no YouTube synthetic-content disclosure or AI-tool credits, but it also lacks verifiable real-world studio, cast, or indie film credits.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 79468,
+      "likeCount": 1734,
+      "addedAt": "2026-12-30",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -11443,10 +11432,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Official live-action Chinese streaming feature produced and distributed by iQIYI starring Mingjie Luo and Yuetong Ma, with no AI-generation signals.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 23694,
-      "likeCount": 124,
+      "viewCount": 24193,
+      "likeCount": 125,
       "addedAt": "2026-12-24",
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "iq.com"
@@ -11476,42 +11465,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Real 2017 Australian live-action sci-fi thriller directed by Ben C. Lucas and filmed with a human cast and crew.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 2288847,
-      "likeCount": 13589,
+      "viewCount": 2332006,
+      "likeCount": 13684,
       "addedAt": "2026-12-24",
-      "lastChecked": "2026-12-24",
-      "sources": [
-        "youtube.com",
-        "imdb.com"
-      ]
-    },
-    {
-      "videoId": "IjBxiUk4xUA",
-      "title": "...ing",
-      "releaseYear": 2003,
-      "durationMin": 99,
-      "lengthSeconds": 5933,
-      "collection": "asian",
-      "genres": [
-        "Romance",
-        "Drama"
-      ],
-      "language": "Korean",
-      "subtitles": "Unverified",
-      "director": "Lee Eon-hee",
-      "channel": "GEM: Film Library",
-      "channelId": "UCCsrRTpVLRuMV2t3s1SQxfA",
-      "uploadDate": "2025-12-24",
-      "embeddable": true,
-      "synopsis": "Min-ah, a shy high school student coping with a chronic illness and living with her young-at-heart mother, opens up to life and first love when a warm, free-spirited photographer moves into her building.",
-      "whyRecommended": "A poignant, tenderly shot Korean melodrama anchored by the luminous, heartfelt performances of charming lead Im Soo-jung and handsome Kim Rae-won.",
-      "aiStatus": "human",
-      "aiReason": "Verified 2003 live-action South Korean theatrical feature directed by Lee Eon-hee and starring Im Soo-jung and Kim Rae-won.",
-      "youtubeSyntheticDisclosure": false,
-      "viewCount": 474139,
-      "likeCount": 2590,
-      "addedAt": "2026-12-23",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "imdb.com"
@@ -11540,10 +11497,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Verified 2023 live-action independent horror film directed by Micheal Bafaro and distributed by Level 33 Entertainment.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 606490,
-      "likeCount": 3447,
+      "viewCount": 622337,
+      "likeCount": 3480,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "fandango.com"
@@ -11572,10 +11529,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Licensed 2023 British live-action sci-fi feature written and directed by Mitch Jenkins, with no synthetic-media disclosure; AI is strictly the story's plot device.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 32615,
+      "viewCount": 32628,
       "likeCount": 577,
       "addedAt": "2026-12-24",
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "imdb.com"
@@ -11604,12 +11561,44 @@ window.MOVIES_DATA = {
       "aiStatus": "ai_generated",
       "aiReason": "Explicitly billed in its title as an \"AI Sci-Fi Documentary,\" while the description clarifies only that its voice-over is human-narrated by Mark Flores, confirming the visuals are AI-generated.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 980666,
-      "likeCount": 16859,
+      "viewCount": 984794,
+      "likeCount": 16875,
       "addedAt": "2026-12-24",
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
+      ]
+    },
+    {
+      "videoId": "OsuY1bDCMe8",
+      "title": "The Long Walk Home",
+      "releaseYear": 1990,
+      "durationMin": 96,
+      "lengthSeconds": 5764,
+      "collection": "english_classic",
+      "genres": [
+        "Drama",
+        "Historical"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "Richard Pearce",
+      "channel": "FilmRise Movies",
+      "channelId": "UC8IHAQMuiJdY6ALuhG7iU8Q",
+      "uploadDate": "2025-12-21",
+      "embeddable": true,
+      "synopsis": "Set during the 1955 Montgomery bus boycott, a Black domestic worker and her white employer must confront their consciences and community pressures. Their choices forge an unexpected bond amid the pivotal civil rights struggle.",
+      "whyRecommended": "Anchored by commanding, heartfelt performances from acclaimed stars Sissy Spacek and Whoopi Goldberg in a finely crafted historical drama.",
+      "aiStatus": "human",
+      "aiReason": "Verified 1990 live-action theatrical drama directed by Richard Pearce and starring Sissy Spacek and Whoopi Goldberg, officially distributed by FilmRise.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 889184,
+      "likeCount": 7118,
+      "addedAt": "2026-12-30",
+      "lastChecked": "2026-12-30",
+      "sources": [
+        "youtube.com",
+        "imdb.com"
       ]
     },
     {
@@ -11635,10 +11624,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Uploaded by the Chinese film archive channel 华语影院 (Chinese Movie Theater) with no AI-generation disclosures or synthetic video signals.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 3318081,
-      "likeCount": 6588,
+      "viewCount": 3391539,
+      "likeCount": 6716,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -11665,10 +11654,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Verified 2008 live-action family drama 'Ace of Hearts' starring Dean Cain and directed by David Mackay, re-uploaded under an alternate title.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 1701941,
-      "likeCount": 7682,
+      "viewCount": 1764447,
+      "likeCount": 7827,
       "addedAt": "2026-12-23",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "imdb.com"
@@ -11697,10 +11686,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Verified human-made independent sci-fi feature film (2011) written, directed by, and starring Jack Moik with handcrafted miniature visual effects.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 910028,
-      "likeCount": 6074,
+      "viewCount": 933597,
+      "likeCount": 6140,
       "addedAt": "2026-12-24",
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "imdb.com"
@@ -11729,10 +11718,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Live-action independent British World War I feature produced by Crow's Eye Productions from real family archives, with no AI disclosures or generative-AI signals.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 899684,
-      "likeCount": 9687,
+      "viewCount": 906174,
+      "likeCount": 9715,
       "addedAt": "2026-12-23",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -11760,10 +11749,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Verified 1978 live-action classic martial arts film (also known as The Eighteen Jade Arhats) directed by Chang Jen-chieh and starring Lo Lieh.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 734621,
-      "likeCount": 3919,
+      "viewCount": 738866,
+      "likeCount": 3932,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "mydramalist.com",
@@ -11794,10 +11783,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Confirmed 1985 live-action Hong Kong martial arts film Yes, Madam! directed by Corey Yuen and starring Michelle Yeoh and Cynthia Rothrock.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 3928629,
-      "likeCount": 18597,
+      "viewCount": 3992192,
+      "likeCount": 18742,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "wikipedia.org"
@@ -11825,10 +11814,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Official human-filmed feature documentary chronicling Google DeepMind over five years and selected for the Tribeca Film Festival, with no synthetic video disclosure.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 443386869,
-      "likeCount": 278839,
+      "viewCount": 443464665,
+      "likeCount": 279310,
       "addedAt": "2026-12-24",
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "tribecafilm.com",
@@ -11859,10 +11848,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Live-action Chinese studio web-movie double feature with credited human director Zhao Cong and cast including Liang Long, Michelle Ye, Zhang Yitong, and Han Congcong.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 604770,
+      "viewCount": 605107,
       "likeCount": 3517,
       "addedAt": "2026-12-24",
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -11890,10 +11879,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Live-action independent sci-fi action movie distributed by licensed movie channel We Got Movies with no AI-generation indicators.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 2346,
+      "viewCount": 2347,
       "likeCount": 11,
       "addedAt": "2026-12-24",
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -11922,10 +11911,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Real 2020 British live-action sci-fi thriller feature directed by Paul Raschid with human performers including Michelle Mylett and Kate Dickie.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 1463979,
-      "likeCount": 10289,
+      "viewCount": 1481458,
+      "likeCount": 10321,
       "addedAt": "2026-12-24",
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "imdb.com"
@@ -11955,10 +11944,10 @@ window.MOVIES_DATA = {
       "aiStatus": "ai_generated",
       "aiReason": "Produced and distributed by the dedicated AI cinema channel 'Epic AI Films' as a 2025 feature-length AI-generated sci-fi movie.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 693939,
-      "likeCount": 5589,
+      "viewCount": 696883,
+      "likeCount": 5597,
       "addedAt": "2026-12-23",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -11986,10 +11975,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Human-made live-action Chinese sci-fi feature film directed by Ji Zhizhong with real actors; the channel's note refers only to optional AI dubbing and subtitle translation.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 1094993,
-      "likeCount": 7921,
+      "viewCount": 1095940,
+      "likeCount": 7920,
       "addedAt": "2026-12-24",
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "douban.com"
@@ -12019,10 +12008,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Officially licensed live-action Chinese costume short-drama compilation with no AI tags or synthetic disclosures in its metadata.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 1929791,
-      "likeCount": 10837,
+      "viewCount": 1949666,
+      "likeCount": 10881,
       "addedAt": "2026-12-23",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -12051,10 +12040,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Confirmed 1951 human-made British film noir directed by Irving Rapper and starring Bette Davis, officially uploaded by Shout! Studios.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 446739,
-      "likeCount": 4832,
+      "viewCount": 453736,
+      "likeCount": 4861,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "wikipedia.org"
@@ -12083,10 +12072,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Live-action Mandarin BL drama/movie compilation from a C-drama YouTube channel with no AI generation signals or synthetic disclosures.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 2002777,
-      "likeCount": 25383,
+      "viewCount": 2035278,
+      "likeCount": 25530,
       "addedAt": "2026-12-23",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -12114,10 +12103,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Verified as the 2023 live-action Chinese web movie Thunder Rescue (雷霆扫毒), directed by Lu Jincheng and starring Sun Jianqi and Zhao Yi.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 2677134,
-      "likeCount": 8762,
+      "viewCount": 2679986,
+      "likeCount": 8765,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "iqiyi.com"
@@ -12147,10 +12136,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Live-action English-language sci-fi action movie distributed by Majestic Movies with live cast billing and no AI-generation signals.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 1975811,
-      "likeCount": 12803,
+      "viewCount": 1994169,
+      "likeCount": 12850,
       "addedAt": "2026-12-24",
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -12179,10 +12168,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Confirmed 2001 live-action Hong Kong theatrical action film The Accidental Spy directed by Teddy Chan and starring Jackie Chan, uploaded in English dub under the alternate title Super Guard.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 7795095,
-      "likeCount": 18591,
+      "viewCount": 7866667,
+      "likeCount": 18664,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "wikipedia.org"
@@ -12211,10 +12200,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Independent live-action sci-fi feature filmed in 2016–2017 by Empire Motion Pictures; although its plot centers on an AI war, the film itself is human-made.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 997445,
-      "likeCount": 4682,
+      "viewCount": 999262,
+      "likeCount": 4683,
       "addedAt": "2026-12-23",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -12243,10 +12232,42 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Appears to be a human-made live-action English sci-fi action film uploaded by a full-movie YouTube channel, with no synthetic disclosure or AI-generation indicators.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 1220668,
-      "likeCount": 10217,
+      "viewCount": 1238842,
+      "likeCount": 10273,
       "addedAt": "2026-12-24",
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-30",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "MzVIdFiag-Y",
+      "title": "Once Upon a Time in the Apocalypse",
+      "releaseYear": null,
+      "durationMin": 78,
+      "lengthSeconds": 4679,
+      "collection": "english_classic",
+      "genres": [
+        "Sci-Fi",
+        "Action",
+        "Drama"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "",
+      "channel": "Bright dream production",
+      "channelId": "UCAqvUHcQYxPqVLCgUaxX-HA",
+      "uploadDate": "2025-09-03",
+      "embeddable": true,
+      "synopsis": "In a devastated, lawless desert America following a civil war, a young woman named Evie journeys across the post-apocalyptic frontier in search of her father.",
+      "whyRecommended": "A gritty independent sci-fi Western pairing stark desert survival atmosphere with an earnest, character-driven quest.",
+      "aiStatus": "human",
+      "aiReason": "Live-action independent English-language post-apocalyptic feature with no AI-generation indicators.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 978983,
+      "likeCount": 5004,
+      "addedAt": "2026-12-30",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -12275,10 +12296,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Official Tencent/WeTV release of the verified 2020 live-action Chinese wuxia fantasy film directed by Xiang Qiuliang and Xiang Hesheng with a full credited human cast.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 914100,
-      "likeCount": 4456,
+      "viewCount": 914946,
+      "likeCount": 4455,
       "addedAt": "2026-12-23",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "wetv.vip"
@@ -12307,10 +12328,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "A live-action indie sci-fi feature distributed by the free movie channel V Sci-Fi with no synthetic disclosure or AI-generation indicators.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 5862,
+      "viewCount": 5870,
       "likeCount": 55,
       "addedAt": "2026-12-24",
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -12339,10 +12360,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Officially licensed live-action 2017 Chinese costume martial arts drama ('Legend of Dragon and Phoenix Shop') edited into a feature-length presentation with no AI signals.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 1456323,
-      "likeCount": 5773,
+      "viewCount": 1463777,
+      "likeCount": 5779,
       "addedAt": "2026-12-23",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -12370,10 +12391,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Live-action 2023 sci-fi thriller starring Johann Urb and Anna Elisabeth Leetmäe, officially licensed from Distribution Solutions.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 104637,
-      "likeCount": 1518,
+      "viewCount": 104776,
+      "likeCount": 1520,
       "addedAt": "2026-12-24",
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "imdb.com"
@@ -12402,10 +12423,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Verified 2017 live-action indie sci-fi feature directed by Alexander Murillo and starring Miles Muir and Karson Kern.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 1653649,
-      "likeCount": 11779,
+      "viewCount": 1668075,
+      "likeCount": 11824,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "rocpictures.com"
@@ -12433,10 +12454,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Verified 2012 live-action Chinese feature produced by China Movie Channel Program Center (CCTV6) and directed by Han Chifei.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 1062888,
-      "likeCount": 5703,
+      "viewCount": 1087916,
+      "likeCount": 5740,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "douban.com"
@@ -12465,10 +12486,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Confirmed 2024 live-action Chinese action film produced for iQIYI, directed by Qin Pengfei and starring Jiang Luxia, Bao Bei'er, and Xie Miao.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 1373005,
-      "likeCount": 7217,
+      "viewCount": 1375394,
+      "likeCount": 7224,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "baike.com"
@@ -12498,10 +12519,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Verified live-action British independent sci-fi feature film (originally released as Beacon77 in 2009) directed by Brad Watson.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 1212312,
-      "likeCount": 7867,
+      "viewCount": 1217916,
+      "likeCount": 7881,
       "addedAt": "2026-12-24",
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "imdb.com"
@@ -12530,45 +12551,13 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Verified 2017 live-action theatrical sci-fi action film directed by Joe Miale and starring Lee Pace and Bérénice Marlohe.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 989455,
-      "likeCount": 6111,
+      "viewCount": 991799,
+      "likeCount": 6114,
       "addedAt": "2026-12-24",
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "imdb.com"
-      ]
-    },
-    {
-      "videoId": "gTSMXUmnUuc",
-      "title": "朱雀战纪 (The Robot Messiah)",
-      "releaseYear": 2022,
-      "durationMin": 77,
-      "lengthSeconds": 4647,
-      "collection": "asian",
-      "genres": [
-        "Sci-Fi",
-        "Action"
-      ],
-      "language": "Mandarin",
-      "subtitles": "Multi subs",
-      "director": "吉治中 (Ji Zhizhong)",
-      "channel": "企鹅大影院 - Get the WeTV APP",
-      "channelId": "UCURj-jQd2vi6_BmY6vUrdpg",
-      "uploadDate": "2025-06-09",
-      "embeddable": true,
-      "synopsis": "In the late 21st century amid war between humanity and artificial intelligence, Yi Ni—a humanoid robot raised in the street black markets—learns her true origin after being captured by the powerful Ron Corporation. Rescued by rebel robots, she unleashes her ultimate combat form to fight for humanity's future.",
-      "whyRecommended": "A sleek cyberpunk-style Chinese sci-fi action film officially distributed by Tencent/WeTV with multi-language subtitles.",
-      "aiStatus": "human",
-      "aiReason": "Verified as a 2022 live-action Chinese sci-fi feature film directed by Ji Zhizhong and starring Han Congcong and Jiang Zhenhao; its plot is about an AI uprising rather than being AI-generated.",
-      "youtubeSyntheticDisclosure": false,
-      "viewCount": 501209,
-      "likeCount": 3417,
-      "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
-      "sources": [
-        "youtube.com",
-        "sina.cn"
       ]
     },
     {
@@ -12595,13 +12584,45 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Official iQIYI live-action Chinese sci-fi film starring human actors Michelle Ye, Liang Long, and Zhang Yitong; although its plot involves AI, the film itself is human-made.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 2697785,
-      "likeCount": 11914,
+      "viewCount": 2707699,
+      "likeCount": 11933,
       "addedAt": "2026-12-23",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "iq.com"
+      ]
+    },
+    {
+      "videoId": "jCtzDEYht6k",
+      "title": "喜宴變喪宴：百年屍王",
+      "releaseYear": null,
+      "durationMin": 86,
+      "lengthSeconds": 5155,
+      "collection": "asian",
+      "genres": [
+        "Horror",
+        "Fantasy",
+        "Action"
+      ],
+      "language": "Mandarin",
+      "subtitles": "Unverified",
+      "director": "",
+      "channel": "探险档案局",
+      "channelId": "UCcP9lONO8SlKyZF4gxWuvfQ",
+      "uploadDate": "2025-05-26",
+      "embeddable": true,
+      "synopsis": "On her wedding night, a bride's joyous banquet turns into a bloodbath when a century-old corpse king descends upon the estate. The surviving guests must fight for their lives against the ancient undead menace.",
+      "whyRecommended": "A brisk, atmospheric Chinese folk-horror web film blending traditional wedding spectacle with supernatural jiangshi action.",
+      "aiStatus": "human",
+      "aiReason": "Uploaded as an officially licensed Chinese web movie ('正版授权', '网络电影') with no synthetic disclosure or AI-generation indicators.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 1604750,
+      "likeCount": 8427,
+      "addedAt": "2026-12-30",
+      "lastChecked": "2026-12-30",
+      "sources": [
+        "youtube.com"
       ]
     },
     {
@@ -12626,10 +12647,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "A human-produced technology documentary distributed by The Documentary Channel with no synthetic disclosure or AI-generation signals.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 6855,
+      "viewCount": 6883,
       "likeCount": 71,
       "addedAt": "2026-12-24",
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -12657,10 +12678,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "A live-action indie sci-fi action film distributed by Boxoffice B Movies with no synthetic disclosure or AI-generation signals.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 5694,
+      "viewCount": 5762,
       "likeCount": 48,
       "addedAt": "2026-12-24",
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -12689,10 +12710,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "It is a human-made live-action Chinese sci-fi action film from Tencent Video with credited director Miao Jincang and cast (Li Yanan, Wang Lei); only the multi-language dubbing/translation uses AI.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 4988212,
-      "likeCount": 17729,
+      "viewCount": 5010088,
+      "likeCount": 17747,
       "addedAt": "2026-12-23",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -12721,10 +12742,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Human-made live-action sci-fi action film distributed by the licensed movie channel Boxoffice with no synthetic disclosure or AI-generation signals.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 534641,
-      "likeCount": 2528,
+      "viewCount": 535502,
+      "likeCount": 2531,
       "addedAt": "2026-12-24",
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -12753,10 +12774,42 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Verified 2015 Chinese theatrical live-action blockbuster directed by Chen Sicheng and distributed officially by Fandor.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 1288845,
-      "likeCount": 7356,
+      "viewCount": 1308551,
+      "likeCount": 7436,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
+      "sources": [
+        "youtube.com"
+      ]
+    },
+    {
+      "videoId": "UovHUIcmq18",
+      "title": "Dominion: The Last Star Warrior",
+      "releaseYear": null,
+      "durationMin": 83,
+      "lengthSeconds": 4981,
+      "collection": "english_classic",
+      "genres": [
+        "Sci-Fi",
+        "Action",
+        "Thriller"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "",
+      "channel": "Filmoroom",
+      "channelId": "UCxtOQnpkdn1gTHUMPhO6jYw",
+      "uploadDate": "2025-03-18",
+      "embeddable": true,
+      "synopsis": "A retired intelligence agent turned UFO researcher uncovers an extraterrestrial conspiracy and races through high-stakes chases to save humanity from impending doom.",
+      "whyRecommended": "A brisk independent sci-fi action thriller blending alien conspiracy intrigue with espionage suspense.",
+      "aiStatus": "human",
+      "aiReason": "Live-action independent English-language sci-fi thriller uploaded to full-movie channel Filmoroom with no AI-generation indicators.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 1560528,
+      "likeCount": 8052,
+      "addedAt": "2026-12-30",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -12785,10 +12838,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Licensed live-action Mandarin film upload whose official disclosure explicitly references real on-screen actors and contains no AI generation or synthetic media signals.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 1516992,
+      "viewCount": 1517324,
       "likeCount": 6152,
       "addedAt": "2026-12-24",
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -12816,10 +12869,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Verified 2024 Chinese theatrical live-action coming-of-age film directed by Wen Jing and starring Qiu Tian, Bao Shang'en, and Huang Minghao.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 972578,
-      "likeCount": 9704,
+      "viewCount": 990048,
+      "likeCount": 9829,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "douban.com",
@@ -12848,10 +12901,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Live-action feature documentary directed by Carlo Christian Spano featuring real-world interviews with AI researchers and philosophers.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 3856,
+      "viewCount": 3876,
       "likeCount": 32,
       "addedAt": "2026-12-24",
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -12879,10 +12932,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Live-action Chinese romantic short-drama compilation uploaded in early 2025 by a C-drama channel with no AI disclosures or generative-AI signals.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 2961734,
-      "likeCount": 14760,
+      "viewCount": 2965389,
+      "likeCount": 14766,
       "addedAt": "2026-12-23",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -12911,10 +12964,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Verified 2010 human-animated studio anthology feature (Dante's Inferno: An Animated Epic) re-titled as Demonic's Descent by the uploader.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 1197257,
-      "likeCount": 11447,
+      "viewCount": 1210220,
+      "likeCount": 11512,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "wikipedia.org"
@@ -12943,10 +12996,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Verified 1936 British studio science fiction classic directed by William Cameron Menzies and written by H. G. Wells.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 2788490,
-      "likeCount": 31938,
+      "viewCount": 2798300,
+      "likeCount": 31979,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -12974,10 +13027,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Live-action Chinese romance micro-drama compilation crediting human leads Zeng Hui (曾辉) and Chai Huixin (柴慧欣) with no AI-generation indicators.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 10579677,
-      "likeCount": 77324,
+      "viewCount": 10580668,
+      "likeCount": 77305,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -13006,10 +13059,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "A live-action English romantic comedy starring real actors Melanie Stone and Chris Reid distributed by SparkTV, with no AI-generation indicators.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 8293947,
-      "likeCount": 68387,
+      "viewCount": 8326932,
+      "likeCount": 68498,
       "addedAt": "2026-12-23",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -13037,47 +13090,14 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Verified 2016 Hong Kong-Chinese theatrical feature co-directed by Andrew Lau and Wong Jing with an A-list human cast.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 3900717,
-      "likeCount": 15838,
+      "viewCount": 3922951,
+      "likeCount": 15892,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "wikipedia.org"
       ]
-    },
-    {
-      "videoId": "3vfhIeNHhv4",
-      "title": "Where the Robots Grow",
-      "releaseYear": 2024,
-      "durationMin": 88,
-      "lengthSeconds": 5275,
-      "collection": "english_classic",
-      "genres": [
-        "Animation",
-        "Sci-Fi"
-      ],
-      "language": "English",
-      "subtitles": "Native English",
-      "director": "Tom Paton",
-      "channel": "AiMation Studios",
-      "channelId": "UCcdPBRtemcxBP4vCZZUkA5A",
-      "uploadDate": "2024-10-17",
-      "embeddable": true,
-      "synopsis": "In a distant future where Earth's last survivors send robots to farm a new planet called Oracle, a newly activated robot named Cru discovers a pod carrying the last human baby. Protecting the infant reshapes Cru's programming into an unexpected quest for purpose.",
-      "whyRecommended": "A landmark 2024 feature-length AI-animated sci-fi adventure from AiMation Studios and director Tom Paton.",
-      "aiStatus": "ai_generated",
-      "aiReason": "Billed by AiMation Studios as the first original AI-animated feature film, produced with AI animation tools under director Tom Paton.",
-      "youtubeSyntheticDisclosure": false,
-      "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-23",
-      "sources": [
-        "youtube.com",
-        "tvtropes.org",
-        "medium.com"
-      ],
-      "viewCount": 239656,
-      "likeCount": null
     },
     {
       "videoId": "IJdWOPvxKM4",
@@ -13101,10 +13121,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Verified 2006 Belgian feature documentary directed by Frank Theys consisting of live-action interviews and archival material.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 885,
+      "viewCount": 889,
       "likeCount": 30,
       "addedAt": "2026-12-24",
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "imdb.com"
@@ -13134,10 +13154,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Verified 2020 live-action Chinese racing film directed by Lang Congrui and officially distributed by iQIYI.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 1669574,
-      "likeCount": 7701,
+      "viewCount": 1676575,
+      "likeCount": 7713,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "iqiyi.com",
@@ -13168,10 +13188,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Traditional animated feature uploaded by a licensed movie aggregator channel in 2024 with no AI disclosure or generative tool credits.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 1319947,
-      "likeCount": 15997,
+      "viewCount": 1326614,
+      "likeCount": 16036,
       "addedAt": "2026-12-24",
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -13200,10 +13220,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Verified 2010 live-action theatrical feature film directed by Zhang Yimou and starring Zhou Dongyu and Shawn Dou.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 433398,
-      "likeCount": 12129,
+      "viewCount": 437703,
+      "likeCount": 12185,
       "addedAt": "2026-12-23",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "imdb.com"
@@ -13233,10 +13253,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Verified 1977 Taiwanese live-action martial arts feature directed by Tien-Yung Hsu with documented cast and alternative release titles.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 1338180,
-      "likeCount": 4194,
+      "viewCount": 1339050,
+      "likeCount": 4191,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -13264,47 +13284,14 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Life Cycle is a verified 2022 independent live-action feature written and directed by Chris Morvant, starring Kory Karam and Adam Weber.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 57579,
+      "viewCount": 57596,
       "likeCount": 1035,
       "addedAt": "2026-12-24",
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "imdb.com"
       ]
-    },
-    {
-      "videoId": "wgBnLO4Pnb0",
-      "title": "Saturn 3",
-      "releaseYear": 1980,
-      "durationMin": 87,
-      "lengthSeconds": 5231,
-      "collection": "english_classic",
-      "genres": [
-        "Sci-Fi",
-        "Thriller",
-        "Horror"
-      ],
-      "language": "English",
-      "subtitles": "Native English",
-      "director": "Stanley Donen",
-      "channel": "Popcornflix",
-      "channelId": "UCVFYikepF-avelvuIaQ_lHA",
-      "uploadDate": "2024-06-11",
-      "embeddable": true,
-      "synopsis": "Two researchers living in peaceful isolation on a moon of Saturn are terrorized when an unstable Earth official arrives with Hector, a towering, homicidal prototype robot.",
-      "whyRecommended": "A delightfully eccentric 1980 sci-fi cult classic featuring memorable practical robot design and star turns from Kirk Douglas, Farrah Fawcett, and Harvey Keitel.",
-      "aiStatus": "human",
-      "aiReason": "Verified 1980 British science-fiction thriller directed by Stanley Donen starring Kirk Douglas, Farrah Fawcett, and Harvey Keitel, streamed on Popcornflix.",
-      "youtubeSyntheticDisclosure": false,
-      "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-23",
-      "sources": [
-        "wikipedia.org",
-        "youtube.com"
-      ],
-      "viewCount": 347680,
-      "likeCount": 4217
     },
     {
       "videoId": "ra0vF8YSvps",
@@ -13330,47 +13317,14 @@ window.MOVIES_DATA = {
       "aiReason": "Verified 2017 Finnish indie superhero feature written and directed by Jesse Haaja, officially distributed on Popcornflix with no AI generation signals.",
       "youtubeSyntheticDisclosure": false,
       "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "wikipedia.org",
         "screenanarchy.com",
         "youtube.com"
       ],
-      "viewCount": 2593704,
-      "likeCount": 14087
-    },
-    {
-      "videoId": "eXPFCTYqCag",
-      "title": "Halo 4: Forward Unto Dawn",
-      "releaseYear": 2012,
-      "durationMin": 91,
-      "lengthSeconds": 5483,
-      "collection": "english_classic",
-      "genres": [
-        "Sci-Fi",
-        "Action"
-      ],
-      "language": "English",
-      "subtitles": "Native English",
-      "director": "Stewart Hendler",
-      "channel": "Popcornflix",
-      "channelId": "UCVFYikepF-avelvuIaQ_lHA",
-      "uploadDate": "2024-05-21",
-      "embeddable": true,
-      "synopsis": "When the alien Covenant launches a sudden assault on an elite UNSC military academy, conflicted cadet Thomas Lasky must find his courage alongside supersoldier Master Chief to survive.",
-      "whyRecommended": "A high-production-value live-action sci-fi war drama that stands out as one of the strongest video game adaptations of its era.",
-      "aiStatus": "human",
-      "aiReason": "Verified 2012 live-action Microsoft Studios / 343 Industries feature cut directed by Stewart Hendler, distributed commercially as a movie and streamed on Popcornflix.",
-      "youtubeSyntheticDisclosure": false,
-      "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-23",
-      "sources": [
-        "wikipedia.org",
-        "rottentomatoes.com",
-        "youtube.com"
-      ],
-      "viewCount": 427042,
-      "likeCount": 5294
+      "viewCount": 2622121,
+      "likeCount": 14165
     },
     {
       "videoId": "cY6YixKsCOw",
@@ -13394,48 +13348,13 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Licensed live-action independent faith-based film distributed on the Boxoffice Full Movies network with no synthetic or AI-generation signals.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 1951476,
-      "likeCount": 5428,
+      "viewCount": 1967083,
+      "likeCount": 5450,
       "addedAt": "2026-12-23",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
-    },
-    {
-      "videoId": "paIAWYmmRb4",
-      "title": "Eyes of a Witness",
-      "releaseYear": 1991,
-      "durationMin": 95,
-      "lengthSeconds": 5681,
-      "collection": "english_classic",
-      "genres": [
-        "Thriller",
-        "Mystery",
-        "Drama"
-      ],
-      "language": "English",
-      "subtitles": "Native English",
-      "director": "Peter R. Hunt",
-      "channel": "Popcornflix",
-      "channelId": "UCVFYikepF-avelvuIaQ_lHA",
-      "uploadDate": "2024-05-07",
-      "embeddable": true,
-      "synopsis": "While visiting his doctor daughter in Kenya to persuade her to return home, an abrasive American businessman is framed for murder amid local poaching violence. To prove his innocence, he must rely on a fearful young Maasai boy who witnessed the crime.",
-      "whyRecommended": "Directed by James Bond veteran Peter R. Hunt, this tense 1991 mystery thriller pairs Daniel J. Travanti and Jennifer Grey against striking Kenyan locations.",
-      "aiStatus": "human",
-      "aiReason": "Verified 1991 human-made television thriller directed by Peter R. Hunt and distributed on Popcornflix with no synthetic disclosure or AI signals.",
-      "youtubeSyntheticDisclosure": false,
-      "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-23",
-      "sources": [
-        "apple.com",
-        "blu-ray.com",
-        "tubitv.com",
-        "youtube.com"
-      ],
-      "viewCount": 412107,
-      "likeCount": 3001
     },
     {
       "videoId": "oWMJSl_ARSA",
@@ -13462,14 +13381,14 @@ window.MOVIES_DATA = {
       "aiReason": "Verified 1996 human-made television film directed by Sydney Macartney and distributed by Popcornflix with no synthetic disclosure or AI signals.",
       "youtubeSyntheticDisclosure": false,
       "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "wikipedia.org",
         "warped-perspective.com",
         "youtube.com"
       ],
-      "viewCount": 2061799,
-      "likeCount": 23746
+      "viewCount": 2080384,
+      "likeCount": 23837
     },
     {
       "videoId": "3sZpzJLmtFs",
@@ -13495,15 +13414,15 @@ window.MOVIES_DATA = {
       "aiReason": "Verified 1995 human-made television drama directed by John Kent Harrison and distributed by Popcornflix with no AI signals.",
       "youtubeSyntheticDisclosure": false,
       "addedAt": "2026-12-13",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "wikipedia.org",
         "rottentomatoes.com",
         "tvinsider.com",
         "youtube.com"
       ],
-      "viewCount": 1008559,
-      "likeCount": 5946
+      "viewCount": 1027400,
+      "likeCount": 6001
     },
     {
       "videoId": "-sB12gk9ESA",
@@ -13527,10 +13446,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Human-produced PBS NOVA broadcast science documentary uploaded on the official NOVA PBS YouTube channel.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 2590466,
-      "likeCount": 25800,
+      "viewCount": 2598671,
+      "likeCount": 25832,
       "addedAt": "2026-12-24",
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "pbs.org"
@@ -13560,10 +13479,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Verified 2018 live-action Chinese wuxia feature film starring Luo Liqun and Kristy Yang, distributed by an official Chinese movie channel.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 3093378,
-      "likeCount": 14987,
+      "viewCount": 3095662,
+      "likeCount": 14984,
       "addedAt": "2026-12-23",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "imdb.com"
@@ -13592,13 +13511,47 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Robot Apocalypse is a verified 2021 live-action sci-fi action film licensed from The Asylum starring Tito Ortiz, Katalina Viteri, and DeAngelo Davis.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 105744,
+      "viewCount": 105765,
       "likeCount": 1319,
       "addedAt": "2026-12-24",
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "imdb.com"
+      ]
+    },
+    {
+      "videoId": "v8B4qctmd4A",
+      "title": "Oversize Love (月半爱丽丝)",
+      "releaseYear": 2020,
+      "durationMin": 104,
+      "lengthSeconds": 6245,
+      "collection": "asian",
+      "genres": [
+        "Comedy",
+        "Romance",
+        "Fantasy"
+      ],
+      "language": "Mandarin (English dub)",
+      "subtitles": "English subs",
+      "director": "Zhang Linzi",
+      "channel": "FreshDramaPro",
+      "channelId": "UCXhPKXcBaBwpwOjq4l8mHIw",
+      "uploadDate": "2024-02-22",
+      "embeddable": true,
+      "synopsis": "After an unexpected magical twist transforms overweight photographer Lin Xiaoxi overnight into the dazzling beauty Alice, she finds herself torn between her devoted childhood friend and her longtime celebrity crush.",
+      "whyRecommended": "Featuring radiant lead Guan Xiaotong and handsome co-star Johnny Huang Jingyu, this glossy Chinese fantasy rom-com delivers lighthearted charm with both an English dub and multi-language subtitles.",
+      "aiStatus": "human",
+      "aiReason": "Verified 2020 Chinese theatrical romantic comedy starring Guan Xiaotong and Huang Jingyu.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 3861332,
+      "likeCount": 28717,
+      "addedAt": "2026-12-30",
+      "lastChecked": "2026-12-30",
+      "sources": [
+        "youtube.com",
+        "imdb.com",
+        "douban.com"
       ]
     },
     {
@@ -13625,10 +13578,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Uploaded by a standard indie movie aggregator channel with no AI-generation disclosure or synthetic-origin signals, indicating a conventional live-action sci-fi romance.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 1258812,
-      "likeCount": 8258,
+      "viewCount": 1263477,
+      "likeCount": 8270,
       "addedAt": "2026-12-24",
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -13656,10 +13609,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Real 2021 human-made feature documentary directed by filmmaker Ann Shin and distributed on the Real Stories channel.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 16120,
+      "viewCount": 16160,
       "likeCount": 280,
       "addedAt": "2026-12-24",
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "imdb.com"
@@ -13689,10 +13642,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Confirmed 1979 live-action Hong Kong martial arts classic directed by Yuen Woo-ping and distributed on YouTube by Wu Tang Collection.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 5658905,
-      "likeCount": 30506,
+      "viewCount": 5685348,
+      "likeCount": 30593,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "wikipedia.org"
@@ -13721,10 +13674,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Verified 2023 live-action Malaysian crowdfunded feature film directed by Ng Ken Kin and produced by Kuman Pictures.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 6721834,
-      "likeCount": 61468,
+      "viewCount": 6757983,
+      "likeCount": 61544,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "kumanpictures.com",
@@ -13756,10 +13709,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Verified live-action American independent sci-fi feature film (2017) directed by Adam Orton with credited human cast.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 1300491,
-      "likeCount": 10000,
+      "viewCount": 1306709,
+      "likeCount": 10024,
       "addedAt": "2026-12-24",
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "imdb.com"
@@ -13789,10 +13742,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Verified as the 2021 live-action Chinese iQIYI feature film directed by Luo Le, Song Yingkai, and Sun Fei and starring Wang Yunfan.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 3326120,
-      "likeCount": 11355,
+      "viewCount": 3353775,
+      "likeCount": 11379,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "iq.com",
@@ -13823,10 +13776,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Verified 2018 live-action Chinese zombie thriller (末世人间道) directed by Sky Wang (Wang Tianwei).",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 13795452,
-      "likeCount": 84038,
+      "viewCount": 13814382,
+      "likeCount": 84054,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "mydramalist.com",
@@ -13855,10 +13808,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Real human-made 2021 feature documentary directed by Ann Shin exploring artificial intelligence and digital mind replication, with no synthetic disclosure.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 249777,
-      "likeCount": 3712,
+      "viewCount": 249853,
+      "likeCount": 3713,
       "addedAt": "2026-12-24",
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "imdb.com"
@@ -13888,10 +13841,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Verified 1995 human-made Hollywood studio sci-fi action film starring Sylvester Stallone, uploaded in English under an alternate localized title.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 6381071,
-      "likeCount": 32810,
+      "viewCount": 6405212,
+      "likeCount": 32865,
       "addedAt": "2026-12-24",
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "imdb.com"
@@ -13921,10 +13874,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Uploaded in July 2023 as a live-action English-dubbed Hong Kong action-comedy starring Jackie Chan, repackaged under the unofficial YouTube title Mission Hong Kong.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 7371825,
-      "likeCount": 28724,
+      "viewCount": 7406048,
+      "likeCount": 28801,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -13953,10 +13906,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Official iQIYI Movie Theater release of a live-action Chinese web film starring credited real actors Luo Jialiang (Gallen Lo) and Liao Yinyue with no AI generation signals.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 3146894,
-      "likeCount": 12282,
+      "viewCount": 3147447,
+      "likeCount": 12284,
       "addedAt": "2026-12-23",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "iq.com"
@@ -13986,10 +13939,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Verified 2016 live-action Chinese theatrical feature directed by Zhang Mo and starring Ni Ni and Wallace Huo, uploaded by official distributor LETV.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 434628,
-      "likeCount": 7530,
+      "viewCount": 435200,
+      "likeCount": 7529,
       "addedAt": "2026-12-23",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "imdb.com"
@@ -14018,10 +13971,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Verified 2015 live-action Chinese theatrical romance film directed by Yang Wenjun and Huang Bin, starring Huang Xiaoming and Yang Mi.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 2878194,
-      "likeCount": 20111,
+      "viewCount": 2879864,
+      "likeCount": 20112,
       "addedAt": "2026-12-23",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "imdb.com"
@@ -14050,10 +14003,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Verified 1951 MGM live-action musical romance directed by Stanley Donen and starring Fred Astaire, Jane Powell, and Peter Lawford.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 2127221,
-      "likeCount": 18819,
+      "viewCount": 2140126,
+      "likeCount": 18849,
       "addedAt": "2026-12-23",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "imdb.com"
@@ -14082,10 +14035,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Confirmed 1935 human-made British thriller directed by Alfred Hitchcock and uploaded in its original non-colorized form by Cult Cinema Classics.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 575034,
-      "likeCount": 6090,
+      "viewCount": 579805,
+      "likeCount": 6120,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -14114,10 +14067,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Real 2020 human-made Chinese sci-fi thriller distributed by iQIYI, starring Bea Hayden (Guo Biting) and Duan Bowen.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 925838,
-      "likeCount": 4464,
+      "viewCount": 926017,
+      "likeCount": 4466,
       "addedAt": "2026-12-24",
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "iq.com",
@@ -14147,10 +14100,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Official live-action Chinese martial arts feature film released by iQIYI starring Chen Guanying and Jiang Mengxuan.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 1041824,
-      "likeCount": 5894,
+      "viewCount": 1045003,
+      "likeCount": 5901,
       "addedAt": "2026-12-23",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "iq.com"
@@ -14178,10 +14131,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Verified 2020 human-made Canadian feature documentary (also titled Margin of Error) directed by Peter Gombos.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 813894,
-      "likeCount": 7428,
+      "viewCount": 814056,
+      "likeCount": 7425,
       "addedAt": "2026-12-24",
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "imdb.com"
@@ -14211,10 +14164,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Official live-action Chinese wuxia feature film from iQIYI starring Wu Yue and Ada Liu, with no AI-generation indicators.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 1196277,
-      "likeCount": 5998,
+      "viewCount": 1199193,
+      "likeCount": 6011,
       "addedAt": "2026-12-23",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "iq.com"
@@ -14243,10 +14196,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Verified 1976 American indie Western directed by Larry G. Spangler and written by and starring Fred Williamson.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 4880559,
-      "likeCount": 19837,
+      "viewCount": 4881556,
+      "likeCount": 19835,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -14273,10 +14226,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Human-produced independent science feature documentary examining neuroscience and artificial intelligence with no synthetic disclosure or AI-generation signals.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 400282,
+      "viewCount": 400361,
       "likeCount": 5241,
       "addedAt": "2026-12-24",
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -14304,10 +14257,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Verified 2016 American live-action slasher film directed by Damien Leone and licensed from Epic Pictures.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 12732577,
-      "likeCount": 77904,
+      "viewCount": 12788859,
+      "likeCount": 77972,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -14335,10 +14288,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Verified 1987 live-action Japanese theatrical feature directed by Jun Ichikawa and starring Yasuko Tomita.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 3564246,
-      "likeCount": 10227,
+      "viewCount": 3578079,
+      "likeCount": 10263,
       "addedAt": "2026-12-23",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "imdb.com"
@@ -14368,10 +14321,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "It is a human-made Chinese CGI animated theatrical feature (originally titled Kung Food) uploaded in 2022 by licensed distributor Boxoffice, predating AI-generated feature films.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 6536028,
-      "likeCount": 43674,
+      "viewCount": 6549230,
+      "likeCount": 43695,
       "addedAt": "2026-12-23",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "imdb.com"
@@ -14401,10 +14354,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Official 2022 live-action iQIYI Chinese fantasy web feature starring credited human actors Mingxuan Li, Di Zhang, Guanqi Liu, and Zhuoda Wang.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 1834257,
-      "likeCount": 10469,
+      "viewCount": 1835437,
+      "likeCount": 10468,
       "addedAt": "2026-12-23",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "iq.com"
@@ -14434,10 +14387,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Verified 2002 Hong Kong theatrical action film directed by Nam Yin and starring Sammo Hung, officially uploaded by Mei Ah Entertainment's channel.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 5288751,
-      "likeCount": 17771,
+      "viewCount": 5293405,
+      "likeCount": 17778,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "wikipedia.org",
@@ -14467,10 +14420,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Official live-action 2021 Chinese theatrical comedy directed by Li Kelong and uploaded by distributor Jetsen Film.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 1159985,
-      "likeCount": 4866,
+      "viewCount": 1161887,
+      "likeCount": 4871,
       "addedAt": "2026-12-23",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "imdb.com"
@@ -14499,10 +14452,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Uploaded in October 2022 on an English movie channel with no AI signals, predating feature-length AI video generation and matching a conventional live-action indie/TV thriller.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 5544260,
-      "likeCount": 30959,
+      "viewCount": 5585734,
+      "likeCount": 31094,
       "addedAt": "2026-12-23",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -14531,12 +14484,44 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Live-action Chinese web feature produced by Internet Film Group (IFG) and distributed officially by Moxi Movie Channel in 2022.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 3363318,
-      "likeCount": 15171,
+      "viewCount": 3363672,
+      "likeCount": 15169,
       "addedAt": "2026-12-23",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
+      ]
+    },
+    {
+      "videoId": "XTXEkKArAvg",
+      "title": "Pacific Rim: Uprising",
+      "releaseYear": 2018,
+      "durationMin": 85,
+      "lengthSeconds": 5079,
+      "collection": "english_classic",
+      "genres": [
+        "Sci-Fi",
+        "Action"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "Steven S. DeKnight",
+      "channel": "Movie Time",
+      "channelId": "UCh54KD-DM-HF6KSkhTpWUrg",
+      "uploadDate": "2022-08-09",
+      "embeddable": true,
+      "synopsis": "Rebellious former Jaeger pilot Jake Pentecost rejoins the Pan Pacific Defense Corps to train a new generation of pilots against a resurgent Kaiju threat. When rogue Jaegers turn against humanity, the team must stop a global extinction event.",
+      "whyRecommended": "A glossy, big-budget sci-fi action spectacle featuring charismatic leads John Boyega, Scott Eastwood, and Cailee Spaeny alongside high-impact mecha visuals.",
+      "aiStatus": "human",
+      "aiReason": "Confirmed 2018 Legendary Pictures live-action theatrical blockbuster directed by Steven S. DeKnight.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 1090423,
+      "likeCount": 4743,
+      "addedAt": "2026-12-30",
+      "lastChecked": "2026-12-30",
+      "sources": [
+        "youtube.com",
+        "imdb.com"
       ]
     },
     {
@@ -14562,13 +14547,45 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Verified as the 2021 live-action American independent mafia film written and directed by Joe Ciminera and distributed by Indie Rights.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 2797291,
-      "likeCount": 12987,
+      "viewCount": 2802225,
+      "likeCount": 12996,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "rottentomatoes.com"
+      ]
+    },
+    {
+      "videoId": "uLzgzUqMKqo",
+      "title": "Shaolin Master and the Kid",
+      "releaseYear": null,
+      "durationMin": 89,
+      "lengthSeconds": 5358,
+      "collection": "asian",
+      "genres": [
+        "Martial Arts",
+        "Action"
+      ],
+      "language": "Mandarin",
+      "subtitles": "Unverified",
+      "director": "Lin Fu Ti",
+      "channel": "Wu Tang Collection",
+      "channelId": "UCUpbgPbDccjoB9PxI-nI7oA",
+      "uploadDate": "2022-01-10",
+      "embeddable": true,
+      "synopsis": "A determined government law officer sets out to bring his brother's killers to justice. Facing waves of relentless assassins along the way, he dispatches each foe with formidable martial arts prowess.",
+      "whyRecommended": "Vintage martial arts action showcasing charismatic classic kung fu stars Yueh Hua, Chen Sing, and Philip Ko in brisk choreographed fights.",
+      "aiStatus": "human",
+      "aiReason": "Classic live-action martial arts feature directed by Lin Fu Ti and starring Yueh Hua, Chen Sing, and Philip Ko, archived on Wu Tang Collection.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 3824585,
+      "likeCount": 18040,
+      "addedAt": "2026-12-30",
+      "lastChecked": "2026-12-30",
+      "sources": [
+        "youtube.com",
+        "thewutangcollection.com"
       ]
     },
     {
@@ -14595,10 +14612,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Verified 2014 theatrical live-action sci-fi film directed by Gabe Ibáñez and starring Antonio Banderas, officially distributed by FilmRise.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 777147,
-      "likeCount": 9716,
+      "viewCount": 777616,
+      "likeCount": 9718,
       "addedAt": "2026-12-24",
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "imdb.com"
@@ -14627,10 +14644,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Confirmed 2014 live-action independent sci-fi thriller directed by Billy Dickson and starring Thomas Dekker and Lance Henriksen; 'A.I.' refers to its neural-chip plot rather than AI video generation.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 967739,
-      "likeCount": 9968,
+      "viewCount": 974130,
+      "likeCount": 10009,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "rottentomatoes.com",
@@ -14660,10 +14677,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Confirmed 2013 live-action theatrical horror film directed by Tobe Hooper, produced by Image Nation, and distributed on YouTube by Popcornflix.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 4754176,
-      "likeCount": 36574,
+      "viewCount": 4764032,
+      "likeCount": 36608,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "wikipedia.org",
@@ -14694,10 +14711,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Verified 2019 live-action Japanese theatrical feature adapted from Akiko Higashimura's manga, directed by Teruo Noguchi and starring Lee Jun-ho.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 1936188,
-      "likeCount": 11850,
+      "viewCount": 1936666,
+      "likeCount": 11852,
       "addedAt": "2026-12-23",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "imdb.com"
@@ -14726,10 +14743,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Verified 2014 live-action Japanese theatrical romance film directed by Naoto Kumazawa and starring Tomohisa Yamashita and Nana Komatsu.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 1380007,
-      "likeCount": 15926,
+      "viewCount": 1385201,
+      "likeCount": 15946,
       "addedAt": "2026-12-23",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "imdb.com"
@@ -14758,10 +14775,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Confirmed 2021 live-action independent horror anthology written and directed by Los Angeles filmmaker Alexander Henderson (Alexanderthetitan), also distributed on Tubi and Apple TV.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 8083628,
-      "likeCount": 42264,
+      "viewCount": 8085252,
+      "likeCount": 42265,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "horrornews.net",
@@ -14792,10 +14809,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "A 2017 Japanese live-action theatrical romance adapted from Rin Mikimoto's manga, directed by Taisuke Kawamura and uploaded in 2021.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 2501120,
-      "likeCount": 50469,
+      "viewCount": 2504042,
+      "likeCount": 50494,
       "addedAt": "2026-12-23",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "imdb.com"
@@ -14824,10 +14841,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Verified 2015 live-action Japanese theatrical feature directed by Koji Kawano and starring Aoi Morikawa and Taishi Nakagawa.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 568550,
-      "likeCount": 7283,
+      "viewCount": 569605,
+      "likeCount": 7285,
       "addedAt": "2026-12-23",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "imdb.com"
@@ -14857,45 +14874,13 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Verified 2018 live-action Japanese theatrical romance film directed by Yuichi Sato and adapted from Yukimo Hoshimori's manga.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 1540694,
-      "likeCount": 18682,
+      "viewCount": 1542058,
+      "likeCount": 18687,
       "addedAt": "2026-12-23",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "imdb.com"
-      ]
-    },
-    {
-      "videoId": "wVZJtw_Emac",
-      "title": "Circle of Atonement (비밀)",
-      "releaseYear": 2015,
-      "durationMin": 102,
-      "lengthSeconds": 6112,
-      "collection": "asian",
-      "genres": [
-        "Thriller",
-        "Mystery",
-        "Drama"
-      ],
-      "language": "Korean",
-      "subtitles": "English subs",
-      "director": "Park Eun-gyeong, Lee Dong-ha",
-      "channel": "Music Front",
-      "channelId": "UCf8PJqEoBhCayDmFvD9SLqQ",
-      "uploadDate": "2020-12-13",
-      "embeddable": true,
-      "synopsis": "Ten years after a tragic murder, the detective who raised the killer's daughter and the haunted high school teacher whose fiancée was the victim unexpectedly cross paths. As buried secrets surface, the three are forced into a tense reckoning with guilt, love, and forgiveness.",
-      "whyRecommended": "A gripping Korean mystery-thriller anchored by handsome lead Son Ho-jun, radiant star Kim Yoo-jung, and veteran Sung Dong-il in emotionally charged performances.",
-      "aiStatus": "human",
-      "aiReason": "Confirmed 2015 South Korean live-action theatrical thriller uploaded in 2020 with real cast and director credits and no synthetic or AI signals.",
-      "youtubeSyntheticDisclosure": false,
-      "viewCount": 519397,
-      "likeCount": 3985,
-      "addedAt": "2026-12-23",
-      "lastChecked": "2026-12-23",
-      "sources": [
-        "youtube.com"
       ]
     },
     {
@@ -14921,10 +14906,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Verified 2019 live-action Chinese theatrical romantic comedy directed by Zhou Tong and Dai Mengying.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 1466520,
-      "likeCount": 27095,
+      "viewCount": 1469738,
+      "likeCount": 27112,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "mydramalist.com"
@@ -14954,10 +14939,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Verified 2020 Chinese studio CG-animated sci-fi movie by Hippo Animation directed by Xu Ke, uploaded by Tencent's official WeTV channel before generative AI cinema.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 1033268,
-      "likeCount": 8617,
+      "viewCount": 1034036,
+      "likeCount": 8620,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "douban.com",
@@ -14988,10 +14973,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Independent 2020 human-made animated sci-fi fan-film created and uploaded by Darkus Marque prior to generative AI video tools.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 5386592,
-      "likeCount": 36079,
+      "viewCount": 5388593,
+      "likeCount": 36080,
       "addedAt": "2026-12-24",
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -15020,10 +15005,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Verified 2020 live-action South Korean theatrical feature directed by Kim Jung-kwon and starring Kim So-eun and Sung Hoon.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 742674,
-      "likeCount": 7017,
+      "viewCount": 742853,
+      "likeCount": 7016,
       "addedAt": "2026-12-23",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "imdb.com"
@@ -15053,10 +15038,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Uploaded in 2020 with real live-action studio, director, and cast credits (IFG, Jiang Kai, Zou Yang, and Wen Zhou), confirming a human-made Chinese film.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 24529032,
-      "likeCount": 194395,
+      "viewCount": 24535449,
+      "likeCount": 194415,
       "addedAt": "2026-12-23",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -15084,10 +15069,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Verified 2016 Chinese live-action romantic drama directed by Zhou Tuoru and uploaded in 2020 prior to modern generative AI video tools.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 729071,
-      "likeCount": 8548,
+      "viewCount": 731794,
+      "likeCount": 8565,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "wikipedia.org",
@@ -15117,10 +15102,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Confirmed 1955 human-made American sci-fi horror B-movie directed by Dan Milner and uploaded by archive channel Cult Cinema Classics.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 1063047,
-      "likeCount": 8741,
+      "viewCount": 1065021,
+      "likeCount": 8748,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -15147,10 +15132,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Compiled from verified human-made archival television documentaries and historical interviews documenting the early history of artificial intelligence.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 1212488,
-      "likeCount": 11500,
+      "viewCount": 1212993,
+      "likeCount": 11501,
       "addedAt": "2026-12-24",
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -15177,10 +15162,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Award-winning human-directed feature documentary filmed on location by Greg Kohs and officially released by Google DeepMind.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 38720928,
-      "likeCount": 333999,
+      "viewCount": 38743569,
+      "likeCount": 334169,
       "addedAt": "2026-12-24",
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "imdb.com"
@@ -15208,10 +15193,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Human-produced investigative feature documentary created and officially published by PBS FRONTLINE with no AI-generated visual disclosures.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 27226120,
-      "likeCount": 155071,
+      "viewCount": 27229325,
+      "likeCount": 155070,
       "addedAt": "2026-12-24",
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "pbs.org"
@@ -15240,13 +15225,45 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Verified 2012 studio crime drama directed by Ariel Vromen and starring Michael Shannon, officially distributed by FilmRise.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 1694958,
-      "likeCount": 18736,
+      "viewCount": 1695528,
+      "likeCount": 18748,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "wikipedia.org"
+      ]
+    },
+    {
+      "videoId": "ratYkWmvjNo",
+      "title": "Cry Me a Sad River (悲伤逆流成河)",
+      "releaseYear": 2018,
+      "durationMin": 103,
+      "lengthSeconds": 6195,
+      "collection": "asian",
+      "genres": [
+        "Drama"
+      ],
+      "language": "Mandarin",
+      "subtitles": "English subs",
+      "director": "Luo Luo",
+      "channel": "May Bie",
+      "channelId": "UCfK1ArfG3JfRqa2kwKl9EPA",
+      "uploadDate": "2019-10-09",
+      "embeddable": true,
+      "synopsis": "High school student Yi Yao endures relentless bullying and isolation after a cruel rumor spreads across campus, finding fleeting comfort in a compassionate classmate. Adapted from Guo Jingming's novel, the drama confronts adolescent cruelty and bystander apathy.",
+      "whyRecommended": "Polished cinematography and emotionally resonant performances from appealing young leads Ren Min, Zhao Yingbo, and Zhang Ruonan anchor this moving Chinese youth drama.",
+      "aiStatus": "human",
+      "aiReason": "Verified 2018 Chinese theatrical drama directed by Luo Luo and uploaded in 2019, well before modern AI video generation.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 3508186,
+      "likeCount": 84174,
+      "addedAt": "2026-12-30",
+      "lastChecked": "2026-12-30",
+      "sources": [
+        "youtube.com",
+        "imdb.com",
+        "douban.com"
       ]
     },
     {
@@ -15273,10 +15290,41 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Verified 1981 live-action television film adaptation starring Angie Dickinson, Christopher Plummer, and Anthony Quayle.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 1778228,
-      "likeCount": 11587,
+      "viewCount": 1787564,
+      "likeCount": 11623,
       "addedAt": "2026-12-23",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
+      "sources": [
+        "youtube.com",
+        "imdb.com"
+      ]
+    },
+    {
+      "videoId": "aV_IZye14vs",
+      "title": "Do You Trust This Computer?",
+      "releaseYear": 2018,
+      "durationMin": 78,
+      "lengthSeconds": 4687,
+      "collection": "ai_cinema",
+      "genres": [
+        "Documentary"
+      ],
+      "language": "English",
+      "subtitles": "Native English",
+      "director": "Chris Paine",
+      "channel": "Archive Tube",
+      "channelId": "UCmMTduhWYhAc38NAxiiSBog",
+      "uploadDate": "2018-06-13",
+      "embeddable": true,
+      "synopsis": "Director Chris Paine investigates the accelerating rise of artificial intelligence and digital superintelligence, bringing together leading scientists, technologists, and futurists to weigh AI's transformative promise against its existential risks.",
+      "whyRecommended": "A sleek, thought-provoking feature documentary combining crisp archival visuals and compelling interviews with top tech thinkers on the future of AI.",
+      "aiStatus": "human",
+      "aiReason": "This is a verified 2018 human-made feature documentary directed by Chris Paine about artificial intelligence; the 'ai movie' keyword signal refers to its subject matter rather than AI-generated production.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 115049,
+      "likeCount": 1476,
+      "addedAt": "2026-12-30",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "imdb.com"
@@ -15305,10 +15353,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Uploaded in 2017 as a human-produced documentary featuring real interviews with futurist Ray Kurzweil, predating generative AI video tools.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 11514,
+      "viewCount": 11520,
       "likeCount": 229,
       "addedAt": "2026-12-24",
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -15338,9 +15386,42 @@ window.MOVIES_DATA = {
       "viewCount": 61,
       "likeCount": 0,
       "addedAt": "2026-12-24",
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
+      ]
+    },
+    {
+      "videoId": "6euJ7WAtkZ8",
+      "title": "The Crane Fighter",
+      "releaseYear": 1979,
+      "durationMin": 90,
+      "lengthSeconds": 5373,
+      "collection": "asian",
+      "genres": [
+        "Martial Arts",
+        "Action",
+        "Historical"
+      ],
+      "language": "Mandarin",
+      "subtitles": "Unverified",
+      "director": "Raymond Liu",
+      "channel": "Wu Tang Collection",
+      "channelId": "UCUpbgPbDccjoB9PxI-nI7oA",
+      "uploadDate": "2017-09-13",
+      "embeddable": true,
+      "synopsis": "A young woman secretly trains in the graceful and deadly art of Crane boxing to overthrow a ruthless Qing-era warlord. Putting her hard-won mastery to the test, she battles the tyrant's finest fighters in a classic kung fu showdown.",
+      "whyRecommended": "A standout vintage kung fu showcase starring iconic, charismatic martial arts leading lady Judy Lee (Chia Ling) in sharp traditional fight choreography.",
+      "aiStatus": "human",
+      "aiReason": "Confirmed classic live-action Taiwanese martial arts feature directed by Raymond Liu and starring Judy Lee, uploaded by Wu Tang Collection in 2017.",
+      "youtubeSyntheticDisclosure": false,
+      "viewCount": 4856405,
+      "likeCount": 20473,
+      "addedAt": "2026-12-30",
+      "lastChecked": "2026-12-30",
+      "sources": [
+        "youtube.com",
+        "imdb.com"
       ]
     },
     {
@@ -15366,10 +15447,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Classic live-action Taiwanese/Hong Kong martial arts feature directed by Ker Shi Hao and starring Lee Yi Min, archived by Wu Tang Collection in 2017.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 2076549,
-      "likeCount": 9055,
+      "viewCount": 2079805,
+      "likeCount": 9064,
       "addedAt": "2026-12-23",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -15397,10 +15478,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "A classic 1979 Taiwanese martial arts feature directed by Joseph Kuo and uploaded in 2017 by Wu Tang Collection, unambiguously human-made.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 14374543,
-      "likeCount": 64784,
+      "viewCount": 14381722,
+      "likeCount": 64813,
       "addedAt": "2026-12-23",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "imdb.com"
@@ -15429,10 +15510,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Verified 1977 Hong Kong martial arts feature directed by Ng See-yuen and starring John Liu and Hwang Jang-lee, distributed by Wu Tang Collection.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 19706222,
-      "likeCount": 85322,
+      "viewCount": 19724551,
+      "likeCount": 85362,
       "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "wikipedia.org",
@@ -15440,36 +15521,35 @@ window.MOVIES_DATA = {
       ]
     },
     {
-      "videoId": "LJlEoM4_uyw",
-      "title": "This Island Earth",
-      "releaseYear": 1955,
-      "durationMin": 72,
-      "lengthSeconds": 4300,
+      "videoId": "eE2Wgop9VLM",
+      "title": "Star Trek: Renegades",
+      "releaseYear": 2015,
+      "durationMin": 88,
+      "lengthSeconds": 5285,
       "collection": "english_classic",
       "genres": [
         "Sci-Fi",
-        "Thriller"
+        "Action"
       ],
       "language": "English",
       "subtitles": "Native English",
-      "director": "Joseph M. Newman",
-      "channel": "Monster Critic",
-      "channelId": "UCbELcv4BWbMHNIU5F3RtFkw",
-      "uploadDate": "2017-03-13",
+      "director": "Tim Russ",
+      "channel": "Atomic Video",
+      "channelId": "UC93HHl05BqY8Jj3piG92HOg",
+      "uploadDate": "2015-08-24",
       "embeddable": true,
-      "synopsis": "Scientists recruited to a mysterious research project discover their employers are aliens from the war-torn planet Metaluna seeking Earth's uranium. Abducted aboard a flying saucer, the researchers must fight to survive an interstellar conflict and return home.",
-      "whyRecommended": "An iconic 1950s Technicolor space-opera classic renowned for its ambitious miniature effects and mutant creature design.",
+      "synopsis": "When Federation worlds mysteriously vanish and Starfleet hesitates to act, Admiral Pavel Chekov and Commander Tuvok secretly assemble a crew of rogues and outcasts to confront a deadly alien threat.",
+      "whyRecommended": "Reuniting Star Trek veterans Walter Koenig, Tim Russ, and Robert Picardo alongside striking lead Adrienne Wilkinson, this indie space-opera offers glossy sci-fi adventure.",
       "aiStatus": "human",
-      "aiReason": "Verified 1955 Universal Pictures human-made science fiction classic directed by Joseph M. Newman and uploaded in 2017.",
+      "aiReason": "Verified 2015 live-action independent fan feature directed by Tim Russ and starring real Star Trek alumni, uploaded in 2015.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 599482,
-      "likeCount": 5594,
-      "addedAt": "2026-12-22",
-      "lastChecked": "2026-12-23",
+      "viewCount": 17604646,
+      "likeCount": 129307,
+      "addedAt": "2026-12-30",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
-        "wikipedia.org",
-        "rottentomatoes.com"
+        "imdb.com"
       ]
     },
     {
@@ -15494,10 +15574,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Real human-made feature documentary directed by Ken Gumbs and uploaded in 2014, well before generative AI video tools.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 20444,
+      "viewCount": 20445,
       "likeCount": 169,
       "addedAt": "2026-12-24",
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com"
       ]
@@ -15526,10 +15606,10 @@ window.MOVIES_DATA = {
       "aiStatus": "human",
       "aiReason": "Confirmed 1948 20th Century Fox live-action Western directed by H. Bruce Humberstone and starring Victor Mature and Coleen Gray, uploaded in 2014.",
       "youtubeSyntheticDisclosure": false,
-      "viewCount": 2988809,
-      "likeCount": 11234,
+      "viewCount": 2993623,
+      "likeCount": 11250,
       "addedAt": "2026-12-23",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-30",
       "sources": [
         "youtube.com",
         "imdb.com"
@@ -15639,6 +15719,36 @@ window.MOVIES_DATA = {
       "title": "Chronicles of Sky and Sea",
       "reason": "oembed_http_404",
       "removedAt": "2026-12-22"
+    },
+    {
+      "videoId": "PCzot5vXAYE",
+      "title": "七零歲月放下癡戀",
+      "reason": "oembed_http_404",
+      "removedAt": "2026-12-30"
+    },
+    {
+      "videoId": "yp7jLWS9AP0",
+      "title": "八零暖婚先生请多指教 第三季",
+      "reason": "oembed_http_404",
+      "removedAt": "2026-12-30"
+    },
+    {
+      "videoId": "1lBAPh5g-4k",
+      "title": "落水獲救，嫁給大我10歲的地質隊長",
+      "reason": "oembed_http_404",
+      "removedAt": "2026-12-30"
+    },
+    {
+      "videoId": "qT6T-oVVVsM",
+      "title": "They Created the Perfect Girl... But She Wasn't Human!",
+      "reason": "oembed_http_404",
+      "removedAt": "2026-12-30"
+    },
+    {
+      "videoId": "kVfyhEG9sOE",
+      "title": "Medusa",
+      "reason": "oembed_http_404",
+      "removedAt": "2026-12-30"
     }
   ],
 
@@ -17109,6 +17219,371 @@ window.MOVIES_DATA = {
       "videoId": "VVy1qR2rs-A",
       "reason": "trimmed_low_score",
       "at": "2026-12-24"
+    },
+    {
+      "videoId": "VhGNhwOtbVs",
+      "reason": "duplicate_title_year:charade::1963",
+      "at": "2026-12-30"
+    },
+    {
+      "videoId": "UclrVWafRAI",
+      "reason": "not_a_movie",
+      "at": "2026-12-30"
+    },
+    {
+      "videoId": "hMMaBM8An9I",
+      "reason": "not_a_movie",
+      "at": "2026-12-30"
+    },
+    {
+      "videoId": "tGs7yUfbvW8",
+      "reason": "duplicate_title_year:the circus::1928",
+      "at": "2026-12-30"
+    },
+    {
+      "videoId": "Hd__MjT8pE4",
+      "reason": "not_a_movie",
+      "at": "2026-12-30"
+    },
+    {
+      "videoId": "NdU6UdUKaYc",
+      "reason": "not_a_movie",
+      "at": "2026-12-30"
+    },
+    {
+      "videoId": "-c2zvob2TN0",
+      "reason": "not_a_movie",
+      "at": "2026-12-30"
+    },
+    {
+      "videoId": "drOg1MMECHI",
+      "reason": "not_a_movie",
+      "at": "2026-12-30"
+    },
+    {
+      "videoId": "L1JrFSwh8b0",
+      "reason": "not_a_movie",
+      "at": "2026-12-30"
+    },
+    {
+      "videoId": "0o9JUnMP6QM",
+      "reason": "not_a_movie",
+      "at": "2026-12-30"
+    },
+    {
+      "videoId": "rf2KFVcKQdQ",
+      "reason": "not_a_movie",
+      "at": "2026-12-30"
+    },
+    {
+      "videoId": "rM4ugq3G3PY",
+      "reason": "not_a_movie",
+      "at": "2026-12-30"
+    },
+    {
+      "videoId": "mNjhESLtO6E",
+      "reason": "duplicate_title_year:the circus::1928",
+      "at": "2026-12-30"
+    },
+    {
+      "videoId": "JDPbo7WOU4M",
+      "reason": "not_a_movie",
+      "at": "2026-12-30"
+    },
+    {
+      "videoId": "KoyQ0em_Npw",
+      "reason": "not_a_movie",
+      "at": "2026-12-30"
+    },
+    {
+      "videoId": "TbKkN1cesTo",
+      "reason": "not_a_movie",
+      "at": "2026-12-30"
+    },
+    {
+      "videoId": "dpSbh8gFyic",
+      "reason": "not_a_movie",
+      "at": "2026-12-30"
+    },
+    {
+      "videoId": "QHnCyfTEmV4",
+      "reason": "not_a_movie",
+      "at": "2026-12-30"
+    },
+    {
+      "videoId": "KWzfCeYmO3Y",
+      "reason": "not_a_movie",
+      "at": "2026-12-30"
+    },
+    {
+      "videoId": "xN9g5CenuCQ",
+      "reason": "duplicate_title_year:otherlife::2017",
+      "at": "2026-12-30"
+    },
+    {
+      "videoId": "xU4avhEkdc0",
+      "reason": "not_a_movie",
+      "at": "2026-12-30"
+    },
+    {
+      "videoId": "nWOdYeA6Aao",
+      "reason": "not_a_movie",
+      "at": "2026-12-30"
+    },
+    {
+      "videoId": "HJaXCrbiXzA",
+      "reason": "not_a_movie",
+      "at": "2026-12-30"
+    },
+    {
+      "videoId": "FkG1a9-yn6A",
+      "reason": "duplicate_title_year:new worlds machine uprising",
+      "at": "2026-12-30"
+    },
+    {
+      "videoId": "JHNocpP5qrs",
+      "reason": "trimmed_low_score",
+      "at": "2026-12-30"
+    },
+    {
+      "videoId": "5XOlH_jug6g",
+      "reason": "trimmed_low_score",
+      "at": "2026-12-30"
+    },
+    {
+      "videoId": "_Nb054uueag",
+      "reason": "trimmed_low_score",
+      "at": "2026-12-30"
+    },
+    {
+      "videoId": "jeGt96Zmx5I",
+      "reason": "trimmed_low_score",
+      "at": "2026-12-30"
+    },
+    {
+      "videoId": "jfVEG1GftKs",
+      "reason": "trimmed_low_score",
+      "at": "2026-12-30"
+    },
+    {
+      "videoId": "yJwMpmrUTOM",
+      "reason": "trimmed_low_score",
+      "at": "2026-12-30"
+    },
+    {
+      "videoId": "SdEVa3GpK1g",
+      "reason": "trimmed_low_score",
+      "at": "2026-12-30"
+    },
+    {
+      "videoId": "aozJmnAFG_0",
+      "reason": "trimmed_low_score",
+      "at": "2026-12-30"
+    },
+    {
+      "videoId": "3vfhIeNHhv4",
+      "reason": "trimmed_low_score",
+      "at": "2026-12-30"
+    },
+    {
+      "videoId": "jDBuimIR51U",
+      "reason": "trimmed_low_score",
+      "at": "2026-12-30"
+    },
+    {
+      "videoId": "NoR2osttP_Q",
+      "reason": "trimmed_low_score",
+      "at": "2026-12-30"
+    },
+    {
+      "videoId": "IjBxiUk4xUA",
+      "reason": "trimmed_low_score",
+      "at": "2026-12-30"
+    },
+    {
+      "videoId": "0pUMRjoCkP8",
+      "reason": "trimmed_low_score",
+      "at": "2026-12-30"
+    },
+    {
+      "videoId": "gTSMXUmnUuc",
+      "reason": "trimmed_low_score",
+      "at": "2026-12-30"
+    },
+    {
+      "videoId": "rrtR43FA_Gk",
+      "reason": "trimmed_low_score",
+      "at": "2026-12-30"
+    },
+    {
+      "videoId": "SJjHAl1vTlY",
+      "reason": "trimmed_low_score",
+      "at": "2026-12-30"
+    },
+    {
+      "videoId": "JEUomFd_CtE",
+      "reason": "trimmed_low_score",
+      "at": "2026-12-30"
+    },
+    {
+      "videoId": "wVZJtw_Emac",
+      "reason": "trimmed_low_score",
+      "at": "2026-12-30"
+    },
+    {
+      "videoId": "zEv-XyVkkms",
+      "reason": "trimmed_low_score",
+      "at": "2026-12-30"
+    },
+    {
+      "videoId": "Qf6WbFIkYkw",
+      "reason": "trimmed_low_score",
+      "at": "2026-12-30"
+    },
+    {
+      "videoId": "LJlEoM4_uyw",
+      "reason": "trimmed_low_score",
+      "at": "2026-12-30"
+    },
+    {
+      "videoId": "krc27qoPT2c",
+      "reason": "trimmed_low_score",
+      "at": "2026-12-30"
+    },
+    {
+      "videoId": "npBf3BpFw-s",
+      "reason": "trimmed_low_score",
+      "at": "2026-12-30"
+    },
+    {
+      "videoId": "D4QbSTEGTYk",
+      "reason": "trimmed_low_score",
+      "at": "2026-12-30"
+    },
+    {
+      "videoId": "Vsc0cFf7tgI",
+      "reason": "trimmed_low_score",
+      "at": "2026-12-30"
+    },
+    {
+      "videoId": "eXPFCTYqCag",
+      "reason": "trimmed_low_score",
+      "at": "2026-12-30"
+    },
+    {
+      "videoId": "qnQmepYXb7A",
+      "reason": "trimmed_low_score",
+      "at": "2026-12-30"
+    },
+    {
+      "videoId": "3sSi66SA1Ko",
+      "reason": "trimmed_low_score",
+      "at": "2026-12-30"
+    },
+    {
+      "videoId": "YB_A7hyEY5c",
+      "reason": "trimmed_low_score",
+      "at": "2026-12-30"
+    },
+    {
+      "videoId": "ID7i2i4s_Bo",
+      "reason": "trimmed_low_score",
+      "at": "2026-12-30"
+    },
+    {
+      "videoId": "pGRYMQGJQOg",
+      "reason": "trimmed_low_score",
+      "at": "2026-12-30"
+    },
+    {
+      "videoId": "V27ZIUFo3To",
+      "reason": "trimmed_low_score",
+      "at": "2026-12-30"
+    },
+    {
+      "videoId": "RVfw9lPToOs",
+      "reason": "trimmed_low_score",
+      "at": "2026-12-30"
+    },
+    {
+      "videoId": "BeE4iz6v-5o",
+      "reason": "trimmed_low_score",
+      "at": "2026-12-30"
+    },
+    {
+      "videoId": "10j-ScNYYzk",
+      "reason": "trimmed_low_score",
+      "at": "2026-12-30"
+    },
+    {
+      "videoId": "MDCgd1iMx1Q",
+      "reason": "trimmed_low_score",
+      "at": "2026-12-30"
+    },
+    {
+      "videoId": "zgIt9Cu5mpM",
+      "reason": "trimmed_low_score",
+      "at": "2026-12-30"
+    },
+    {
+      "videoId": "J35oB-DTKMI",
+      "reason": "trimmed_low_score",
+      "at": "2026-12-30"
+    },
+    {
+      "videoId": "R7xJTRp0isA",
+      "reason": "trimmed_low_score",
+      "at": "2026-12-30"
+    },
+    {
+      "videoId": "shLVZzVAsio",
+      "reason": "trimmed_low_score",
+      "at": "2026-12-30"
+    },
+    {
+      "videoId": "wgBnLO4Pnb0",
+      "reason": "trimmed_low_score",
+      "at": "2026-12-30"
+    },
+    {
+      "videoId": "AG3TnPRbk6w",
+      "reason": "trimmed_low_score",
+      "at": "2026-12-30"
+    },
+    {
+      "videoId": "iV1iFBtM_9U",
+      "reason": "trimmed_low_score",
+      "at": "2026-12-30"
+    },
+    {
+      "videoId": "paIAWYmmRb4",
+      "reason": "trimmed_low_score",
+      "at": "2026-12-30"
+    },
+    {
+      "videoId": "6kgyHGuuflU",
+      "reason": "trimmed_low_score",
+      "at": "2026-12-30"
+    },
+    {
+      "videoId": "hhSDAMQXuVY",
+      "reason": "trimmed_low_score",
+      "at": "2026-12-30"
+    },
+    {
+      "videoId": "vIvmnbUSb9o",
+      "reason": "trimmed_low_score",
+      "at": "2026-12-30"
+    },
+    {
+      "videoId": "PbWBDc99Tqk",
+      "reason": "trimmed_low_score",
+      "at": "2026-12-30"
+    },
+    {
+      "videoId": "V4E1KdOilgY",
+      "reason": "trimmed_low_score",
+      "at": "2026-12-30"
     }
   ],
 };
