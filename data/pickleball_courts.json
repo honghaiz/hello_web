@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-27",
+  "lastUpdated": "2026-12-30",
   "sourceUrl": "https://www.timeforpickleball.com/Locations.html",
   "originZip": "98011",
   "originCoords": {
@@ -763,8 +763,7 @@
       "driveMinutes": 30,
       "driveMiles": 17.9,
       "scheduledDays": [
-        "Thursday",
-        "Saturday"
+        "Thursday"
       ]
     },
     {
@@ -880,9 +879,7 @@
       "notes": "https://www.facebook.com/NorthEastSeattleTogether/",
       "driveMinutes": 28,
       "driveMiles": 11.4,
-      "scheduledDays": [
-        "Friday"
-      ]
+      "scheduledDays": []
     },
     {
       "id": "MillCreekHeronPark",
@@ -1272,7 +1269,6 @@
       "driveMinutes": 27,
       "driveMiles": 16.5,
       "scheduledDays": [
-        "Monday",
         "Wednesday",
         "Saturday"
       ]
@@ -1733,8 +1729,7 @@
       "driveMiles": 15.1,
       "scheduledDays": [
         "Wednesday",
-        "Friday",
-        "Saturday"
+        "Friday"
       ]
     },
     {
@@ -2245,7 +2240,6 @@
       "scheduledDays": [
         "Monday",
         "Wednesday",
-        "Friday",
         "Saturday"
       ]
     },
@@ -3385,7 +3379,6 @@
       "scheduledDays": [
         "Monday",
         "Wednesday",
-        "Thursday",
         "Friday"
       ]
     },
@@ -3585,9 +3578,7 @@
       "notes": "https://www.facebook.com/thebeachatrb | Rainier Beach Pickleball Club | Hardwood | Off-street parking next to the community center.",
       "driveMinutes": 39,
       "driveMiles": 23.7,
-      "scheduledDays": [
-        "Sunday"
-      ]
+      "scheduledDays": []
     },
     {
       "id": "IssaquahTibbettsValleyPark",
@@ -3663,8 +3654,7 @@
       "scheduledDays": [
         "Monday",
         "Wednesday",
-        "Friday",
-        "Saturday"
+        "Friday"
       ]
     },
     {

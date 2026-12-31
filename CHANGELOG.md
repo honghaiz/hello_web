@@ -62,6 +62,9 @@ All notable changes to the hello_web data pages. Newest first.
 - **Removed:** They Created the Perfect Girl... But She Wasn't Human! (qT6T-oVVVsM — oembed_http_404)
 - **Removed:** Medusa (kVfyhEG9sOE — oembed_http_404)
 
+### Pickleball
+- **Synced from Time for Pickleball:** 202 courts (201 with distance from 98011), 300 Mon–Sun play-time sessions.
+
 ## 2026-12-29
 
 ### Stock Market

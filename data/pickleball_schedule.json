@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-27",
+  "lastUpdated": "2026-12-30",
   "sourceUrl": "https://www.timeforpickleball.com/Calendar.html",
   "originZip": "98011",
   "days": [
@@ -11,13 +11,13 @@
     "Saturday",
     "Sunday"
   ],
-  "totalSessions": 336,
+  "totalSessions": 300,
   "sessions": [
     {
       "day": "Monday",
       "timeText": "6:00 a.m. - 8:00 a.m.",
       "startMinutes": 360,
-      "scheduleUrl": "https://bellevuewa.gov/sites/default/files/media/pdf_document/2022/SBCC-Recreation-Program-Schedule.pdf",
+      "scheduleUrl": "https://register.bellevuewa.gov/WA/bellevue-wa/catalog?filter=c2VhcmNoPTI0NjAzMTk=",
       "setting": "Indoor",
       "courtId": "SouthBellevueCC",
       "courtName": "South Bellevue Community Center Fitness Center",
@@ -29,7 +29,7 @@
       "driveMiles": 14.4,
       "priceTier": "$",
       "priceDetail": "$",
-      "notes": "Max: 24 participants | Ends: Dec 20 | $"
+      "notes": "Max: 24 participants | Ends: Apr 26 | $"
     },
     {
       "day": "Monday",
@@ -177,24 +177,6 @@
     },
     {
       "day": "Monday",
-      "timeText": "9:00 a.m. - 3:30 p.m.",
-      "startMinutes": 540,
-      "scheduleUrl": "https://anc.apm.activecommunities.com/seattle/activity/search/detail/87637",
-      "setting": "Indoor",
-      "courtId": "DelridgeCC",
-      "courtName": "Delridge Community Center",
-      "city": "West Seattle",
-      "address": "4501 Delridge Way SW, Seattle, WA 98106",
-      "mapsUrl": "https://www.google.com/maps/place/Delridge+Community+Center/@47.5632916,-122.3665837,17z/data=!3m1!4b1!4m5!3m4!1s0x549040528a494abb:0x162ba5bf593594cb!8m2!3d47.563288!4d-122.364395",
-      "distanceMiles": 15.6,
-      "driveMinutes": 34,
-      "driveMiles": 22.6,
-      "priceTier": "Free",
-      "priceDetail": "Free",
-      "notes": "Ends: Dec 14 | Age 18 and older | Free"
-    },
-    {
-      "day": "Monday",
       "timeText": "9:00 a.m. - dusk",
       "startMinutes": 540,
       "scheduleUrl": "",
@@ -246,24 +228,6 @@
       "priceTier": "Other",
       "priceDetail": "",
       "notes": "Weather Permitting. | Hosted by Pax and Dorrena. Thank them! | All levels welcome"
-    },
-    {
-      "day": "Monday",
-      "timeText": "9:00 a.m. - 1:00 p.m.",
-      "startMinutes": 540,
-      "scheduleUrl": "https://anc.apm.activecommunities.com/seattle/activity/search/detail/86826",
-      "setting": "Indoor",
-      "courtId": "SouthParkCC",
-      "courtName": "South Park Community Center",
-      "city": "Seattle",
-      "address": "8319 8th Ave S, Seattle, WA 98108",
-      "mapsUrl": "https://www.google.com/maps/place/South+Park+Community+Center/@47.5284016,-122.3262137,17z/data=!3m1!4b1!4m5!3m4!1s0x54904229db949045:0x63992206588f67db!8m2!3d47.528398!4d-122.324025",
-      "distanceMiles": 17.1,
-      "driveMinutes": 38,
-      "driveMiles": 24.1,
-      "priceTier": "Free",
-      "priceDetail": "Free",
-      "notes": "Ends: Dec 14 | Ages 18 and Older | Free"
     },
     {
       "day": "Monday",
@@ -411,24 +375,6 @@
     },
     {
       "day": "Monday",
-      "timeText": "10:00 a.m. - 1:00 p.m.",
-      "startMinutes": 600,
-      "scheduleUrl": "https://anc.apm.activecommunities.com/seattle/activity/search/detail/87268",
-      "setting": "Indoor",
-      "courtId": "JeffersonCC",
-      "courtName": "Jefferson Community Center",
-      "city": "Beacon Hill, Seattle",
-      "address": "3801 Beacon Ave S, Seattle, WA 98108",
-      "mapsUrl": "https://www.google.com/maps/place/Jefferson+Community+Center/@47.5697556,-122.3104747,17z/data=!3m1!4b1!4m5!3m4!1s0x54906a7865f01e59:0x804359f1f853c8d9!8m2!3d47.569752!4d-122.308286",
-      "distanceMiles": 14.1,
-      "driveMinutes": 31,
-      "driveMiles": 20.8,
-      "priceTier": "Free",
-      "priceDetail": "Free",
-      "notes": "Ends: Dec 14 | Age 18 and older | Free"
-    },
-    {
-      "day": "Monday",
       "timeText": "10:00 a.m. - 1:00 p.m. | Starts Jan 4",
       "startMinutes": 600,
       "scheduleUrl": "https://anc.apm.activecommunities.com/seattle/activity/search/detail/91443",
@@ -570,24 +516,6 @@
       "priceTier": "$",
       "priceDetail": "Reservations : $10/hr as of April 2021 | Free if not reserved.",
       "notes": "Weather Permitting. | Sponsored by Lifelong Recreation . Lifelong ambassadors will be present from April to October. Please abide by their rules. | Maintenance issue? Too many leaves? Graffiti? Lights out? Cracks? Invisible lines? Report it with the Find it Fix it app. | Got a court usage issue? Call (206) 684-7250 to ask that a friendly Park Ranger come help everyone understand the court usage rules."
-    },
-    {
-      "day": "Monday",
-      "timeText": "11:00 a.m. - 2:00 p.m.",
-      "startMinutes": 660,
-      "scheduleUrl": "https://anc.apm.activecommunities.com/seattle/activity/search/detail/88390",
-      "setting": "Indoor",
-      "courtId": "QueenAnneCC",
-      "courtName": "Queen Anne Community Center",
-      "city": "Seattle",
-      "address": "1901 1st Ave W, Seattle, WA 98119",
-      "mapsUrl": "https://www.google.com/maps/place/Queen+Anne+Community+Center/@47.636259,-122.361171,17z/data=!4m5!3m4!1s0x5490156d29f81ded:0xe5e553e662ccc0e7!8m2!3d47.636259!4d-122.3589823",
-      "distanceMiles": 11.3,
-      "driveMinutes": 31,
-      "driveMiles": 18.5,
-      "priceTier": "Free",
-      "priceDetail": "Free",
-      "notes": "Ends: Dec 21 | Four courts | All Ages | Free"
     },
     {
       "day": "Monday",
@@ -749,7 +677,7 @@
       "driveMiles": 15,
       "priceTier": "$",
       "priceDetail": "$ ($5 Mercer Island residents, $8 non-residents, as of December 2026)",
-      "notes": "Ends: Dec 19 | Closed: Dec 21 - Jan 3 | Age 11 and older | PLEASE READ the House Rules . | $"
+      "notes": "Closed: Dec 21 - Jan 3 | Age 11 and older | PLEASE READ the House Rules . | $"
     },
     {
       "day": "Monday",
@@ -879,24 +807,6 @@
     },
     {
       "day": "Monday",
-      "timeText": "4:00 p.m. - 5:30 p.m.",
-      "startMinutes": 960,
-      "scheduleUrl": "https://anc.apm.activecommunities.com/seattle/activity/search/detail/88310",
-      "setting": "Indoor",
-      "courtId": "MillerCC",
-      "courtName": "Miller Community Center",
-      "city": "Capitol Hill, Seattle",
-      "address": "330 19th Ave E, Seattle, WA 98112",
-      "mapsUrl": "https://www.google.com/maps/place/Miller+Community+Center/@47.621638,-122.3093024,17z/data=!3m1!4b1!4m5!3m4!1s0x54906ad5296f9a01:0x20920e6f1c188516!8m2!3d47.6216344!4d-122.3071137",
-      "distanceMiles": 10.8,
-      "driveMinutes": 26,
-      "driveMiles": 16.1,
-      "priceTier": "Free",
-      "priceDetail": "",
-      "notes": "Ends: Dec 14 | Drop-in Teen Pickleball Academy: Age at least 11 yrs but less than 16 yrs | Free"
-    },
-    {
-      "day": "Monday",
       "timeText": "4:00 p.m.",
       "startMinutes": 960,
       "scheduleUrl": "",
@@ -1023,9 +933,9 @@
     },
     {
       "day": "Monday",
-      "timeText": "6:00 p.m. - 8:00 p.m.",
+      "timeText": "6:00 p.m. - 8:00 p.m. | Starts Jan 4",
       "startMinutes": 1080,
-      "scheduleUrl": "https://anc.apm.activecommunities.com/seattle/activity/search/detail/90518",
+      "scheduleUrl": "https://anc.apm.activecommunities.com/seattle/activity/search/detail/93163",
       "setting": "Indoor",
       "courtId": "RainierCC",
       "courtName": "Rainier Community Center",
@@ -1037,7 +947,7 @@
       "driveMiles": 21.2,
       "priceTier": "Free",
       "priceDetail": "Free",
-      "notes": "Ends: Dec 21 | Family Pickleball: Age 10 and older | Free"
+      "notes": "No Play: Jan 18, Feb 15 | Ends: Mar 29 | Family Pickleball: Age 10 and older | Free"
     },
     {
       "day": "Monday",
@@ -1076,24 +986,6 @@
       "notes": "Ends: May 24 | 18 yrs. and older | Level: Recreational | Not enough space behind some of the baselines | $"
     },
     {
-      "day": "Monday",
-      "timeText": "6:30 p.m. - 7:45 p.m.",
-      "startMinutes": 1110,
-      "scheduleUrl": "https://anc.apm.activecommunities.com/seattle/activity/search/detail/87369",
-      "setting": "Indoor",
-      "courtId": "RavennaEcksteinCC",
-      "courtName": "Ravenna-Eckstein Community Center",
-      "city": "Ravenna, Seattle",
-      "address": "6535 Ravenna Ave NE, Seattle, WA 98115",
-      "mapsUrl": "https://www.google.com/maps/place/Ravenna+Eckstein+Community+Center/@47.6767326,-122.3064817,17z/data=!3m1!4b1!4m5!3m4!1s0x54901479c4ec8647:0x124f3ae11df93ec1!8m2!3d47.676729!4d-122.304293",
-      "distanceMiles": 7.5,
-      "driveMinutes": 27,
-      "driveMiles": 16.5,
-      "priceTier": "Free",
-      "priceDetail": "Free",
-      "notes": "Ends: Dec 14 | Level: Beginner/Intermediate | Age 16 and older | Free"
-    },
-    {
       "day": "Tuesday",
       "timeText": "7:00 a.m. - Noon",
       "startMinutes": 420,
@@ -1110,24 +1002,6 @@
       "priceTier": "$",
       "priceDetail": "$",
       "notes": "Seniors | Recommended for advanced players | $: Free for members. $3 pickleball drop-in fee available for non-members"
-    },
-    {
-      "day": "Tuesday",
-      "timeText": "7:15 a.m. - 9:00 a.m.",
-      "startMinutes": 435,
-      "scheduleUrl": "https://anc.apm.activecommunities.com/shorelinewa/activity/search/detail/4765",
-      "setting": "Indoor",
-      "courtId": "ShorelineSpartanRC",
-      "courtName": "Shoreline Spartan Recreation Center",
-      "city": "Shoreline",
-      "address": "202 NE 185th Street, Shoreline, WA 98155",
-      "mapsUrl": "https://www.google.com/maps/place/Spartan+Recreation+Center/@47.764412,-122.3296085,17z/data=!3m1!4b1!4m5!3m4!1s0x5490105ed9bc2f05:0x6b997dd4fca88881!8m2!3d47.7644084!4d-122.3274198",
-      "distanceMiles": 5.7,
-      "driveMinutes": 24,
-      "driveMiles": 14.9,
-      "priceTier": "$",
-      "priceDetail": "$",
-      "notes": "Ends: Dec 15 | 50 yrs. and older | Not enough space behind some of the baselines | $"
     },
     {
       "day": "Tuesday",
@@ -1419,24 +1293,6 @@
     },
     {
       "day": "Tuesday",
-      "timeText": "10:00 a.m. - 12:30 p.m.",
-      "startMinutes": 600,
-      "scheduleUrl": "https://anc.apm.activecommunities.com/seattle/activity/search/detail/87071",
-      "setting": "Indoor",
-      "courtId": "BallardCC",
-      "courtName": "Ballard Community Center",
-      "city": "Seattle",
-      "address": "6020 28th Ave NW, Seattle, WA 98107",
-      "mapsUrl": "https://www.google.com/maps/place/Ballard+Community+Center/@47.6728221,-122.394383,17z/data=!4m5!3m4!1s0x549015db211ffc95:0x37fce071c317be79!8m2!3d47.6728185!4d-122.3921943",
-      "distanceMiles": 10.7,
-      "driveMinutes": 37,
-      "driveMiles": 20.2,
-      "priceTier": "Free",
-      "priceDetail": "Free",
-      "notes": "Ends: Dec 15 | 15 yrs + | Free"
-    },
-    {
-      "day": "Tuesday",
       "timeText": "10:00 a.m. - 12:30 p.m. | Starts Jan 5",
       "startMinutes": 600,
       "scheduleUrl": "https://anc.apm.activecommunities.com/seattle/activity/search/detail/91624",
@@ -1527,9 +1383,9 @@
     },
     {
       "day": "Tuesday",
-      "timeText": "10:00 a.m. - 1:00 p.m.",
+      "timeText": "10:00 a.m. - 1:00 p.m. | Starts Jan 5",
       "startMinutes": 600,
-      "scheduleUrl": "https://anc.apm.activecommunities.com/seattle/activity/search/detail/90272",
+      "scheduleUrl": "https://anc.apm.activecommunities.com/seattle/activity/search/detail/93170",
       "setting": "Indoor",
       "courtId": "RainierCC",
       "courtName": "Rainier Community Center",
@@ -1541,25 +1397,7 @@
       "driveMiles": 21.2,
       "priceTier": "Free",
       "priceDetail": "Free",
-      "notes": "Ends: Dec 15 | Age 18 and older | Free"
-    },
-    {
-      "day": "Tuesday",
-      "timeText": "10:00 a.m. - Noon",
-      "startMinutes": 600,
-      "scheduleUrl": "https://anc.apm.activecommunities.com/seattle/activity/search/detail/87620",
-      "setting": "Indoor",
-      "courtId": "HiawathaCC",
-      "courtName": "Hiawatha Community Center",
-      "city": "West Seattle",
-      "address": "2700 California Ave SW, Seattle, WA 98116",
-      "mapsUrl": "https://www.google.com/maps/place/Hiawatha+Community+Center/@47.5781966,-122.3867237,17z/data=!3m1!4b1!4m5!3m4!1s0x549040666160c963:0xccf3dbe5646d39ae!8m2!3d47.578193!4d-122.384535",
-      "distanceMiles": 15.2,
-      "driveMinutes": 37,
-      "driveMiles": 23.6,
-      "priceTier": "Free",
-      "priceDetail": "Free",
-      "notes": "Ends: Dec 8 | Age 18 and older | Free"
+      "notes": "No Play: Feb 16 | Ends: Mar 30 | Age 18 and older | Free"
     },
     {
       "day": "Tuesday",
@@ -1673,7 +1511,7 @@
       "day": "Tuesday",
       "timeText": "10:30 a.m. - 12:30 p.m.",
       "startMinutes": 630,
-      "scheduleUrl": "https://bellevuewa.gov/city-government/departments/parks/community-centers/sbcc/drop-sports",
+      "scheduleUrl": "https://register.bellevuewa.gov/WA/bellevue-wa/catalog?filter=c2VhcmNoPVBpY2tsZWJhbGwgT3BlbiBQbGF5",
       "setting": "Indoor",
       "courtId": "SouthBellevueCC",
       "courtName": "South Bellevue Community Center Fitness Center",
@@ -1685,7 +1523,7 @@
       "driveMiles": 14.4,
       "priceTier": "$",
       "priceDetail": "$",
-      "notes": "Pre-registration required | Ends: Dec 20 | Limited availability during school holidays. Call to confirm. | $"
+      "notes": "Pre-registration required | Ends: Jan 26 | Limited availability during school holidays. Call to confirm. | $"
     },
     {
       "day": "Tuesday",
@@ -1704,24 +1542,6 @@
       "priceTier": "Free",
       "priceDetail": "free",
       "notes": "Weather Permitting. | Advanced"
-    },
-    {
-      "day": "Tuesday",
-      "timeText": "11:30 a.m. - 2:15 p.m.",
-      "startMinutes": 690,
-      "scheduleUrl": "https://anc.apm.activecommunities.com/seattle/activity/search/detail/87655",
-      "setting": "Indoor",
-      "courtId": "GreenLakeCC",
-      "courtName": "Green Lake Community Center",
-      "city": "Seattle",
-      "address": "7201 East Green Lake Dr. N, Seattle, WA 98115",
-      "mapsUrl": "https://www.google.com/maps/place/Green+Lake+Community+Center/@47.680264,-122.330692,17z/data=!3m1!4b1!4m5!3m4!1s0x5490146b63198493:0x999c9fcb5344a2dd!8m2!3d47.6802604!4d-122.3285033",
-      "distanceMiles": 8.1,
-      "driveMinutes": 27,
-      "driveMiles": 17.9,
-      "priceTier": "Free",
-      "priceDetail": "Free",
-      "notes": "Ends: Dec 15 | Age 18 and older | Free"
     },
     {
       "day": "Tuesday",
@@ -1829,7 +1649,7 @@
       "driveMiles": 15,
       "priceTier": "$",
       "priceDetail": "$ ($5 Mercer Island residents, $8 non-residents, as of December 2026)",
-      "notes": "Ends: Dec 19 | Closed: Dec 21 - Jan 3 | Age 11 and older | PLEASE READ the House Rules . | $"
+      "notes": "Closed: Dec 21 - Jan 3 | Age 11 and older | PLEASE READ the House Rules . | $"
     },
     {
       "day": "Tuesday",
@@ -2123,7 +1943,7 @@
       "day": "Wednesday",
       "timeText": "6:00 a.m. - 8:00 a.m.",
       "startMinutes": 360,
-      "scheduleUrl": "https://bellevuewa.gov/sites/default/files/media/pdf_document/2022/SBCC-Recreation-Program-Schedule.pdf",
+      "scheduleUrl": "https://register.bellevuewa.gov/WA/bellevue-wa/catalog?filter=c2VhcmNoPTI0NjAzMTk=",
       "setting": "Indoor",
       "courtId": "SouthBellevueCC",
       "courtName": "South Bellevue Community Center Fitness Center",
@@ -2135,7 +1955,7 @@
       "driveMiles": 14.4,
       "priceTier": "$",
       "priceDetail": "$",
-      "notes": "Max: 24 participants | Ends: Dec 20 | $"
+      "notes": "Max: 24 participants | Ends: Apr 28 | $"
     },
     {
       "day": "Wednesday",
@@ -2283,24 +2103,6 @@
     },
     {
       "day": "Wednesday",
-      "timeText": "9:00 a.m. - 1:00 p.m.",
-      "startMinutes": 540,
-      "scheduleUrl": "https://anc.apm.activecommunities.com/seattle/activity/search/detail/87638",
-      "setting": "Indoor",
-      "courtId": "DelridgeCC",
-      "courtName": "Delridge Community Center",
-      "city": "West Seattle",
-      "address": "4501 Delridge Way SW, Seattle, WA 98106",
-      "mapsUrl": "https://www.google.com/maps/place/Delridge+Community+Center/@47.5632916,-122.3665837,17z/data=!3m1!4b1!4m5!3m4!1s0x549040528a494abb:0x162ba5bf593594cb!8m2!3d47.563288!4d-122.364395",
-      "distanceMiles": 15.6,
-      "driveMinutes": 34,
-      "driveMiles": 22.6,
-      "priceTier": "Free",
-      "priceDetail": "Free",
-      "notes": "Ends: Dec 16 | Age 18 and older | Free"
-    },
-    {
-      "day": "Wednesday",
       "timeText": "9:00 a.m. - 1:00 p.m. | Starts Jan 6",
       "startMinutes": 540,
       "scheduleUrl": "https://anc.apm.activecommunities.com/seattle/activity/search/detail/89506",
@@ -2373,24 +2175,6 @@
     },
     {
       "day": "Wednesday",
-      "timeText": "9:00 a.m. - 1:00 p.m.",
-      "startMinutes": 540,
-      "scheduleUrl": "https://anc.apm.activecommunities.com/seattle/activity/search/detail/86826",
-      "setting": "Indoor",
-      "courtId": "SouthParkCC",
-      "courtName": "South Park Community Center",
-      "city": "Seattle",
-      "address": "8319 8th Ave S, Seattle, WA 98108",
-      "mapsUrl": "https://www.google.com/maps/place/South+Park+Community+Center/@47.5284016,-122.3262137,17z/data=!3m1!4b1!4m5!3m4!1s0x54904229db949045:0x63992206588f67db!8m2!3d47.528398!4d-122.324025",
-      "distanceMiles": 17.1,
-      "driveMinutes": 38,
-      "driveMiles": 24.1,
-      "priceTier": "Free",
-      "priceDetail": "Free",
-      "notes": "Ends: Dec 16 | Ages 18 and Older | Free"
-    },
-    {
-      "day": "Wednesday",
       "timeText": "9:00 a.m. - 1:00 p.m. | Starts Jan 6",
       "startMinutes": 540,
       "scheduleUrl": "https://anc.apm.activecommunities.com/seattle/activity/search/detail/91313",
@@ -2424,24 +2208,6 @@
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Weather Permitting."
-    },
-    {
-      "day": "Wednesday",
-      "timeText": "9:15 a.m. - 1:00 p.m.",
-      "startMinutes": 555,
-      "scheduleUrl": "https://anc.apm.activecommunities.com/seattle/activity/search/detail/88036",
-      "setting": "Indoor",
-      "courtId": "HighPointCC",
-      "courtName": "High Point Community Center",
-      "city": "West Seattle",
-      "address": "6920 34th Ave SW, Seattle, WA 98126",
-      "mapsUrl": "https://www.google.com/maps/place/High+Point+Community+Center/@47.5405926,-122.3767407,17z/data=!3m1!4b1!4m5!3m4!1s0x5490411184c9b117:0xb545f9e4196944b3!8m2!3d47.540589!4d-122.374552",
-      "distanceMiles": 17.2,
-      "driveMinutes": 39,
-      "driveMiles": 24.7,
-      "priceTier": "Free",
-      "priceDetail": "Free",
-      "notes": "Ends: Dec 16 | Age 18 and older | Free"
     },
     {
       "day": "Wednesday",
@@ -2837,7 +2603,7 @@
       "driveMiles": 15,
       "priceTier": "$",
       "priceDetail": "$ ($5 Mercer Island residents, $8 non-residents, as of December 2026)",
-      "notes": "Ends: Dec 19 | Closed: Dec 21 - Jan 3 | Age 11 and older | PLEASE READ the House Rules . | $"
+      "notes": "Closed: Dec 21 - Jan 3 | Age 11 and older | PLEASE READ the House Rules . | $"
     },
     {
       "day": "Wednesday",
@@ -3129,24 +2895,6 @@
     },
     {
       "day": "Wednesday",
-      "timeText": "6:15 p.m. - 8:45 p.m.",
-      "startMinutes": 1095,
-      "scheduleUrl": "https://anc.apm.activecommunities.com/seattle/activity/search/detail/87077",
-      "setting": "Indoor",
-      "courtId": "BallardCC",
-      "courtName": "Ballard Community Center",
-      "city": "Seattle",
-      "address": "6020 28th Ave NW, Seattle, WA 98107",
-      "mapsUrl": "https://www.google.com/maps/place/Ballard+Community+Center/@47.6728221,-122.394383,17z/data=!4m5!3m4!1s0x549015db211ffc95:0x37fce071c317be79!8m2!3d47.6728185!4d-122.3921943",
-      "distanceMiles": 10.7,
-      "driveMinutes": 37,
-      "driveMiles": 20.2,
-      "priceTier": "Free",
-      "priceDetail": "Free",
-      "notes": "2 courts | Ends: Dec 16 | 15 yrs + | Free"
-    },
-    {
-      "day": "Wednesday",
       "timeText": "6:15 p.m. - 8:45 p.m. | Starts Jan 6",
       "startMinutes": 1095,
       "scheduleUrl": "https://anc.apm.activecommunities.com/seattle/activity/search/detail/91633",
@@ -3198,24 +2946,6 @@
       "priceTier": "$",
       "priceDetail": "$",
       "notes": "Seniors | Recommended for advanced players | $: Free for members. $3 pickleball drop-in fee available for non-members"
-    },
-    {
-      "day": "Thursday",
-      "timeText": "7:15 a.m. - 9:00 a.m.",
-      "startMinutes": 435,
-      "scheduleUrl": "https://anc.apm.activecommunities.com/shorelinewa/activity/search/detail/4765",
-      "setting": "Indoor",
-      "courtId": "ShorelineSpartanRC",
-      "courtName": "Shoreline Spartan Recreation Center",
-      "city": "Shoreline",
-      "address": "202 NE 185th Street, Shoreline, WA 98155",
-      "mapsUrl": "https://www.google.com/maps/place/Spartan+Recreation+Center/@47.764412,-122.3296085,17z/data=!3m1!4b1!4m5!3m4!1s0x5490105ed9bc2f05:0x6b997dd4fca88881!8m2!3d47.7644084!4d-122.3274198",
-      "distanceMiles": 5.7,
-      "driveMinutes": 24,
-      "driveMiles": 14.9,
-      "priceTier": "$",
-      "priceDetail": "$",
-      "notes": "Ends: Dec 17 | 50 yrs. and older | Not enough space behind some of the baselines | $"
     },
     {
       "day": "Thursday",
@@ -3399,24 +3129,6 @@
     },
     {
       "day": "Thursday",
-      "timeText": "9:00 a.m. - 3:00 p.m.",
-      "startMinutes": 540,
-      "scheduleUrl": "https://anc.apm.activecommunities.com/seattle/activity/search/detail/88002",
-      "setting": "Indoor",
-      "courtId": "MeadowbrookCC",
-      "courtName": "Meadowbrook Community Center",
-      "city": "Seattle",
-      "address": "10517 35th Ave NE, Seattle, WA 98125",
-      "mapsUrl": "https://www.google.com/maps/place/Meadowbrook+Community+Center/@47.7057022,-122.29372,17z/data=!3m1!4b1!4m5!3m4!1s0x549013dd02f0018b:0xcdbf784a3431d46b!8m2!3d47.7056986!4d-122.2915313",
-      "distanceMiles": 5.6,
-      "driveMinutes": 24,
-      "driveMiles": 10.1,
-      "priceTier": "Free",
-      "priceDetail": "Free",
-      "notes": "No Play: Dec 10 | Ends: Dec 17 | Age 18 and older | Free"
-    },
-    {
-      "day": "Thursday",
       "timeText": "9:00 a.m. - 3:00 p.m. | Starts Jan 7",
       "startMinutes": 540,
       "scheduleUrl": "https://anc.apm.activecommunities.com/seattle/activity/search/detail/93467",
@@ -3561,24 +3273,6 @@
     },
     {
       "day": "Thursday",
-      "timeText": "10:00 a.m. - 12:30 p.m.",
-      "startMinutes": 600,
-      "scheduleUrl": "https://anc.apm.activecommunities.com/seattle/activity/search/detail/87071",
-      "setting": "Indoor",
-      "courtId": "BallardCC",
-      "courtName": "Ballard Community Center",
-      "city": "Seattle",
-      "address": "6020 28th Ave NW, Seattle, WA 98107",
-      "mapsUrl": "https://www.google.com/maps/place/Ballard+Community+Center/@47.6728221,-122.394383,17z/data=!4m5!3m4!1s0x549015db211ffc95:0x37fce071c317be79!8m2!3d47.6728185!4d-122.3921943",
-      "distanceMiles": 10.7,
-      "driveMinutes": 37,
-      "driveMiles": 20.2,
-      "priceTier": "Free",
-      "priceDetail": "Free",
-      "notes": "No Play: Dec 10 | Ends: Dec 17 | 15 yrs + | Free"
-    },
-    {
-      "day": "Thursday",
       "timeText": "10:00 a.m. - 12:30 p.m. | Starts Jan 7",
       "startMinutes": 600,
       "scheduleUrl": "https://anc.apm.activecommunities.com/seattle/activity/search/detail/91624",
@@ -3612,24 +3306,6 @@
       "priceTier": "$",
       "priceDetail": "Reservations : $10/hr as of April 2021 | Free if not reserved.",
       "notes": "Weather Permitting. | Sponsored by Lifelong Recreation . Lifelong ambassadors will be present from April to October. Please abide by their rules. | Maintenance issue? Too many leaves? Graffiti? Lights out? Cracks? Invisible lines? Report it with the Find it Fix it app. | Got a court usage issue? Call (206) 684-7250 to ask that a friendly Park Ranger come help everyone understand the court usage rules."
-    },
-    {
-      "day": "Thursday",
-      "timeText": "10:00 a.m. - Noon",
-      "startMinutes": 600,
-      "scheduleUrl": "https://anc.apm.activecommunities.com/seattle/activity/search/detail/87620",
-      "setting": "Indoor",
-      "courtId": "HiawathaCC",
-      "courtName": "Hiawatha Community Center",
-      "city": "West Seattle",
-      "address": "2700 California Ave SW, Seattle, WA 98116",
-      "mapsUrl": "https://www.google.com/maps/place/Hiawatha+Community+Center/@47.5781966,-122.3867237,17z/data=!3m1!4b1!4m5!3m4!1s0x549040666160c963:0xccf3dbe5646d39ae!8m2!3d47.578193!4d-122.384535",
-      "distanceMiles": 15.2,
-      "driveMinutes": 37,
-      "driveMiles": 23.6,
-      "priceTier": "Free",
-      "priceDetail": "Free",
-      "notes": "Ends: Dec 3 | Age 18 and older | Free"
     },
     {
       "day": "Thursday",
@@ -3687,9 +3363,9 @@
     },
     {
       "day": "Thursday",
-      "timeText": "10:00 a.m. - 1:00 p.m.",
+      "timeText": "10:00 a.m. - 1:00 p.m. | Starts Jan 7",
       "startMinutes": 600,
-      "scheduleUrl": "https://anc.apm.activecommunities.com/seattle/activity/search/detail/90272",
+      "scheduleUrl": "https://anc.apm.activecommunities.com/seattle/activity/search/detail/93170",
       "setting": "Indoor",
       "courtId": "RainierCC",
       "courtName": "Rainier Community Center",
@@ -3701,7 +3377,7 @@
       "driveMiles": 21.2,
       "priceTier": "Free",
       "priceDetail": "Free",
-      "notes": "No Play: Dec 10 | Ends: Dec 17 | Age 18 and older | Free"
+      "notes": "No Play: Feb 18 | Ends: Mar 25 | Age 18 and older | Free"
     },
     {
       "day": "Thursday",
@@ -3761,7 +3437,7 @@
       "day": "Thursday",
       "timeText": "10:30 a.m. - 12:30 p.m.",
       "startMinutes": 630,
-      "scheduleUrl": "https://bellevuewa.gov/city-government/departments/parks/community-centers/sbcc/drop-sports",
+      "scheduleUrl": "https://register.bellevuewa.gov/WA/bellevue-wa/catalog?filter=c2VhcmNoPVBpY2tsZWJhbGwgT3BlbiBQbGF5",
       "setting": "Indoor",
       "courtId": "SouthBellevueCC",
       "courtName": "South Bellevue Community Center Fitness Center",
@@ -3773,7 +3449,7 @@
       "driveMiles": 14.4,
       "priceTier": "$",
       "priceDetail": "$",
-      "notes": "Pre-registration required | Ends: Dec 20 | Limited availability during school holidays. Call to confirm. | $"
+      "notes": "Pre-registration required | Ends: Jan 28 | Limited availability during school holidays. Call to confirm. | $"
     },
     {
       "day": "Thursday",
@@ -3828,24 +3504,6 @@
       "priceTier": "Free",
       "priceDetail": "free",
       "notes": "Weather Permitting | Advanced"
-    },
-    {
-      "day": "Thursday",
-      "timeText": "11:30 a.m. - 2:15 p.m.",
-      "startMinutes": 690,
-      "scheduleUrl": "https://anc.apm.activecommunities.com/seattle/activity/search/detail/87655",
-      "setting": "Indoor",
-      "courtId": "GreenLakeCC",
-      "courtName": "Green Lake Community Center",
-      "city": "Seattle",
-      "address": "7201 East Green Lake Dr. N, Seattle, WA 98115",
-      "mapsUrl": "https://www.google.com/maps/place/Green+Lake+Community+Center/@47.680264,-122.330692,17z/data=!3m1!4b1!4m5!3m4!1s0x5490146b63198493:0x999c9fcb5344a2dd!8m2!3d47.6802604!4d-122.3285033",
-      "distanceMiles": 8.1,
-      "driveMinutes": 27,
-      "driveMiles": 17.9,
-      "priceTier": "Free",
-      "priceDetail": "Free",
-      "notes": "No Play: Dec 10 | Ends: Dec 17 | Age 18 and older | Free"
     },
     {
       "day": "Thursday",
@@ -3939,24 +3597,6 @@
     },
     {
       "day": "Thursday",
-      "timeText": "12:30 p.m. - 3:30 p.m.",
-      "startMinutes": 750,
-      "scheduleUrl": "https://anc.apm.activecommunities.com/seattle/activity/search/detail/87084",
-      "setting": "Indoor",
-      "courtId": "DelridgeCC",
-      "courtName": "Delridge Community Center",
-      "city": "West Seattle",
-      "address": "4501 Delridge Way SW, Seattle, WA 98106",
-      "mapsUrl": "https://www.google.com/maps/place/Delridge+Community+Center/@47.5632916,-122.3665837,17z/data=!3m1!4b1!4m5!3m4!1s0x549040528a494abb:0x162ba5bf593594cb!8m2!3d47.563288!4d-122.364395",
-      "distanceMiles": 15.6,
-      "driveMinutes": 34,
-      "driveMiles": 22.6,
-      "priceTier": "Free",
-      "priceDetail": "Free",
-      "notes": "No Play: Dec 10 | Ends: Dec 17 | Age 18 and older | Free"
-    },
-    {
-      "day": "Thursday",
       "timeText": "12:30 p.m. - 2:30 p.m.",
       "startMinutes": 750,
       "scheduleUrl": "https://www.mercerisland.gov/1047/Drop-In-Sports",
@@ -3971,7 +3611,7 @@
       "driveMiles": 15,
       "priceTier": "$",
       "priceDetail": "$ ($5 Mercer Island residents, $8 non-residents, as of December 2026)",
-      "notes": "Ends: Dec 19 | Closed: Dec 21 - Jan 3 | Age 11 and older | PLEASE READ the House Rules . | $"
+      "notes": "Closed: Dec 21 - Jan 3 | Age 11 and older | PLEASE READ the House Rules . | $"
     },
     {
       "day": "Thursday",
@@ -4121,7 +3761,7 @@
       "day": "Thursday",
       "timeText": "3:00 p.m. - 5:00 p.m.",
       "startMinutes": 900,
-      "scheduleUrl": "https://bellevuewa.gov/city-government/departments/parks/community-centers/sbcc/drop-sports",
+      "scheduleUrl": "https://register.bellevuewa.gov/WA/bellevue-wa/catalog?filter=c2VhcmNoPTI0NjAzMTk=",
       "setting": "Indoor",
       "courtId": "SouthBellevueCC",
       "courtName": "South Bellevue Community Center Fitness Center",
@@ -4133,7 +3773,7 @@
       "driveMiles": 14.4,
       "priceTier": "$",
       "priceDetail": "$",
-      "notes": "Max: 24 participants | Ends: Dec 20 | Limited availability during school holidays. Call to confirm. | $"
+      "notes": "Max: 24 participants | Ends: Apr 29 | Limited availability during school holidays. Call to confirm. | $"
     },
     {
       "day": "Thursday",
@@ -4319,7 +3959,7 @@
       "day": "Friday",
       "timeText": "6:00 a.m. - 8:00 a.m.",
       "startMinutes": 360,
-      "scheduleUrl": "https://bellevuewa.gov/city-government/departments/parks/community-centers/sbcc/drop-sports",
+      "scheduleUrl": "https://register.bellevuewa.gov/WA/bellevue-wa/catalog?filter=c2VhcmNoPTI0NjAzMTk=",
       "setting": "Indoor",
       "courtId": "SouthBellevueCC",
       "courtName": "South Bellevue Community Center Fitness Center",
@@ -4331,7 +3971,7 @@
       "driveMiles": 14.4,
       "priceTier": "$",
       "priceDetail": "$",
-      "notes": "Max: 24 participants | Ends: Dec 20 | $"
+      "notes": "Max: 24 participants | No Play: Jan 1 | Ends: Apr 30 | $"
     },
     {
       "day": "Friday",
@@ -4479,24 +4119,6 @@
     },
     {
       "day": "Friday",
-      "timeText": "9:00 a.m. - 2:00 p.m.",
-      "startMinutes": 540,
-      "scheduleUrl": "https://anc.apm.activecommunities.com/seattle/activity/search/detail/87639",
-      "setting": "Indoor",
-      "courtId": "DelridgeCC",
-      "courtName": "Delridge Community Center",
-      "city": "West Seattle",
-      "address": "4501 Delridge Way SW, Seattle, WA 98106",
-      "mapsUrl": "https://www.google.com/maps/place/Delridge+Community+Center/@47.5632916,-122.3665837,17z/data=!3m1!4b1!4m5!3m4!1s0x549040528a494abb:0x162ba5bf593594cb!8m2!3d47.563288!4d-122.364395",
-      "distanceMiles": 15.6,
-      "driveMinutes": 34,
-      "driveMiles": 22.6,
-      "priceTier": "Free",
-      "priceDetail": "Free",
-      "notes": "Ends: Dec 18 | Age 18 and older | Free"
-    },
-    {
-      "day": "Friday",
       "timeText": "9:00 a.m. - 3:00 p.m. | Starts Jan 8",
       "startMinutes": 540,
       "scheduleUrl": "https://anc.apm.activecommunities.com/seattle/activity/search/detail/89505",
@@ -4551,24 +4173,6 @@
     },
     {
       "day": "Friday",
-      "timeText": "9:00 a.m. - 1:00 p.m.",
-      "startMinutes": 540,
-      "scheduleUrl": "https://anc.apm.activecommunities.com/seattle/activity/search/detail/86826",
-      "setting": "Indoor",
-      "courtId": "SouthParkCC",
-      "courtName": "South Park Community Center",
-      "city": "Seattle",
-      "address": "8319 8th Ave S, Seattle, WA 98108",
-      "mapsUrl": "https://www.google.com/maps/place/South+Park+Community+Center/@47.5284016,-122.3262137,17z/data=!3m1!4b1!4m5!3m4!1s0x54904229db949045:0x63992206588f67db!8m2!3d47.528398!4d-122.324025",
-      "distanceMiles": 17.1,
-      "driveMinutes": 38,
-      "driveMiles": 24.1,
-      "priceTier": "Free",
-      "priceDetail": "Free",
-      "notes": "Ends: Dec 18 | Ages 18 and Older | Free"
-    },
-    {
-      "day": "Friday",
       "timeText": "9:00 a.m. - 1:00 p.m. | Starts Jan 8",
       "startMinutes": 540,
       "scheduleUrl": "https://anc.apm.activecommunities.com/seattle/activity/search/detail/91313",
@@ -4605,24 +4209,6 @@
     },
     {
       "day": "Friday",
-      "timeText": "9:15 a.m. - 1:00 p.m.",
-      "startMinutes": 555,
-      "scheduleUrl": "https://anc.apm.activecommunities.com/seattle/activity/search/detail/88036",
-      "setting": "Indoor",
-      "courtId": "HighPointCC",
-      "courtName": "High Point Community Center",
-      "city": "West Seattle",
-      "address": "6920 34th Ave SW, Seattle, WA 98126",
-      "mapsUrl": "https://www.google.com/maps/place/High+Point+Community+Center/@47.5405926,-122.3767407,17z/data=!3m1!4b1!4m5!3m4!1s0x5490411184c9b117:0xb545f9e4196944b3!8m2!3d47.540589!4d-122.374552",
-      "distanceMiles": 17.2,
-      "driveMinutes": 39,
-      "driveMiles": 24.7,
-      "priceTier": "Free",
-      "priceDetail": "Free",
-      "notes": "Ends: Dec 18 | Age 18 and older | Free"
-    },
-    {
-      "day": "Friday",
       "timeText": "9:15 a.m. - 1:00 p.m. | Starts Jan 8",
       "startMinutes": 555,
       "scheduleUrl": "https://anc.apm.activecommunities.com/seattle/activity/search/detail/91176",
@@ -4638,24 +4224,6 @@
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "No Play: Feb 19 | Ends: Mar 26 | Age 18 and older | Free"
-    },
-    {
-      "day": "Friday",
-      "timeText": "9:30 a.m. - 2:00 p.m.",
-      "startMinutes": 570,
-      "scheduleUrl": "https://anc.apm.activecommunities.com/seattle/activity/search/detail/86873",
-      "setting": "Indoor",
-      "courtId": "NorthgateCC",
-      "courtName": "Northgate Community Center",
-      "city": "Seattle",
-      "address": "10510 5th Ave NE, Seattle, WA 98125",
-      "mapsUrl": "https://www.google.com/maps/place/Northgate+Community+Center/@47.7053645,-122.3245142,17z/data=!3m1!4b1!4m5!3m4!1s0x54901156198fab35:0xf58d77403c9b8d05!8m2!3d47.7053645!4d-122.3223255",
-      "distanceMiles": 6.7,
-      "driveMinutes": 27,
-      "driveMiles": 11.1,
-      "priceTier": "Free",
-      "priceDetail": "Free",
-      "notes": "Ends: Dec 18 | Age 18 and older | Free"
     },
     {
       "day": "Friday",
@@ -4692,24 +4260,6 @@
       "priceTier": "$",
       "priceDetail": "Reservations : $9/hr as of October 2021 | Free if not reserved.",
       "notes": "Might start late (11:00 am) and end early on cold days. | Might start early (8:00 am) and pause from noon to 4:00 pm on hot days. | Weather Permitting. | Check Facebook for confirmation on bad weather days."
-    },
-    {
-      "day": "Friday",
-      "timeText": "10:00 a.m. - 1:30 p.m.",
-      "startMinutes": 600,
-      "scheduleUrl": "https://anc.apm.activecommunities.com/seattle/activity/search/detail/88271",
-      "setting": "Indoor",
-      "courtId": "BitterLakeCC",
-      "courtName": "Bitter Lake Community Center",
-      "city": "Seattle",
-      "address": "13035 Linden Ave N, Seattle, WA 98133",
-      "mapsUrl": "https://www.google.com/maps/place/Bitter+Lake+Community+Center/@47.7240391,-122.3508495,17z/data=!3m1!4b1!4m5!3m4!1s0x549011315b4cc967:0xb1b37a3e426e3847!8m2!3d47.7240391!4d-122.3486608",
-      "distanceMiles": 7.2,
-      "driveMinutes": 27,
-      "driveMiles": 11.6,
-      "priceTier": "Free",
-      "priceDetail": "Free",
-      "notes": "Ends: Dec 18 | All Ages | Free"
     },
     {
       "day": "Friday",
@@ -4803,24 +4353,6 @@
     },
     {
       "day": "Friday",
-      "timeText": "10:00 a.m. - 12:30 p.m.",
-      "startMinutes": 600,
-      "scheduleUrl": "https://nestseattle.clubexpress.com/content.aspx?page_id=4001&club_id=715998",
-      "setting": "Outdoor",
-      "courtId": "Wedgwood",
-      "courtName": "Wedgwood Presbyterian Church Parking Lot",
-      "city": "Seattle",
-      "address": "8008 35th Ave NE, Seattle, WA 98115",
-      "mapsUrl": "https://goo.gl/maps/C5EipvTiFNoYZ9cn6",
-      "distanceMiles": 6.5,
-      "driveMinutes": 28,
-      "driveMiles": 11.4,
-      "priceTier": "Other",
-      "priceDetail": "",
-      "notes": "Beginner/Novice | Ends: Dec 18 | Weather Permitting"
-    },
-    {
-      "day": "Friday",
       "timeText": "10:30 a.m. - 1:30 p.m.",
       "startMinutes": 630,
       "scheduleUrl": "https://app.amilia.com/store/en/city-of-redmond/shop/programs/105439",
@@ -4836,24 +4368,6 @@
       "priceTier": "$",
       "priceDetail": "",
       "notes": "$"
-    },
-    {
-      "day": "Friday",
-      "timeText": "11:30 a.m. - 2:00 p.m.",
-      "startMinutes": 690,
-      "scheduleUrl": "https://anc.apm.activecommunities.com/seattle/activity/search/detail/87066",
-      "setting": "Indoor",
-      "courtId": "LoyalHeightsCC",
-      "courtName": "Loyal Heights Community Center",
-      "city": "Seattle",
-      "address": "2101 NW 77th St, Seattle, WA 98117",
-      "mapsUrl": "https://www.google.com/maps/place/Loyal+Heights+Community+Center/@47.6846834,-122.3849749,17z/data=!3m1!4b1!4m5!3m4!1s0x549015d535c4620d:0xbea4927379c228e7!8m2!3d47.6846798!4d-122.3827862",
-      "distanceMiles": 9.8,
-      "driveMinutes": 35,
-      "driveMiles": 21.3,
-      "priceTier": "Free",
-      "priceDetail": "Free",
-      "notes": "Ends: Dec 18 | Age 18 and older | Free"
     },
     {
       "day": "Friday",
@@ -4890,24 +4404,6 @@
       "priceTier": "$",
       "priceDetail": "$",
       "notes": "No Play: Dec 18, Dec 25, Jan 1, Jan 22, Jan 29, Feb 26, Mar 12, Mar 26, Apr 2, Apr 9, Apr 30, May 28, Jun 25, Jul 9, Jul 16, Jul 23, Jul 30 | Seniors | Recommended for beginners | $: Free for members. $3 pickleball drop-in fee available for non-members"
-    },
-    {
-      "day": "Friday",
-      "timeText": "Noon - 2:00 p.m.",
-      "startMinutes": 720,
-      "scheduleUrl": "https://anc.apm.activecommunities.com/seattle/activity/search/detail/88881",
-      "setting": "Indoor",
-      "courtId": "GarfieldCC",
-      "courtName": "Garfield Community Center",
-      "city": "Seattle",
-      "address": "2323 E Cherry St, Seattle, WA 98122",
-      "mapsUrl": "https://www.google.com/maps/place/Garfield+Community+Center/@47.6078338,-122.3043724,17z/data=!3m1!4b1!4m5!3m4!1s0x54906adb6a70af6f:0xab435fc3532a7c91!8m2!3d47.6078302!4d-122.3021837",
-      "distanceMiles": 11.6,
-      "driveMinutes": 29,
-      "driveMiles": 16.9,
-      "priceTier": "Free",
-      "priceDetail": "",
-      "notes": "Ends: Dec 18 | Age 18 and older | Free"
     },
     {
       "day": "Friday",
@@ -4979,7 +4475,7 @@
       "driveMiles": 15,
       "priceTier": "$",
       "priceDetail": "$ ($5 Mercer Island residents, $8 non-residents, as of December 2026)",
-      "notes": "Ends: Dec 19 | Closed: Dec 21 - Jan 3 | Age 11 and older | PLEASE READ the House Rules . | $"
+      "notes": "Closed: Dec 21 - Jan 3 | Age 11 and older | PLEASE READ the House Rules . | $"
     },
     {
       "day": "Friday",
@@ -5021,7 +4517,7 @@
       "day": "Friday",
       "timeText": "1:00 p.m. - 3:00 p.m.",
       "startMinutes": 780,
-      "scheduleUrl": "https://bellevuewa.gov/city-government/departments/parks/community-centers/sbcc/drop-sports",
+      "scheduleUrl": "https://register.bellevuewa.gov/WA/bellevue-wa/catalog?filter=c2VhcmNoPTI0NjAzMTk=",
       "setting": "Indoor",
       "courtId": "SouthBellevueCC",
       "courtName": "South Bellevue Community Center Fitness Center",
@@ -5033,7 +4529,7 @@
       "driveMiles": 14.4,
       "priceTier": "$",
       "priceDetail": "$",
-      "notes": "Max: 24 participants | Ends: Dec 20 | Limited availability during school holidays. Call to confirm. | $"
+      "notes": "Max: 24 participants | No Play: Jan 1 | Ends: Apr 30 | Limited availability during school holidays. Call to confirm. | $"
     },
     {
       "day": "Friday",
@@ -5196,24 +4692,6 @@
       "priceTier": "$",
       "priceDetail": "Reservations : $10/hr as of April 2021 | Free if not reserved.",
       "notes": "Weather Permitting. | Up to 4 courts depending on reservations. | See today's reservations. | Maintenance issue? Too many leaves? Graffiti? Lights out? Cracks? Invisible lines? Report it with the Find it Fix it app. | Got a court usage issue? Call (206) 684-7250 to ask that a friendly Park Ranger come help everyone understand the court usage rules."
-    },
-    {
-      "day": "Friday",
-      "timeText": "6:00 p.m. - 7:30 p.m.",
-      "startMinutes": 1080,
-      "scheduleUrl": "https://anc.apm.activecommunities.com/seattle/activity/search/detail/88982",
-      "setting": "Indoor",
-      "courtId": "QueenAnneCC",
-      "courtName": "Queen Anne Community Center",
-      "city": "Seattle",
-      "address": "1901 1st Ave W, Seattle, WA 98119",
-      "mapsUrl": "https://www.google.com/maps/place/Queen+Anne+Community+Center/@47.636259,-122.361171,17z/data=!4m5!3m4!1s0x5490156d29f81ded:0xe5e553e662ccc0e7!8m2!3d47.636259!4d-122.3589823",
-      "distanceMiles": 11.3,
-      "driveMinutes": 31,
-      "driveMiles": 18.5,
-      "priceTier": "Free",
-      "priceDetail": "Free",
-      "notes": "Ends: Dec 18 | Four courts | All Ages | Free"
     },
     {
       "day": "Friday",
@@ -5451,24 +4929,6 @@
     },
     {
       "day": "Saturday",
-      "timeText": "9:00 a.m. - Noon",
-      "startMinutes": 540,
-      "scheduleUrl": "https://anc.apm.activecommunities.com/seattle/activity/search/detail/86826",
-      "setting": "Indoor",
-      "courtId": "SouthParkCC",
-      "courtName": "South Park Community Center",
-      "city": "Seattle",
-      "address": "8319 8th Ave S, Seattle, WA 98108",
-      "mapsUrl": "https://www.google.com/maps/place/South+Park+Community+Center/@47.5284016,-122.3262137,17z/data=!3m1!4b1!4m5!3m4!1s0x54904229db949045:0x63992206588f67db!8m2!3d47.528398!4d-122.324025",
-      "distanceMiles": 17.1,
-      "driveMinutes": 38,
-      "driveMiles": 24.1,
-      "priceTier": "Free",
-      "priceDetail": "Free",
-      "notes": "Ends: Dec 19 | Ages 18 and Older | Free"
-    },
-    {
-      "day": "Saturday",
       "timeText": "9:00 a.m. - 11:00 a.m.",
       "startMinutes": 540,
       "scheduleUrl": "",
@@ -5523,42 +4983,6 @@
     },
     {
       "day": "Saturday",
-      "timeText": "11:00 a.m. - 1:00 p.m.",
-      "startMinutes": 660,
-      "scheduleUrl": "https://anc.apm.activecommunities.com/seattle/activity/search/detail/87809",
-      "setting": "Indoor",
-      "courtId": "MontlakeCC",
-      "courtName": "Montlake Community Center",
-      "city": "Seattle",
-      "address": "1618 E Calhoun St, Seattle, WA 98112",
-      "mapsUrl": "https://www.google.com/maps/place/Montlake+Community+Center/@47.6416836,-122.3121627,17z/data=!3m1!4b1!4m5!3m4!1s0x549014dd4a461943:0x410ea982607e9f87!8m2!3d47.64168!4d-122.309974",
-      "distanceMiles": 9.6,
-      "driveMinutes": 23,
-      "driveMiles": 15.1,
-      "priceTier": "Free",
-      "priceDetail": "Free",
-      "notes": "Ends: Dec 26 | Age 18 and older | Free"
-    },
-    {
-      "day": "Saturday",
-      "timeText": "Noon - 2:30 p.m.",
-      "startMinutes": 720,
-      "scheduleUrl": "https://anc.apm.activecommunities.com/seattle/activity/search/detail/87854",
-      "setting": "Indoor",
-      "courtId": "IDCCC",
-      "courtName": "International District/Chinatown Community Center",
-      "city": "Seattle",
-      "address": "719 8th Ave S, Seattle, WA 98104",
-      "mapsUrl": "https://www.google.com/maps/place/International+District%2FChinatown+Community+Center/@47.5960666,-122.3250387,17z/data=!3m1!4b1!4m5!3m4!1s0x54906abd9dc93557:0x904357d1beda8067!8m2!3d47.596063!4d-122.32285",
-      "distanceMiles": 12.7,
-      "driveMinutes": 27,
-      "driveMiles": 18.5,
-      "priceTier": "Free",
-      "priceDetail": "Free",
-      "notes": "Ends: Dec 26 | Age 18 and older | Free"
-    },
-    {
-      "day": "Saturday",
       "timeText": "Noon - 2:30 p.m. | Starts Jan 2",
       "startMinutes": 720,
       "scheduleUrl": "https://anc.apm.activecommunities.com/seattle/activity/search/detail/90556",
@@ -5595,24 +5019,6 @@
     },
     {
       "day": "Saturday",
-      "timeText": "1:30 p.m. - 2:45 p.m.",
-      "startMinutes": 810,
-      "scheduleUrl": "https://anc.apm.activecommunities.com/seattle/activity/search/detail/88376",
-      "setting": "Indoor",
-      "courtId": "GreenLakeCC",
-      "courtName": "Green Lake Community Center",
-      "city": "Seattle",
-      "address": "7201 East Green Lake Dr. N, Seattle, WA 98115",
-      "mapsUrl": "https://www.google.com/maps/place/Green+Lake+Community+Center/@47.680264,-122.330692,17z/data=!3m1!4b1!4m5!3m4!1s0x5490146b63198493:0x999c9fcb5344a2dd!8m2!3d47.6802604!4d-122.3285033",
-      "distanceMiles": 8.1,
-      "driveMinutes": 27,
-      "driveMiles": 17.9,
-      "priceTier": "Free",
-      "priceDetail": "Free",
-      "notes": "No Play: Dec 12 | Ends: Dec 26 | Age 18 and older | Free"
-    },
-    {
-      "day": "Saturday",
       "timeText": "1:30 p.m. - 2:45 p.m. | Starts Jan 2",
       "startMinutes": 810,
       "scheduleUrl": "https://anc.apm.activecommunities.com/seattle/activity/search/detail/93601",
@@ -5631,9 +5037,9 @@
     },
     {
       "day": "Saturday",
-      "timeText": "2:30 p.m. - 4:30 p.m.",
+      "timeText": "2:30 p.m. - 4:30 p.m. | Starts Jan 2",
       "startMinutes": 870,
-      "scheduleUrl": "https://anc.apm.activecommunities.com/seattle/activity/search/detail/90518",
+      "scheduleUrl": "https://anc.apm.activecommunities.com/seattle/activity/search/detail/93163",
       "setting": "Indoor",
       "courtId": "RainierCC",
       "courtName": "Rainier Community Center",
@@ -5645,25 +5051,7 @@
       "driveMiles": 21.2,
       "priceTier": "Free",
       "priceDetail": "Free",
-      "notes": "No Play: Dec 19 | Ends: Dec 26 | Family Pickleball: Age 10 and older | Free"
-    },
-    {
-      "day": "Saturday",
-      "timeText": "2:45 p.m. - 4:45 p.m.",
-      "startMinutes": 885,
-      "scheduleUrl": "https://anc.apm.activecommunities.com/seattle/activity/search/detail/86770",
-      "setting": "Indoor",
-      "courtId": "MagnusonCC",
-      "courtName": "Magnuson Community Center",
-      "city": "Seattle",
-      "address": "7110 62nd Ave NE, Seattle, WA 98115",
-      "mapsUrl": "https://www.google.com/maps/place/Magnuson+Community+Center/@47.6806536,-122.2636937,17z/data=!3m1!4b1!4m5!3m4!1s0x549013a0136a802d:0x7d9ee3ba488da375!8m2!3d47.68065!4d-122.261505",
-      "distanceMiles": 6.2,
-      "driveMinutes": 30,
-      "driveMiles": 17.9,
-      "priceTier": "Free",
-      "priceDetail": "Free",
-      "notes": "Ends: Dec 26 | Ages 10 and Older | Free"
+      "notes": "No Play: Jan 16, Mar 20 | Ends: Mar 27 | Family Pickleball: Age 10 and older | Free"
     },
     {
       "day": "Saturday",
@@ -5921,7 +5309,7 @@
       "day": "Sunday",
       "timeText": "10:00 a.m. - Noon",
       "startMinutes": 600,
-      "scheduleUrl": "https://bellevuewa.gov/city-government/departments/parks/community-centers/sbcc/drop-sports",
+      "scheduleUrl": "https://register.bellevuewa.gov/WA/bellevue-wa/catalog?filter=c2VhcmNoPTI0NjAzMjA=",
       "setting": "Indoor",
       "courtId": "SouthBellevueCC",
       "courtName": "South Bellevue Community Center Fitness Center",
@@ -5933,7 +5321,7 @@
       "driveMiles": 14.4,
       "priceTier": "$",
       "priceDetail": "$",
-      "notes": "Family Pickleball : Family drop-in activities are an opportunity for families with children under the age of 18 to play together. At least one parent/guardian/caregiver of the same household must be participating on the court with children (under 18) at all times. No drop-offs or team practices are allowed. No adult-only play. Max: 24 participants | Ends: Dec 20 | Free"
+      "notes": "Family Pickleball : Family drop-in activities are an opportunity for families with children under the age of 18 to play together. At least one parent/guardian/caregiver of the same household must be participating on the court with children (under 18) at all times. No drop-offs or team practices are allowed. No adult-only play. Max: 24 participants | Ends: Apr 25 | Free"
     },
     {
       "day": "Sunday",
@@ -5970,42 +5358,6 @@
       "priceTier": "Free",
       "priceDetail": "Free",
       "notes": "Check the Puget Sound Pickleball Club Facebook Group to confirm play times."
-    },
-    {
-      "day": "Sunday",
-      "timeText": "12:30 p.m. - 2:30 p.m.",
-      "startMinutes": 750,
-      "scheduleUrl": "https://anc.apm.activecommunities.com/seattle/activity/search/detail/86042",
-      "setting": "Indoor",
-      "courtId": "RainierBeachCC",
-      "courtName": "Rainier Beach Community Center",
-      "city": "Rainier Beach, Seattle",
-      "address": "8825 Rainier Ave S, Seattle, WA 981188",
-      "mapsUrl": "https://maps.app.goo.gl/XNXPuhmHANu4AEku6",
-      "distanceMiles": 16.7,
-      "driveMinutes": 39,
-      "driveMiles": 23.7,
-      "priceTier": "Free",
-      "priceDetail": "Free",
-      "notes": "Ends: Dec 27 | Ages 18 and Older | Free"
-    },
-    {
-      "day": "Sunday",
-      "timeText": "3:00 p.m. - 4:30 p.m.",
-      "startMinutes": 900,
-      "scheduleUrl": "https://anc.apm.activecommunities.com/seattle/activity/search/detail/88270",
-      "setting": "Indoor",
-      "courtId": "BitterLakeCC",
-      "courtName": "Bitter Lake Community Center",
-      "city": "Seattle",
-      "address": "13035 Linden Ave N, Seattle, WA 98133",
-      "mapsUrl": "https://www.google.com/maps/place/Bitter+Lake+Community+Center/@47.7240391,-122.3508495,17z/data=!3m1!4b1!4m5!3m4!1s0x549011315b4cc967:0xb1b37a3e426e3847!8m2!3d47.7240391!4d-122.3486608",
-      "distanceMiles": 7.2,
-      "driveMinutes": 27,
-      "driveMiles": 11.6,
-      "priceTier": "Free",
-      "priceDetail": "Free",
-      "notes": "Ends: Dec 27 | All Ages | Free"
     },
     {
       "day": "Sunday",
