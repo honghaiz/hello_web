@@ -7,6 +7,18 @@ All notable changes to the hello_web data pages. Newest first.
 ### Stock Market
 - **Daily report (Wednesday, Dec 30, 2026):** Sentiment **Cautiously Bearish** (Medium confidence) | Bullish: OKTA, CRWD, ABT | Bearish: NVDA, MU, GOOGL
 
+### Asian Businesses
+- **Added (Restaurants & Cafés):** HEYTEA (喜茶) — 700 110th Ave NE, Suite 192, Bellevue, WA 98004 (sources: thebravern.com, downtownbellevue.com, heytea-menus.com)
+- **Added (Restaurants & Cafés):** HeChaLou Tea House & Jelly (鶴茶樓) — 1351 121st Ave NE, Bellevue, WA 98005 (sources: hechalouteawa.com, downtownbellevue.com, visitbellevue.com, ubereats.com, doordash.com)
+- **Added (Restaurants & Cafés):** Shaoshan Impression (韶山冲) — 14150 NE 20th St, Suite C, Bellevue, WA 98007 (sources: shaoshanimpressionbv.com, visitbellevue.com)
+- **Added (Restaurants & Cafés):** Busan Jeong (부산정) — 618 Broadway E, Seattle, WA 98102 (sources: seattlemet.com, seattlemag.com, capitolhillseattle.com, outgoing.world)
+- **Added (Nail, Beauty & Spa):** Mellow Aesthetic — 1911 116th Ave NE, Suite A, Bellevue, WA 98004 (sources: mellowbeautyspa.com, squareup.com)
+- **Updated:** Korean American Center (KAC) — phone (Bellevue): "unverified" -> "(949) 337-0700" (sources: koreanamericancenter.org, wikipedia.org)
+- **Updated:** MISK Hair Studio — address (Lynnwood): "unverified" -> "18205 Alderwood Mall Pkwy, Suite #108, Lynnwood, WA 98037"; phone (Lynnwood): "unverified" -> "(206) 428-7884" (sources: miskhairstudio.net, acuityscheduling.com, atly.com)
+- **Updated:** Novabox Karaoke — website: "unverified" -> "https://novaboxseattle.com" (sources: novaboxseattle.com, findkaraoke.net)
+- **Updated:** Phở Bắc Súp Shop — added branch: 1923 7th Ave, Seattle, WA 98101; added branch: 3300 Rainier Ave S, Seattle, WA 98144 (sources: thephobac.com, seattlemet.com, dailyhive.com, seattleschild.com)
+- **Updated:** Sacral Nail & Hand Spa — website: "unverified" -> "https://sacral-nail-hand-spa.glossgenius.com/" (sources: glossgenius.com, atly.com)
+
 ## 2026-12-29
 
 ### Stock Market
