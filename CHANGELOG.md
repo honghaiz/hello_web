@@ -2,10 +2,20 @@
 
 All notable changes to the hello_web data pages. Newest first.
 
+## 2027-01-01
+
+### Stock Market
+- **Daily report (Thursday, Dec 31, 2026 (U.S. markets closed Friday, Jan 1, 2027 for New Year's Day)):** Sentiment **Cautiously Bearish** (Medium confidence) | Bullish: FCX, XOM, AMD | Bearish: DAL, DHI, GM
+
 ## 2026-12-31
 
 ### Stock Market
 - **Daily report (Thursday, Dec 31, 2026):** Sentiment **Cautiously Bearish** (Medium confidence) | Bullish: FCX, XOM, CVX | Bearish: NVDA, CCL, UAL
+
+### Movies
+- **Mix:** AI Asian 100, AI other 100, Human Asian 100, Human other 100, AI Cinema 99 (total 499).
+- **Trimmed (lowest likes/views over quota):** 162
+- **Added (71):** JUN AI [Human, 136m], Make Him Grovel: The Secret Quintuplets [AI, 160m], Part-Time Spy [Human, 117m], For a Few Dollars More [Human, 132m], The Eugenics Crusade [Human, 114m], They Bullied a Poor Girl, Unaware She Was the Mafia Godfather's Only Heiress [AI, 51m], Curvature [Human, 89m], Seoul Zombie: Season 1 (서울좀비) [AI, 66m] (+63 more)
 
 ## 2026-12-30
 

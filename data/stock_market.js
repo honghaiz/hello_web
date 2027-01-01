@@ -21,10 +21,235 @@
  *     }
  */
 window.STOCK_MARKET_DATA = {
-  lastUpdated: '2026-12-31',
+  lastUpdated: '2027-01-01',
   maxReports: 5,
 
   reports: [
+    {
+      "date": "2027-01-01",
+      "asOfSession": "Thursday, Dec 31, 2026 (U.S. markets closed Friday, Jan 1, 2027 for New Year's Day)",
+      "generatedAt": "2027-01-01T22:17:08.259Z",
+      "snapshot": [
+        {
+          "name": "S&P 500",
+          "value": "7,265.61",
+          "change": "-0.90% (-65.83 pts)",
+          "direction": "down",
+          "takeaway": "Slid in the final session of 2026 to log a fourth straight monthly decline—its longest since 2011—though it still finished the year up 6.14%."
+        },
+        {
+          "name": "Nasdaq Composite",
+          "value": "24,493.17",
+          "change": "-0.96% (-236.65 pts)",
+          "direction": "down",
+          "takeaway": "Growth and AI-linked equities lagged as surging long-term Treasury yields and chip export curbs pressured multiples, leaving full-year 2026 gains at 5.38%."
+        },
+        {
+          "name": "Dow Jones Industrial Average",
+          "value": "49,520.78",
+          "change": "-0.88% (-441.73 pts)",
+          "direction": "down",
+          "takeaway": "Blue-chip industrials and travel stocks retreated amid a 7% Brent crude jump and fresh auto tariffs, closing 2026 with a 3.03% annual advance."
+        },
+        {
+          "name": "Russell 2000",
+          "value": "2,621.44",
+          "change": "-0.90%",
+          "direction": "down",
+          "takeaway": "Rate-sensitive small caps declined alongside the spike in benchmark bond yields, wrapping up 2026 with a 5.62% yearly gain."
+        },
+        {
+          "name": "10-Year U.S. Treasury Yield",
+          "value": "5.21%",
+          "change": "+15 bps",
+          "direction": "up",
+          "takeaway": "Jumped to its highest year-end level since 1999 (5.20%–5.21% across feeds) after hawkish December FOMC minutes and oil-driven inflation fears sparked a sharp bond sell-off."
+        },
+        {
+          "name": "CBOE VIX",
+          "value": "17.69",
+          "change": "+5.17%",
+          "direction": "up",
+          "takeaway": "Implied equity volatility rose into the New Year holiday as traders hedged against Middle East military risk, new tariffs, and next week's jobs report."
+        }
+      ],
+      "topNews": [
+        {
+          "headline": "Crude Oil Surges Above $90 on Report U.S. Weighs New Military Strikes Against Iran",
+          "summary": "Brent crude jumped 7.13% to settle at $90.33 a barrel and WTI rallied 5.91% to $80.87 on December 31 after The New York Times reported the Trump administration is considering a new round of major military strikes on Iran. The late-session oil surge reversed earlier commodity declines and dragged U.S. equity indexes down nearly 1% into the year-end close.",
+          "marketImpact": "Higher energy prices reignite headline inflation concerns and immediately squeeze margins for airlines, transports, and consumer discretionary firms while boosting cash-flow expectations for oil majors.",
+          "date": "2026-12-31",
+          "sources": [
+            "dtnpf.com",
+            "energynow.ca",
+            "nasdaq.com",
+            "bnnbloomberg.ca"
+          ]
+        },
+        {
+          "headline": "10-Year Treasury Yield Spikes to 5.21% After Hawkish December FOMC Minutes Signal 2027 Hike Risk",
+          "summary": "The 10-year U.S. Treasury yield climbed roughly 14–15 basis points on December 31 to close near 5.21%, its highest year-end level since 1999. Bond selling accelerated following the December 30 release of the December 8–9 FOMC minutes, which revealed almost all policymakers saw upside inflation risks and left the door open to further interest rate hikes in 2027.",
+          "marketImpact": "Benchmark yields above 5.2% tighten financial conditions, raise mortgage and corporate debt costs, and compress valuation multiples across technology, housing, and small-cap equities.",
+          "date": "2026-12-31",
+          "sources": [
+            "federalreserve.gov",
+            "latimes.com",
+            "nasdaq.com",
+            "247wallst.com"
+          ]
+        },
+        {
+          "headline": "White House Enacts 15% Refined Copper Tariff, 35% Canadian Auto Duties, and 15-Year Chinese Vehicle Ban",
+          "summary": "A sweeping set of U.S. trade measures took effect at the turn of the year, led by a 15% Section 232 tariff on refined copper imports starting January 1, 2027 (doubling to 30% in 2028) that sent Comex copper up roughly 10% to $6.03/lb. President Trump also raised duties on Canadian passenger vehicles and core auto parts from 25% to 35% and signed a 15-year ban on Chinese vehicles, prompting retaliation warnings from Canada and China.",
+          "marketImpact": "The tariff package creates sharp sector divergence—lifting domestic copper refiners while raising input costs and retaliation risks for North American automakers, homebuilders, and AI data-center builders.",
+          "date": "2026-12-31",
+          "sources": [
+            "whitehouse.gov",
+            "bnnbloomberg.ca",
+            "latimes.com",
+            "cbc.ca"
+          ]
+        }
+      ],
+      "weekAhead": [
+        {
+          "event": "U.S. Employment Situation Report (December 2026 Nonfarm Payrolls)",
+          "dateAndTime": "Friday, Jan 8, 2027, 8:30 AM ET",
+          "expectation": "Consensus anticipates payrolls rebounding by roughly 67,000–100,000 jobs (after November's -6,000 dip), the unemployment rate edging up to 4.1% from 4.0%, and average hourly earnings rising ~0.3% MoM.",
+          "impact": "The primary macro catalyst ahead of the January 26–27 FOMC meeting; hot payroll or wage data could push the 10-year yield further above 5.2% and harden 2027 rate-hike fears, while a soft print could revive growth concerns.",
+          "sources": [
+            "bls.gov",
+            "tradingeconomics.com",
+            "admiralmarkets.com"
+          ]
+        },
+        {
+          "event": "ISM Manufacturing PMI (Dec), JOLTS Job Openings (Nov), & ISM Services PMI (Dec)",
+          "dateAndTime": "Tuesday, Jan 5, 2027, 10:00 AM ET (ISM Mfg & JOLTS); Thursday, Jan 7, 2027, 10:00 AM ET (ISM Services)",
+          "expectation": "ISM Manufacturing is forecast near 55.0–55.2 (vs. 55.4 prior), JOLTS openings around 7.75M (vs. 7.74M prior), and ISM Services near 55.2.",
+          "impact": "Delivers the first major 2027 gauges of business activity, labor demand, and input inflation; elevated prices-paid readings alongside surging oil and copper tariffs would intensify Treasury yield pressure.",
+          "sources": [
+            "admiralmarkets.com",
+            "tradingeconomics.com",
+            "financecalendar.com"
+          ]
+        },
+        {
+          "event": "CES 2027 Semiconductor & Physical AI Keynotes (AMD, Intel, Nvidia, Qualcomm)",
+          "dateAndTime": "Jan 4–5, 2027 Media Days (AMD & Intel keynotes Jan 5); Jan 6–9, 2027 Show Floor (Las Vegas)",
+          "expectation": "Chipmakers are expected to unveil next-generation AI PC processors (including Intel 18A/Nova Lake), AMD client/data-center roadmaps, and Nvidia Physical AI ecosystem updates.",
+          "impact": "A key sentiment catalyst for mega-cap tech and semiconductors after year-end multiple compression and export-control headwinds; strong enterprise and AI hardware demand commentary could spark an early-January tech bounce.",
+          "sources": [
+            "ces.tech",
+            "amd.com",
+            "nvidia.com",
+            "pcgamer.com"
+          ]
+        }
+      ],
+      "sentiment": {
+        "rating": "Cautiously Bearish",
+        "confidence": "Medium",
+        "horizon": "Next 7 days",
+        "drivers": [
+          "Rates & Hawkish Fed Overhang: The 10-year Treasury yield's spike to 5.21% after hawkish December FOMC minutes flagged upside inflation risks and potential 2027 rate hikes continues to compress equity multiples.",
+          "Geopolitical & Tariff Inflation Shock: Brent crude surging past $90/bbl on potential U.S. strikes against Iran and copper jumping ~10% on new 15% U.S. import tariffs threaten corporate profit margins and sticky headline inflation.",
+          "Weak Year-End Breadth & Momentum: The S&P 500 ended December with its fourth consecutive monthly decline—its longest losing streak since 2011—signaling fragile breadth entering historically volatile early-January rebalancing sessions.",
+          "Event-Risk Volatility: VIX climbed 5.17% to 17.69 heading into a dense macro week led by ISM PMIs, JOLTS, and Friday's December jobs report, keeping institutional risk appetite cautious until labor and inflation signals clarify."
+        ],
+        "invalidationRisk": "De-escalation in U.S.-Iran tensions pulling Brent crude back below $85/bbl, paired with a Goldilocks December jobs report (modest job gains and contained wage growth) that brings the 10-year Treasury yield back below 5.0% alongside strong CES 2027 AI hardware momentum."
+      },
+      "bullishStocks": [
+        {
+          "ticker": "FCX",
+          "company": "Freeport-McMoRan Inc.",
+          "sector": "Materials",
+          "price": "$56.30",
+          "move": "+12.53%",
+          "thesis": "As one of only two operators of primary U.S. copper smelting and refining capacity, Freeport-McMoRan is the flagship domestic beneficiary of the 15% refined copper import tariff taking effect January 1, 2027 (set to double to 30% in 2028). Surging Comex copper prices near $6.03/lb and a wider domestic price premium create an immediate earnings-revision catalyst and strong early-January momentum.",
+          "keyRisk": "Near-term profit-taking after a 12.5% single-session surge or any unexpected White House tariff exemptions for allied copper suppliers that narrow the Comex price premium.",
+          "sources": [
+            "fool.com",
+            "tipranks.com",
+            "investing.com",
+            "247wallst.com"
+          ]
+        },
+        {
+          "ticker": "XOM",
+          "company": "Exxon Mobil Corporation",
+          "sector": "Energy",
+          "price": "$163.73",
+          "move": "+1.19%",
+          "thesis": "Exxon Mobil provides liquid, cash-generative upside leverage to the year-end oil breakout after Brent crude jumped 7.13% to $90.33/bbl and WTI climbed 5.91% to $80.87/bbl on escalating Iran strike concerns. With higher yields and trade friction pressuring growth equities, early-January institutional reallocation favors integrated energy leaders capturing widening upstream margins.",
+          "keyRisk": "Rapid diplomatic de-escalation between the U.S. and Iran or unexpected OPEC+ output increases that unwind the geopolitical risk premium in crude oil.",
+          "sources": [
+            "investing.com",
+            "energynow.ca",
+            "tikr.com"
+          ]
+        },
+        {
+          "ticker": "AMD",
+          "company": "Advanced Micro Devices, Inc.",
+          "sector": "Information Technology",
+          "price": "$466.37",
+          "move": "-1.41%",
+          "thesis": "Following a ~118% rally in 2026, AMD pulled back modestly on December 31 right ahead of a high-profile catalyst: its CES 2027 press conference on Tuesday, January 5, showcasing next-generation client, gaming, data-center, and Physical AI platforms. Fresh institutional inflows for 2027 combined with upbeat AI hardware demand announcements at CES position the stock for a near-term rebound.",
+          "keyRisk": "Further climbs in the 10-year Treasury yield above 5.25% or additional U.S. semiconductor export restrictions compressing high-multiple AI chip valuations.",
+          "sources": [
+            "amd.com",
+            "financefeeds.com",
+            "nasdaq.com"
+          ]
+        }
+      ],
+      "bearishStocks": [
+        {
+          "ticker": "DAL",
+          "company": "Delta Air Lines, Inc.",
+          "sector": "Industrials",
+          "price": "$81.71",
+          "move": "-3.27%",
+          "thesis": "Delta Air Lines faces acute near-term margin pressure after Brent crude surged 7.13% above $90/bbl on U.S.-Iran military strike fears, lifting jet fuel cost expectations directly ahead of its Q4 2026 earnings release on Tuesday, January 12, 2027. Persistent energy volatility increases the risk of cautious 2027 unit-cost guidance, keeping institutional positioning defensive into the print.",
+          "keyRisk": "A sharp pullback in crude oil prices combined with resilient Q4 holiday passenger yields or upbeat corporate travel guidance on January 12 could trigger a relief rally.",
+          "sources": [
+            "delta.com",
+            "nasdaq.com",
+            "energynow.ca"
+          ]
+        },
+        {
+          "ticker": "DHI",
+          "company": "D.R. Horton, Inc.",
+          "sector": "Consumer Discretionary",
+          "price": "$124.84",
+          "move": "-1.77%",
+          "thesis": "The largest U.S. homebuilder is caught in a dual macro squeeze as the 10-year Treasury yield's jump to 5.21% drives mortgage financing costs higher while the new 15% refined copper tariff inflates electrical wiring and construction input costs. With hawkish December FOMC minutes signaling potential 2027 rate hikes, buyer affordability pressure and incentive-driven margin compression weigh on near-term sentiment.",
+          "keyRisk": "A cooler-than-expected December jobs report on January 8 that sparks a sharp Treasury rally and lowers mortgage rates could rapidly lift homebuilder multiples.",
+          "sources": [
+            "stockanalysis.com",
+            "latimes.com",
+            "247wallst.com"
+          ]
+        },
+        {
+          "ticker": "GM",
+          "company": "General Motors Company",
+          "sector": "Consumer Discretionary",
+          "price": "$90.31",
+          "move": "-0.35%",
+          "thesis": "General Motors faces immediate North American supply-chain and margin headwinds after the White House raised tariffs on Canadian-made passenger vehicles and core auto parts from 25% to 35% on December 31, drawing retaliation warnings from Ottawa. Higher auto-loan rates tied to 5.21% 10-year Treasury yields and elevated copper input costs compound earnings risk entering the first trading week of 2027.",
+          "keyRisk": "USMCA U.S.-content exemptions cushioning net tariff costs or stronger-than-expected Q4 U.S. vehicle sales and truck pricing could support a rebound.",
+          "sources": [
+            "financecharts.com",
+            "whitehouse.gov",
+            "pm.gc.ca"
+          ]
+        }
+      ],
+      "disclaimer": "For informational purposes only; this summary is not investment, financial, or trading advice, and all market data is subject to verification and change."
+    },
     {
       "date": "2026-12-31",
       "asOfSession": "Thursday, Dec 31, 2026",
@@ -935,246 +1160,6 @@ window.STOCK_MARKET_DATA = {
         }
       ],
       "disclaimer": "For informational purposes only; this market summary does not constitute financial, investment, tax, or legal advice."
-    },
-    {
-      "date": "2026-12-25",
-      "asOfSession": "Thursday, Dec 24, 2026 (1:00 PM ET early close; U.S. markets closed Friday, Dec 25 for Christmas Day)",
-      "generatedAt": "2026-12-25T22:02:40.397Z",
-      "snapshot": [
-        {
-          "name": "S&P 500",
-          "value": "7,430.93",
-          "change": "+0.71% (+52.49 pts)",
-          "direction": "up",
-          "takeaway": "Large-cap U.S. equities advanced in a light Christmas Eve session to notch a second straight winning week and move back within 5% of all-time highs."
-        },
-        {
-          "name": "Nasdaq Composite",
-          "value": "25,187.15",
-          "change": "+0.63% (+158.19 pts)",
-          "direction": "up",
-          "takeaway": "Tech shares gained on AI infrastructure spending optimism and the U.S.–China trade truce extension despite targeted weakness in semiconductor equipment makers."
-        },
-        {
-          "name": "Dow Jones Industrial Average",
-          "value": "50,539.15",
-          "change": "+0.86% (+432.69 pts)",
-          "direction": "up",
-          "takeaway": "Blue-chip stocks led pre-holiday gains, extending their breakout above the 50,000 milestone crossed earlier in the week."
-        },
-        {
-          "name": "Russell 2000",
-          "value": "2,701.40",
-          "change": "+0.47% (+12.62 pts)",
-          "direction": "up",
-          "takeaway": "Small caps joined the holiday-eve rally but trailed large-cap peers as benchmark Treasury yields held firmly above 5%."
-        },
-        {
-          "name": "10-Year U.S. Treasury Yield",
-          "value": "5.04%",
-          "change": "+1 bp",
-          "direction": "up",
-          "takeaway": "The 10-year constant maturity Treasury yield edged up from 5.03% to 5.04% as hotter-than-expected November PCE inflation kept another Federal Reserve rate hike in focus."
-        },
-        {
-          "name": "CBOE VIX",
-          "value": "14.82",
-          "change": "-5.48% (-0.86 pts)",
-          "direction": "down",
-          "takeaway": "Implied equity volatility eased below 15 in shortened holiday trading as year-end equity momentum stabilized."
-        }
-      ],
-      "topNews": [
-        {
-          "headline": "U.S. and China Extend Trade Truce Through July 2027 as Congress Passes Sweeping Chip Export Curbs",
-          "summary": "Treasury Secretary Scott Bessent confirmed a six-month extension of the U.S.–China trade truce through July 10, 2027, temporarily easing broad tariff fears into year-end. Simultaneously, President Donald Trump indicated he plans to sign the bipartisan Export Controls Modernization Act of 2026 (S. 6088), which tightens AI chip and lithography restrictions, curbs fab servicing, and pressures allies to align within 150 days.",
-          "marketImpact": "The tariff truce extension fueled broad pre-holiday equity gains, while the impending export-control law weighed on chip-equipment stocks and sparked rallies across U.S. rare-earth miners on fears of Chinese mineral retaliation.",
-          "date": "2026-12-24",
-          "sources": [
-            "nasdaq.com",
-            "thestreet.com",
-            "manufacturingdive.com",
-            "scmp.com",
-            "stocktitan.net"
-          ]
-        },
-        {
-          "headline": "Hotter November PCE Inflation Keeps 10-Year Treasury Yield Above 5% and January Fed Hike in Play",
-          "summary": "The Bureau of Economic Analysis reported that November Core PCE inflation accelerated to 3.4% YoY (above the 3.3% consensus, +0.2% MoM) while Headline PCE rose 3.8% YoY versus 3.7% expected. Coming on the heels of the Fed's unanimous 25 bps hike on Dec 9 to 4.00%–4.25% and confirmed 4.3% Q3 GDP growth, the 10-year Treasury yield finished Christmas Eve at 5.04%.",
-          "marketImpact": "Sticky inflation well above the Fed's 2% target has lifted market-implied odds for another 25 bps January rate hike to roughly 85%, maintaining valuation pressure on rate-sensitive equities despite the holiday rally.",
-          "date": "2026-12-23",
-          "sources": [
-            "bea.gov",
-            "federalreserve.gov",
-            "treasury.gov",
-            "tradingview.com",
-            "investmentnews.com"
-          ]
-        },
-        {
-          "headline": "SpaceX's Reported $250B 2027 Nvidia Chip Plan and Milder DOE Grid Rule Boost AI Infrastructure Plays",
-          "summary": "A New York Times report detailed that SpaceX is on track to buy roughly $250 billion in advanced Nvidia chips in 2027—potentially one-third of Nvidia's projected annual revenue—to build out AI data center capacity. Separately, a milder-than-feared Department of Energy draft grid-equipment rule exempted backup-only generators from strict bulk-power restrictions, sending Generac shares up 6.41% to lead the S&P 500.",
-          "marketImpact": "Reinforced AI compute and data-center power visibility buoyed Nvidia and industrial power suppliers, helping offset export-control pressure across semiconductor equipment peers.",
-          "date": "2026-12-24",
-          "sources": [
-            "forbesmiddleeast.com",
-            "tipranks.com",
-            "fool.com",
-            "tradingview.com",
-            "mexc.com"
-          ]
-        }
-      ],
-      "weekAhead": [
-        {
-          "event": "Federal Reserve FOMC Meeting Minutes (Dec 8–9 Meeting)",
-          "dateAndTime": "Wednesday, Dec 30, 2026, 2:00 PM ET",
-          "expectation": "Policy deliberations behind the unanimous 25 bps hike to 4.00%–4.25% and hawkish Summary of Economic Projections, with markets pricing ~85% odds of another hike in January.",
-          "impact": "The week's top macro catalyst; signals of broad support for multiple 2027 hikes could push 10-year yields further above 5% and pressure equities, while any caution against back-to-back tightening could fuel the Santa Claus rally.",
-          "sources": [
-            "federalreserve.gov",
-            "chicagofed.org",
-            "tradingeconomics.com",
-            "fxstreet.com"
-          ]
-        },
-        {
-          "event": "U.S. Treasury 2-Year ($69B), 5-Year ($70B), and 7-Year ($44B) Note Auctions",
-          "dateAndTime": "Monday, Dec 28 & Tuesday, Dec 29, 2026, 1:00 PM ET (competitive bidding deadlines)",
-          "expectation": "$183 billion in year-end coupon supply ($69B 2-year and $70B 5-year Monday; $44B 7-year Tuesday, all settling Dec 31) tested amid 5%+ 10-year yields and light holiday liquidity.",
-          "impact": "Soft bid-to-cover demand or tailing auction yields in thin year-end trading could trigger a bond sell-off that spills over into growth stocks and small caps.",
-          "sources": [
-            "saferate.com",
-            "financialjuice.com",
-            "crowdfundedwealth.com",
-            "jorgai.com"
-          ]
-        },
-        {
-          "event": "Weekly Initial Jobless Claims (Week Ending Dec 26)",
-          "dateAndTime": "Thursday, Dec 31, 2026, 8:30 AM ET",
-          "expectation": "Consensus around 190,000 initial claims, tracking near recent low readings (~181,000 mid-December) ahead of the New Year's Day market closure on Friday, Jan 1.",
-          "impact": "As the final U.S. labor market release of 2026, a lower-than-expected reading would reinforce tight-labor inflation risks and hawkish Fed bets, whereas an upside jump could relieve rate pressure during year-end rebalancing.",
-          "sources": [
-            "tradingeconomics.com",
-            "fxempire.com",
-            "fxstreet.com",
-            "investinglive.com"
-          ]
-        }
-      ],
-      "sentiment": {
-        "rating": "Cautiously Bullish",
-        "confidence": "Medium",
-        "horizon": "Next 7 days",
-        "drivers": [
-          "Seasonality & Breadth: All four major U.S. equity benchmarks rose on Dec 24 to seal a second straight winning week, launching the historically supportive Santa Claus rally window with the Dow above 50,000 and the S&P 500 back within 5% of its record high.",
-          "Volatility & Positioning: CBOE VIX dropped 5.48% to 14.82 ahead of Christmas, signaling subdued hedging demand and constructive year-end positioning across thin holiday sessions.",
-          "AI Capex & Trade Relief: The six-month U.S.–China trade truce extension through July 10, 2027 and SpaceX's reported $250B 2027 Nvidia AI chip spending plan support leadership in mega-cap tech and data-center power infrastructure.",
-          "Rates & Fed Overhang: Hotter November Core PCE inflation (3.4% YoY), a 5.04% 10-year Treasury yield, and ~85% market-implied odds of a January Fed rate hike cap multiple expansion and keep gains selective."
-        ],
-        "invalidationRisk": "Hawkish surprises in the Dec 30 FOMC minutes or weak demand across the $183B year-end Treasury note auctions pushing the 10-year yield decisively above 5.15%–5.20%, or abrupt Chinese retaliatory trade measures following the signing of the Export Controls Modernization Act."
-      },
-      "bullishStocks": [
-        {
-          "ticker": "NVDA",
-          "company": "NVIDIA Corporation",
-          "sector": "Technology",
-          "price": "$141.83",
-          "move": "+0.72%",
-          "thesis": "Reports that SpaceX plans roughly $250 billion in Nvidia AI chip purchases for 2027—potentially accounting for around one-third of projected annual sales—highlight sustained hyperscale AI compute demand heading into the new year. Near-term sentiment is reinforced by the broader semiconductor rebound following the U.S.–China trade truce extension and upcoming early-January product catalysts.",
-          "keyRisk": "Enactment of the Export Controls Modernization Act of 2026 could tighten global AI chip compliance and cloud remote-access rules or trigger retaliatory supply-chain measures from Beijing.",
-          "sources": [
-            "nasdaq.com",
-            "fool.com",
-            "forbesmiddleeast.com",
-            "tipranks.com",
-            "tradingeconomics.com"
-          ]
-        },
-        {
-          "ticker": "GNRC",
-          "company": "Generac Holdings Inc.",
-          "sector": "Industrials",
-          "price": "$239.55",
-          "move": "+6.41%",
-          "thesis": "Generac led S&P 500 gainers on Dec 24 after the U.S. Department of Energy's draft grid-equipment rule proved milder than feared, excluding backup-only generators from strict bulk-power restrictions and avoiding blanket hardware bans. With a major regulatory overhang lifted, investors are refocusing on Generac's multi-billion-dollar data center backup-power backlog and hyperscaler supply agreements.",
-          "keyRisk": "Persistently elevated 5%+ interest rates could weigh on residential generator financing demand, or revisions to the final DOE rule could reintroduce supply-chain compliance costs.",
-          "sources": [
-            "trefis.com",
-            "kalkine.ca",
-            "tradingview.com",
-            "tickeron.com",
-            "mexc.com"
-          ]
-        },
-        {
-          "ticker": "MP",
-          "company": "MP Materials Corp.",
-          "sector": "Materials",
-          "price": "$41.56",
-          "move": "+3.69%",
-          "thesis": "MP Materials extended its multi-session rally on Dec 24 as congressional passage of the Export Controls Modernization Act stoked concerns over retaliatory Chinese restrictions on refined rare-earth exports. As the leading U.S. domestic rare-earth and magnet producer backed by federal supply-chain support, MP stands out as a direct near-term beneficiary of escalating critical-minerals policy focus.",
-          "keyRisk": "Diplomatic de-escalation under the extended U.S.–China trade truce or softer spot rare-earth oxide prices could spark quick profit-taking following its sharp holiday-week advance.",
-          "sources": [
-            "fool.com",
-            "gurufocus.com",
-            "investing.com",
-            "247wallst.com",
-            "pluang.com"
-          ]
-        }
-      ],
-      "bearishStocks": [
-        {
-          "ticker": "AMAT",
-          "company": "Applied Materials, Inc.",
-          "sector": "Technology",
-          "price": "$297.52",
-          "move": "-1.52%",
-          "thesis": "Applied Materials slipped 1.52% on Christmas Eve as Congress's bipartisan Export Controls Modernization Act of 2026—which President Trump indicated he will sign—targets wafer-fab equipment shipments and restricts lucrative maintenance, software updates, and servicing at restricted Chinese fabs. With China representing a sizable share of installed-base revenue and the bill pressing allies to align within 150 days, analysts warn of structural 2027–2028 revenue headwinds.",
-          "keyRisk": "Near-term order frontloading by Chinese customers ahead of enforcement deadlines or stronger-than-expected leading-edge AI foundry spending outside China could drive upside surprises.",
-          "sources": [
-            "stockanalysis.com",
-            "investing.com",
-            "manufacturingdive.com",
-            "tradingkey.com",
-            "tikr.com"
-          ]
-        },
-        {
-          "ticker": "MRVL",
-          "company": "Marvell Technology, Inc.",
-          "sector": "Technology",
-          "price": "$160.61",
-          "move": "-2.41%",
-          "thesis": "Marvell was among the S&P 500's steepest decliners on Dec 24, dropping 2.41% as investors locked in gains after an approximately 90% year-to-date rally amid tighter U.S.–China AI chip export-control headlines. Elevated valuation multiples leave data-center silicon names exposed to near-term de-rating if the Dec 30 FOMC minutes push Treasury yields higher above 5%.",
-          "keyRisk": "New hyperscaler custom-ASIC design wins or a pullback in 10-year Treasury yields below 5% could quickly reignite momentum buying into early January.",
-          "sources": [
-            "stockanalysis.com",
-            "marketbeat.com",
-            "trefis.com",
-            "newsbreak.com"
-          ]
-        },
-        {
-          "ticker": "NKE",
-          "company": "Nike, Inc.",
-          "sector": "Consumer Discretionary",
-          "price": "$33.29",
-          "move": "+0.85%",
-          "thesis": "Despite a modest 0.85% bounce on light holiday volume, Nike sits near its lowest levels since 2013 and down roughly 46%–49% for 2026 after fiscal Q2 revenue fell 11% YoY to $11.02 billion and Greater China sales plunged 29%. Heavy North American discounting, double-digit declines in core franchises, and a sharp December drop in U.S. consumer confidence to 92.2 leave shares vulnerable to year-end tax-loss selling and continued downward estimate revisions.",
-          "keyRisk": "Faster-than-expected inventory cleanup under CEO Elliott Hill's turnaround plan, stabilizing China demand, or value-oriented institutional inflows near decade-low prices could spark a sharp relief rally.",
-          "sources": [
-            "investing.com",
-            "marketbeat.com",
-            "fool.com",
-            "nasdaq.com",
-            "stockanalysis.com"
-          ]
-        }
-      ],
-      "disclaimer": "For informational purposes only; this market summary is not investment advice, a recommendation, or a solicitation to buy or sell any security."
     }
   ],
 };
